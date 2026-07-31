@@ -5,10 +5,15 @@ import unittest
 try:
     import httpx2
 
-    from connectplay.web import app
+    from connectplay.web import _shutdown_search_executor, app
 except ImportError:
     httpx2 = None  # type: ignore[assignment]
     app = None
+
+
+def tearDownModule() -> None:
+    if app is not None:
+        _shutdown_search_executor()
 
 
 @unittest.skipIf(httpx2 is None, "web dependencies are not installed")
@@ -60,6 +65,43 @@ class WebApiTests(unittest.IsolatedAsyncioTestCase):
         payload = response.json()
         self.assertEqual(payload["source"], "heuristic-v1")
         self.assertEqual(payload["candidates"][0]["point"], [0, 0])
+
+    async def test_single_worker_search_contract(self) -> None:
+        response = await self.client.post(
+            "/api/search",
+            json={
+                "record": self.record,
+                "simulations": 64,
+                "workers": 1,
+                "seed": 12,
+            },
+        )
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertEqual(payload["source"], "mcts-root-parallel-v1")
+        self.assertEqual(payload["rulesVersion"], "rules-v1")
+        self.assertEqual(payload["simulations"], 64)
+        self.assertEqual(payload["workers"], 1)
+        self.assertEqual(payload["candidates"][0]["point"], [0, 0])
+        self.assertEqual(payload["candidates"][0]["visits"], 64)
+
+    async def test_two_worker_search_contract(self) -> None:
+        record = {"rules": {"version": "rules-v1", "k": 4}, "moves": [[0, 0]]}
+        response = await self.client.post(
+            "/api/search",
+            json={"record": record, "simulations": 64, "workers": 2, "seed": 3},
+        )
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertEqual(payload["workers"], 2)
+        self.assertEqual(sum(item["visits"] for item in payload["candidates"]), 64)
+
+    async def test_search_budget_is_bounded(self) -> None:
+        response = await self.client.post(
+            "/api/search",
+            json={"record": self.record, "simulations": 10, "workers": 1, "seed": 0},
+        )
+        self.assertEqual(response.status_code, 422)
 
 
 if __name__ == "__main__":

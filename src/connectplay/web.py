@@ -2,6 +2,10 @@
 
 from __future__ import annotations
 
+import atexit
+import multiprocessing
+import os
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +23,13 @@ from connectplay.game import (
     Player,
     Position,
 )
+from connectplay.search import (
+    SearchConfig,
+    run_root_parallel_search,
+)
+
+MAX_SEARCH_WORKERS = min(8, max(1, os.cpu_count() or 1))
+_search_executor: ProcessPoolExecutor | None = None
 
 
 class RulesPayload(BaseModel):
@@ -42,7 +53,36 @@ class MoveRequest(BaseModel):
     point: tuple[int, int] = Field(description="Integer lattice coordinate (x, y)")
 
 
+class SearchRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    record: GameRecord
+    simulations: int = Field(default=512, ge=32, le=50_000)
+    workers: int = Field(default=1, ge=1, le=8)
+    seed: int = Field(default=0, ge=0, le=2_147_483_647)
+
+
 app = FastAPI(title="ConnectPlay", version="0.1.0")
+
+
+def _get_search_executor() -> ProcessPoolExecutor:
+    global _search_executor
+    if _search_executor is None:
+        _search_executor = ProcessPoolExecutor(
+            max_workers=MAX_SEARCH_WORKERS,
+            mp_context=multiprocessing.get_context("spawn"),
+        )
+    return _search_executor
+
+
+def _shutdown_search_executor() -> None:
+    global _search_executor
+    if _search_executor is not None:
+        _search_executor.shutdown(wait=True, cancel_futures=True)
+        _search_executor = None
+
+
+atexit.register(_shutdown_search_executor)
 
 
 def _load(record: GameRecord) -> Position:
@@ -102,6 +142,41 @@ async def analyze_position(record: GameRecord) -> dict[str, Any]:
                 "score": candidate.score,
                 "weight": candidate.weight,
                 "tags": list(candidate.tags),
+            }
+            for candidate in result.candidates
+        ],
+    }
+
+
+@app.post("/api/search")
+async def search_position(request: SearchRequest) -> dict[str, Any]:
+    if request.workers > MAX_SEARCH_WORKERS:
+        raise HTTPException(
+            status_code=422,
+            detail=f"this host supports at most {MAX_SEARCH_WORKERS} search workers",
+        )
+
+    position = _load(request.record)
+    result = run_root_parallel_search(
+        position,
+        SearchConfig(simulations=request.simulations, seed=request.seed),
+        workers=request.workers,
+        executor=_get_search_executor() if request.workers > 1 else None,
+    )
+    return {
+        "source": result.source,
+        "rulesVersion": RULES_VERSION,
+        "simulations": result.simulations,
+        "workers": result.workers,
+        "elapsedMs": round(result.elapsed_ms, 3),
+        "valueBlack": result.value_black,
+        "candidates": [
+            {
+                "point": _point_payload(candidate.point),
+                "visits": candidate.visits,
+                "visitShare": candidate.visit_share,
+                "valueBlack": candidate.value_black,
+                "prior": candidate.prior,
             }
             for candidate in result.candidates
         ],

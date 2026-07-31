@@ -28,15 +28,16 @@ def candidate_points(position: Position, radius: int = 2) -> tuple[Point, ...]:
 
     if position.is_terminal:
         return ()
-    if not position.occupied:
+    occupied = position.occupied
+    if not occupied:
         return ((0, 0),)
 
     candidates: set[Point] = set()
-    for stone_x, stone_y in position.occupied:
+    for stone_x, stone_y in occupied:
         for dx in range(-radius, radius + 1):
             for dy in range(-radius, radius + 1):
                 point = (stone_x + dx, stone_y + dy)
-                if point not in position.occupied:
+                if point not in occupied:
                     candidates.add(point)
     return tuple(sorted(candidates))
 
@@ -81,6 +82,7 @@ def analyze(position: Position, limit: int = 12) -> HeuristicAnalysis:
         return HeuristicAnalysis("heuristic-v1", -1.0, ())
 
     points = candidate_points(position)
+    occupied = position.occupied
     player = position.to_move
     own = position.stones(player)
     opponent = position.stones(player.opponent)
@@ -91,10 +93,10 @@ def analyze(position: Position, limit: int = 12) -> HeuristicAnalysis:
         opponent_after = opponent | {point}
         wins_now = is_winning_move(own_after, point, position.rules.k)
         blocks_win = is_winning_move(opponent_after, point, position.rules.k)
-        offense = _line_potential(own, position.occupied, point, position.rules.k)
-        defense = _line_potential(opponent, position.occupied, point, position.rules.k)
+        offense = _line_potential(own, occupied, point, position.rules.k)
+        defense = _line_potential(opponent, occupied, point, position.rules.k)
         neighbor_density = sum(
-            (point[0] + dx, point[1] + dy) in position.occupied
+            (point[0] + dx, point[1] + dy) in occupied
             for dx in range(-1, 2)
             for dy in range(-1, 2)
             if dx or dy
@@ -131,8 +133,8 @@ def analyze(position: Position, limit: int = 12) -> HeuristicAnalysis:
         for (point, score, tags), weight in zip(selected, exponentials, strict=True)
     )
 
-    black_strength = _shape_strength(position.black, position.occupied, points, position.rules.k)
-    white_strength = _shape_strength(position.white, position.occupied, points, position.rules.k)
+    black_strength = _shape_strength(position.black, occupied, points, position.rules.k)
+    white_strength = _shape_strength(position.white, occupied, points, position.rules.k)
     value_black = math.tanh((black_strength - white_strength) * 2.4)
     if selected and "wins_now" in selected[0][2]:
         value_black = 0.98 if player is Player.BLACK else -0.98
