@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import atexit
+import json
 import multiprocessing
 import os
 from concurrent.futures import ProcessPoolExecutor
@@ -10,7 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -25,10 +26,14 @@ from connectplay.game import (
 )
 from connectplay.search import (
     SearchConfig,
+    SearchResult,
+    iter_root_parallel_search,
     run_root_parallel_search,
 )
 
 MAX_SEARCH_WORKERS = min(8, max(1, os.cpu_count() or 1))
+AUTO_SEARCH_WORKERS = min(4, MAX_SEARCH_WORKERS)
+AUTO_SEARCH_MAX_SIMULATIONS = 50_000
 _search_executor: ProcessPoolExecutor | None = None
 
 
@@ -60,6 +65,12 @@ class SearchRequest(BaseModel):
     simulations: int = Field(default=512, ge=32, le=50_000)
     workers: int = Field(default=1, ge=1, le=8)
     seed: int = Field(default=0, ge=0, le=2_147_483_647)
+
+
+class AutoSearchRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    record: GameRecord
 
 
 app = FastAPI(title="ConnectPlay", version="0.1.0")
@@ -94,6 +105,43 @@ def _load(record: GameRecord) -> Position:
 
 def _point_payload(point: tuple[int, int]) -> list[int]:
     return [point[0], point[1]]
+
+
+def _search_payload(result: SearchResult) -> dict[str, Any]:
+    return {
+        "source": result.source,
+        "rulesVersion": RULES_VERSION,
+        "simulations": result.simulations,
+        "workers": result.workers,
+        "elapsedMs": round(result.elapsed_ms, 3),
+        "valueBlack": result.value_black,
+        "candidates": [
+            {
+                "point": _point_payload(candidate.point),
+                "visits": candidate.visits,
+                "visitShare": candidate.visit_share,
+                "valueBlack": candidate.value_black,
+                "prior": candidate.prior,
+            }
+            for candidate in result.candidates
+        ],
+    }
+
+
+def _stream_search_payloads(
+    position: Position,
+    *,
+    workers: int,
+    max_simulations: int,
+):
+    for result in iter_root_parallel_search(
+        position,
+        workers=workers,
+        max_simulations=max_simulations,
+    ):
+        payload = _search_payload(result)
+        payload["complete"] = result.simulations == max_simulations
+        yield json.dumps(payload, separators=(",", ":")) + "\n"
 
 
 def position_payload(position: Position) -> dict[str, Any]:
@@ -163,24 +211,23 @@ async def search_position(request: SearchRequest) -> dict[str, Any]:
         workers=request.workers,
         executor=_get_search_executor() if request.workers > 1 else None,
     )
-    return {
-        "source": result.source,
-        "rulesVersion": RULES_VERSION,
-        "simulations": result.simulations,
-        "workers": result.workers,
-        "elapsedMs": round(result.elapsed_ms, 3),
-        "valueBlack": result.value_black,
-        "candidates": [
-            {
-                "point": _point_payload(candidate.point),
-                "visits": candidate.visits,
-                "visitShare": candidate.visit_share,
-                "valueBlack": candidate.value_black,
-                "prior": candidate.prior,
-            }
-            for candidate in result.candidates
-        ],
-    }
+    return _search_payload(result)
+
+
+@app.post("/api/search/stream")
+async def stream_search_position(request: AutoSearchRequest) -> StreamingResponse:
+    position = _load(request.record)
+    if position.is_terminal:
+        raise HTTPException(status_code=409, detail="cannot search a terminal position")
+    return StreamingResponse(
+        _stream_search_payloads(
+            position,
+            workers=AUTO_SEARCH_WORKERS,
+            max_simulations=AUTO_SEARCH_MAX_SIMULATIONS,
+        ),
+        media_type="application/x-ndjson",
+        headers={"Cache-Control": "no-store", "X-Accel-Buffering": "no"},
+    )
 
 
 def _install_frontend() -> None:

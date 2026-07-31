@@ -5,7 +5,7 @@ import {
   useRef,
   useState,
 } from "react";
-import type { AnalysisPayload, Point, PositionPayload } from "./types";
+import type { Point, PositionPayload } from "./types";
 
 export interface BoardHandle {
   center: () => void;
@@ -13,10 +13,16 @@ export interface BoardHandle {
 
 interface BoardCanvasProps {
   position: PositionPayload;
-  analysis: AnalysisPayload | null;
+  heatmapCandidates: HeatmapCandidate[];
   showHeatmap: boolean;
   disabled: boolean;
   onMove: (point: Point) => void;
+}
+
+export interface HeatmapCandidate {
+  point: Point;
+  weight: number;
+  emphasis?: "win" | "block";
 }
 
 interface Viewport {
@@ -42,7 +48,7 @@ function pointKey([x, y]: Point): string {
 }
 
 export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function BoardCanvas(
-  { position, analysis, showHeatmap, disabled, onMove },
+  { position, heatmapCandidates, showHeatmap, disabled, onMove },
   ref,
 ) {
   const wrapperRef = useRef<HTMLDivElement>(null);
@@ -80,6 +86,32 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
     });
     observer.observe(wrapper);
     return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const handleWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const bounds = canvas.getBoundingClientRect();
+      const mouseX = event.clientX - bounds.left;
+      const mouseY = event.clientY - bounds.top;
+      setViewport((current) => {
+        const worldX = (mouseX - current.originX) / current.scale;
+        const worldY = (current.originY - mouseY) / current.scale;
+        const nextScale = Math.min(
+          MAX_SCALE,
+          Math.max(MIN_SCALE, current.scale * Math.exp(-event.deltaY * 0.0012)),
+        );
+        return {
+          scale: nextScale,
+          originX: mouseX - worldX * nextScale,
+          originY: mouseY + worldY * nextScale,
+        };
+      });
+    };
+    canvas.addEventListener("wheel", handleWheel, { passive: false });
+    return () => canvas.removeEventListener("wheel", handleWheel);
   }, []);
 
   useEffect(() => {
@@ -139,19 +171,17 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
       }
     }
 
-    if (showHeatmap && analysis?.candidates.length) {
-      const maximum = Math.max(...analysis.candidates.map((candidate) => candidate.weight));
-      analysis.candidates.forEach((candidate, index) => {
+    if (showHeatmap && heatmapCandidates.length) {
+      const maximum = Math.max(...heatmapCandidates.map((candidate) => candidate.weight));
+      heatmapCandidates.forEach((candidate, index) => {
         const [x, y] = candidate.point;
         const ratio = maximum > 0 ? candidate.weight / maximum : 0;
         const radius = Math.max(7, scale * (0.2 + ratio * 0.18));
-        const isWin = candidate.tags.includes("wins_now");
-        const isBlock = candidate.tags.includes("blocks_win");
         context.beginPath();
         context.arc(originX + x * scale, originY - y * scale, radius, 0, Math.PI * 2);
-        context.fillStyle = isWin
+        context.fillStyle = candidate.emphasis === "win"
           ? `rgba(31, 149, 104, ${0.16 + ratio * 0.32})`
-          : isBlock
+          : candidate.emphasis === "block"
             ? `rgba(218, 152, 44, ${0.14 + ratio * 0.3})`
             : `rgba(228, 92, 69, ${0.1 + ratio * 0.25})`;
         context.fill();
@@ -234,7 +264,7 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
       context.fillStyle = "#e45c45";
       context.fill();
     }
-  }, [analysis, disabled, hover, position, showHeatmap, size, viewport]);
+  }, [disabled, heatmapCandidates, hover, position, showHeatmap, size, viewport]);
 
   const localPoint = (event: React.PointerEvent<HTMLCanvasElement>) => {
     const bounds = event.currentTarget.getBoundingClientRect();
@@ -246,12 +276,23 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
     Math.round((viewport.originY - y) / viewport.scale),
   ];
 
+  const clearDrag = (pointerId: number) => {
+    if (dragRef.current?.pointerId === pointerId) dragRef.current = null;
+  };
+
   return (
     <div className="board-wrap" ref={wrapperRef}>
       <canvas
         ref={canvasRef}
         className={disabled ? "board-canvas is-disabled" : "board-canvas"}
+        aria-label="无限棋盘，拖动平移，滚轮缩放"
+        data-heatmap-count={showHeatmap ? heatmapCandidates.length : 0}
+        data-origin-x={viewport.originX.toFixed(2)}
+        data-origin-y={viewport.originY.toFixed(2)}
+        data-scale={viewport.scale.toFixed(2)}
         onPointerDown={(event) => {
+          if (!event.isPrimary || event.button !== 0) return;
+          event.preventDefault();
           const local = localPoint(event);
           event.currentTarget.setPointerCapture(event.pointerId);
           dragRef.current = {
@@ -264,13 +305,16 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
           };
         }}
         onPointerMove={(event) => {
+          if (!event.isPrimary) return;
           const local = localPoint(event);
           const drag = dragRef.current;
           if (drag?.pointerId === event.pointerId) {
             const dx = local.x - drag.startX;
             const dy = local.y - drag.startY;
-            if (Math.hypot(dx, dy) > 4) drag.moved = true;
+            const threshold = event.pointerType === "touch" ? 8 : 4;
+            if (Math.hypot(dx, dy) > threshold) drag.moved = true;
             if (drag.moved) {
+              event.preventDefault();
               setViewport((current) => ({
                 ...current,
                 originX: drag.originX + dx,
@@ -278,32 +322,26 @@ export const BoardCanvas = forwardRef<BoardHandle, BoardCanvasProps>(function Bo
               }));
             }
           }
-          setHover(worldPoint(local.x, local.y));
+          if (event.pointerType !== "touch") setHover(worldPoint(local.x, local.y));
         }}
         onPointerUp={(event) => {
+          if (!event.isPrimary) return;
           const local = localPoint(event);
           const drag = dragRef.current;
-          dragRef.current = null;
-          if (drag && !drag.moved && !disabled) onMove(worldPoint(local.x, local.y));
+          if (drag?.pointerId !== event.pointerId) return;
+          clearDrag(event.pointerId);
+          if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+            event.currentTarget.releasePointerCapture(event.pointerId);
+          }
+          if (!drag.moved && !disabled) onMove(worldPoint(local.x, local.y));
         }}
+        onPointerCancel={(event) => {
+          clearDrag(event.pointerId);
+          setHover(null);
+        }}
+        onLostPointerCapture={(event) => clearDrag(event.pointerId)}
         onPointerLeave={() => setHover(null)}
-        onWheel={(event) => {
-          event.preventDefault();
-          const bounds = event.currentTarget.getBoundingClientRect();
-          const mouseX = event.clientX - bounds.left;
-          const mouseY = event.clientY - bounds.top;
-          const worldX = (mouseX - viewport.originX) / viewport.scale;
-          const worldY = (viewport.originY - mouseY) / viewport.scale;
-          const nextScale = Math.min(
-            MAX_SCALE,
-            Math.max(MIN_SCALE, viewport.scale * Math.exp(-event.deltaY * 0.0012)),
-          );
-          setViewport({
-            scale: nextScale,
-            originX: mouseX - worldX * nextScale,
-            originY: mouseY + worldY * nextScale,
-          });
-        }}
+        onContextMenu={(event) => event.preventDefault()}
       />
       <div className="coordinate-readout">
         {hover ? `${hover[0]}, ${hover[1]}` : "0, 0"}

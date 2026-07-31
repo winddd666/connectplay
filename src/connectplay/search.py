@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import math
 import multiprocessing
+import queue
 import random
 import time
+from collections.abc import Iterator
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field
 
@@ -126,66 +128,91 @@ def _select_edge(node: _Node, c_puct: float, random_source: random.Random) -> tu
     return best[random_source.randrange(len(best))]
 
 
+class SearchTree:
+    """Reusable deterministic PUCT tree for incremental analysis."""
+
+    def __init__(self, position: Position, config: SearchConfig) -> None:
+        self._config = config
+        self._random_source = random.Random(config.seed)
+        self._root = _Node(position)
+        self._started = time.perf_counter()
+        _expand(self._root, config.candidate_limit)
+
+    @property
+    def simulations(self) -> int:
+        return self._root.visits
+
+    def advance(self, simulations: int) -> None:
+        if isinstance(simulations, bool) or not isinstance(simulations, int) or simulations < 1:
+            raise ValueError("simulations must be a positive integer")
+
+        for _ in range(simulations):
+            node = self._root
+            nodes = [self._root]
+            edges: list[_Edge] = []
+
+            while node.expanded and node.edges:
+                point, edge = _select_edge(node, self._config.c_puct, self._random_source)
+                if edge.child is None:
+                    edge.child = _Node(node.position.place(point))
+                node = edge.child
+                edges.append(edge)
+                nodes.append(node)
+                if node.visits == 0:
+                    break
+
+            if node.position.is_terminal:
+                value_black = _terminal_value(node.position)
+                node.expanded = True
+            elif not node.expanded:
+                value_black = _expand(node, self._config.candidate_limit)
+            else:
+                value_black = analyze(
+                    node.position, limit=self._config.candidate_limit
+                ).value_black
+
+            for visited_node in nodes:
+                visited_node.visits += 1
+                visited_node.value_sum_black += value_black
+            for visited_edge in edges:
+                visited_edge.visits += 1
+                visited_edge.value_sum_black += value_black
+
+    def result(self, *, workers: int = 1, elapsed_ms: float | None = None) -> SearchResult:
+        visited = sum(edge.visits for edge in self._root.edges.values())
+        candidates = tuple(
+            SearchCandidate(
+                point=point,
+                visits=edge.visits,
+                visit_share=edge.visits / visited if visited else 0.0,
+                value_black=edge.value_black,
+                prior=edge.prior,
+            )
+            for point, edge in sorted(
+                self._root.edges.items(),
+                key=lambda item: (-item[1].visits, item[0][0], item[0][1]),
+            )
+        )
+        return SearchResult(
+            source=SEARCH_SOURCE,
+            simulations=self.simulations,
+            workers=workers,
+            elapsed_ms=(
+                elapsed_ms
+                if elapsed_ms is not None
+                else (time.perf_counter() - self._started) * 1000
+            ),
+            value_black=self._root.value_black,
+            candidates=candidates,
+        )
+
+
 def run_search(position: Position, config: SearchConfig) -> SearchResult:
     """Run one deterministic PUCT tree on a finite candidate approximation."""
 
-    started = time.perf_counter()
-    random_source = random.Random(config.seed)
-    root = _Node(position)
-    _expand(root, config.candidate_limit)
-
-    for _ in range(config.simulations):
-        node = root
-        nodes = [root]
-        edges: list[_Edge] = []
-
-        while node.expanded and node.edges:
-            point, edge = _select_edge(node, config.c_puct, random_source)
-            if edge.child is None:
-                edge.child = _Node(node.position.place(point))
-            node = edge.child
-            edges.append(edge)
-            nodes.append(node)
-            if node.visits == 0:
-                break
-
-        if node.position.is_terminal:
-            value_black = _terminal_value(node.position)
-            node.expanded = True
-        elif not node.expanded:
-            value_black = _expand(node, config.candidate_limit)
-        else:
-            value_black = analyze(node.position, limit=config.candidate_limit).value_black
-
-        for visited_node in nodes:
-            visited_node.visits += 1
-            visited_node.value_sum_black += value_black
-        for visited_edge in edges:
-            visited_edge.visits += 1
-            visited_edge.value_sum_black += value_black
-
-    elapsed_ms = (time.perf_counter() - started) * 1000
-    visited = sum(edge.visits for edge in root.edges.values())
-    candidates = tuple(
-        SearchCandidate(
-            point=point,
-            visits=edge.visits,
-            visit_share=edge.visits / visited if visited else 0.0,
-            value_black=edge.value_black,
-            prior=edge.prior,
-        )
-        for point, edge in sorted(
-            root.edges.items(), key=lambda item: (-item[1].visits, item[0][0], item[0][1])
-        )
-    )
-    return SearchResult(
-        source=SEARCH_SOURCE,
-        simulations=config.simulations,
-        workers=1,
-        elapsed_ms=elapsed_ms,
-        value_black=root.value_black,
-        candidates=candidates,
-    )
+    tree = SearchTree(position, config)
+    tree.advance(config.simulations)
+    return tree.result()
 
 
 def split_simulations(simulations: int, workers: int) -> tuple[int, ...]:
@@ -276,3 +303,92 @@ def run_root_parallel_search(
             executor.shutdown(wait=True, cancel_futures=True)
     elapsed_ms = (time.perf_counter() - started) * 1000
     return merge_search_results(results, elapsed_ms=elapsed_ms)
+
+
+def _stream_search_worker(
+    position: Position,
+    config: SearchConfig,
+    initial_batch: int,
+    maximum_batch: int,
+    output: object,
+) -> None:
+    try:
+        tree = SearchTree(position, config)
+        batch = initial_batch
+        while tree.simulations < config.simulations:
+            tree.advance(min(batch, config.simulations - tree.simulations))
+            complete = tree.simulations == config.simulations
+            output.put((tree.result(), complete, None))  # type: ignore[attr-defined]
+            batch = min(maximum_batch, batch * 2)
+    except Exception as error:
+        output.put((None, True, repr(error)))  # type: ignore[attr-defined]
+
+
+def iter_root_parallel_search(
+    position: Position,
+    *,
+    workers: int,
+    max_simulations: int,
+    initial_batch: int = 64,
+    maximum_batch: int = 1024,
+    seed: int = 0,
+    c_puct: float = 1.5,
+    candidate_limit: int = 24,
+) -> Iterator[SearchResult]:
+    """Yield cumulative root-parallel snapshots while retaining every worker tree."""
+
+    shards = split_simulations(max_simulations, workers)
+    if initial_batch < 1 or maximum_batch < initial_batch:
+        raise ValueError("batch sizes must be positive and non-decreasing")
+
+    context = multiprocessing.get_context("spawn")
+    outputs = [context.Queue(maxsize=1) for _ in shards]
+    processes = []
+    started = time.perf_counter()
+
+    try:
+        for index, (shard, output) in enumerate(zip(shards, outputs, strict=True)):
+            config = SearchConfig(
+                simulations=shard,
+                seed=seed + index * 1_000_003,
+                c_puct=c_puct,
+                candidate_limit=candidate_limit,
+            )
+            process = context.Process(
+                target=_stream_search_worker,
+                args=(position, config, initial_batch, maximum_batch, output),
+                daemon=True,
+            )
+            process.start()
+            processes.append(process)
+
+        complete = [False] * len(processes)
+        while not all(complete):
+            snapshots = []
+            for index, (output, process) in enumerate(
+                zip(outputs, processes, strict=True)
+            ):
+                while True:
+                    try:
+                        result, complete[index], error = output.get(timeout=0.1)
+                        break
+                    except queue.Empty:
+                        if not process.is_alive():
+                            raise RuntimeError(
+                                f"search worker {index} stopped before producing a snapshot"
+                            ) from None
+                if error is not None:
+                    raise RuntimeError(f"search worker {index} failed: {error}")
+                snapshots.append(result)
+
+            elapsed_ms = (time.perf_counter() - started) * 1000
+            yield merge_search_results(tuple(snapshots), elapsed_ms=elapsed_ms)
+    finally:
+        for process in processes:
+            process.join(timeout=0.5)
+            if process.is_alive():
+                process.terminate()
+                process.join(timeout=0.5)
+        for output in outputs:
+            output.close()
+            output.join_thread()

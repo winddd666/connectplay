@@ -5,6 +5,8 @@ import unittest
 from connectplay.game import Position, Rules
 from connectplay.search import (
     SearchConfig,
+    SearchTree,
+    iter_root_parallel_search,
     merge_search_results,
     run_root_parallel_search,
     run_search,
@@ -33,6 +35,18 @@ class SearchTests(unittest.TestCase):
         second = run_search(position, config)
         self.assertEqual(first.value_black, second.value_black)
         self.assertEqual(first.candidates, second.candidates)
+
+    def test_incremental_tree_matches_single_fixed_budget(self) -> None:
+        position = Position.from_moves(Rules(4), [(0, 0), (1, 1), (0, 1)])
+        config = SearchConfig(simulations=96, seed=23)
+        tree = SearchTree(position, config)
+        tree.advance(32)
+        first_snapshot = tree.result()
+        tree.advance(64)
+
+        self.assertEqual(first_snapshot.simulations, 32)
+        self.assertEqual(tree.result().value_black, run_search(position, config).value_black)
+        self.assertEqual(tree.result().candidates, run_search(position, config).candidates)
 
     def test_black_immediate_win_is_ranked_first(self) -> None:
         moves = [(0, 0), (20, 20), (1, 0), (20, 21), (2, 0), (20, 22)]
@@ -96,6 +110,32 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(first.workers, 2)
         self.assertEqual(first.value_black, second.value_black)
         self.assertEqual(first.candidates, second.candidates)
+
+    def test_parallel_snapshots_are_monotonic_and_reach_limit(self) -> None:
+        position = Position.from_moves(Rules(4), [(0, 0), (1, 1), (0, 1)])
+        snapshots = tuple(
+            iter_root_parallel_search(
+                position,
+                workers=2,
+                max_simulations=192,
+                initial_batch=16,
+                maximum_batch=32,
+                seed=31,
+            )
+        )
+
+        counts = [snapshot.simulations for snapshot in snapshots]
+        self.assertGreater(len(counts), 1)
+        self.assertEqual(counts, sorted(set(counts)))
+        self.assertEqual(counts[-1], 192)
+        self.assertTrue(all(snapshot.workers == 2 for snapshot in snapshots))
+        self.assertTrue(
+            all(
+                sum(candidate.visits for candidate in snapshot.candidates)
+                == snapshot.simulations
+                for snapshot in snapshots
+            )
+        )
 
 
 if __name__ == "__main__":

@@ -7,12 +7,21 @@ import {
   Upload,
   X,
 } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
-import { analyzePosition, inspectPosition, makeMove } from "./api";
-import { BoardCanvas, type BoardHandle } from "./BoardCanvas";
-import type { AnalysisPayload, GameRecord, Point, PositionPayload } from "./types";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { analyzePosition, inspectPosition, makeMove, streamSearchPosition } from "./api";
+import { BoardCanvas, type BoardHandle, type HeatmapCandidate } from "./BoardCanvas";
+import type {
+  AnalysisPayload,
+  GameRecord,
+  Point,
+  PositionPayload,
+  SearchPayload,
+} from "./types";
 
 const K_VALUES = [4, 5, 6, 7] as const;
+const TOP_CANDIDATES = 8;
+
+type SearchStatus = "idle" | "running" | "completed" | "failed";
 
 function emptyRecord(k: number): GameRecord {
   return { rules: { version: "rules-v1", k }, moves: [] };
@@ -24,62 +33,200 @@ function statusText(position: PositionPayload): string {
   return position.toMove === "black" ? "黑方落子" : "白方落子";
 }
 
-function candidateTag(tags: string[]): string {
-  if (tags.includes("wins_now")) return "制胜";
-  if (tags.includes("blocks_win")) return "必防";
-  if (tags.includes("develops")) return "发展";
-  return "候选";
+function isAbortError(caught: unknown): boolean {
+  return caught instanceof DOMException && caught.name === "AbortError";
+}
+
+function messageFrom(caught: unknown, fallback: string): string {
+  return caught instanceof Error ? caught.message : fallback;
 }
 
 export default function App() {
   const boardRef = useRef<BoardHandle>(null);
   const importRef = useRef<HTMLInputElement>(null);
+  const positionControllerRef = useRef<AbortController | null>(null);
+  const analysisControllerRef = useRef<AbortController | null>(null);
+  const searchControllerRef = useRef<AbortController | null>(null);
+  const positionSequenceRef = useRef(0);
+  const analysisSequenceRef = useRef(0);
+  const searchSequenceRef = useRef(0);
+
   const [position, setPosition] = useState<PositionPayload | null>(null);
   const [analysis, setAnalysis] = useState<AnalysisPayload | null>(null);
   const [analysisPending, setAnalysisPending] = useState(false);
   const [redo, setRedo] = useState<Point[]>([]);
   const [pending, setPending] = useState(false);
-  const [mode, setMode] = useState<"play" | "analyze">("play");
+  const [mode, setMode] = useState<"play" | "analyze">("analyze");
   const [error, setError] = useState<string | null>(null);
+  const [searchResult, setSearchResult] = useState<SearchPayload | null>(null);
+  const [searchStatus, setSearchStatus] = useState<SearchStatus>("idle");
+  const [searchError, setSearchError] = useState<string | null>(null);
 
-  const load = async (record: GameRecord) => {
-    setPending(true);
-    setAnalysis(null);
-    setError(null);
-    try {
-      setPosition(await inspectPosition(record));
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "无法读取局面");
-    } finally {
-      setPending(false);
-    }
-  };
+  const cancelSearch = useCallback(() => {
+    searchSequenceRef.current += 1;
+    searchControllerRef.current?.abort();
+    searchControllerRef.current = null;
+    setSearchResult(null);
+    setSearchError(null);
+    setSearchStatus("idle");
+  }, []);
+
+  const runPositionRequest = useCallback(
+    async (
+      operation: (signal: AbortSignal) => Promise<PositionPayload>,
+      failureMessage: string,
+    ): Promise<PositionPayload | null> => {
+      positionControllerRef.current?.abort();
+      analysisSequenceRef.current += 1;
+      analysisControllerRef.current?.abort();
+      analysisControllerRef.current = null;
+      cancelSearch();
+
+      const controller = new AbortController();
+      const sequence = ++positionSequenceRef.current;
+      positionControllerRef.current = controller;
+      setPending(true);
+      setAnalysis(null);
+      setAnalysisPending(false);
+      setError(null);
+
+      try {
+        const nextPosition = await operation(controller.signal);
+        if (controller.signal.aborted || sequence !== positionSequenceRef.current) return null;
+        setPosition(nextPosition);
+        return nextPosition;
+      } catch (caught) {
+        if (!isAbortError(caught) && sequence === positionSequenceRef.current) {
+          setError(messageFrom(caught, failureMessage));
+        }
+        return null;
+      } finally {
+        if (sequence === positionSequenceRef.current) {
+          positionControllerRef.current = null;
+          setPending(false);
+        }
+      }
+    },
+    [cancelSearch],
+  );
+
+  const load = useCallback(
+    (record: GameRecord, failureMessage = "无法读取局面") =>
+      runPositionRequest((signal) => inspectPosition(record, signal), failureMessage),
+    [runPositionRequest],
+  );
 
   useEffect(() => {
     void load(emptyRecord(5));
-  }, []);
+  }, [load]);
 
   useEffect(() => {
     if (!position) return;
-    let current = true;
+    analysisControllerRef.current?.abort();
+    const controller = new AbortController();
+    const sequence = ++analysisSequenceRef.current;
+    analysisControllerRef.current = controller;
     setAnalysisPending(true);
-    void analyzePosition(position.record)
+
+    void analyzePosition(position.record, controller.signal)
       .then((result) => {
-        if (current) setAnalysis(result);
+        if (!controller.signal.aborted && sequence === analysisSequenceRef.current) {
+          setAnalysis(result);
+        }
       })
       .catch((caught) => {
-        if (current) setError(caught instanceof Error ? caught.message : "分析失败");
+        if (!isAbortError(caught) && sequence === analysisSequenceRef.current) {
+          setError(messageFrom(caught, "分析失败"));
+        }
       })
       .finally(() => {
-        if (current) setAnalysisPending(false);
+        if (sequence === analysisSequenceRef.current) {
+          analysisControllerRef.current = null;
+          setAnalysisPending(false);
+        }
       });
-    return () => {
-      current = false;
-    };
+
+    return () => controller.abort();
   }, [position]);
 
+  useEffect(() => {
+    if (!position || mode !== "analyze" || position.winner) {
+      cancelSearch();
+      return;
+    }
+
+    searchControllerRef.current?.abort();
+    const controller = new AbortController();
+    const sequence = ++searchSequenceRef.current;
+    searchControllerRef.current = controller;
+    setSearchResult(null);
+    setSearchError(null);
+    setSearchStatus("running");
+
+    void streamSearchPosition(
+      position.record,
+      (snapshot) => {
+        if (controller.signal.aborted || sequence !== searchSequenceRef.current) return;
+        setSearchResult(snapshot);
+        setSearchStatus(snapshot.complete ? "completed" : "running");
+      },
+      controller.signal,
+    )
+      .then(() => {
+        if (!controller.signal.aborted && sequence === searchSequenceRef.current) {
+          setSearchStatus("completed");
+        }
+      })
+      .catch((caught) => {
+        if (!isAbortError(caught) && sequence === searchSequenceRef.current) {
+          setSearchError(messageFrom(caught, "搜索失败"));
+          setSearchStatus("failed");
+        }
+      })
+      .finally(() => {
+        if (sequence === searchSequenceRef.current) searchControllerRef.current = null;
+      });
+
+    return () => controller.abort();
+  }, [cancelSearch, mode, position]);
+
+  useEffect(
+    () => () => {
+      positionSequenceRef.current += 1;
+      analysisSequenceRef.current += 1;
+      searchSequenceRef.current += 1;
+      positionControllerRef.current?.abort();
+      analysisControllerRef.current?.abort();
+      searchControllerRef.current?.abort();
+    },
+    [],
+  );
+
+  const heatmapCandidates = useMemo<HeatmapCandidate[]>(() => {
+    if (searchResult) {
+      return searchResult.candidates.map((candidate) => ({
+        point: candidate.point,
+        weight: candidate.visitShare,
+      }));
+    }
+    return (analysis?.candidates ?? []).map((candidate) => ({
+      point: candidate.point,
+      weight: candidate.weight,
+      emphasis: candidate.tags.includes("wins_now")
+        ? "win"
+        : candidate.tags.includes("blocks_win")
+          ? "block"
+          : undefined,
+    }));
+  }, [analysis, searchResult]);
+
   if (!position) {
-    return <main className="loading-state">ConnectPlay</main>;
+    return (
+      <main className="loading-state">
+        <span>ConnectPlay</span>
+        {error && <span className="loading-error">{error}</span>}
+      </main>
+    );
   }
 
   const reset = (k = position.record.rules.k) => {
@@ -89,31 +236,26 @@ export default function App() {
 
   const place = async (point: Point) => {
     if (pending || position.winner) return;
-    setPending(true);
-    setError(null);
-    try {
-      setPosition(await makeMove(position.record, point));
-      setRedo([]);
-    } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "落子失败");
-    } finally {
-      setPending(false);
-    }
+    const moved = await runPositionRequest(
+      (signal) => makeMove(position.record, point, signal),
+      "落子失败",
+    );
+    if (moved) setRedo([]);
   };
 
-  const undo = () => {
+  const undo = async () => {
     const moves = position.record.moves;
     const point = moves.at(-1);
     if (!point || pending) return;
-    setRedo((current) => [point, ...current]);
-    void load({ ...position.record, moves: moves.slice(0, -1) });
+    const previous = await load({ ...position.record, moves: moves.slice(0, -1) });
+    if (previous) setRedo((current) => [point, ...current]);
   };
 
-  const redoMove = () => {
-    const [point, ...remaining] = redo;
+  const redoMove = async () => {
+    const point = redo[0];
     if (!point || pending) return;
-    setRedo(remaining);
-    void load({ ...position.record, moves: [...position.record.moves, point] });
+    const next = await load({ ...position.record, moves: [...position.record.moves, point] });
+    if (next) setRedo((current) => current.slice(1));
   };
 
   const exportRecord = () => {
@@ -131,12 +273,15 @@ export default function App() {
   const importRecord = async (file: File) => {
     try {
       const record = JSON.parse(await file.text()) as GameRecord;
-      setRedo([]);
-      await load(record);
+      const imported = await load(record, "无法导入记录");
+      if (imported) setRedo([]);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : "无法导入记录");
+      setError(messageFrom(caught, "无法导入记录"));
     }
   };
+
+  const evaluation = searchResult?.valueBlack ?? analysis?.valueBlack ?? 0;
+  const topCandidates = searchResult?.candidates.slice(0, TOP_CANDIDATES) ?? [];
 
   return (
     <div className="app-shell">
@@ -146,12 +291,13 @@ export default function App() {
           <span className="brand-name">ConnectPlay</span>
         </div>
 
-        <div className="segmented" aria-label="连子数">
+        <div className="segmented k-switch" aria-label="连子数">
           {K_VALUES.map((k) => (
             <button
               key={k}
               className={position.record.rules.k === k ? "is-active" : ""}
               onClick={() => reset(k)}
+              disabled={pending}
               type="button"
             >
               {k}
@@ -187,23 +333,23 @@ export default function App() {
           <BoardCanvas
             ref={boardRef}
             position={position}
-            analysis={analysis}
+            heatmapCandidates={heatmapCandidates}
             showHeatmap={mode === "analyze"}
             disabled={pending || position.winner !== null}
             onMove={(point) => void place(point)}
           />
           <div className="board-toolbar">
-            <button type="button" onClick={undo} disabled={!position.ply || pending} title="撤销" aria-label="撤销">
+            <button type="button" onClick={() => void undo()} disabled={!position.ply || pending} title="撤销" aria-label="撤销">
               <Undo2 size={18} />
             </button>
-            <button type="button" onClick={redoMove} disabled={!redo.length || pending} title="重做" aria-label="重做">
+            <button type="button" onClick={() => void redoMove()} disabled={!redo.length || pending} title="重做" aria-label="重做">
               <Redo2 size={18} />
             </button>
             <span className="toolbar-divider" />
             <button type="button" onClick={() => boardRef.current?.center()} title="居中" aria-label="棋盘居中">
               <LocateFixed size={18} />
             </button>
-            <button type="button" onClick={() => reset()} title="清空" aria-label="清空棋盘">
+            <button type="button" onClick={() => reset()} disabled={pending} title="清空" aria-label="清空棋盘">
               <Trash2 size={18} />
             </button>
           </div>
@@ -231,41 +377,77 @@ export default function App() {
             </div>
           </section>
 
-          <section className="panel-section evaluation-section">
+          <section className="panel-section search-section">
             <div className="section-heading">
-              <h2>评估</h2>
-              <span className={analysisPending ? "source-tag is-muted" : "source-tag"}>
-                {analysisPending ? "计算中" : "启发式 v1"}
-              </span>
+              <h2>MCTS 搜索</h2>
+              <span className="source-tag">自动 MCTS</span>
             </div>
-            <div className="evaluation-track" aria-label="黑白局势启发式评估">
-              <span style={{ left: `${((analysis?.valueBlack ?? 0) + 1) * 50}%` }} />
+            <p className="analysis-disclaimer">有限候选前沿 / MCTS 估计 · 非证明</p>
+
+            <div className="search-live" aria-label="自动搜索统计">
+              <div>
+                <span>累计模拟</span>
+                <strong>{searchResult?.simulations.toLocaleString("zh-CN") ?? "—"}</strong>
+              </div>
+              <div>
+                <span>并行树</span>
+                <strong>{searchResult?.workers ?? "—"}</strong>
+              </div>
+              <div>
+                <span>耗时</span>
+                <strong>
+                  {searchResult ? `${(searchResult.elapsedMs / 1000).toFixed(2)}s` : "—"}
+                </strong>
+              </div>
+            </div>
+
+            <div className={`search-status is-${searchStatus}`} role="status" aria-live="polite">
+              {searchStatus === "idle" && (position.winner ? "终局" : "待机")}
+              {searchStatus === "running" &&
+                (searchResult
+                  ? `持续计算 · ${searchResult.simulations.toLocaleString("zh-CN")} 次`
+                  : "正在初始化搜索进程")}
+              {searchStatus === "completed" && "当前自动预算已完成"}
+              {searchStatus === "failed" && `失败 · ${searchError ?? "未知错误"}`}
+            </div>
+
+            <div className="evaluation-heading">
+              <span>黑方价值</span>
+              <span>{searchResult ? "MCTS" : analysisPending ? "快速评估中" : "快速评估"}</span>
+            </div>
+            <div className="evaluation-track" aria-label="黑白局势估计">
+              <span style={{ left: `${Math.max(0, Math.min(100, (evaluation + 1) * 50))}%` }} />
             </div>
             <div className="evaluation-scale">
               <span>白</span>
-              <span>{analysis ? analysis.valueBlack.toFixed(2) : "0.00"}</span>
+              <span>{evaluation.toFixed(2)}</span>
               <span>黑</span>
             </div>
-            <div className="candidate-list">
-              {analysis?.candidates.slice(0, 6).map((candidate, index) => (
+
+            <div className="candidate-heading">
+              <span>Top-N 候选</span>
+              <span>访问比例</span>
+            </div>
+            <div className="candidate-list" aria-label="MCTS Top-N 候选">
+              {topCandidates.map((candidate, index) => (
                 <button
                   key={`${candidate.point[0]}:${candidate.point[1]}`}
                   type="button"
                   disabled={pending || position.winner !== null}
                   onClick={() => void place(candidate.point)}
+                  title={`访问 ${candidate.visits}，黑方价值 ${candidate.valueBlack.toFixed(2)}`}
                 >
                   <span className="candidate-rank">{index + 1}</span>
                   <span className="candidate-coordinate">
                     {candidate.point[0]}, {candidate.point[1]}
                   </span>
-                  <span className={`candidate-tag ${candidate.tags[0] ?? "candidate"}`}>
-                    {candidateTag(candidate.tags)}
-                  </span>
+                  <span className="candidate-visits">{candidate.visits} 访</span>
                   <span className="candidate-weight">
-                    {(candidate.weight * 100).toFixed(0)}%
+                    {(candidate.visitShare * 100).toFixed(1)}%
                   </span>
                 </button>
               ))}
+              {!topCandidates.length && <div className="candidate-empty">暂无 MCTS 候选</div>}
             </div>
           </section>
 

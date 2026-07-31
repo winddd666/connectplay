@@ -34,3 +34,32 @@ export interface AnalysisPayload {
   valueBlack: number;
   candidates: CandidateAnalysis[];
 }
+
+export interface SearchRequest {
+  record: GameRecord;
+  simulations: 256 | 512 | 1024 | 2048;
+  workers: 1 | 2 | 4;
+  seed: number;
+}
+
+export interface SearchCandidate {
+  point: Point;
+  visits: number;
+  visitShare: number;
+  valueBlack: number;
+  prior: number;
+}
+
+export interface SearchPayload {
+  source: "mcts-root-parallel-v1";
+  rulesVersion: "rules-v1";
+  simulations: number;
+  workers: number;
+  elapsedMs: number;
+  valueBlack: number;
+  candidates: SearchCandidate[];
+}
+
+export interface AutoSearchPayload extends SearchPayload {
+  complete: boolean;
+}

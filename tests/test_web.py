@@ -1,11 +1,13 @@
 from __future__ import annotations
 
+import json
 import unittest
 
 try:
     import httpx2
 
-    from connectplay.web import _shutdown_search_executor, app
+    from connectplay.game import Position
+    from connectplay.web import _shutdown_search_executor, _stream_search_payloads, app
 except ImportError:
     httpx2 = None  # type: ignore[assignment]
     app = None
@@ -102,6 +104,38 @@ class WebApiTests(unittest.IsolatedAsyncioTestCase):
             json={"record": self.record, "simulations": 10, "workers": 1, "seed": 0},
         )
         self.assertEqual(response.status_code, 422)
+
+    async def test_automatic_search_stream_is_progressive(self) -> None:
+        record = {"rules": {"version": "rules-v1", "k": 4}, "moves": [[0, 0]]}
+        position = Position.from_record(record)
+        snapshots = [
+            json.loads(line)
+            for line in _stream_search_payloads(
+                position,
+                workers=2,
+                max_simulations=384,
+            )
+        ]
+        counts = [snapshot["simulations"] for snapshot in snapshots]
+        self.assertEqual(counts, [128, 384])
+        self.assertTrue(all(snapshot["workers"] == 2 for snapshot in snapshots))
+        self.assertFalse(snapshots[0]["complete"])
+        self.assertTrue(snapshots[-1]["complete"])
+
+    async def test_automatic_search_rejects_manual_tuning(self) -> None:
+        response = await self.client.post(
+            "/api/search/stream",
+            json={"record": self.record, "simulations": 256},
+        )
+        self.assertEqual(response.status_code, 422)
+
+    async def test_automatic_search_rejects_terminal_position(self) -> None:
+        record = {
+            "rules": {"version": "rules-v1", "k": 3},
+            "moves": [[0, 0], [10, 10], [1, 0], [11, 10], [2, 0]],
+        }
+        response = await self.client.post("/api/search/stream", json={"record": record})
+        self.assertEqual(response.status_code, 409)
 
 
 if __name__ == "__main__":
