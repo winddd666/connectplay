@@ -1,0 +1,17 @@
+{
+  "description": "Deliver coordinator mailbox messages when a worker turn stops.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 \"$(git rev-parse --show-toplevel)/.codex/hooks/stop_mailbox.py\" hook",
+            "timeout": 30,
+            "statusMessage": "Waiting briefly for coordinator instructions"
+          }
+        ]
+      }
+    ]
+  }
+}
