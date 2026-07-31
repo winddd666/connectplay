@@ -1,0 +1,10 @@
+name = "connectplay"
+version = "0.1.0"
+defaultTargets = ["ConnectPlay"]
+
+[[lean_lib]]
+name = "ConnectPlay"
+
+[[lean_exe]]
+name = "four-check"
+root = "ConnectPlay.FourCheck"
