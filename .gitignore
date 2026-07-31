@@ -1,0 +1,30 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Lean
+.lake/
+lake-manifest.json
+
+# Local experiments and model artifacts
+artifacts/
+runs/
+checkpoints/
+*.pt
+*.pth
