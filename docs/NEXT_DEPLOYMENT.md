@@ -38,6 +38,8 @@ No local GPU is permitted. GPU experiments run on `amax77` or `amax78`;
   persistent multi-k agent rather than a duplicate short-game harness.
 - CUDA remains independent of k. Measure full games separately for k=3,4,5,6,
   then optimize cross-game scheduling, batch fill, and worker overlap.
+- In parallel, measure whether the runtime can batch proof-search frontier
+  guidance requests. This is a search deliverable, not a training shortcut.
 - Do not specialize CUDA for G6 or change training/value semantics.
 
 ### Multi-k Neural
@@ -63,15 +65,57 @@ No local GPU is permitted. GPU experiments run on `amax77` or `amax78`;
 These prepared branches do not require dedicated Codex processes merely because
 their worktrees exist.
 
+## Proof-search and CUDA bridge
+
+The checked PNS/threat search and the CUDA/Neural runtime currently live on
+separate descendants of `6b99451`; neither side contains the other side's
+implementation. A proof-search integration worktree is therefore deferred until
+the following contract is frozen and CPU-tested.
+
+### P0: guidance contract
+
+- Input carries k, finite-board geometry, attacker/defender stones, side to move,
+  ply, optional last move, and the exact candidate moves supplied by proof
+  search.
+- Output gives a stable score/order for exactly those candidates plus evaluator,
+  model, and checkpoint identity.
+- Missing history is represented explicitly. The adapter must not fabricate a
+  legal `game.Position` merely to satisfy the gameplay encoder.
+- Candidate scores may only reorder work. Every required defender move remains
+  in the search and every generated certificate is independently replayed.
+
+### P1: proof-search consumer
+
+- Add an optional CPU fake-guidance implementation to PNS/DFPN.
+- Verify no-guidance and guidance modes preserve status semantics and produce
+  independently valid certificates.
+- Report proof nodes, unknown rate, persistent AND branching, side-branch
+  closure cost, and guidance top-k recall; do not use a fixed global effective
+  growth threshold as a correctness gate.
+
+### P2: CUDA producer
+
+- Batch independent frontier requests across roots and shards through the
+  persistent runtime.
+- Benchmark queue, encode, device, and decode time separately from node reduction.
+- Initially reuse policy scores only as an ordering experiment. A dedicated
+  proof-status/distance head belongs to a later Neural checkpoint contract.
+
+After P0 and P1 pass, the coordinator may create a temporary Search+CUDA
+integration worktree for P2. It is not a permanent branch and it does not start
+an empty-board G6 proof campaign. The same bridge must remain usable by G5 and
+other k values.
+
 ## Next convergence
 
 1. CUDA reports full-game multi-k v3 measurements with no correctness,
    cancellation, fallback, or resource-lifecycle regression.
 2. Neural reports the remaining controlled seeds and the revised value
    evaluation without weakening the existing raw metrics.
-3. The coordinator merges explicit accepted SHAs into a new integration base;
+3. Proof search freezes P0/P1 before CUDA implements a proof-guidance adapter.
+4. The coordinator merges explicit accepted SHAs into a new integration base;
    neither workstream merges the other one autonomously.
-4. Formal work merges independently by theorem/checker dependency. Proof
+5. Formal work merges independently by theorem/checker dependency. Proof
    guidance is introduced only after a frozen interface exists, and it may order
    work but may never remove required defender branches.
 
