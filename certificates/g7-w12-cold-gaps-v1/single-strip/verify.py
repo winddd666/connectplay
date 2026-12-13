@@ -100,4 +100,15 @@ def interface():
     # t0<=-4 sees only L. Use representatives -6,-5,-4.
     # t0>=2 sees only R. Use representatives 2,3,4.
     replay(s,loc,range(-6,5))
-if __name__=='__main__':interface()
+def periodic(a,c,k):
+    s=unpack(f"periodic{a}-{c}-{k}")
+    assert set(s)=={'S','C'} and s['C'][:3]==(c,set(),set())
+    n,b,w,h=s['S'];assert n==a and len(b)==len(w)==k
+    def loc(t):
+        j=t%(a+c)
+        if j<a:return 'S',t-j
+        return 'C',t-j+a
+    replay(s,loc,range(a+c))
+if __name__=='__main__':
+    interface()
+    periodic(2,2,6)
