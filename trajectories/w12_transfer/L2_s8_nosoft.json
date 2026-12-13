@@ -1,0 +1,1 @@
+{"status": "UNSAT", "L": 2, "N": 24, "orbits": 96, "max_skips": 8, "strip_only": false, "no_soft": true, "min_hard": 3, "min_soft": 1, "max_soft_orbits": -1, "iterations": 0, "elapsed_sec": 0.003475666046142578, "cores": []}

@@ -1,0 +1,116 @@
+[
+  {
+    "name": "w12_P1_L3_s8",
+    "rc": 0,
+    "elapsed": 19.47206735610962,
+    "tail": "  [iter  750] W12_TRUE P1 L=3 ['BLACK'] nodes=[7] |H|=[36] |S|=[30] skips=8 (18.2s)\n  [iter  775] W12_TRUE P1 L=3 ['BLACK'] nodes=[5] |H|=[37] |S|=[42] skips=8 (18.4s)\n  [iter  800] W12_TRUE P1 L=3 ['BLACK'] nodes=[7] |H|=[37] |S|=[28] skips=6 (18.6s)"
+  },
+  {
+    "name": "w12_P1_L3_s0",
+    "rc": 0,
+    "elapsed": 19.4870445728302,
+    "tail": "  [iter  750] W12_TRUE P1 L=3 ['BLACK'] nodes=[1] |H|=[39] |S|=[42] skips=0 (17.3s)\n  [iter  775] W12_TRUE P1 L=3 ['BLACK'] nodes=[2] |H|=[39] |S|=[36] skips=0 (17.9s)\n  [iter  800] W12_TRUE P1 L=3 ['BLACK'] nodes=[1] |H|=[37] |S|=[38] skips=0 (18.6s)"
+  },
+  {
+    "name": "w12_P1_L2_s0",
+    "rc": 0,
+    "elapsed": 21.580951690673828,
+    "tail": "  [iter  750] W12_TRUE P1 L=2 ['BLACK'] nodes=[3] |H|=[21] |S|=[50] skips=0 (19.4s)\n  [iter  775] W12_TRUE P1 L=2 ['BLACK'] nodes=[2] |H|=[22] |S|=[42] skips=0 (19.9s)\n  [iter  800] W12_TRUE P1 L=2 ['BLACK'] nodes=[1] |H|=[21] |S|=[48] skips=0 (20.6s)"
+  },
+  {
+    "name": "w12_P1_L2_s5",
+    "rc": 0,
+    "elapsed": 22.479811668395996,
+    "tail": "  [iter  750] W12_TRUE P1 L=2 ['BLACK'] nodes=[3] |H|=[22] |S|=[34] skips=4 (20.1s)\n  [iter  775] W12_TRUE P1 L=2 ['BLACK'] nodes=[1] |H|=[21] |S|=[40] skips=5 (20.9s)\n  [iter  800] W12_TRUE P1 L=2 ['BLACK'] nodes=[1] |H|=[23] |S|=[42] skips=2 (21.6s)"
+  },
+  {
+    "name": "w46hd_P1_L3_s8",
+    "rc": 0,
+    "elapsed": 14.683416843414307,
+    "tail": "  [iter  550] W12_46_WIDE_HD P1 L=3 ['BLACK'] nodes=[12] |H|=[36] |S|=[34] skips=8 (12.3s)\n  [iter  575] W12_46_WIDE_HD P1 L=3 ['BLACK'] nodes=[37] |H|=[37] |S|=[32] skips=8 (12.7s)\n  [iter  600] W12_46_WIDE_HD P1 L=3 ['BLACK'] nodes=[19] |H|=[37] |S|=[36] skips=8 (13.9s)"
+  },
+  {
+    "name": "w46dp2_P1_L3_s8",
+    "rc": 0,
+    "elapsed": 13.364410877227783,
+    "tail": "  [iter  550] W12_46_WIDE_DP2 P1 L=3 ['BLACK'] nodes=[3] |H|=[37] |S|=[32] skips=8 (11.7s)\n  [iter  575] W12_46_WIDE_DP2 P1 L=3 ['BLACK'] nodes=[6] |H|=[36] |S|=[34] skips=8 (12.2s)\n  [iter  600] W12_46_WIDE_DP2 P1 L=3 ['BLACK'] nodes=[5] |H|=[39] |S|=[24] skips=7 (12.7s)"
+  },
+  {
+    "name": "w46v2_P1_L3_s8",
+    "rc": 0,
+    "elapsed": 14.422059059143066,
+    "tail": "  [iter  550] W12_46_WIDE_V2 P1 L=3 ['BLACK'] nodes=[27] |H|=[38] |S|=[22] skips=8 (12.3s)\n  [iter  575] W12_46_WIDE_V2 P1 L=3 ['BLACK'] nodes=[3] |H|=[38] |S|=[28] skips=6 (12.8s)\n  [iter  600] W12_46_WIDE_V2 P1 L=3 ['BLACK'] nodes=[3] |H|=[38] |S|=[30] skips=7 (13.7s)"
+  },
+  {
+    "name": "w46h2_P1_L3_s8",
+    "rc": 0,
+    "elapsed": 18.719788789749146,
+    "tail": "  [iter  550] W12_46_WIDE_H2 P1 L=3 ['BLACK'] nodes=[5] |H|=[38] |S|=[18] skips=7 (16.8s)\n  [iter  575] W12_46_WIDE_H2 P1 L=3 ['BLACK'] nodes=[22] |H|=[36] |S|=[24] skips=8 (17.5s)\n  [iter  600] W12_46_WIDE_H2 P1 L=3 ['BLACK'] nodes=[12] |H|=[36] |S|=[26] skips=8 (17.9s)"
+  },
+  {
+    "name": "w12_P2_L2_s0",
+    "rc": 0,
+    "elapsed": 39.569504499435425,
+    "tail": "  [iter  750] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[1, 1] |H|=[23, 22] |S|=[53, 41] skips=0 (36.6s)\n  [iter  775] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[1, 1] |H|=[22, 22] |S|=[55, 39] skips=0 (37.6s)\n  [iter  800] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[3, 3] |H|=[22, 22] |S|=[43, 49] skips=0 (38.5s)"
+  },
+  {
+    "name": "w12_P2_L2_s11",
+    "rc": 0,
+    "elapsed": 41.79112482070923,
+    "tail": "  [iter  750] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[6, 3] |H|=[20, 23] |S|=[39, 33] skips=11 (37.5s)\n  [iter  775] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[5, 7] |H|=[20, 20] |S|=[45, 39] skips=11 (38.6s)\n  [iter  800] W12_TRUE P2 L=2 ['BLACK', 'BLACK'] nodes=[8, 3] |H|=[19, 21] |S|=[45, 39] skips=11 (41.0s)"
+  },
+  {
+    "name": "w12_P1_L4_s0",
+    "rc": 0,
+    "elapsed": 10.458390474319458,
+    "tail": "  [iter   25] W12_TRUE P1 L=4 ['BLACK'] nodes=[4] |H|=[51] |S|=[54] skips=0 (0.2s)\n  [iter   50] W12_TRUE P1 L=4 ['BLACK'] nodes=[5] |H|=[50] |S|=[40] skips=0 (0.4s)\n[UNSAT] W12_TRUE P1 L=4 skips<=0 (minH=3,minS=2) in 72 iters (0.64s), cores=72, budget_cands=0"
+  },
+  {
+    "name": "w12_P1_L5_s14",
+    "rc": 0,
+    "elapsed": 17.007006883621216,
+    "tail": "  [iter  250] W12_TRUE P1 L=5 ['BLACK'] nodes=[3] |H|=[67] |S|=[32] skips=7 (3.9s)\n  [iter  275] W12_TRUE P1 L=5 ['BLACK'] nodes=[11] |H|=[65] |S|=[34] skips=7 (4.2s)\n  [iter  300] W12_TRUE P1 L=5 ['BLACK'] nodes=[5] |H|=[65] |S|=[30] skips=14 (4.5s)"
+  },
+  {
+    "name": "w12_P2_L3_s17",
+    "rc": 0,
+    "elapsed": 22.925992727279663,
+    "tail": "  [iter  450] W12_TRUE P2 L=3 ['BLACK', 'BLACK'] nodes=[5, 14] |H|=[38, 38] |S|=[27, 21] skips=8 (19.2s)\n  [iter  475] W12_TRUE P2 L=3 ['BLACK', 'BLACK'] nodes=[5, 9] |H|=[37, 39] |S|=[30, 22] skips=8 (20.7s)\n  [iter  500] W12_TRUE P2 L=3 ['BLACK', 'BLACK'] nodes=[5, 11] |H|=[37, 39] |S|=[26, 20] skips=10 (22.1s)"
+  },
+  {
+    "name": "w12_P1_L4_s11",
+    "rc": 0,
+    "elapsed": 51.45068860054016,
+    "tail": "  [iter  350] W12_TRUE P1 L=4 ['BLACK'] nodes=[50] |H|=[49] |S|=[26] skips=11 (24.7s)\n  [iter  375] W12_TRUE P1 L=4 ['BLACK'] nodes=[9] |H|=[48] |S|=[32] skips=11 (35.1s)\n  [iter  400] W12_TRUE P1 L=4 ['BLACK'] nodes=[12] |H|=[51] |S|=[24] skips=11 (36.7s)"
+  },
+  {
+    "name": "full_L2_s5_nosoft",
+    "rc": 0,
+    "elapsed": 148.23038744926453,
+    "tail": "  [iter 1900] BLACK (     7n) |H|=25 |S|=0 skips=5 -> +1 cores (c0: H=7,S=0) total=3084 (145.8s)\n  [iter 1925] BLACK (    22n) |H|=25 |S|=0 skips=5 -> +1 cores (c0: H=11,S=0) total=3111 (146.7s)\n[UNSAT] L=2 skips<=5 minH=2 minS=1 maxSoftOrb=-1 PROVEN in 1928 iters (146.89s), cores=3114"
+  },
+  {
+    "name": "w12_P1_L6_s17",
+    "rc": -1,
+    "elapsed": 180.12265968322754,
+    "tail": "TIMEOUT(180s):   [iter  125] W12_TRUE P1 L=6 ['BLACK'] nodes=[8] |H|=[87] |S|=[30] skips=15 (4.4s)\n  [iter  150] W12_TRUE P1 L=6 ['BLACK'] nodes=[9] |H|=[84] |S|=[30] skips=17 (6.0s)\n  [iter  175] W12_TRUE P1 L=6 ['BLACK'] nodes=[8] |H|=[86] |S|=[24] skips=17 (19.4s)"
+  },
+  {
+    "name": "w12_P1_L8_s23",
+    "rc": -1,
+    "elapsed": 180.1133029460907,
+    "tail": "TIMEOUT(180s):   [iter    9] W12_TRUE P1 L=8 ['BLACK'] nodes=[3] |H|=[124] |S|=[56] skips=13 (0.2s)\n  [iter   10] W12_TRUE P1 L=8 ['BLACK'] nodes=[3] |H|=[125] |S|=[46] skips=11 (0.2s)\n  [iter   25] W12_TRUE P1 L=8 ['BLACK'] nodes=[4] |H|=[123] |S|=[36] skips=14 (85.3s)"
+  },
+  {
+    "name": "w12_P1_L10_s29",
+    "rc": -1,
+    "elapsed": 180.11261987686157,
+    "tail": "TIMEOUT(180s):   [iter    9] W12_TRUE P1 L=10 ['BLACK'] nodes=[6] |H|=[164] |S|=[38] skips=9 (0.4s)\n  [iter   10] W12_TRUE P1 L=10 ['BLACK'] nodes=[3] |H|=[163] |S|=[36] skips=9 (0.4s)\n  [iter   25] W12_TRUE P1 L=10 ['BLACK'] nodes=[3] |H|=[162] |S|=[48] skips=12 (1.0s)"
+  },
+  {
+    "name": "full_L2_s0_soft",
+    "rc": -1,
+    "elapsed": 180.02228808403015,
+    "tail": "TIMEOUT(180s):   [iter  225] BLACK (     1n) |H|=21 |S|=44 skips=0 -> +6 cores (c0: H=2,S=2) total=1465 (126.3s)\n  [iter  250] BLACK (     2n) |H|=22 |S|=56 skips=0 -> +6 cores (c0: H=1,S=3) total=1609 (136.9s)\n  [iter  275] BLACK (     3n) |H|=24 |S|=42 skips=0 -> +6 cores (c0: H=4,S=0) total=1754 (172.0s)"
+  }
+]

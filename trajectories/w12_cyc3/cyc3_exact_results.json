@@ -1,0 +1,30 @@
+{
+  "0": {
+    "node_limit": 60000000,
+    "orbit_r": 0,
+    "pb": 64,
+    "raw": "W12_TRUE_cyc3_exact_r0 BUDGET_EXCEEDED 60000001 t=348.326s auts=6 tt=26165157 esB=4693083 esW=10882094 es1=14004812 hyb=979651 pair=10807535/17188346",
+    "wall_s": 348.36
+  },
+  "1": {
+    "node_limit": 60000000,
+    "orbit_r": 1,
+    "pb": 64,
+    "raw": "W12_TRUE_cyc3_exact_r1 BUDGET_EXCEEDED 60000001 t=338.749s auts=6 tt=27212325 esB=4037405 esW=10296650 es1=13502153 hyb=901516 pair=8674221/15333179",
+    "wall_s": 338.79
+  },
+  "2": {
+    "node_limit": 60000000,
+    "orbit_r": 2,
+    "pb": 64,
+    "raw": "W12_TRUE_cyc3_exact_r2 BUDGET_EXCEEDED 60000001 t=339.488s auts=6 tt=26526720 esB=4154533 esW=11459938 es1=14344648 hyb=1026518 pair=8124454/14991910",
+    "wall_s": 339.52
+  },
+  "3": {
+    "node_limit": 60000000,
+    "orbit_r": 3,
+    "pb": 64,
+    "raw": "W12_TRUE_cyc3_exact_r3 BUDGET_EXCEEDED 60000001 t=340.94s auts=6 tt=26915615 esB=4107320 esW=10857236 es1=14513026 hyb=827773 pair=8769202/15601120",
+    "wall_s": 340.98
+  }
+}

@@ -1,0 +1,841 @@
+<title>七子棋入门巡视</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  :root {
+    --ground: #eef2f1;
+    --surface: #ffffff;
+    --sunk: #e4eae9;
+    --ink: #121a1b;
+    --ink-soft: #4d5f5f;
+    --ink-faint: #7d8f8e;
+    --rule: #ccd7d5;
+    --rule-soft: #dfe7e5;
+    --accent: #0c6b63;
+    --accent-soft: #d3e8e4;
+    --warn: #a04c25;
+    --warn-soft: #f0dcd1;
+    --stone-b: #1b2426;
+    --stone-w: #ffffff;
+    --grid: #c8d4d2;
+    --paper-cell: #f4f8f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0d1314;
+      --surface: #151d1e;
+      --sunk: #101819;
+      --ink: #e3ebe9;
+      --ink-soft: #9daeac;
+      --ink-faint: #718280;
+      --rule: #293637;
+      --rule-soft: #1f2b2c;
+      --accent: #55b9ac;
+      --accent-soft: #16302e;
+      --warn: #d98a5c;
+      --warn-soft: #33221a;
+      --stone-b: #05090a;
+      --stone-w: #dfe9e7;
+      --grid: #24312f;
+      --paper-cell: #1a2425;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0d1314;
+    --surface: #151d1e;
+    --sunk: #101819;
+    --ink: #e3ebe9;
+    --ink-soft: #9daeac;
+    --ink-faint: #718280;
+    --rule: #293637;
+    --rule-soft: #1f2b2c;
+    --accent: #55b9ac;
+    --accent-soft: #16302e;
+    --warn: #d98a5c;
+    --warn-soft: #33221a;
+    --stone-b: #05090a;
+    --stone-w: #dfe9e7;
+    --grid: #24312f;
+    --paper-cell: #1a2425;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding-block: 56px 80px; padding-inline: 24px; }
+
+  h1, h2, h3 { font-family: Newsreader, Georgia, "Songti SC", "Noto Serif CJK SC", serif; font-weight: 500; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.18; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(22px, 2.7vw, 29px); line-height: 1.28; }
+  h3 { font-size: 19px; margin-block: 30px 12px; }
+  code, .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+  code { font-size: 0.9em; background: var(--sunk); padding: 1px 5px; border-radius: 3px; }
+
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 30px; }
+  .eyebrow {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 14px;
+  }
+  .thesis { font-size: 17.5px; color: var(--ink-soft); max-width: 68ch; margin: 20px 0 0; }
+  .thesis em { color: var(--ink); font-style: normal; border-bottom: 2px solid var(--accent-soft); }
+
+  section { padding-block: 48px; border-bottom: 1px solid var(--rule-soft); }
+  section > .eyebrow { margin-bottom: 10px; }
+  .prose { max-width: 68ch; }
+  .lede { font-size: 17px; color: var(--ink-soft); margin: 16px 0 0; }
+  .prose p { margin: 0 0 14px; }
+  .prose p:last-child { margin-bottom: 0; }
+  .prose + .prose { margin-top: 14px; }
+  strong { font-weight: 600; }
+  .dim { color: var(--ink-faint); }
+
+  .figures {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px; background: var(--rule-soft); margin: 34px 0 0;
+    border: 1px solid var(--rule-soft);
+  }
+  .fig { background: var(--surface); padding: 14px 16px; }
+  .fig dt { font-size: 12px; color: var(--ink-faint); letter-spacing: 0.03em; }
+  .fig dd { margin: 6px 0 0; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 21px; font-weight: 500; }
+  .fig dd small { display: block; font-family: "IBM Plex Sans", sans-serif; font-size: 12.5px; color: var(--ink-faint); font-weight: 400; margin-top: 3px; letter-spacing: 0; }
+  .up { color: var(--accent); }
+
+  .boardwrap { background: var(--surface); border: 1px solid var(--rule); padding: 18px; margin-top: 24px; }
+  .boardwrap svg { display: block; width: 100%; height: auto; max-width: 520px; margin-inline: auto; }
+  .caption { font-size: 13px; color: var(--ink-faint); margin-top: 14px; max-width: 68ch; }
+
+  .grid-plays {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 10px; margin-top: 26px;
+  }
+  .grid-plays figure { margin: 0; background: var(--surface); border: 1px solid var(--rule-soft); padding: 6px; }
+  .grid-plays svg { display: block; width: 100%; height: auto; }
+  .grid-plays figcaption { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; color: var(--ink-faint); text-align: center; margin-top: 5px; }
+
+  .film { display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 12px; margin-top: 26px; }
+  .film figure { margin: 0; background: var(--surface); border: 1px solid var(--rule-soft); padding: 8px; }
+  .film svg { display: block; width: 100%; height: auto; }
+  .film figcaption { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11.5px; color: var(--ink-soft); margin-top: 6px; text-align: center; line-height: 1.5; }
+  .film figure.win { border-color: var(--warn); background: var(--warn-soft); }
+  .film figure.win figcaption { color: var(--warn); font-weight: 500; }
+  .film figure.hold { border-color: var(--accent); background: var(--accent-soft); }
+  .film figure.hold figcaption { color: var(--accent); font-weight: 500; }
+  .legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; font-size: 13px; color: var(--ink-soft); }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .legend i { width: 26px; height: 0; border-top-width: 3px; border-top-style: solid; display: inline-block; }
+
+  .targets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
+  .targets button {
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12.5px;
+    background: var(--surface); color: var(--ink-soft);
+    border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; cursor: pointer;
+  }
+  .targets button:hover { border-color: var(--accent); color: var(--accent); }
+  .targets button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+  .targets button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  .tablewrap { overflow-x: auto; margin-top: 22px; border: 1px solid var(--rule-soft); background: var(--surface); }
+  th, td { padding: 9px 13px; text-align: left; border-bottom: 1px solid var(--rule-soft); }
+  th { font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-faint); font-weight: 500; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  tr.winrow td { background: var(--warn-soft); }
+
+  pre {
+    background: var(--sunk); border: 1px solid var(--rule-soft);
+    padding: 16px 18px; overflow-x: auto; margin: 20px 0 0;
+    font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; line-height: 1.62;
+  }
+
+  .note { background: var(--warn-soft); border-left: 3px solid var(--warn); padding: 14px 18px; margin-top: 24px; font-size: 15px; }
+  .quiet { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 14px 18px; margin-top: 24px; font-size: 15px; }
+  .note b, .quiet b { font-weight: 600; }
+  .note b { color: var(--warn); }
+  .quiet b { color: var(--accent); }
+
+  footer { padding-block: 40px 0; font-size: 13.5px; color: var(--ink-faint); }
+  footer p + p { margin-top: 8px; }
+  footer code { background: none; padding: 0; color: var(--ink-soft); }
+
+  @media (max-width: 520px) {
+    .wrap { padding-inline: 18px; }
+    .boardwrap { padding: 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">七子棋 · 一次入门巡视</div>
+    <h1>一局真实对局，和一个 24 格的抽象棋</h1>
+    <p class="thesis">
+      这个项目研究无限棋盘上的七子棋：<em>后手能不能不输</em>（<code>WhiteNonLoss(7)</code>），至今未解。
+      下面把仓库里的实物摊开——一局走完的真实对局、那个把问题缩到 24 格的抽象棋、几百局抽样对局，
+      以及一条七手打穿贪心策略的反证主线。<strong>页面里每一个局面都是当场重放出来的</strong>，
+      不是示意图。
+    </p>
+    <dl class="figures">
+      <div class="fig"><dt>走完的真实对局</dt><dd class="up">1 局<small>仓库里唯一一局</small></dd></div>
+      <div class="fig"><dt>抽象棋盘</dt><dd>24 格<small>18 条声明目标</small></dd></div>
+      <div class="fig"><dt>抽样对局</dt><dd>400 局<small>白方全部守住</small></dd></div>
+      <div class="fig"><dt>贪心反证</dt><dd class="up">7 手<small>黑方连成一条斜线</small></dd></div>
+    </dl>
+  </header>
+
+  <section>
+    <div class="eyebrow">一 · 棋</div>
+    <h2>规则只有三行，难点全在“无限”</h2>
+    <div class="prose">
+      <p class="lede">
+        无限整数棋盘 <code>Z × Z</code>，四个方向 <code>(1,0) (0,1) (1,1) (1,-1)</code>，
+        黑白轮流落子、<strong>黑先</strong>，长连也算胜——连成 <strong>7 个</strong>就赢。
+        后手（白方）只要不输即可。
+      </p>
+      <p>
+        规则一句话说完，但棋盘是无限的，“把整盘搜完”永远不是一个选项。
+        整个项目在做的，是找一个<strong>有限的、可验证的</strong>结构性理由，说清白方为什么守得住。
+      </p>
+    </div>
+    <div class="note prose">
+      <b>坐标系怎么读。</b><code>(x, y)</code>，<code>x</code> 向右增、<code>y</code> 向上增。
+      棋谱里的落子按顺序排列，<strong>偶数下标是黑、奇数是白</strong>。本页所有坐标都遵循这个约定。
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">二 · 一局完整的真实对局</div>
+    <h2>白方封住了斜线的左端，然后慢了一手</h2>
+    <div class="prose">
+      <p class="lede">
+        这是仓库里<strong>唯一一局走完的真实对局</strong>（<code>docs/DEFENSE_ROUND1.md</code>，
+        机器可读版在 <code>certificates/defense-round1/report.json</code>）。
+        它打的是一个在 <code>k=8</code> 上被证明正确、却被直接拿来给 <code>k=7</code> 用的确定性局部策略。
+      </p>
+      <p>
+        黑方七子全落在斜线 <code>(0,1) → (6,7)</code> 上，也就是 <code>y = x + 1</code>。
+        这条线穿过四块，在每块里的局部交集大小依次只有 <code>2 + 1 + 2 + 2</code>——
+        <strong>没有任何一块含有完整的受保护目标</strong>，所以逐块防守的规则一次都没被触发。
+      </p>
+      <p>
+        更值钱的是白方输在哪里。<strong>白方第 2 手就下在 <code>(−1,0)</code></strong>——
+        那正是同一条斜线上、紧挨着左端的一格，封死了黑方向左延伸的可能。
+        按照同一个策略，白方第 7 手会去下 <code>(7,8)</code>，封死右端。
+        问题是斜线从 <code>x = −1</code> 到 <code>x = 7</code> 一共九格，黑方只需要其中任意七连，
+        而<strong>每一轮都是黑方先走</strong>：第 7 轮黑方补上 <code>(6,7)</code> 时，白方的第 7 手还没落下。
+        它慢了一手。
+      </p>
+    </div>
+    <div class="boardwrap"><div id="inf-board"></div></div>
+    <p class="caption" id="inf-caption"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th class="num">回合</th><th class="num">黑</th><th class="num">白</th><th>白方这一手在做什么</th></tr></thead>
+        <tbody id="inf-table"></tbody>
+      </table>
+    </div>
+    <div class="note prose">
+      <b>为什么这一局重要。</b>它说明“每块各自守住自己的目标”这类构造有一个系统性缺口：
+      一条七连可以<strong>摊薄到多块里</strong>，每块只承担 1–2 格，于是谁都觉得自己没被威胁。
+      而唯一能救白方的是一场<strong>全局的抢手数竞赛</strong>——局部规则既看不见整条线，
+      也管不了先后手。后面所有的联合块、接口、跨块补偿，都是在补这个洞。
+    </div>
+    <div class="quiet prose">
+      三个层次不能互相替代：① “缺少局部保护目标”<strong>只说明覆盖证明失败</strong>，
+      不说明白方守不住；② 上面这局棋谱<strong>进一步证明了这一个确定性策略确实失败</strong>；
+      ③ “所有白方策略都失败”<strong>完全没有得到</strong>。
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">三 · 抽象化</div>
+    <h2>把问题缩到 24 格：两块斜平行四边形，18 条声明目标</h2>
+    <div class="prose">
+      <p class="lede">
+        上一节的教训是“跨块”才是麻烦。项目现在用的最小工作单元是<strong>联合块</strong>：
+        两块 12 格的斜平行四边形拼在一起，共 24 格；A 块编号 0–11，B 块编号 12–23。
+      </p>
+      <p>
+        要防的东西叫<strong>交叉线</strong>——就是上面那条七连在块内的落点，一共 18 条，
+        按 24 格编号写成位掩码存在证书里。点下面的按钮可以逐条看。
+      </p>
+    </div>
+
+    <div class="boardwrap"><div id="block-board"></div></div>
+    <div class="targets" id="target-buttons"></div>
+    <p class="caption" id="target-caption"></p>
+
+    <h3>残差状态：把对局压成 <code>(e, F)</code></h3>
+    <div class="prose">
+      <p>
+        在这个 24 格块上，一个局面被压成两样东西：<code>e</code> 是空格数，
+        <code>F</code> 是<strong>还没被白方封死的交叉线族</strong>。规则只有两条：
+      </p>
+      <p>
+        <strong>黑方</strong>落一子，把它从每条含它的线里删掉——如果某条线因此空了，
+        说明黑方占满了这条线，<strong>黑方反证成功</strong>。
+        <strong>白方</strong>落一子，把所有含这一格的线整个丢掉——
+        <strong>丢掉一条线就是解除一项义务</strong>。白方把 <code>F</code> 清空就是守住了。
+      </p>
+      <p>
+        黑方还可以走一步<strong>中性着法</strong>（不落子，只在活跃格数少于 <code>e</code> 时允许），
+        代价是 <code>e</code> 减 1。有了这个抽象，一局棋就变成一串 <code>(e, 黑格, 白格)</code>，
+        可以成千上万局地枚举——第四节和第五节就是这么来的。
+      </p>
+    </div>
+    <div class="quiet prose">
+      <b>这一节的几何是这次新算出来的。</b>仓库里此前<strong>没有</strong>这个 24 格块的平面图，
+      只有 18 个掩码。<code>STRATEGY.md</code> 说它是“两块斜平行四边形”，
+      但两块怎么摆、格子怎么落到平面上，没有记录。本页的嵌入是从
+      “18 条掩码必须各自共线、且方向只能是棋的四个方向”反解出来的——
+      写页面时逐条验算过，<strong>18 条全部共线</strong>。解唯一（差一个平移镜像）。
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">四 · 白方是怎么防守的</div>
+    <h2>白方每手都在割线——上一版我没把线画出来</h2>
+    <div class="prose">
+      <p class="lede">
+        残差棋里白方防的<strong>不是黑方的棋子，是交叉线</strong>。每条线是一串黑方还没占满的格子，
+        黑方把某条线占满就赢。白方落在某个格子上，<strong>所有穿过这一格的线当场作废</strong>——
+        这就是它的防守动作。上一版页面只画了棋子、没画线，白方自然看起来像在乱下。
+      </p>
+      <p>
+        下面这一局黑方是<strong>威胁型</strong>的：它不随机走，专挑当前最短、也就是最接近成线的那条补。
+        白方照证书应手。
+      </p>
+    </div>
+    <div class="legend">
+      <span><i style="border-color:var(--warn)"></i> 危险线：黑方还差 1–2 格</span>
+      <span><i style="border-color:var(--accent)"></i> 尚远的线：还差 3–4 格</span>
+      <span><i style="border-color:var(--accent);border-top-style:dashed"></i> 白方这一手刚割掉的线</span>
+    </div>
+    <div class="film" id="defense-film"></div>
+    <p class="caption" id="defense-caption"></p>
+    <h3>很多个中局</h3>
+    <div class="prose">
+      <p>
+        下面是 24 局不同对局的<strong>中局快照</strong>，都停在第 4 手之后、线族还没被清空的时候。
+        每块里那些彩色线就是白方接下来必须割掉的东西。
+      </p>
+    </div>
+    <div class="grid-plays" id="plays-grid"></div>
+    <p class="caption" id="plays-caption"></p>
+    <div class="note prose">
+      <b>这是证据，不是证明。</b>随机抽样只能说明“没找到反例”，说明不了不存在。
+      真正的证明来自<strong>全分支重放</strong>：证书在 346,853 个白方状态上逐个封闭，
+      0 处遗漏。抽样在这里的作用，是给那份机械的重放一个能直接看的侧面。
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">五 · 反证</div>
+    <h2>贪心七手就输：白方堵住了两条横线，漏了斜线</h2>
+    <div class="prose">
+      <p class="lede">
+        证书里有一条<strong>打分规则</strong>：给每个活跃格按它封住的交叉线长短加权求和，取分数最高的格。
+        这条规则<strong>单独用</strong>（不带例外表）会被反证。下面这条主线里，
+        黑方每步都下当前标号最小的格，白方按贪心应手。
+      </p>
+      <p>
+        注意白方输的方式。黑方前六子在 A 块里摆出两条横线的威胁——
+        目标 <code>{0,1,2,3}</code> 和 <code>{4,5,6,7}</code>——
+        白方<strong>都堵住了</strong>（第 3 手占格 3、第 6 手占格 7）。
+        可是黑方真正的杀招在斜线上。
+      </p>
+    </div>
+    <div class="film" id="refute-film"></div>
+    <p class="caption" id="refute-caption"></p>
+    <div class="prose" style="margin-top:26px">
+      <p>
+        <strong>注意这一节反证的是那条打分规则，不是白方。</strong>
+        同一批局面里，证书给出的应手是守得住的；贪心规则只是在这 2.42% 的位置上点错了格子。
+        这就是例外表存在的原因：规则在 <strong>2.42%</strong> 的白方状态上会点错，
+        例外表把这些位置逐个改成证书的应手。加上表之后，规则与证书
+        <strong>逐条完全一致</strong>（346,853 个状态，0 处不同）。
+      </p>
+    </div>
+    <div class="note prose">
+      <b>顺带一个反直觉的事实。</b>用纯贪心随机跑 800 局，白方<strong>一局都没输</strong>。
+      这条七手反证是一条<strong>很窄的特定线路</strong>——黑方必须每步都精确地走那一格，
+      随机走法几乎撞不到。所以“贪心不安全”和“贪心几乎总是对”同时成立，
+      这份张力也正是证书还有压缩空间的来源。
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">六 · 强迫链与别的实物</div>
+    <h2>黑方怎么逼出一个顾此失彼的双威胁</h2>
+    <div class="prose">
+      <p class="lede">
+        <strong>强迫链</strong>是黑方的标准套路：先下在一处，逼白方只能应这一个点；
+        白方应完，黑方再下另一处，同时威胁两个完成点，白方一子顾不了两处。
+      </p>
+      <p>
+        仓库里最清楚的两条写在 <code>docs/DEFENSE_ROUND6.md</code>。它们用抽象字母而非坐标，
+        但结构是完整的：
+      </p>
+    </div>
+<pre>{a,b}, {a,c,d}, {a,c,e}
+  <span class="dim">黑走 a 迫使白走 b，再走 c，同时威胁 d 和 e。
+  第五轮里有 17 次这种同构结构。</span>
+
+{a,p}, {b,q}, {c,r}, {a,b,c,d}
+  <span class="dim">依次黑 a、白 p、黑 b、白 q 之后，黑走 c，
+  同时威胁 r 和 d。</span></pre>
+    <div class="prose" style="margin-top:22px">
+      <p>
+        唯一带<strong>真实格号</strong>的强迫链在 ECP11 静态配对的分离器里
+        （<code>certificates/defense-strip-edge-coupled-v1/static-pairing-separator-v1/</code>），
+        格号按物理 22×4 棋盘行主序：
+      </p>
+    </div>
+<pre>目标              被迫的配对
+{1,22}            {1,22}
+{22,45,68}        {45,68}
+{1,23,45,67}      {23,67}
+{2,23,44}         {2,44}
+{0,1,2,3}         {0,3}
+<span class="dim">剩下的目标 {0,22,44,66} 只有格 66 还没被用掉，装不下一对。</span></pre>
+
+    <h3>另外两个能直接看的实物</h3>
+    <div class="prose">
+      <p>
+        <strong>十二格阶梯块。</strong>这是最早的工作单元，形状是三级台阶
+        （<code>docs/DEFENSE_ROUND1.md</code>）：
+      </p>
+    </div>
+<pre> 0  1  2  3
+    4  5  6  7
+       8  9 10 11
+
+三条横线：{0,1,2,3}, {4,5,6,7}, {8,9,10,11}
+四条斜线：{0,4,8}, {1,5,9}, {2,6,10}, {3,7,11}
+两条短列：{1,4}, {7,10}</pre>
+    <div class="prose" style="margin-top:22px">
+      <p>
+        <strong>ECP11 接口条。</strong>目前最有希望的候选：<code>22 × 4</code> 的 88 格条带，
+        左半 <code>x = 0..10</code>、右半 <code>x = 11..21</code>，加两侧外角
+        <code>UL = {(1,0),(0,1)}</code>、<code>UR = {(20,0),(21,1)}</code>，
+        以及两条跨中缝的未拆分目标
+        <code>X+ = {(9,0),(10,1),(11,2),(12,3)}</code>、
+        <code>X− = {(12,0),(11,1),(10,2),(9,3)}</code>。
+        极小化后共 <strong>106 个目标</strong>，长度分布 <code>2:2, 3:8, 4:72, 7:24</code>——
+        注意其中有 <strong>24 条完整七格线</strong>。
+      </p>
+      <p>
+        它的价值在于：<strong>只要局部可守性被证明，全局提升就是现成的</strong>。
+        目前局部可守性<strong>未决</strong>：不存在固定配对；连续立即威胁突不破；
+        每条分支至多一次准备手的受限攻击族也已被反驳——但没有一条能推广成完整安全。
+      </p>
+    </div>
+    <div class="note prose">
+      <b>准备手（quiet move）</b>在这里有严格定义：黑方的合法落子<strong>既没有直接获胜、
+      也没有留下立即威胁</strong>。这个定义不判断着法质量，只用来划定攻击族的范围。
+    </div>
+  </section>
+
+  <section style="border-bottom:0">
+    <div class="eyebrow">七 · 边界</div>
+    <h2>这页上的东西，哪些是证明，哪些只是证据</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>结论</th><th>状态</th></tr></thead>
+        <tbody>
+          <tr><td>那一局真实对局确实是黑胜，且黑方路线成立</td><td><span style="color:var(--accent)">已验证 · 证书里有机器可读记录</span></td></tr>
+          <tr><td>24 格块的 18 条声明目标各自共线于棋的四个方向</td><td><span style="color:var(--accent)">已验证 · 本页几何即由此反解</span></td></tr>
+          <tr><td>证书在 346,853 个白方状态上全分支封闭，0 处遗漏</td><td><span style="color:var(--accent)">已验证</span></td></tr>
+          <tr><td>贪心规则单独用会被七手反证</td><td><span style="color:var(--accent)">已验证 · 本页现场重放</span></td></tr>
+          <tr><td>400 局随机抽样白方全部守住</td><td><span style="color:var(--warn)">抽样证据，不是证明</span></td></tr>
+          <tr><td>24 格块拼起来能守住完整七连</td><td><span style="color:var(--warn)">未验证 · 跨块第 7 格没拼过</span></td></tr>
+          <tr><td>ECP11 局部可守</td><td><span style="color:var(--warn)">未决</span></td></tr>
+          <tr class="winrow"><td><code>WhiteNonLoss(7)</code> 成立</td><td><span style="color:var(--warn)">未解决 · 这是整个项目的问题</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="prose">
+      <p style="margin-top:24px">
+        最后一行的分量要说清楚：<strong>这个页面上没有任何东西证明了七子棋后手不败。</strong>
+        它展示的是把问题缩小之后能拿到的具体材料——一个 24 格的抽象棋、一条已被反证的贪心规则、
+        一批可以逐个检查的对局。真正的全局结论还缺一条引理，把 24 格块拼成无限棋盘。
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>数据与环境：抽象对局由 <code>tools/residual_rule.py</code> 的语义现场重放；
+      证书 <code>certificates/defense-joint-v2/structure/cooperative-residual-proofs/question-00.json.gz</code>；
+      规则 <code>certificates/defense-rule-extraction-v1/dg37-rule.json.gz</code>；
+      真实对局 <code>certificates/defense-round1/report.json</code>。
+      全部计算在本机完成，未使用服务器。</p>
+    <p>配套阅读：<code>docs/DEFENSE_RULE_EXTRACTION_V1.md</code>（规则提取）、
+      <code>certificates/defense-rule-extraction-v1/REPORT.html</code>（规则报告）、
+      <code>搜索方向.md</code>（A–H 八个研究方向）、<code>docs/RULES.md</code>（规则原文）。</p>
+  </footer>
+
+</div>
+
+<script>
+const DATA = {"pos":{"0":[0,0],"1":[1,0],"2":[2,0],"3":[3,0],"4":[1,1],"5":[2,1],"6":[3,1],"7":[4,1],"8":[2,2],"9":[3,2],"10":[4,2],"11":[5,2],"12":[3,3],"13":[2,3],"14":[1,3],"15":[0,3],"16":[2,4],"17":[1,4],"18":[0,4],"19":[-1,4],"20":[1,5],"21":[0,5],"22":[-1,5],"23":[-2,5]},"targets":[[0,1,2,3],[4,5,6,7],[0,4,8],[1,5,9],[2,6,10],[3,7,11],[8,9,10,11],[4,8,12],[12,13,14,15],[13,16],[6,8,14,18],[16,17,18,19],[12,16,20],[13,17,21],[14,18,22],[19,22],[15,19,23],[20,21,22,23]],"infinite_game":{"scope":"one deterministic G8 local policy used at k=7","outcome":"black_win","record":{"rules":{"version":"rules-v1","k":7},"moves":[[0,1],[0,2],[1,2],[-1,0],[2,3],[2,4],[3,4],[3,5],[4,5],[6,3],[5,6],[5,7],[6,7]]},"winning_run":[[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7]]},"plays":[{"black":[13,21,15,11,0,22,7,6],"white":[16,17,19,14,3,8,20,5,2],"plies":9,"passes":1},{"black":[21,6,19,11,1,15,8,16,12],"white":[13,22,2,7,9,23,4,18,20],"plies":9,"passes":0},{"black":[3,4,21,17,23,6,14],"white":[7,8,13,19,20,2,18,1],"plies":8,"passes":1},{"black":[1,16,3,10,18,14,15],"white":[5,13,2,11,22,8,19,12],"plies":8,"passes":1},{"black":[12,5,6,15,2,19,18,7],"white":[16,22,4,1,13,10,23,8,3],"plies":9,"passes":1},{"black":[15,14,21,3,1,10,11,22,23],"white":[19,12,13,18,0,9,7,2,20],"plies":9,"passes":0},{"black":[11,2,9,21,5,20,0,15],"white":[13,10,1,22,7,12,8,19],"plies":8,"passes":0},{"black":[12,2,23,22,0,9],"white":[16,6,19,14,1,21,8,3],"plies":8,"passes":2},{"black":[8,13,23,22,15,5,2,11],"white":[4,16,19,21,14,9,6,3],"plies":8,"passes":0},{"black":[11,4,1,18,12,10],"white":[13,8,3,22,5,16,2,15],"plies":8,"passes":2},{"black":[13,22,10,11,7,5,9],"white":[16,19,14,8,21,3,6,1],"plies":8,"passes":1},{"black":[17,12,4,5,1,18,14,0],"white":[13,19,8,6,9,20,22,3],"plies":8,"passes":0},{"black":[17,23,21,11,0,2,14],"white":[13,19,20,3,8,5,6,18],"plies":8,"passes":1},{"black":[22,13,14,3,23,9,4,10],"white":[19,16,18,12,21,1,11,0,6],"plies":9,"passes":1},{"black":[6,21,16,11,2,17,3,19,1],"white":[13,22,12,7,10,18,0,15,5],"plies":9,"passes":0},{"black":[17,9,22,16,3,7,5,2,20],"white":[13,19,1,12,11,14,4,6,21],"plies":9,"passes":0},{"black":[5,20,19,23,14,7,17,8,16],"white":[13,22,12,15,1,6,11,0,18],"plies":9,"passes":0},{"black":[7,1,12,21,16,0,2,22],"white":[13,5,19,3,20,8,6,14],"plies":8,"passes":0},{"black":[15,10,20,2,21,11,1],"white":[19,13,12,6,22,3,9,0],"plies":8,"passes":1},{"black":[17,16,5,2,20,10,3],"white":[13,19,12,6,1,22,8,7],"plies":8,"passes":1},{"black":[17,4,2,11,20,9,16,22,21],"white":[13,8,19,3,6,1,12,14,23],"plies":9,"passes":0},{"black":[19,21,16,15,2,7,5,17],"white":[22,13,12,23,6,3,9,18,0],"plies":9,"passes":1},{"black":[20,13,14,23,6,9,11,3,21],"white":[16,22,12,15,8,5,2,7,17],"plies":9,"passes":0},{"black":[16,12,22,14,5,2,8,7],"white":[13,20,19,18,4,1,10,3],"plies":8,"passes":0},{"black":[11,2,5,1,20,8,19,18],"white":[13,10,3,9,22,4,16,15,6],"plies":9,"passes":1},{"black":[15,9,20,7,6,3,14,23,0,8],"white":[19,13,12,5,10,11,18,21,1,4],"plies":10,"passes":0},{"black":[12,8,5,0,10,17,15,23],"white":[16,4,22,1,6,11,13,19],"plies":8,"passes":0},{"black":[19,16,7,14,9,11,18,10,15],"white":[22,13,3,12,5,8,17,2,23],"plies":9,"passes":0},{"black":[5,17,9,3,11,2,18],"white":[13,19,1,7,8,20,6,14],"plies":8,"passes":1},{"black":[17,12,0,18,6,9,14,7],"white":[13,19,8,20,2,5,22,3],"plies":8,"passes":0},{"black":[15,23,14,20,7,4,11,21,6],"white":[19,13,18,12,3,5,8,22,2],"plies":9,"passes":0},{"black":[19,16,10,18,12,15,2,5],"white":[22,13,6,17,20,23,8,1,3],"plies":9,"passes":1},{"black":[22,23,10,4,1,7,18],"white":[19,13,20,8,2,5,3,14],"plies":8,"passes":1},{"black":[0,8,17,9,23,12,11,22],"white":[13,4,19,1,10,20,3,14],"plies":8,"passes":0},{"black":[19,3,12,13,9,6,10,17],"white":[22,16,8,15,1,7,2,21],"plies":8,"passes":0},{"black":[16,6,1,12,0,8,3],"white":[13,19,5,20,2,4,11,14],"plies":8,"passes":1},{"black":[6,18,2,0,5,21,3,22],"white":[13,14,10,1,4,19,7,20],"plies":8,"passes":0},{"black":[5,8,9,23,14,10,22],"white":[13,4,1,19,18,11,2,20],"plies":8,"passes":1},{"black":[21,14,9,3,16,2,12,23],"white":[13,22,8,1,7,6,20,19],"plies":8,"passes":0},{"black":[20,1,21,11,6,13,12,15,19],"white":[16,22,5,3,10,17,8,14,23],"plies":9,"passes":0},{"black":[9,16,5,21,0,10,18],"white":[13,19,1,12,8,6,22,3],"plies":8,"passes":1},{"black":[11,0,20,18,9,6,15],"white":[13,8,22,3,16,5,2,19],"plies":8,"passes":1},{"black":[9,10,7,2,19,15,12,20],"white":[13,8,5,6,22,23,3,16],"plies":8,"passes":0},{"black":[23,17,21,14,4,7,6],"white":[19,13,20,18,8,5,3,2],"plies":8,"passes":1},{"black":[18,2,9,19,0,3,21],"white":[22,6,16,1,15,8,7,13],"plies":8,"passes":1},{"black":[18,15,0,4,7,20,12],"white":[22,13,8,19,1,6,3,16],"plies":8,"passes":1},{"black":[7,1,22,6,8,9,12],"white":[13,5,19,2,4,11,14,20],"plies":8,"passes":1},{"black":[22,21,9,10,1,0,14],"white":[19,13,20,8,5,2,18,3],"plies":8,"passes":1},{"black":[14,10,2,8,18,11,20,23],"white":[22,6,13,4,9,3,16,15],"plies":8,"passes":0},{"black":[18,17,0,19,7,2,1,23],"white":[22,16,8,13,3,6,5,15],"plies":8,"passes":0},{"black":[8,9,18,5,6,12,20,11,21],"white":[4,13,14,1,10,19,16,3,22],"plies":9,"passes":0},{"black":[5,22,0,16,18,12,6,3],"white":[13,19,1,4,14,20,10,7],"plies":8,"passes":0},{"black":[11,15,7,6,1,22,21,14],"white":[13,19,3,4,9,2,20,18],"plies":8,"passes":0},{"black":[23,15,16,1,6,3,14],"white":[19,13,12,5,2,8,7,22],"plies":8,"passes":1},{"black":[4,0,17,22,2,16,23,7],"white":[8,13,19,14,1,6,20,3],"plies":8,"passes":0},{"black":[11,10,14,5,19,23,16,12,17],"white":[13,8,22,6,1,15,3,20,18],"plies":9,"passes":0},{"black":[9,20,4,11,7,19,6],"white":[13,22,8,5,3,16,15,2],"plies":8,"passes":1},{"black":[22,8,18,1,7,23,16,6],"white":[19,4,14,9,3,13,20,2],"plies":8,"passes":0},{"black":[1,18,0,2,23,14,10,17],"white":[5,22,8,3,16,15,6,13],"plies":8,"passes":0},{"black":[15,9,0,23,2,3,20,16],"white":[19,13,8,1,6,7,22,12],"plies":8,"passes":0},{"black":[13,3,14,8,5,12,11],"white":[16,22,7,4,1,15,6,9,17],"plies":9,"passes":2},{"black":[8,21,12,10,7,15,5,19],"white":[4,13,22,6,11,16,1,23],"plies":8,"passes":0},{"black":[23,18,2,5,3,11,20,9],"white":[19,14,13,6,1,7,12,21,8],"plies":9,"passes":1},{"black":[8,3,12,0,22,16,6],"white":[4,13,19,1,11,20,14,2],"plies":8,"passes":1},{"black":[8,1,23,2,12,16,14],"white":[4,13,19,9,3,6,20,18],"plies":8,"passes":1},{"black":[14,2,11,7,10,17,23],"white":[22,6,13,3,8,16,15,1],"plies":8,"passes":1},{"black":[4,2,1,17,22,18,16],"white":[8,13,5,19,3,14,6,20],"plies":8,"passes":1},{"black":[19,1,14,11,21,10],"white":[22,16,5,15,8,3,2,13],"plies":8,"passes":2},{"black":[12,17,18,6,0,11,9,23],"white":[16,22,8,13,2,7,1,15],"plies":8,"passes":0},{"black":[4,18,12,10,15,1,2,19],"white":[8,22,16,6,13,5,3,23],"plies":8,"passes":0},{"black":[17,3,0,9,16,10,22],"white":[13,19,1,8,7,20,2,14],"plies":8,"passes":1},{"black":[0,9,4,16,6,12,2,22],"white":[13,8,19,1,7,20,10,14],"plies":8,"passes":0},{"black":[18,4,12,10,21,5,19,11],"white":[22,8,16,6,13,1,15,3],"plies":8,"passes":0},{"black":[1,17,2,8,7,9,18],"white":[5,13,19,0,6,11,12,22],"plies":8,"passes":1},{"black":[8,9,12,3,21,6,22,14],"white":[4,13,19,11,1,20,2,18],"plies":8,"passes":0},{"black":[6,19,18,12,5,23,1,0],"white":[13,22,8,16,7,15,9,2],"plies":8,"passes":0},{"black":[13,9,15,21,1,3,8],"white":[16,22,12,17,5,0,11,19,6],"plies":9,"passes":2},{"black":[0,4,14,11,19,16,18,10],"white":[13,8,22,3,15,5,12,17,2],"plies":9,"passes":1},{"black":[2,17,5,11,8,7,10,16],"white":[6,13,19,1,4,3,9,20,14],"plies":9,"passes":1},{"black":[16,17,7,10,11,0,23,5],"white":[13,19,12,6,3,8,22,1],"plies":8,"passes":0},{"black":[16,19,15,17,8,3,7,2],"white":[13,22,23,18,12,0,11,5,6],"plies":9,"passes":1},{"black":[4,12,14,10,1,5,2],"white":[8,16,22,6,13,9,3,15],"plies":8,"passes":1},{"black":[23,17,4,11,2,1,21,14,18],"white":[19,13,8,7,6,0,20,5,22],"plies":9,"passes":0},{"black":[9,4,12,18,6,11,14],"white":[13,8,19,5,2,20,3,22],"plies":8,"passes":1},{"black":[7,17,3,8,0,10,23,14],"white":[13,19,11,4,1,6,20,18],"plies":8,"passes":0},{"black":[6,8,1,11,3,19,14,12,16],"white":[13,4,2,9,7,22,18,15,20],"plies":9,"passes":0},{"black":[21,5,23,3,9,11,12,10],"white":[13,22,1,7,19,8,16,2],"plies":8,"passes":0},{"black":[7,1,11,8,15,10,23,16,14],"white":[13,5,3,4,19,9,6,20,18],"plies":9,"passes":0},{"black":[21,16,9,11,4,23,6],"white":[13,19,12,8,5,22,3,2],"plies":8,"passes":1},{"black":[0,22,1,5,6,14,3],"white":[13,19,2,9,4,18,7,20],"plies":8,"passes":1},{"black":[0,5,20,14,18,23,8],"white":[13,1,22,4,16,6,15,11],"plies":8,"passes":1},{"black":[15,1,16,18,20,10,22,7],"white":[19,13,12,14,5,2,21,8,3],"plies":9,"passes":1},{"black":[9,18,16,22,8,5,6,11],"white":[13,14,19,12,10,1,4,3,20],"plies":9,"passes":1},{"black":[9,6,14,10,7,23],"white":[13,8,22,5,2,3,16,15],"plies":8,"passes":2},{"black":[10,20,12,19,9,11],"white":[13,22,16,8,2,5,3,15],"plies":8,"passes":2},{"black":[11,12,16,0,6,9,14],"white":[13,8,20,19,3,2,5,18],"plies":8,"passes":1},{"black":[14,5,23,17,0,6,16,12],"white":[22,1,13,19,8,7,2,20],"plies":8,"passes":0},{"black":[10,1,16,8,14,2,18],"white":[13,9,19,4,6,3,22,12],"plies":8,"passes":1},{"black":[21,6,3,9,14,18,17,23],"white":[13,22,7,2,8,1,16,15],"plies":8,"passes":0},{"black":[20,1,23,12,6,21,7],"white":[16,22,5,15,8,2,13,3],"plies":8,"passes":1},{"black":[23,17,4,0,18,7,20,16],"white":[19,13,8,1,22,6,3,12],"plies":8,"passes":0},{"black":[8,2,19,18,15,7,16,20,1],"white":[4,13,22,6,23,3,17,12,9],"plies":9,"passes":0},{"black":[11,10,15,6,22,21,14,1],"white":[13,8,19,2,7,20,18,5],"plies":8,"passes":0},{"black":[22,15,11,7,8,20,6,23,16],"white":[19,13,3,14,4,9,2,21,12],"plies":9,"passes":0},{"black":[15,23,11,1,10,21,12,14],"white":[19,13,3,9,6,20,4,18],"plies":8,"passes":0},{"black":[12,23,3,7,14,6,9,20],"white":[16,19,8,11,13,2,5,22],"plies":8,"passes":0},{"black":[2,9,4,19,18,15,12,3],"white":[6,13,8,22,1,23,16,7],"plies":8,"passes":0},{"black":[7,5,6,8,18,16,3,21],"white":[13,4,1,10,14,19,11,20],"plies":8,"passes":0},{"black":[10,3,8,2,23,16,14,22],"white":[13,11,4,6,19,1,20,18],"plies":8,"passes":0},{"black":[16,1,6,10,4,7,3,14],"white":[13,5,19,2,8,20,11,18],"plies":8,"passes":0},{"black":[13,7,17,5,0,2,15,19],"white":[16,22,21,4,1,6,11,23,12],"plies":9,"passes":1},{"black":[6,22,1,8,20,9,21,18],"white":[13,19,2,5,4,12,11,23,14],"plies":9,"passes":1},{"black":[13,10,7,15,5,21,11,14,19],"white":[16,22,8,6,1,17,3,12,23],"plies":9,"passes":0},{"black":[20,0,12,13,4,7],"white":[16,22,8,15,17,1,6,3],"plies":8,"passes":2},{"black":[19,8,11,5,23,18,21],"white":[22,4,16,9,15,6,3,13],"plies":8,"passes":1},{"black":[4,6,22,20,7,18,11,16],"white":[8,13,19,5,2,14,3,12,21],"plies":9,"passes":1},{"black":[9,11,12,5,7,20,4],"white":[13,8,19,1,3,16,6,22],"plies":8,"passes":1},{"black":[23,3,12,16,7,4,1],"white":[19,13,8,20,11,5,2,14],"plies":8,"passes":1},{"black":[8,11,17,3,22,18,12],"white":[4,13,19,7,9,14,2,20],"plies":8,"passes":1},{"black":[8,1,23,12,16,6,11,22],"white":[4,13,19,9,20,2,3,14],"plies":8,"passes":0},{"black":[19,3,7,0,14,18,17],"white":[22,16,11,1,4,6,15,13],"plies":8,"passes":1},{"black":[14,12,6,4,15,7,23],"white":[22,13,8,5,2,16,19,3],"plies":8,"passes":1},{"black":[6,21,15,1,4,12,3],"white":[13,22,2,5,8,16,19,7],"plies":8,"passes":1},{"black":[13,11,8,3,23,1,12,21,6],"white":[16,22,4,7,9,2,15,17,14],"plies":9,"passes":0},{"black":[7,22,8,2,6,9,21,18],"white":[13,19,4,3,10,1,20,14],"plies":8,"passes":0},{"black":[6,22,9,14,23],"white":[13,19,4,18,10,20,1,3],"plies":8,"passes":3},{"black":[19,7,18,8,9,17,15,10,5],"white":[22,16,3,4,6,13,23,11,1],"plies":9,"passes":0},{"black":[5,7,0,21,18,17,14,15],"white":[13,4,1,22,11,16,6,19],"plies":8,"passes":0},{"black":[6,0,17,22,11,23],"white":[13,8,19,2,7,20,14,1],"plies":8,"passes":2},{"black":[17,9,22,16,11,21,10,20],"white":[13,19,1,12,8,7,14,2,23],"plies":9,"passes":1},{"black":[11,7,16,6,9,23,14,5],"white":[13,3,19,4,10,20,18,1],"plies":8,"passes":0},{"black":[14,7,17,0,19,5,1,15],"white":[22,3,13,8,16,6,9,23],"plies":8,"passes":0},{"black":[13,11,10,6,12,17,9],"white":[16,22,8,2,7,15,21,1],"plies":8,"passes":1},{"black":[18,13,17,12,19,7,1,6],"white":[22,16,21,8,15,3,5,2],"plies":8,"passes":0},{"black":[17,1,9,14,16,23,8,22,3],"white":[13,19,5,18,12,0,10,20,7],"plies":9,"passes":0},{"black":[8,14,5,12,3,15,23,20],"white":[4,22,6,13,1,11,19,16],"plies":8,"passes":0},{"black":[0,5,10,4,15,3],"white":[13,1,6,8,19,20,7,14],"plies":8,"passes":2},{"black":[22,7,16,21,10,20],"white":[19,13,12,3,6,14,23,8,1],"plies":9,"passes":3},{"black":[23,13,17,3,10,0,12,1],"white":[19,16,21,7,2,8,14,5],"plies":8,"passes":0},{"black":[7,0,19,11,2,18,5],"white":[13,3,22,8,6,16,1,15],"plies":8,"passes":1},{"black":[5,3,4,16,10,14,22],"white":[13,7,8,19,1,20,18,2],"plies":8,"passes":1},{"black":[16,18,3,4,2,12,10],"white":[13,22,7,8,1,19,20,6],"plies":8,"passes":1},{"black":[11,3,1,12,20,19,15,9],"white":[13,7,0,8,16,22,23,5,2],"plies":9,"passes":1},{"black":[6,23,1,12,21,18,11],"white":[13,19,5,8,20,2,14,3],"plies":8,"passes":1},{"black":[18,1,3,11,23,8,9,13,19,17],"white":[22,5,2,7,16,4,10,14,15,21],"plies":10,"passes":0},{"black":[23,15,0,16,7,18,2],"white":[19,13,8,20,3,14,6,1],"plies":8,"passes":1},{"black":[1,8,12,17,21,23,14,3,2],"white":[5,4,16,22,13,15,6,11,0],"plies":9,"passes":0},{"black":[0,18,2,16,15,12,8,11],"white":[13,22,6,1,19,20,4,3,9],"plies":9,"passes":1},{"black":[22,21,7,4,14,2],"white":[19,13,20,3,8,18,5,6],"plies":8,"passes":2},{"black":[23,2,10,8,16,14,18,0],"white":[19,13,6,4,9,20,22,3],"plies":8,"passes":0},{"black":[6,20,19,8,23,10,14],"white":[13,22,12,4,15,2,9,18,3],"plies":9,"passes":2},{"black":[2,22,20,17,1,5,11,7,12],"white":[6,19,16,21,0,9,14,3,4],"plies":9,"passes":0},{"black":[5,23,8,10,7,18],"white":[13,19,4,9,6,3,22,12],"plies":8,"passes":2},{"black":[1,14,9,2,17,20,15],"white":[5,22,8,13,3,6,16,19],"plies":8,"passes":1},{"black":[10,17,0,2,23,16,3],"white":[13,19,8,6,1,20,7,14],"plies":8,"passes":1},{"black":[14,15,0,5,7,16],"white":[22,13,19,8,1,6,3,12],"plies":8,"passes":2},{"black":[17,15,11,6,8,5,20,18,23],"white":[13,19,3,10,4,1,12,14,21],"plies":9,"passes":0},{"black":[23,7,0,20,12,8,9,18],"white":[19,13,3,4,16,22,10,1,6],"plies":9,"passes":1},{"black":[8,23,3,18,2,22,12,7],"white":[4,19,13,14,10,1,20,11],"plies":8,"passes":0},{"black":[15,5,18,21,7,10,22],"white":[19,13,14,1,4,11,2,20],"plies":8,"passes":1},{"black":[17,8,16,12,6,18,1,0],"white":[13,4,19,20,10,14,5,3],"plies":8,"passes":0},{"black":[0,12,9,22,10,14,11],"white":[13,19,8,1,20,6,18,3],"plies":8,"passes":1},{"black":[21,20,16,17,4,2,11,9],"white":[13,22,12,19,8,6,3,1],"plies":8,"passes":0},{"black":[5,21,17,0,20,19,2,8],"white":[13,22,1,4,16,15,6,11],"plies":8,"passes":0},{"black":[20,22,9,2,8,13,12,7],"white":[16,19,21,10,4,1,14,3],"plies":8,"passes":0},{"black":[2,3,1,17,16,14,7,22,20],"white":[6,13,0,19,12,9,11,18,21],"plies":9,"passes":0},{"black":[23,15,9,22,10,18,11],"white":[19,13,1,20,8,14,6,3],"plies":8,"passes":1},{"black":[8,16,15,9,12,3,7],"white":[4,13,19,10,20,1,11,14],"plies":8,"passes":1},{"black":[0,16,14,12,1,4,3],"white":[13,19,8,20,2,5,18,7],"plies":8,"passes":1},{"black":[20,0,6,9,4,13,14],"white":[16,22,8,1,7,2,15,17],"plies":8,"passes":1},{"black":[22,11,12,14,2,23,1,10],"white":[19,13,8,18,3,20,5,6],"plies":8,"passes":0},{"black":[1,16,23,22,4,7,2],"white":[5,13,19,20,14,8,3,6],"plies":8,"passes":1},{"black":[13,2,6,23,12,0,17,11,14],"white":[16,22,10,15,4,1,21,3,8],"plies":9,"passes":0},{"black":[20,19,9,17,12,23],"white":[16,22,1,13,8,15,6,3],"plies":8,"passes":2},{"black":[19,12,18,11,4,1,0,21],"white":[22,16,8,15,7,5,2,13],"plies":8,"passes":0},{"black":[20,8,23,10,7,19,0],"white":[16,4,22,6,11,15,1,13],"plies":8,"passes":1},{"black":[0,5,23,3,8,16,22],"white":[13,1,19,4,11,20,14,2],"plies":8,"passes":1},{"black":[19,8,1,21,15,6,7],"white":[22,4,16,9,13,23,2,3,14],"plies":9,"passes":2},{"black":[17,21,5,4,16,20,23,7],"white":[13,19,1,8,6,12,22,3],"plies":8,"passes":0},{"black":[13,17,2,10,0,4,11,15],"white":[16,21,19,6,1,8,3,14],"plies":8,"passes":0},{"black":[23,0,11,3,14,16],"white":[19,13,8,7,1,22,2,12],"plies":8,"passes":2},{"black":[14,9,10,5,4,7,17],"white":[22,8,13,1,6,3,16,15],"plies":8,"passes":1},{"black":[0,11,14,2,9,19,15,12],"white":[13,8,22,3,5,6,23,16],"plies":8,"passes":0},{"black":[7,12,18,5,21,14],"white":[13,19,8,6,20,1,3,22],"plies":8,"passes":2},{"black":[6,17,2,7,5,16],"white":[13,19,10,4,1,20,3,14],"plies":8,"passes":2},{"black":[15,2,10,1,22,11,14,23,8],"white":[19,13,6,0,9,3,18,20,4],"plies":9,"passes":0},{"black":[16,4,5,18,9,20,7],"white":[13,8,19,6,1,12,22,3],"plies":8,"passes":1},{"black":[16,7,14,10,9,22,1,3],"white":[13,19,18,4,11,20,5,2],"plies":8,"passes":0},{"black":[16,5,23,20,9,4,7],"white":[13,19,12,22,1,6,8,3],"plies":8,"passes":1},{"black":[4,13,14,10,23,11],"white":[8,16,22,6,15,3,17,1],"plies":8,"passes":2},{"black":[15,8,23,22,21,14,6,3,1],"white":[19,12,13,0,20,18,10,7,5],"plies":9,"passes":0},{"black":[15,21,0,2,23,14],"white":[19,13,8,1,6,20,18,3],"plies":8,"passes":2},{"black":[6,17,21,12,4,16,11,14],"white":[13,19,2,8,5,20,3,18],"plies":8,"passes":0},{"black":[21,15,8,1,10,22,18],"white":[13,19,4,9,2,20,14,3],"plies":8,"passes":1},{"black":[1,13,22,20,18,0,11],"white":[5,16,19,21,14,2,8,3],"plies":8,"passes":1},{"black":[11,23,0,3,14,22,2],"white":[13,19,8,7,1,18,20,6],"plies":8,"passes":1},{"black":[10,8,22,16,1,7],"white":[13,4,19,9,20,2,3,14],"plies":8,"passes":2},{"black":[3,14,23,4,16,6],"white":[7,22,13,19,8,12,1,2],"plies":8,"passes":2},{"black":[23,13,7,6,14,2,15,3],"white":[19,16,21,4,18,10,12,11,1],"plies":9,"passes":1},{"black":[11,6,14,12,2,3,17,15],"white":[13,8,22,7,10,1,16,19],"plies":8,"passes":0},{"black":[22,18,9,0,4,20,23,5,11],"white":[19,14,13,1,8,12,21,6,3],"plies":9,"passes":0},{"black":[4,1,11,15,23,18,2],"white":[8,13,3,19,5,20,14,6],"plies":8,"passes":1},{"black":[14,18,0,16,3,20,7,5],"white":[22,8,13,19,1,12,11,6],"plies":8,"passes":0},{"black":[8,1,17,16,3,23,6],"white":[4,13,19,9,2,20,7,14],"plies":8,"passes":1},{"black":[1,21,7,4,10,23,16],"white":[5,13,22,8,2,3,19,12],"plies":8,"passes":1},{"black":[12,7,15,5,10,18,3,2,19],"white":[16,22,4,13,9,6,11,0,23],"plies":9,"passes":0},{"black":[9,2,17,22,5,21,7,11],"white":[13,10,19,1,14,20,4,3],"plies":8,"passes":0},{"black":[2,10,21,8,0,16,20,23],"white":[6,13,22,4,1,11,12,19],"plies":8,"passes":0},{"black":[13,0,3,12,4,7,5,21],"white":[16,22,1,15,8,11,6,17],"plies":8,"passes":0},{"black":[1,16,14,11,18,10,15,7],"white":[5,13,22,12,8,2,19,3],"plies":8,"passes":0},{"black":[10,14,16,8,23,22,11,21],"white":[13,18,12,9,19,0,6,3,20],"plies":9,"passes":1},{"black":[8,13,18,6,2,7,22,9],"white":[4,16,14,10,19,3,21,1],"plies":8,"passes":0},{"black":[19,21,2,18,8,11],"white":[22,13,6,15,16,4,3,9],"plies":8,"passes":2},{"black":[0,20,1,16,7,10,14,18],"white":[13,22,2,12,4,9,3,19,6],"plies":9,"passes":1},{"black":[14,18,1,0,4,7,20,15],"white":[22,8,13,2,5,3,16,19],"plies":8,"passes":0},{"black":[7,10,0,19,18,1,3],"white":[13,8,2,22,16,5,11,15],"plies":8,"passes":1},{"black":[19,6,2,14,13,9,3],"white":[22,16,10,8,15,1,17,7],"plies":8,"passes":1},{"black":[19,12,3,11,1,21,5,23],"white":[22,16,8,7,2,13,9,15],"plies":8,"passes":0},{"black":[9,17,6,10,4,12,22,11],"white":[13,19,8,2,5,20,14,3],"plies":8,"passes":0},{"black":[4,14,10,0,20,11],"white":[8,22,13,2,16,5,3,15],"plies":8,"passes":2},{"black":[4,18,10,5,3,7,12,19],"white":[8,22,16,6,1,11,13,15],"plies":8,"passes":0},{"black":[14,21,6,7,3,23,19,16,18],"white":[22,13,8,5,11,2,15,12,17],"plies":9,"passes":0},{"black":[0,18,7,1,20,10,19],"white":[13,22,8,3,5,16,2,15],"plies":8,"passes":1},{"black":[0,19,23,7,2,12,1],"white":[13,22,8,15,3,6,16,5],"plies":8,"passes":1},{"black":[10,5,7,0,23,16,11,18],"white":[13,8,6,1,19,20,3,14],"plies":8,"passes":0},{"black":[12,18,0,17,23,3,4],"white":[16,22,8,13,15,1,7,2],"plies":8,"passes":1},{"black":[4,2,7,0,14,16],"white":[8,13,6,3,19,22,1,12],"plies":8,"passes":2},{"black":[10,0,3,11,5,16,1,18],"white":[13,8,2,7,19,20,9,14],"plies":8,"passes":0},{"black":[3,6,14,1,5,16,20,21,8],"white":[7,13,18,2,9,12,19,22,0],"plies":9,"passes":0},{"black":[21,2,3,5,20,7,23,9],"white":[13,22,0,6,12,11,19,1],"plies":8,"passes":0},{"black":[18,19,11,15,2,13,9,17],"white":[22,16,8,23,3,6,12,1,21],"plies":9,"passes":1},{"black":[9,20,15,14,19,6,10,16,5],"white":[13,22,12,1,23,8,2,17,7],"plies":9,"passes":0},{"black":[9,16,0,18,10,14,7],"white":[13,19,8,1,6,22,12,3],"plies":8,"passes":1},{"black":[19,13,23,8,6,9,7],"white":[22,16,15,4,10,14,1,3,17],"plies":9,"passes":2},{"black":[11,22,20,10,7,6,23,18,5,9],"white":[13,19,12,8,3,2,21,14,4,1],"plies":10,"passes":0},{"black":[3,10,14,18,16,23,12],"white":[7,2,22,8,13,19,20,1],"plies":8,"passes":1},{"black":[18,14,17,6,1,15],"white":[22,8,13,16,2,5,19,3],"plies":8,"passes":2},{"black":[13,3,4,0,5,15,19,17,10],"white":[16,22,8,1,7,12,23,21,2],"plies":9,"passes":0},{"black":[15,12,11,7,9,22],"white":[19,13,8,3,5,20,14,2],"plies":8,"passes":2},{"black":[0,5,12,22,20,3,21,10],"white":[13,1,19,4,16,11,23,14,2],"plies":9,"passes":1},{"black":[17,9,20,2,0,23,4,7],"white":[13,19,12,1,8,22,6,3],"plies":8,"passes":0},{"black":[12,10,20,3,7,4,17],"white":[16,8,22,2,11,5,13,15],"plies":8,"passes":1},{"black":[18,13,1,4,10,19,7],"white":[22,16,5,8,2,15,17,3],"plies":8,"passes":1},{"black":[10,1,20,17,18,15,3],"white":[13,9,22,2,16,19,8,7],"plies":8,"passes":1},{"black":[10,3,15,5,18,4,21,20],"white":[13,11,19,6,1,8,22,12],"plies":8,"passes":0},{"black":[5,18,3,23,12,21],"white":[13,14,7,19,1,20,8,2],"plies":8,"passes":2},{"black":[15,14,18,0,21,10,1,11],"white":[19,12,22,8,13,2,5,3],"plies":8,"passes":0},{"black":[19,6,17,12,10,15,3,9],"white":[22,16,2,13,8,23,7,1],"plies":8,"passes":0},{"black":[17,16,3,2,4,8,14,9],"white":[13,19,12,0,6,11,22,1],"plies":8,"passes":0},{"black":[14,12,3,9,20,6,10,15],"white":[22,13,8,1,16,7,2,19],"plies":8,"passes":0},{"black":[2,19,8,14,20,23,0,7],"white":[6,22,4,13,16,15,1,11],"plies":8,"passes":0},{"black":[4,6,12,2,9,22,7],"white":[8,13,19,10,5,20,14,3],"plies":8,"passes":1},{"black":[2,16,9,11,21,23,22],"white":[6,13,1,8,19,20,3,14],"plies":8,"passes":1},{"black":[6,15,22,23,12,11,8],"white":[13,19,2,20,4,3,9,14],"plies":8,"passes":1},{"black":[3,22,1,18,0,5],"white":[7,19,13,14,2,9,4,20],"plies":8,"passes":2},{"black":[6,5,9,21,15,18,14,16],"white":[13,4,1,22,10,19,8,3,12],"plies":9,"passes":1},{"black":[20,14,15,11,4,17,9],"white":[16,22,12,3,8,13,5,19,2],"plies":9,"passes":2},{"black":[12,15,19,3,7,21,5],"white":[16,22,23,8,11,13,1,6],"plies":8,"passes":1},{"black":[1,16,10,20,0,23,11],"white":[5,13,2,12,19,8,22,3],"plies":8,"passes":1},{"black":[4,18,16,0,3,7,10,12],"white":[8,22,13,19,1,11,6,20],"plies":8,"passes":0},{"black":[4,1,3,7,22,18,21],"white":[8,13,5,11,19,14,2,20],"plies":8,"passes":1},{"black":[12,5,21,17,2,3,23],"white":[16,22,4,13,1,6,11,15],"plies":8,"passes":1},{"black":[9,20,15,3,2,6,23,8],"white":[13,22,12,1,10,7,19,0,14],"plies":9,"passes":1},{"black":[23,12,4,10,15,9,14,3],"white":[19,16,8,6,13,1,22,7],"plies":8,"passes":0},{"black":[6,20,9,12,0,19,23,3],"white":[13,22,8,16,1,2,15,7],"plies":8,"passes":0},{"black":[10,20,2,16,4,7,18,5],"white":[13,22,6,12,0,11,19,1],"plies":8,"passes":0},{"black":[4,13,9,1,0,3],"white":[8,16,22,5,17,2,7,15],"plies":8,"passes":2},{"black":[8,18,16,19,15,12,0,5,7],"white":[4,22,13,17,23,20,6,1,11],"plies":9,"passes":0},{"black":[10,20,4,7,11,19,5],"white":[13,22,8,6,3,16,15,1],"plies":8,"passes":1},{"black":[22,4,18,0,10,21,11],"white":[19,8,14,13,1,6,20,3],"plies":8,"passes":1},{"black":[17,12,3,23,0,14,2],"white":[13,19,8,7,20,1,18,6],"plies":8,"passes":1},{"black":[22,20,15,1,2,9,6,12,7],"white":[19,16,14,21,0,5,10,4,3],"plies":9,"passes":0},{"black":[17,8,16,7,9,10,18],"white":[13,4,19,11,1,6,20,14],"plies":8,"passes":1},{"black":[11,3,20,15,2,5,23,14],"white":[13,7,22,12,0,9,19,6],"plies":8,"passes":0},{"black":[5,4,11,0,1,20,23,12],"white":[13,8,7,19,9,2,22,16],"plies":8,"passes":0},{"black":[11,7,0,19,1,18,10],"white":[13,3,8,22,5,15,16,2],"plies":8,"passes":1},{"black":[5,18,8,20,12,1,0,11,21],"white":[13,14,4,19,16,9,2,3,22],"plies":9,"passes":0},{"black":[12,21,2,9,0,11,7,19],"white":[16,22,6,1,8,13,3,15],"plies":8,"passes":0},{"black":[10,19,6,23,18,11,20,9],"white":[13,22,2,15,8,7,16,1],"plies":8,"passes":0},{"black":[14,3,21,23,8,11,16],"white":[22,7,13,19,4,6,9,12,0],"plies":9,"passes":2},{"black":[20,4,1,14,3,23,13,21],"white":[16,8,22,5,2,15,7,17],"plies":8,"passes":0},{"black":[23,15,10,5,11,18,12,16],"white":[19,13,6,9,3,22,4,20],"plies":8,"passes":0},{"black":[6,10,9,1,16,7,22],"white":[13,2,8,5,19,20,3,14],"plies":8,"passes":1},{"black":[2,0,14,8,16,3,17],"white":[6,13,22,4,1,11,19,12],"plies":8,"passes":1},{"black":[13,17,11,5,0,12],"white":[16,21,19,8,1,7,14,2],"plies":8,"passes":2},{"black":[3,2,10,0,4,23,20,16],"white":[7,6,13,1,8,19,22,12],"plies":8,"passes":0},{"black":[11,6,19,15,3,5,10,17],"white":[13,8,22,23,7,1,2,16],"plies":8,"passes":0},{"black":[18,11,15,1,9,19,10],"white":[22,8,13,3,5,23,16,2],"plies":8,"passes":1},{"black":[13,14,8,23,7,9,3],"white":[16,22,4,15,6,11,1,17],"plies":8,"passes":1},{"black":[0,10,6,21,1,7,20,15],"white":[13,8,2,22,5,3,16,19],"plies":8,"passes":0},{"black":[5,8,18,20,22,2,11,12,21],"white":[13,4,14,19,9,6,3,16,23],"plies":9,"passes":0},{"black":[8,17,3,9,14,22,21,10],"white":[4,13,19,11,18,1,20,2],"plies":8,"passes":0},{"black":[7,20,1,15,6,18,16,10],"white":[13,22,5,3,12,8,19,2],"plies":8,"passes":0},{"black":[14,17,19,4,6,2,11,23],"white":[22,13,16,8,5,10,3,15],"plies":8,"passes":0},{"black":[10,1,11,0,20,18,16,23],"white":[13,9,2,19,4,14,12,3,21],"plies":9,"passes":1},{"black":[17,8,20,22,0,10,21,3],"white":[13,4,19,12,14,2,9,23,7],"plies":9,"passes":1},{"black":[16,11,23,7,22,20,2,5],"white":[13,19,12,3,14,21,6,9,0],"plies":9,"passes":1},{"black":[13,5,14,0,12,3,2,17],"white":[16,22,1,8,15,7,6,21],"plies":8,"passes":0},{"black":[23,1,14,12,11,6,16,10],"white":[19,13,18,4,3,9,20,2],"plies":8,"passes":0},{"black":[20,10,15,0,11,5,23,12],"white":[16,22,6,8,3,1,19,13],"plies":8,"passes":0},{"black":[22,12,13,5,3,9,23],"white":[19,16,14,4,1,11,21,2],"plies":8,"passes":1},{"black":[3,1,22,11,15,23,14],"white":[7,2,19,9,13,20,18,4],"plies":8,"passes":1},{"black":[5,18,23,2,8,7,21],"white":[13,14,19,6,1,4,11,20],"plies":8,"passes":1},{"black":[8,13,18,10,0,22],"white":[4,16,14,9,2,19,21,3],"plies":8,"passes":2},{"black":[15,13,1,11,12,6,23,2],"white":[19,16,14,9,3,4,21,10],"plies":8,"passes":0},{"black":[10,7,11,4,12,18,22],"white":[13,8,3,6,19,20,14,1],"plies":8,"passes":1},{"black":[12,8,10,19,21,9,15],"white":[16,4,22,6,13,11,1,23],"plies":8,"passes":1},{"black":[22,4,0,9,16,2,3,18],"white":[19,8,13,1,20,6,7,14],"plies":8,"passes":0},{"black":[1,6,19,16,12,3,11,10,15],"white":[5,13,22,18,20,2,7,8,23],"plies":9,"passes":0},{"black":[9,14,5,23,11,20,16,10],"white":[13,18,1,19,8,7,12,21,2],"plies":9,"passes":1},{"black":[3,20,19,21,0,2,10,23],"white":[7,16,22,13,1,8,6,15],"plies":8,"passes":0},{"black":[19,5,0,15,17,11,9,18,8],"white":[22,16,1,23,4,13,10,3,6],"plies":9,"passes":0},{"black":[15,17,22,3,23,2,5,8],"white":[19,13,14,7,20,0,9,4,6],"plies":9,"passes":1},{"black":[6,7,20,11,16,15,8,9],"white":[13,4,22,3,12,10,18,1,19],"plies":9,"passes":1},{"black":[4,6,21,17,15,16,11],"white":[8,13,22,5,19,2,3,12],"plies":8,"passes":1},{"black":[2,9,22,14,1,21,11,7,12],"white":[6,13,19,18,5,0,8,3,20],"plies":9,"passes":0},{"black":[11,15,6,0,4,21,18,9],"white":[13,19,8,2,7,20,14,1],"plies":8,"passes":0},{"black":[9,10,0,14,23,17,3,20],"white":[13,8,1,22,6,19,7,12],"plies":8,"passes":0},{"black":[13,11,14,9,10,21,4],"white":[16,22,8,15,1,17,6,3],"plies":8,"passes":1},{"black":[16,6,0,4,22,3],"white":[13,19,8,2,5,20,14,7],"plies":8,"passes":2},{"black":[3,4,12,5,14,13,21,6],"white":[7,8,16,22,1,15,17,2],"plies":8,"passes":0},{"black":[15,1,16,23,8,20,9],"white":[19,13,12,5,0,22,6,11],"plies":8,"passes":1},{"black":[21,14,12,3,5,10,23,15],"white":[13,22,8,7,1,16,2,19],"plies":8,"passes":0},{"black":[20,5,10,23,0,21,7],"white":[16,22,8,6,1,13,3,15],"plies":8,"passes":1},{"black":[23,1,3,22,11,12,18,5,2],"white":[19,13,0,20,7,8,14,9,6],"plies":9,"passes":0},{"black":[12,23,3,9,20,11,10,22],"white":[16,19,8,1,21,7,2,14],"plies":8,"passes":0},{"black":[16,8,18,14,3,5,12,23],"white":[13,4,22,6,11,1,20,19],"plies":8,"passes":0},{"black":[19,23,0,1,3,9,17],"white":[22,15,16,2,8,5,7,13],"plies":8,"passes":1},{"black":[13,6,7,1,3,19,21,8],"white":[16,22,4,2,11,15,5,17,14],"plies":9,"passes":1},{"black":[8,12,22,23,1,6,17,3],"white":[4,16,19,14,9,2,21,7],"plies":8,"passes":0},{"black":[20,11,5,17,2,10,15],"white":[16,22,8,7,1,13,6,19],"plies":8,"passes":1},{"black":[1,21,10,16,0,23,12,11],"white":[5,13,22,2,8,19,20,3],"plies":8,"passes":0},{"black":[19,3,15,14,4,0,12],"white":[22,16,23,7,8,1,13,2],"plies":8,"passes":1},{"black":[14,20,17,18,10,7,23],"white":[22,16,13,8,2,5,3,15],"plies":8,"passes":1},{"black":[14,23,6,3,17,12,9,15],"white":[22,13,8,2,7,16,1,19],"plies":8,"passes":0},{"black":[18,1,8,20,9,10,2,15,13,17],"white":[22,5,4,16,6,11,0,19,12,21],"plies":10,"passes":0},{"black":[23,22,11,7,12,1,18],"white":[19,13,20,3,4,9,14,2],"plies":8,"passes":1},{"black":[16,4,20,11,21,18,0,2],"white":[13,8,12,19,7,22,1,6],"plies":8,"passes":0},{"black":[16,8,17,23,1,18],"white":[13,4,19,20,9,2,14,3],"plies":8,"passes":2},{"black":[11,5,23,4,12,3,14,10],"white":[13,8,19,7,20,1,18,2],"plies":8,"passes":0},{"black":[11,8,12,22,18,1,21,2],"white":[13,4,19,9,14,3,20,6],"plies":8,"passes":0},{"black":[16,22,3,20,14,0,23,11],"white":[13,19,12,7,18,1,21,8,2],"plies":9,"passes":1},{"black":[18,5,8,20,17,13,3,14],"white":[22,1,4,16,6,21,11,15],"plies":8,"passes":0},{"black":[20,13,4,11,21,2,0,19],"white":[16,22,8,7,17,6,1,15],"plies":8,"passes":0},{"black":[12,15,0,18,23,9,3,2],"white":[16,22,13,8,19,1,7,6],"plies":8,"passes":0},{"black":[18,20,5,14,23,2,3,17],"white":[22,16,1,8,15,6,7,13],"plies":8,"passes":0},{"black":[6,21,3,14,15,23,9,16],"white":[13,22,7,8,2,19,1,12],"plies":8,"passes":0},{"black":[23,14,7,9,16,10,3,6],"white":[19,18,13,4,11,20,1,2],"plies":8,"passes":0},{"black":[5,23,12,9,22,2,11],"white":[13,19,4,1,20,14,10,3],"plies":8,"passes":1},{"black":[5,19,7,10,11,15,17,6],"white":[13,22,4,9,3,23,16,2,8],"plies":9,"passes":1},{"black":[3,20,10,8,1,6,18,17,19,23],"white":[7,16,22,0,9,2,14,4,13,15],"plies":10,"passes":0},{"black":[5,14,12,7,11,2,22,10],"white":[13,18,4,19,3,9,20,6],"plies":8,"passes":0},{"black":[9,19,3,5,12,8,18,15],"white":[13,22,11,1,4,16,6,23],"plies":8,"passes":0},{"black":[9,0,7,4,12,21,3,14],"white":[13,8,1,19,6,20,11,18],"plies":8,"passes":0},{"black":[23,14,3,10,20,1,8,21],"white":[19,18,13,11,2,12,5,0,22],"plies":9,"passes":1},{"black":[3,19,16,0,20,4,18,6,15],"white":[7,22,13,1,12,8,17,2,23],"plies":9,"passes":0},{"black":[22,2,14,4,9,12,16,11],"white":[19,13,18,8,1,6,20,3],"plies":8,"passes":0},{"black":[8,19,15,0,2,3,10,16],"white":[4,22,23,13,1,6,11,12,17],"plies":9,"passes":1},{"black":[3,8,15,14,23,9,20],"white":[7,4,22,13,6,19,1,10,12],"plies":9,"passes":2},{"black":[4,0,1,9,11,14],"white":[8,13,2,5,19,3,22,12],"plies":8,"passes":2},{"black":[14,0,1,12,15,3,19],"white":[22,13,8,2,5,16,7,23],"plies":8,"passes":1},{"black":[19,0,11,12,9,10,17],"white":[22,16,8,3,15,5,2,13],"plies":8,"passes":1},{"black":[10,11,4,12,14,23,18,9],"white":[13,8,6,19,3,20,22,1],"plies":8,"passes":0},{"black":[3,20,12,15,8,14,5,10,19],"white":[7,16,22,13,4,6,1,9,23],"plies":9,"passes":0},{"black":[13,23,6,15,0,11,9,8],"white":[16,19,21,14,2,4,3,1,10],"plies":9,"passes":1},{"black":[15,22,16,6,4,23,20,11,18],"white":[19,13,12,2,5,8,21,3,14],"plies":9,"passes":0},{"black":[22,21,10,7,1,9,8],"white":[19,13,20,4,11,2,5,14],"plies":8,"passes":1},{"black":[0,22,16,1,3,11,9,6,14],"white":[13,19,20,2,4,7,5,8,18],"plies":9,"passes":0},{"black":[15,0,2,8,23,21,18],"white":[19,13,1,6,4,11,20,14],"plies":8,"passes":1},{"black":[12,21,3,23,11,6,5],"white":[16,22,8,13,7,2,1,15],"plies":8,"passes":1},{"black":[1,12,4,14,2,23,19],"white":[5,16,8,22,13,3,6,15],"plies":8,"passes":1},{"black":[22,3,20,2,23,4,8],"white":[19,13,12,0,21,6,11,14,1],"plies":9,"passes":2},{"black":[0,20,15,2,7,19],"white":[13,22,8,16,1,6,3,23],"plies":8,"passes":2},{"black":[8,10,20,11,23,19],"white":[4,13,22,6,9,3,16,15],"plies":8,"passes":2},{"black":[20,7,0,15,13,2,5,23],"white":[16,22,3,4,14,10,1,17,19],"plies":9,"passes":1},{"black":[18,17,2,1,14,9,11,19],"white":[22,16,6,0,13,5,8,3,15],"plies":9,"passes":1},{"black":[12,1,10,9,6,19,17,3],"white":[16,8,22,5,2,15,13,7],"plies":8,"passes":0},{"black":[15,17,9,4,11,20,10,14],"white":[19,13,1,8,7,12,2,22],"plies":8,"passes":0},{"black":[13,7,14,18,4,9,23],"white":[16,22,3,12,6,17,8,1,15],"plies":9,"passes":2},{"black":[3,11,23,2,4,12,6,9,18],"white":[7,13,19,0,8,20,10,1,14],"plies":9,"passes":0},{"black":[16,14,17,3,6,10,4,1,23],"white":[13,22,12,18,2,7,8,5,15],"plies":9,"passes":0},{"black":[6,4,21,11,1,16,12],"white":[13,8,22,7,2,5,20,19],"plies":8,"passes":1},{"black":[6,21,14,2,9,12,4,15],"white":[13,22,8,10,1,16,7,19],"plies":8,"passes":0},{"black":[2,3,21,1,15,7,4,18],"white":[6,13,22,0,9,11,12,19],"plies":8,"passes":0},{"black":[19,21,18,9,7,10,15],"white":[22,13,16,8,5,3,2,23],"plies":8,"passes":1},{"black":[11,12,7,17,20,14,6],"white":[13,8,3,19,16,22,5,2],"plies":8,"passes":1},{"black":[8,11,3,18,1,0,23,20,21],"white":[4,13,7,14,9,2,19,12,22],"plies":9,"passes":0},{"black":[17,9,0,18,3,16,2],"white":[13,19,8,1,22,7,12,6],"plies":8,"passes":1},{"black":[10,23,4,12,16,14,11,9],"white":[13,19,8,6,20,18,3,1],"plies":8,"passes":0},{"black":[19,8,1,5,18,0,15],"white":[22,4,16,9,6,3,23,13],"plies":8,"passes":1},{"black":[9,20,4,2,5,19,23],"white":[13,22,8,1,6,16,15,3],"plies":8,"passes":1},{"black":[8,19,9,13,6,11,3,21],"white":[4,22,16,10,14,1,7,15,17],"plies":9,"passes":1},{"black":[4,10,17,14,20,5,3],"white":[8,13,19,6,22,12,1,7],"plies":8,"passes":1},{"black":[12,4,5,6,14,1,15],"white":[16,8,22,7,13,9,2,19],"plies":8,"passes":1},{"black":[23,14,20,6,7,0,11,13,1],"white":[19,18,16,21,4,2,3,12,9],"plies":9,"passes":0},{"black":[10,3,15,2,9,21,18,16],"white":[13,11,19,6,1,4,22,12],"plies":8,"passes":0},{"black":[20,4,18,13,9,6,12,11],"white":[16,8,22,17,5,2,15,3],"plies":8,"passes":0},{"black":[7,2,3,15,20,21,9],"white":[13,6,11,19,0,12,22,1],"plies":8,"passes":1},{"black":[1,14,4,21,16,18,7,10],"white":[5,22,8,13,12,19,3,2],"plies":8,"passes":0},{"black":[0,12,23,7,6,10,11,18,1],"white":[13,19,20,3,4,2,8,14,5],"plies":9,"passes":0}],"refutation":{"moves":[[24,0,13,null],[22,1,19,null],[20,2,3,null],[18,4,8,null],[16,5,9,null],[14,6,7,null],[12,10,null,"black"]],"black":[0,1,2,4,5,6,10],"white":[13,19,3,8,9,7]},"defense_game":[{"e":24,"black":22,"white":19,"F":[[16,17,18,19],[14,18],[15,19,23],[3,7,11],[6,8,14,18],[2,6,10],[12,16,20],[8,9,10,11],[12,13,14,15],[0,1,2,3],[13,16],[19],[1,5,9],[20,21,23],[4,8,12],[0,4,8],[13,17,21],[4,5,6,7]],"killed":[[16,17,18,19],[15,19,23],[19]],"F_after":[[14,18],[3,7,11],[6,8,14,18],[2,6,10],[12,16,20],[8,9,10,11],[12,13,14,15],[0,1,2,3],[13,16],[1,5,9],[20,21,23],[4,8,12],[0,4,8],[13,17,21],[4,5,6,7]],"threat":1,"at_risk":[]},{"e":22,"black":18,"white":14,"F":[[14],[3,7,11],[2,6,10],[12,16,20],[8,9,10,11],[20,21,23],[12,13,14,15],[0,1,2,3],[13,16],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[13,17,21],[4,5,6,7]],"killed":[[14],[12,13,14,15],[6,8,14]],"F_after":[[3,7,11],[2,6,10],[12,16,20],[8,9,10,11],[20,21,23],[0,1,2,3],[13,16],[1,5,9],[4,8,12],[0,4,8],[13,17,21],[4,5,6,7]],"threat":1,"at_risk":[]},{"e":20,"black":-1,"white":13,"F":[[3,7,11],[2,6,10],[8,9,10,11],[20,21,23],[13,16],[0,1,2,3],[1,5,9],[12,16,20],[4,8,12],[0,4,8],[13,17,21],[4,5,6,7]],"killed":[[13,16],[13,17,21]],"F_after":[[3,7,11],[2,6,10],[8,9,10,11],[20,21,23],[0,1,2,3],[1,5,9],[12,16,20],[4,8,12],[0,4,8],[4,5,6,7]],"threat":2,"at_risk":[]},{"e":18,"black":21,"white":20,"F":[[3,7,11],[2,6,10],[4,5,6,7],[8,9,10,11],[0,1,2,3],[1,5,9],[12,16,20],[4,8,12],[0,4,8],[20,23]],"killed":[[12,16,20],[20,23]],"F_after":[[3,7,11],[2,6,10],[4,5,6,7],[8,9,10,11],[0,1,2,3],[1,5,9],[4,8,12],[0,4,8]],"threat":2,"at_risk":[]},{"e":16,"black":12,"white":4,"F":[[0,4,8],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[4,8],[4,5,6,7]],"killed":[[0,4,8],[4,8],[4,5,6,7]],"F_after":[[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9]],"threat":2,"at_risk":[]},{"e":14,"black":10,"white":2,"F":[[2,6],[8,9,11],[3,7,11],[0,1,2,3],[1,5,9]],"killed":[[2,6],[0,1,2,3]],"F_after":[[8,9,11],[3,7,11],[1,5,9]],"threat":2,"at_risk":[]},{"e":12,"black":3,"white":11,"F":[[7,11],[8,9,11],[1,5,9]],"killed":[[7,11],[8,9,11]],"F_after":[[1,5,9]],"threat":2,"at_risk":[]},{"e":10,"black":5,"white":1,"F":[[1,9]],"killed":[[1,9]],"F_after":[],"threat":2,"at_risk":[]}],"snapshots":[{"black":[13,22,18],"white":[16,19,14,21],"F":[[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[17,21],[1,5,9],[20,21,23],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[17,21],[20,21,23]],"white_last":21,"threat":2},{"black":[22,16,14,12],"white":[19,13,18,20],"F":[[0,4,8],[20],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[20,21,23],[4,8],[4,5,6,7]],"killed":[[20],[20,21,23]],"white_last":20,"threat":1},{"black":[22,16,18,12],"white":[19,13,14,20],"F":[[0,4,8],[20],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[20,21,23],[4,8],[4,5,6,7]],"killed":[[20],[20,21,23]],"white_last":20,"threat":1},{"black":[13,17,22,18],"white":[16,21,19,14],"F":[[12,14,15],[14],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[14],[6,8,14]],"white_last":14,"threat":1},{"black":[16,22,18,12],"white":[13,19,14,20],"F":[[0,4,8],[20],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[20,21,23],[4,8],[4,5,6,7]],"killed":[[20],[20,21,23]],"white_last":20,"threat":1},{"black":[19,13,21],"white":[22,16,15,17],"F":[[17],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[17]],"white_last":17,"threat":1},{"black":[22,13,17,18],"white":[19,16,21,14],"F":[[12,14,15],[14],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[14],[6,8,14]],"white_last":14,"threat":1},{"black":[22,18,13],"white":[19,14,16,21],"F":[[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[17,21],[1,5,9],[20,21,23],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[17,21],[20,21,23]],"white_last":21,"threat":2},{"black":[13,21,19,23],"white":[16,17,22,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1},{"black":[22,13,17,18],"white":[19,16,21,14],"F":[[12,14,15],[14],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[14],[6,8,14]],"white_last":14,"threat":1},{"black":[19,13,23,21],"white":[22,16,15,17],"F":[[17],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[17]],"white_last":17,"threat":1},{"black":[13,21,19,23],"white":[16,17,22,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1},{"black":[16,12,22],"white":[13,20,19,4],"F":[[14,18],[4,8],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[0,4,8],[4,5,6,7]],"killed":[[4,8],[0,4,8],[4,5,6,7]],"white_last":4,"threat":2},{"black":[16,12,8,22],"white":[13,20,4,19],"F":[[14,18],[15,19,23],[3,7,11],[9,10,11],[17,18,19],[2,6,10],[6,14,18],[0,1,2,3],[19],[1,5,9]],"killed":[[15,19,23],[17,18,19],[19]],"white_last":19,"threat":1},{"black":[13,17,22,18],"white":[16,21,19,14],"F":[[12,14,15],[14],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[14],[6,8,14]],"white_last":14,"threat":1},{"black":[22,13,17,18],"white":[19,16,21,14],"F":[[12,14,15],[14],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[6,8,14],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[14],[6,8,14]],"white_last":14,"threat":1},{"black":[13,17,19,23],"white":[16,21,22,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1},{"black":[16,22,18,12],"white":[13,19,14,20],"F":[[0,4,8],[20],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[20,21,23],[4,8],[4,5,6,7]],"killed":[[20],[20,21,23]],"white_last":20,"threat":1},{"black":[22,18,1],"white":[19,14,13,5],"F":[[0,2,3],[0,4,8],[3,7,11],[2,6,10],[8,9,10,11],[20,21,23],[12,16,20],[4,8,12],[5,9],[4,5,6,7]],"killed":[[5,9],[4,5,6,7]],"white_last":5,"threat":2},{"black":[19,13,21,23],"white":[22,16,17,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1},{"black":[16,12,8,22],"white":[13,20,4,19],"F":[[14,18],[15,19,23],[3,7,11],[9,10,11],[17,18,19],[2,6,10],[6,14,18],[0,1,2,3],[19],[1,5,9]],"killed":[[15,19,23],[17,18,19],[19]],"white_last":19,"threat":1},{"black":[13,21,19,23],"white":[16,17,22,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1},{"black":[22,14,16,12],"white":[19,18,13,20],"F":[[0,4,8],[20],[3,7,11],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[20,21,23],[4,8],[4,5,6,7]],"killed":[[20],[20,21,23]],"white_last":20,"threat":1},{"black":[13,19,17,23],"white":[16,22,21,15],"F":[[12,14,15],[3,7,11],[6,8,14,18],[2,6,10],[8,9,10,11],[0,1,2,3],[1,5,9],[15],[4,8,12],[0,4,8],[4,5,6,7]],"killed":[[12,14,15],[15]],"white_last":15,"threat":1}]};
+
+const NS = "http://www.w3.org/2000/svg";
+const el = (name, attrs) => {
+  const node = document.createElementNS(NS, name);
+  for (const k in attrs) node.setAttribute(k, attrs[k]);
+  return node;
+};
+const css = (name) => getComputedStyle(document.body).getPropertyValue(name).trim();
+const txt = (s, attrs) => { const t = el("text", attrs); t.textContent = s; return t; };
+
+const POS = DATA.pos;
+const TARGETS = DATA.targets;
+
+/* The 24-cell block sits on a 6x6 patch. Cell (x,y) is drawn at
+   (x + 0.5, 6 - y - 0.5) so y grows upward, as on the real board. */
+const VX = (i) => POS[i][0] + 0.5;
+const VY = (i) => 6 - POS[i][1] - 0.5;
+const VIEW = "-2.3 -0.3 8.6 6.6";
+
+function orderAlongLine(cells) {
+  return cells.slice().sort((a, b) =>
+    (POS[a][0] + POS[a][1]) - (POS[b][0] + POS[b][1]) || POS[a][0] - POS[b][0]);
+}
+function lineDir(cells) {
+  const p = orderAlongLine(cells);
+  if (p.length < 2) return { key: "?", name: "" };
+  let dx = POS[p[1]][0] - POS[p[0]][0], dy = POS[p[1]][1] - POS[p[0]][1];
+  const g = Math.max(Math.abs(dx), Math.abs(dy)) || 1;
+  dx /= g; dy /= g;
+  if (dx < 0 || (dx === 0 && dy < 0)) { dx = -dx; dy = -dy; }
+  const key = dx + "," + dy;
+  const names = { "1,0": "横向 →", "1,1": "斜向 ↗", "-1,1": "斜向 ↖", "0,1": "纵向 ↑" };
+  return { key: key, name: names[key] || key };
+}
+function overlayTarget(g, cells, opacity, width) {
+  const p = orderAlongLine(cells).map(i => VX(i) + "," + VY(i)).join(" ");
+  g.appendChild(el("polyline", {
+    points: p, fill: "none", stroke: css("--accent"),
+    "stroke-width": width, "stroke-linecap": "round", opacity: opacity
+  }));
+}
+
+function blockSVG(o) {
+  o = o || {};
+  const svg = el("svg", { viewBox: VIEW, role: "img" });
+  const g = el("g", {});
+  svg.appendChild(g);
+
+  // lattice edges, so the two parallelograms read as a board
+  for (let i = 0; i < 24; i++) for (let j = i + 1; j < 24; j++) {
+    if (Math.abs(POS[j][0] - POS[i][0]) + Math.abs(POS[j][1] - POS[i][1]) === 1)
+      g.appendChild(el("line", {
+        x1: VX(i), y1: VY(i), x2: VX(j), y2: VY(j),
+        stroke: css("--grid"), "stroke-width": 0.05
+      }));
+  }
+
+  const hl = new Set(o.highlight || []);
+  for (let i = 0; i < 24; i++) {
+    g.appendChild(el("rect", {
+      x: VX(i) - 0.42, y: VY(i) - 0.42, width: 0.84, height: 0.84, rx: 0.12,
+      fill: hl.has(i) ? css("--accent-soft") : css("--paper-cell"),
+      stroke: hl.has(i) ? css("--accent") : css("--rule"),
+      "stroke-width": hl.has(i) ? 0.09 : 0.045
+    }));
+    if (o.label) g.appendChild(txt(i, {
+      x: VX(i), y: VY(i) + 0.32, "text-anchor": "middle", "font-size": 0.6,
+      "font-family": "IBM Plex Mono, monospace",
+      fill: hl.has(i) ? css("--accent") : css("--ink-faint")
+    }));
+  }
+
+  // 活着的交叉线：越短越危险，用警示色画粗
+  (o.edges || []).forEach(function (e) {
+    const n = e.length;
+    g.appendChild(el("polyline", {
+      points: orderAlongLine(e).map(i => VX(i) + "," + VY(i)).join(" "),
+      fill: "none", "stroke-linecap": "round",
+      stroke: n <= 1 ? css("--warn") : (n === 2 ? css("--warn") : css("--accent")),
+      "stroke-width": n <= 1 ? 0.13 : (n === 2 ? 0.10 : 0.07),
+      opacity: n <= 2 ? 0.85 : 0.5
+    }));
+  });
+  // 白方这一手刚刚割掉的线：画成虚线残影
+  (o.killed || []).forEach(function (e) {
+    const p = orderAlongLine(e).map(i => VX(i) + "," + VY(i));
+    g.appendChild(el("polyline", {
+      points: p.length > 1 ? p.join(" ") : (p[0] + " " + p[0]),
+      fill: "none", stroke: css("--accent"), "stroke-width": 0.05,
+      "stroke-dasharray": "0.14 0.12", opacity: 0.6, "stroke-linecap": "round"
+    }));
+  });
+  (o.targets || []).forEach(t => overlayTarget(g, t, 0.4, 0.07));
+  if ((o.highlight || []).length > 1) overlayTarget(g, o.highlight, 0.8, 0.11);
+
+  const stone = (i, kind) => {
+    g.appendChild(el("circle", {
+      cx: VX(i), cy: VY(i), r: 0.35,
+      fill: kind === "b" ? css("--stone-b") : css("--stone-w"),
+      stroke: kind === "b" ? css("--stone-b") : css("--ink-soft"), "stroke-width": 0.055
+    }));
+  };
+  (o.black || []).forEach(i => stone(i, "b"));
+  (o.white || []).forEach(i => stone(i, "w"));
+  if (o.last !== null && o.last !== undefined && o.last >= 0) {
+    g.appendChild(el("circle", {
+      cx: VX(o.last), cy: VY(o.last), r: 0.45, fill: "none",
+      stroke: css("--warn"), "stroke-width": 0.085
+    }));
+  }
+  if (o.ringWhite !== null && o.ringWhite !== undefined && o.ringWhite >= 0) {
+    g.appendChild(el("circle", {
+      cx: VX(o.ringWhite), cy: VY(o.ringWhite), r: 0.46, fill: "none",
+      stroke: css("--accent"), "stroke-width": 0.09
+    }));
+  }
+  return svg;
+}
+
+/* ---------- 二 · 一局完整的真实对局 ---------- */
+(function infiniteBoard() {
+  const rec = DATA.infinite_game;
+  const moves = rec.record.moves;
+  const run = rec.winning_run;
+  const runSet = new Set(run.map(p => p[0] + "," + p[1]));
+  const onLine = p => p[1] === p[0] + 1;          // the diagonal y = x + 1
+
+  const xs = moves.map(m => m[0]), ys = moves.map(m => m[1]);
+  const x0 = Math.min.apply(null, xs) - 1, x1 = Math.max.apply(null, xs) + 1;
+  const y0 = Math.min.apply(null, ys) - 1, y1 = Math.max.apply(null, ys) + 1;
+  const S = 46, PAD = 30;
+  const W = (x1 - x0 + 1) * S, H = (y1 - y0 + 1) * S;
+  const svg = el("svg", { viewBox: (-PAD) + " " + (-PAD) + " " + (W + PAD + 14) + " " + (H + PAD + 14), role: "img" });
+
+  for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++)
+    svg.appendChild(el("rect", {
+      x: (x - x0) * S, y: (y1 - y) * S, width: S, height: S,
+      fill: "none", stroke: css("--rule-soft"), "stroke-width": 1
+    }));
+
+  for (let x = x0; x <= x1; x++) svg.appendChild(txt(x, {
+    x: (x - x0 + 0.5) * S, y: H + 18, "text-anchor": "middle", "font-size": 12,
+    "font-family": "IBM Plex Mono, monospace", fill: css("--ink-faint")
+  }));
+  for (let y = y0; y <= y1; y++) svg.appendChild(txt(y, {
+    x: -12, y: (y1 - y + 0.5) * S + 4, "text-anchor": "end", "font-size": 12,
+    "font-family": "IBM Plex Mono, monospace", fill: css("--ink-faint")
+  }));
+
+  // the diagonal, drawn beneath the stones
+  const pts = [];
+  for (let x = -1; x <= 7; x++) pts.push([(x - x0 + 0.5) * S, (y1 - (x + 1) + 0.5) * S].join(","));
+  svg.appendChild(el("polyline", {
+    points: pts.join(" "), fill: "none",
+    stroke: css("--warn"), "stroke-width": 3, "stroke-dasharray": "7 5",
+    "stroke-linecap": "round", opacity: 0.55
+  }));
+
+  moves.forEach(function (m, i) {
+    const x = m[0], y = m[1], black = i % 2 === 0;
+    const cx = (x - x0 + 0.5) * S, cy = (y1 - y + 0.5) * S;
+    svg.appendChild(el("circle", {
+      cx: cx, cy: cy, r: S * 0.36,
+      fill: black ? css("--stone-b") : css("--stone-w"),
+      stroke: black ? css("--stone-b") : css("--ink-soft"), "stroke-width": 1.5
+    }));
+    svg.appendChild(txt(i + 1, {
+      x: cx, y: cy + 5, "text-anchor": "middle", "font-size": 15,
+      "font-family": "IBM Plex Mono, monospace", "font-weight": 500,
+      fill: black ? css("--surface") : css("--ink")
+    }));
+  });
+
+  document.getElementById("inf-board").appendChild(svg);
+  document.getElementById("inf-caption").innerHTML =
+    "棋子上的数字是落子顺序。虚线是那条斜线 <code>y = x + 1</code>，黑方七子 <code>" +
+    run.map(p => "(" + p.join(",") + ")").join(" → ") + "</code> 全部落在上面，第 13 手（黑方第 7 手）连成。" +
+    "斜线在棋盘上还向两端各延伸一格：左端 <code>(−1,0)</code> 被白方第 2 手占住，" +
+    "右端 <code>(7,8)</code> 白方再没机会走到。";
+
+  const rows = [];
+  for (let i = 0; i < moves.length; i += 2) {
+    const b = moves[i], w = moves[i + 1], n = i / 2 + 1;
+    let note = "—";
+    if (w) {
+      if (onLine(w)) note = "<strong>封住斜线左端</strong>——黑方向左延伸的路被堵死";
+      else if (runSet.has(w[0] + "," + w[1])) note = "落在斜线上";
+      else note = "不在斜线上，也没有威胁到它";
+    }
+    if (n === 7) note = "<strong>黑方第 7 子，七连完成，黑胜</strong>";
+    rows.push('<tr' + (n === 7 ? ' class="winrow"' : '') + '><td class="num">' + n + '</td>' +
+      '<td class="num">(' + b.join(", ") + ')</td>' +
+      '<td class="num">' + (w ? "(" + w.join(", ") + ")" : "—") + '</td>' +
+      '<td>' + note + '</td></tr>');
+  }
+  document.getElementById("inf-table").innerHTML = rows.join("");
+})();
+
+/* ---------- 三 · 24 格抽象棋 ---------- */
+(function block() {
+  const holder = document.getElementById("block-board");
+  const cap = document.getElementById("target-caption");
+  const bar = document.getElementById("target-buttons");
+  const buttons = [];
+  const select = (btn) => buttons.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+
+  function showAll() {
+    holder.innerHTML = "";
+    holder.appendChild(blockSVG({ label: true, targets: TARGETS }));
+    cap.innerHTML = "全部 18 条声明目标叠在一起，格子上的数字是 0–23 的编号。" +
+      "每块里有两条横线、四条斜线，另有两条纵线被中缝切断（长度只有 2）。" +
+      "中缝附近最密——跨块正是麻烦所在。";
+  }
+  function show(i) {
+    const t = TARGETS[i];
+    holder.innerHTML = "";
+    holder.appendChild(blockSVG({ label: true, highlight: t }));
+    cap.innerHTML = "目标 <code>#" + i + "</code>：格 <code>{" + t.join(", ") + "}</code>，长度 " +
+      t.length + "，" + lineDir(t).name + "。坐标 " +
+      orderAlongLine(t).map(c => "(" + POS[c].join(",") + ")").join(" → ") + "。";
+  }
+
+  const all = document.createElement("button");
+  all.type = "button";
+  all.textContent = "全部 18 条";
+  all.addEventListener("click", function () { showAll(); select(all); });
+  buttons.push(all); bar.appendChild(all);
+
+  TARGETS.forEach(function (t, i) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = "#" + i + " · " + t.length + " 格";
+    b.addEventListener("click", function () { show(i); select(b); });
+    buttons.push(b); bar.appendChild(b);
+  });
+
+  select(all); showAll();
+})();
+
+/* ---------- 四 · 白方是怎么防守的 ---------- */
+(function defense() {
+  const film = document.getElementById("defense-film");
+  const D = DATA.defense_game;
+  const black = [], white = [];
+
+  function frame(b, w, F, killed, cap, ring, cls) {
+    const fig = document.createElement("figure");
+    if (cls) fig.className = cls;
+    fig.appendChild(blockSVG({ black: b.slice(), white: w.slice(),
+                               edges: F, killed: killed, ringWhite: ring }));
+    const fc = document.createElement("figcaption");
+    fc.innerHTML = cap;
+    fig.appendChild(fc);
+    film.appendChild(fig);
+  }
+
+  frame([], [], TARGETS, [], "开局<br>18 条线全部活着", null, null);
+
+  let total = 0;
+  D.forEach(function (f, i) {
+    if (f.black !== -1 && f.black != null) black.push(f.black);
+    if (f.white != null) white.push(f.white);
+    total += f.killed.length;
+    const bc = f.black === -1 ? "黑 走中性着法" : "黑 (" + POS[f.black].join(",") + ")";
+    const wc = f.white == null ? "" :
+      "<br>白 (" + POS[f.white].join(",") + ") 割掉 " + f.killed.length + " 条";
+    const done = f.F_after.length === 0;
+    frame(black, white, f.F, f.killed,
+          "第 " + (i + 1) + " 手<br>" + bc + "，场上最短 " + f.threat + " 格" + wc +
+          (done ? "<br><strong>线族清空 · 白方守住</strong>" : ""),
+          f.white, done ? "hold" : null);
+  });
+
+  const f1 = D[0];
+  const shortest = f1.F.filter(e => e.length === f1.threat)[0] || [];
+  document.getElementById("defense-caption").innerHTML =
+    "看第一手就够。黑方下在 " + (f1.black === -1 ? "中性着法" : "格 " + f1.black) +
+    "，把一条线压到只剩 <strong>" + f1.threat + " 格</strong>（<code>{" +
+    shortest.join(", ") + "}</code>）——再落一子黑方就成线了。" +
+    "白方立刻下在 <strong>" + f1.white + "</strong>，一手割掉 " + f1.killed.length +
+    " 条线，这个威胁当场作废。<br>" +
+    "整局白方 " + D.length + " 手割掉<strong>全部 " + total + " 条线</strong>，" +
+    "黑方一次都没能把某条线占满。所有对局里，白方落子命中「当前最短线」的比例是 " +
+    "<strong>100%</strong>——这不是巧合：18 条线它必须全部割完，而只有那么几手，" +
+    "每一手都得一次带走好几条。";
+})();
+
+/* ---------- 四之二 · 中局快照 ---------- */
+(function snapshots() {
+  const grid = document.getElementById("plays-grid");
+  DATA.snapshots.forEach(function (s) {
+    const fig = document.createElement("figure");
+    fig.appendChild(blockSVG({ black: s.black, white: s.white, edges: s.F,
+                               killed: s.killed, ringWhite: s.white_last }));
+    const fc = document.createElement("figcaption");
+    fc.textContent = "最短 " + s.threat + " 格";
+    fig.appendChild(fc);
+    grid.appendChild(fig);
+  });
+  const plays = DATA.plays;
+  const pass = plays.filter(p => p.passes > 0).length;
+  document.getElementById("plays-caption").innerHTML =
+    "24 局中局快照，每块下方标的是<strong>当前最短的线还剩几格</strong>——" +
+    "数字越小，黑方越接近赢。另外用<strong>均匀随机黑方</strong>跑了 " + plays.length +
+    " 局（其中 " + pass + " 局黑方用过中性着法），白方同样 " + plays.length + "/" +
+    plays.length + " 守住。两批对局合起来，黑方没有在任何一局里占满过一条线。";
+})();
+
+/* ---------- 五 · 贪心反证的分镜 ---------- */
+(function refutation() {
+  const ref = DATA.refutation;
+  const film = document.getElementById("refute-film");
+  const black = [], white = [];
+
+  function frame(b, w, cap, isWin, last) {
+    const fig = document.createElement("figure");
+    if (isWin) fig.className = "win";
+    fig.appendChild(blockSVG({
+      black: b.slice(), white: w.slice(),
+      highlight: isWin ? TARGETS[4] : [], last: last
+    }));
+    const fc = document.createElement("figcaption");
+    fc.innerHTML = cap;
+    fig.appendChild(fc);
+    film.appendChild(fig);
+  }
+
+  frame([], [], "开局<br>24 格空，18 条目标", false, null);
+
+  ref.moves.forEach(function (m, i) {
+    const e = m[0], b = m[1], w = m[2], flag = m[3];
+    if (b !== null && b !== undefined) black.push(b);
+    if (w !== null && w !== undefined) white.push(w);
+    const isWin = flag === "black";
+    const cap = isWin
+      ? "第 " + (i + 1) + " 手<br><strong>黑 (" + POS[b].join(",") + ") 黑胜</strong>"
+      : "第 " + (i + 1) + " 手<br>黑 (" + POS[b].join(",") + ")<br>白 (" + POS[w].join(",") + ")";
+    frame(black, white, cap, isWin, isWin ? b : w);
+  });
+
+  const t = TARGETS[4];
+  document.getElementById("refute-caption").innerHTML =
+    "黑方七手全部落在 <code>{" + ref.black.join(", ") + "}</code>，都在 A 块内。" +
+    "最后一手补上目标 <code>#" + 4 + " = {" + t.join(", ") + "}</code>，也就是斜线 " +
+    orderAlongLine(t).map(c => "(" + POS[c].join(",") + ")").join(" → ") +
+    "，黑方反证成功。白方第 3 手占了格 3、第 6 手占了格 7，把两条横线 " +
+    "<code>{0,1,2,3}</code> 和 <code>{4,5,6,7}</code> 都封住了——" +
+    "贪心只看得见最短的线，所以它一直在补横向的洞，没看见这条斜线。";
+})();
+</script>

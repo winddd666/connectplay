@@ -1,0 +1,158 @@
+[
+  {
+    "name": "w12_P1_L2_s0_m3s2",
+    "rc": 0,
+    "elapsed": 1.4890470504760742,
+    "tail": "[UNSAT] W12_TRUE P1 L=2 skips<=0 minH=3 minS=2 maxSoft=-1 in 4 iters (0.50s), cores=20, bcands=0"
+  },
+  {
+    "name": "w12_P2_L2_s0_m3s2",
+    "rc": 0,
+    "elapsed": 1.5216383934020996,
+    "tail": "[UNSAT] W12_TRUE P2 L=2 skips<=0 minH=3 minS=2 maxSoft=-1 in 2 iters (0.27s), cores=22, bcands=0"
+  },
+  {
+    "name": "w12_P1_L10_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.02927923202515,
+    "tail": "TIMEOUT(120s):   [iter  100] W12_TRUE P1 L=10 ['BLACK'] nodes=[46] |H|=[163] |S|=[20] skips=0 cores=221 (111.2s)"
+  },
+  {
+    "name": "w12_P1_L3_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.04707050323486,
+    "tail": "TIMEOUT(120s):   [iter  350] W12_TRUE P1 L=3 ['BLACK'] nodes=[17] |H|=[37] |S|=[42] skips=0 cores=1361 (83.8s)"
+  },
+  {
+    "name": "w12_P1_L6_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.05768632888794,
+    "tail": "TIMEOUT(120s):   [iter  450] W12_TRUE P1 L=6 ['BLACK'] nodes=[9] |H|=[86] |S|=[40] skips=0 cores=1682 (74.3s)"
+  },
+  {
+    "name": "w12_P1_L5_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.06345295906067,
+    "tail": "TIMEOUT(120s):   [iter  150] W12_TRUE P1 L=5 ['BLACK'] nodes=[9] |H|=[68] |S|=[38] skips=0 cores=522 (58.5s)"
+  },
+  {
+    "name": "w12_P1_L8_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.11142897605896,
+    "tail": "TIMEOUT(120s): "
+  },
+  {
+    "name": "w12_P2_L3_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.11193680763245,
+    "tail": "TIMEOUT(120s): "
+  },
+  {
+    "name": "w12_P2_L4_s0_m3s2",
+    "rc": 0,
+    "elapsed": 81.7445776462555,
+    "tail": "[iter   50] W12_TRUE P2 L=4 ['BLACK', 'BLACK'] nodes=[9, 10] |H|=[50, 52] |S|=[36, 32] skips=0 cores=411 (68.8s)\n[UNSAT] W12_TRUE P2 L=4 skips<=0 minH=3 minS=2 maxSoft=-1 in 56 iters (78.30s), cores=448, bcands=0"
+  },
+  {
+    "name": "w12_P2_L5_s0_m3s2",
+    "rc": -1,
+    "elapsed": 120.03791451454163,
+    "tail": "TIMEOUT(120s):   [iter  200] W12_TRUE P2 L=5 ['BLACK', 'BLACK'] nodes=[8, 3] |H|=[70, 68] |S|=[31, 31] skips=0 cores=1424 (97.0s)"
+  },
+  {
+    "name": "w12_P1_L4_s0_exact",
+    "rc": -1,
+    "elapsed": 120.0254864692688,
+    "tail": "TIMEOUT(120s):   [iter  250] W12_TRUE P1 L=4 ['BLACK'] nodes=[7] |H|=[51] |S|=[18] skips=0 cores=865 (96.8s)"
+  },
+  {
+    "name": "w12_P1_L3_s0_exact",
+    "rc": -1,
+    "elapsed": 120.08930706977844,
+    "tail": "TIMEOUT(120s):   [iter  250] W12_TRUE P1 L=3 ['BLACK'] nodes=[1] |H|=[36] |S|=[32] skips=0 cores=1166 (34.7s)"
+  },
+  {
+    "name": "w12_P1_L2_s0_exact",
+    "rc": -1,
+    "elapsed": 120.10756063461304,
+    "tail": "TIMEOUT(120s):   [iter  200] W12_TRUE P1 L=2 ['BLACK'] nodes=[2] |H|=[25] |S|=[24] skips=0 cores=840 (14.9s)"
+  },
+  {
+    "name": "w12_P1_L2_s5_m3s2",
+    "rc": -1,
+    "elapsed": 120.11762237548828,
+    "tail": "TIMEOUT(120s): [iter   50] W12_TRUE P1 L=2 ['BLACK'] nodes=[5] |H|=[23] |S|=[26] skips=5 cores=201 (3.2s)"
+  },
+  {
+    "name": "w12_P1_L3_s8_m3s2_ms8",
+    "rc": -1,
+    "elapsed": 120.10202693939209,
+    "tail": "TIMEOUT(120s):   [iter  300] W12_TRUE P1 L=3 ['BLACK'] nodes=[4] |H|=[39] |S|=[12] skips=8 cores=658 (28.5s)"
+  },
+  {
+    "name": "w12_P1_L3_s8_nosoft",
+    "rc": -1,
+    "elapsed": 120.11824631690979,
+    "tail": "TIMEOUT(120s):   [iter  100] W12_TRUE P1 L=3 ['BLACK'] nodes=[10] |H|=[39] |S|=[0] skips=8 cores=239 (3.8s)"
+  },
+  {
+    "name": "w12_P1_L5_s14_ms8",
+    "rc": -1,
+    "elapsed": 120.05324220657349,
+    "tail": "TIMEOUT(120s):   [iter  150] W12_TRUE P1 L=5 ['BLACK'] nodes=[30] |H|=[68] |S|=[4] skips=11 cores=232 (70.5s)"
+  },
+  {
+    "name": "w12_P1_L4_s11_ms8",
+    "rc": -1,
+    "elapsed": 120.11858057975769,
+    "tail": "TIMEOUT(120s): "
+  },
+  {
+    "name": "w12_P1_L6_s17_ms8",
+    "rc": -1,
+    "elapsed": 120.10300421714783,
+    "tail": "TIMEOUT(120s): [iter   50] W12_TRUE P1 L=6 ['BLACK'] nodes=[21] |H|=[87] |S|=[14] skips=13 cores=95 (28.2s)"
+  },
+  {
+    "name": "full_L2_s0_m3s2",
+    "rc": 0,
+    "elapsed": 0.6397790908813477,
+    "tail": "  [iter    6] BLACK (     4n) |H|=23 |S|=28 skips=0 -> +5 cores (c0: H=3,S=3) total=27 (0.1s)\n[UNSAT] L=2 skips<=0 minH=3 minS=2 maxSoftOrb=-1 PROVEN in 6 iters (0.12s), cores=27"
+  },
+  {
+    "name": "w46hd_P1_L3_s8_ms8",
+    "rc": -1,
+    "elapsed": 120.11159777641296,
+    "tail": "TIMEOUT(120s):   [iter  300] W12_46_WIDE_HD P1 L=3 ['BLACK'] nodes=[7] |H|=[39] |S|=[16] skips=6 cores=662 (14.0s)"
+  },
+  {
+    "name": "full_L2_s5_m3s2_ms10",
+    "rc": 0,
+    "elapsed": 36.149325132369995,
+    "tail": "  [iter  550] BLACK (     7n) |H|=23 |S|=16 skips=5 -> +2 cores (c0: H=4,S=5) total=1419 (34.1s)\n[UNSAT] L=2 skips<=5 minH=3 minS=2 maxSoftOrb=10 PROVEN in 562 iters (35.31s), cores=1446"
+  },
+  {
+    "name": "w46hd_P1_L4_s11_ms8",
+    "rc": 1,
+    "elapsed": 55.314653158187866,
+    "tail": "  [iter  100] W12_46_WIDE_HD P1 L=4 ['BLACK'] nodes=[7] |H|=[51] |S|=[8] skips=11 cores=194 (12.9s)\n  [iter  150] W12_46_WIDE_HD P1 L=4 ['BLACK'] nodes=[21] |H|=[52] |S|=[8] skips=11 cores=271 (19.1s)"
+  },
+  {
+    "name": "full_L2_s6_nosoft",
+    "rc": 0,
+    "elapsed": 75.34360814094543,
+    "tail": "  [iter 3000] BLACK (     6n) |H|=23 |S|=0 skips=6 -> +1 cores (c0: H=8,S=0) total=4175 (74.9s)\n[LIMIT] Reached max_iters=3000 at L=2 skips<=6."
+  },
+  {
+    "name": "w46h2_P1_L3_s8_ms8",
+    "rc": -1,
+    "elapsed": 120.10589623451233,
+    "tail": "TIMEOUT(120s): "
+  },
+  {
+    "name": "w46v2_P1_L3_s8_ms8",
+    "rc": -1,
+    "elapsed": 120.06935143470764,
+    "tail": "TIMEOUT(120s):   [iter  500] W12_46_WIDE_V2 P1 L=3 ['BLACK'] nodes=[17] |H|=[40] |S|=[16] skips=7 cores=1176 (68.9s)"
+  }
+]
