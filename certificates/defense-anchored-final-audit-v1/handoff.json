@@ -1,0 +1,101 @@
+{
+  "schema": "connectplay-anchored-capacity-final-handoff-v1",
+  "utc": "2026-09-06T00:41:57.332354+00:00",
+  "all_18_registered_remote_research_sessions_stopped": true,
+  "remote_cwd_audit": {
+    "path": "certificates/defense-anchored-final-audit-v1/audit.json",
+    "sha256": "65fe4a942c9233872be2d33a5f6574c1dc3443dd2b1221a9958dc331ccfb8d87",
+    "bytes": 46339
+  },
+  "remote_identity_audit": {
+    "path": "certificates/defense-anchored-final-audit-v1/identity-audit.json",
+    "sha256": "b42e4ce5513ee9764ab6ab48610197f095516eb300f8826cb7b78d28bf231765",
+    "bytes": 3292
+  },
+  "last_four_formal_release_index": {
+    "path": "certificates/defense-rational-weighted-pricing-v6-release-index.json",
+    "sha256": "93dfb0d4845ef929d76af39f9883e8a1f688f7e987e4ddebbebdc229291571d3",
+    "bytes": 26572
+  },
+  "preceding_four_formal_release_index": {
+    "path": "certificates/defense-rational-weighted-pricing-v5-release-index.json",
+    "sha256": "c8c4f22b39448b0d9910245ae2a8874ca30afe1f8e9975ddc80d18c600585641",
+    "bytes": 26213
+  },
+  "last_four_archives": [
+    {
+      "geometry": 0,
+      "archive": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g0/g0/deployment-amax77/terminal-evidence.tar.gz",
+        "sha256": "277108392115a2c656a0f725b952286d77f7ecd7838c5318b45db13c2a2469d8",
+        "bytes": 55630228
+      },
+      "cold_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g0/g0/deployment-amax77/local-archive-verification.json",
+        "sha256": "e31f0daeff3e32cd41e0b294a940cc46faadaa95389657f2a29db25f5edabe74",
+        "bytes": 524
+      },
+      "manifest": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g0/g0/deployment-amax77/terminal-evidence-manifest.json",
+        "sha256": "b3196031de39a5f1c99e5e8ed387d4bffc3ee22bd7d73ae786bf59cf2abc3d98",
+        "bytes": 43411
+      },
+      "expanded_directory": "certificates/defense-rational-weighted-pricing-v6-g0/g0/deployment-amax77/terminal-evidence",
+      "files": 223
+    },
+    {
+      "geometry": 1,
+      "archive": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g1/g1/deployment-amax77/terminal-evidence.tar.gz",
+        "sha256": "5faa5911c800697afeec3028982df0540cc234a2dc0c422ef7e456ab13a2853e",
+        "bytes": 55526580
+      },
+      "cold_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g1/g1/deployment-amax77/local-archive-verification.json",
+        "sha256": "d67c25391365634dd3eaa81989c0e6c9a4e260287f30928119080fac4bf66da7",
+        "bytes": 524
+      },
+      "manifest": {
+        "path": "certificates/defense-rational-weighted-pricing-v6-g1/g1/deployment-amax77/terminal-evidence-manifest.json",
+        "sha256": "94510d4e1f5db35e014675e335b6e597659e399e2e2995d4c7097099fc12fe0b",
+        "bytes": 43435
+      },
+      "expanded_directory": "certificates/defense-rational-weighted-pricing-v6-g1/g1/deployment-amax77/terminal-evidence",
+      "files": 223
+    }
+  ],
+  "next_round_not_started_index": {
+    "path": "certificates/defense-rational-weighted-pricing-v7/not-started-index.json",
+    "sha256": "4977095b45c504d541eac2b2ca9784ec9b9f2d557fb80d9f8c724dbc66c3da34",
+    "bytes": 562
+  },
+  "documentation": [
+    {
+      "path": "docs/DEFENSE_RATIONAL_WEIGHTED_PRICING_V6.md",
+      "sha256": "e76b89ee1c0554b390df9c2dcd64bf60fa663908934ed15922ab3de09219f441",
+      "bytes": 4213
+    },
+    {
+      "path": "docs/DEFENSE_RATIONAL_WEIGHTED_PRICING_V7_NOT_STARTED.md",
+      "sha256": "bc5c86e432eae9b7e59ff080fe48e1c64d6092580b5da40a25c3baa30b9e8f5f",
+      "bytes": 2226
+    },
+    {
+      "path": "docs/DEFENSE_LOCAL_CAPACITY96_V1.md",
+      "sha256": "81baa47ac5bec1af765298bb21210c14dd0ab5d41c730bf1ac1dc35fa7717dd9",
+      "bytes": 3296
+    },
+    {
+      "path": "docs/DEFENSE_LOCAL_CAPACITY97_V1.md",
+      "sha256": "41748868469ef8b3baf3acab5300c712cc6293fac3b10993444dbb5a3d42d1bf",
+      "bytes": 3076
+    },
+    {
+      "path": "docs/DEFENSE_LOCAL_U2_CAPACITY90_V1.md",
+      "sha256": "474718adb856e2d469f5043772a5d84315ffc11f1b46f111355a9170a87f201f",
+      "bytes": 3606
+    }
+  ],
+  "free_local_bytes": 193748217856,
+  "scope": "Scalar local construction lower bounds96 for universe0 and90 for universe2 remain formally proved;97 is time_limit with upper null. Rational v5/v6 supply8 additional source-bound safe columns, with full independent replay, rather than a full-plane defense. Adding v6 to11026 gives11030; the newly recomputed g0/g1 bound is still176, and next q questions are explicitly unstarted. No additional server oracle will launch under this handoff."
+}

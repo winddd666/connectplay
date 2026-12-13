@@ -1,0 +1,1381 @@
+{
+  "verified": true,
+  "policy_count": 11026,
+  "base_release_bound_source_count": 297,
+  "additional_literal_columns_in_numeric_batches": 10729,
+  "all_safe_sources_separately_admitted": 301,
+  "declared_geometry_count": 48,
+  "unknown_geometries": [],
+  "density_bound": [
+    11,
+    12
+  ],
+  "scope": "Exactly the prior 11020 families plus extra6 in fixed order. All 48 old geometries, arbitrary policy periods and arbitrary-assignment limsup density. Does not include later rational-oracle rounds, other shapes, arbitrary unenumerated label maps or cross-block strategies.",
+  "all_block_internal_static_pairings_also_bounded_in_geometries": [
+    0,
+    1
+  ],
+  "extended_static_proof_path": "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2",
+  "extension_inputs_path": "certificates/defense-periodic-highs-v1/extend11026-v1/inputs.json",
+  "extension_inputs_sha256": "8963a00121c36e10a60c9ca74a0bfc6c70b12cb6043fce8c2880a8a58f0db24f",
+  "source_index_path": "certificates/defense-periodic-highs-v1/complete-11020-all48-index.json",
+  "source_index_sha256": "113d423f22b36263fdd7e4ae754c11039a847f3f027f66012568729690010047",
+  "geometries": [
+    {
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-000/geometry-000.json",
+      "sha256": "5ee98332e55f73fd3c2315bb92e2985dc942046fb0811e30afef21a6a83d61ab",
+      "geometry_sha256": "a67df7f78720b1e0f210a491266ca998c019f0d0102c2da7108de31437bc81e6",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-000.json",
+      "extension_sha256": "77f404136f591deb1447e1758507aab76cbc687ca633ceb0a2bb75ca3376f2db",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 0,
+        "name": "horizontal-phase0",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-000/geometry-000.json",
+        "sha256": "5ee98332e55f73fd3c2315bb92e2985dc942046fb0811e30afef21a6a83d61ab",
+        "geometry_sha256": "a67df7f78720b1e0f210a491266ca998c019f0d0102c2da7108de31437bc81e6",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-000.json",
+        "extension_sha256": "d316348689a67c32d60af6424bb3b77916d04b72d99b0e9d3558231579199a8a",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-001/geometry-001.json",
+      "sha256": "941a8dc062611e25cbfb613c5d00dfa7d7aada1a38fc0a60ce958c188ecaf006",
+      "geometry_sha256": "c015cd43a82df949b2d8498a14babc73bf80908b6de766daf426e7e62cda2228",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-001.json",
+      "extension_sha256": "bff577c4da80083ab40fa78a1fec9257b534f919882bc3162dade971064ec90b",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 1,
+        "name": "horizontal-staggered-phase0",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-001/geometry-001.json",
+        "sha256": "941a8dc062611e25cbfb613c5d00dfa7d7aada1a38fc0a60ce958c188ecaf006",
+        "geometry_sha256": "c015cd43a82df949b2d8498a14babc73bf80908b6de766daf426e7e62cda2228",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-001.json",
+        "extension_sha256": "0a66e80615fc42e16a95938f95eef122acca771f3f18a517a4ecf1ed42c2a047",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-002/geometry-002.json",
+      "sha256": "f3ac8949df799a50bc938d543b869a7c308f762746d055c42bc88218779906e5",
+      "geometry_sha256": "e0978d8389c80feee816f5db9e9ed70b91d4d5ada0435fba7f646f1fde7f9924",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-002.json",
+      "extension_sha256": "e1cfab914f73218536182eb27f61260f368edd75dfea8b4d1c5b3e6af4b2a1c7",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 2,
+        "name": "vertical-phase0",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-002/geometry-002.json",
+        "sha256": "f3ac8949df799a50bc938d543b869a7c308f762746d055c42bc88218779906e5",
+        "geometry_sha256": "e0978d8389c80feee816f5db9e9ed70b91d4d5ada0435fba7f646f1fde7f9924",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-002.json",
+        "extension_sha256": "7fdb9521db1162ffcfe4dbb1d8e9024d9cb8badad0b40444dd8bc74d660492fe",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-003/geometry-003.json",
+      "sha256": "c8fce811a71b1defb435f587a1a4ab211d2aa07a3faad615697b2692b92ba775",
+      "geometry_sha256": "0ad897a7727e586c0b8ba9b4f957cbe36fc7e87369b0bb9e597b05bfc1ddf556",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-003.json",
+      "extension_sha256": "431f63e43d05c47245da679ad9650acf005ede24d1580d4c57d3e5734b2138f6",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 3,
+        "name": "vertical-right-phase0",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-003/geometry-003.json",
+        "sha256": "c8fce811a71b1defb435f587a1a4ab211d2aa07a3faad615697b2692b92ba775",
+        "geometry_sha256": "0ad897a7727e586c0b8ba9b4f957cbe36fc7e87369b0bb9e597b05bfc1ddf556",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-003.json",
+        "extension_sha256": "1d6849855f0f10a39f0ede59c5eb865501b3ad0f9012c264fcdde31d8b4e7ff3",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "geometry_sha256": "24db499b86caf972918d59ea781c6f545c922d7194d73074f2732f8c61e1bede",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-004/geometry-004.json",
+      "sha256": "78c3ff7776d4cdc47935f0a1e173345cb16f86606d22a22198084ccb04684afa",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "geometry_sha256": "1cf26f5d6e6e4eda532bda7108603838297bfe25a563530660b735143c9a78c9",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-005/geometry-005.json",
+      "sha256": "f5bd22d177ace33038ddd86d1afb0b0cb0c2a5a592d76340cdc8fae819cf27c0",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-006/geometry-006.json",
+      "sha256": "2ae7edef0a1feca05a54b80a58bab50942791d39484f2b280a5d4b327ba73371",
+      "geometry_sha256": "82a43dd8e326a0a54f87d0302d1293e0f2b6fa183e1a0bf4b476b25ad95bd613",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 6,
+        "name": "matching-4x2-0-phase0",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-006/geometry-006.json",
+        "sha256": "2ae7edef0a1feca05a54b80a58bab50942791d39484f2b280a5d4b327ba73371",
+        "geometry_sha256": "82a43dd8e326a0a54f87d0302d1293e0f2b6fa183e1a0bf4b476b25ad95bd613",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-006.json",
+      "extension_sha256": "76986e0b369a80193bc843f937f86174eedbde39c153e42606ff6b68e7de214d"
+    },
+    {
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "geometry_sha256": "0760e45625799ee3d9295c8a7be5823c0cb4f227007f835088379390d3b4a9a5",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-007/geometry-007.json",
+      "sha256": "2072d5ddd02df36aefb6715591ada5f29e23cedffeec468248b61f9f4fd2d052",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "geometry_sha256": "c4128cdf44950a53a67379ba3b939867dee808723a31b6d55415e6bc33ba8106",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-008/geometry-008.json",
+      "sha256": "86cdf501db37c02d3fceaf421b27f43889822822ac6dcbf3033ab34cf979491a",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "geometry_sha256": "d7206a8fa5c9ea59bbd099a8e662e67178f09c99b0965ef6ab816f5b800eb035",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-009/geometry-009.json",
+      "sha256": "80b09cd8f64d7fc987e3771e0e55e313c2c0cd6a211887238cdf5884d7e84e36",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "geometry_sha256": "1083e30b25141eedfc8f9bbe193d055eb74d5180ab9707881fdb931c63e4e082",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-010/geometry-010.json",
+      "sha256": "f70b416606daa6f476f0a6bb7a62166caaf70842c2af4a589fa9240194c8bfcb",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "geometry_sha256": "4ab066011c5984f57541f4a0090d01506648718d2acca43483c4305fb5124fbc",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-011/geometry-011.json",
+      "sha256": "9c16e310abeab52d744b08a7560743e94ff82863958ea11a445017c5c12da8b5",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-012/geometry-012.json",
+      "sha256": "79b1a751f74245e002d923e04312cc0375b77a8fd0a5227607a8aa21d71ff49c",
+      "geometry_sha256": "1180b58db6e7332b778b683f2bf5a14e1a8cbbb09ff65b3290bc78212fd7c0c2",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-012.json",
+      "extension_sha256": "faa4766aea442b4f70a420a1b1f6db180bb23c0b30dfad1abeaf8a14e98cffed",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 12,
+        "name": "horizontal-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-012/geometry-012.json",
+        "sha256": "79b1a751f74245e002d923e04312cc0375b77a8fd0a5227607a8aa21d71ff49c",
+        "geometry_sha256": "1180b58db6e7332b778b683f2bf5a14e1a8cbbb09ff65b3290bc78212fd7c0c2",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-012.json",
+        "extension_sha256": "9b40c0b87af7c1e6d88f5cb8b1bd2f23598ce6d6f9d60d1083ea900984d66065",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-013/geometry-013.json",
+      "sha256": "69b2051806298d7e5c6b19a86b9e75ca4b5b5947e2b3060881df3ee31c92c54f",
+      "geometry_sha256": "64932c485dbd32581e5a053f9770dc8b20e015054e1806d92356345e60bd38c0",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 13,
+        "name": "horizontal-staggered-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-013/geometry-013.json",
+        "sha256": "69b2051806298d7e5c6b19a86b9e75ca4b5b5947e2b3060881df3ee31c92c54f",
+        "geometry_sha256": "64932c485dbd32581e5a053f9770dc8b20e015054e1806d92356345e60bd38c0",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-013.json",
+      "extension_sha256": "9024fa09cf6f68da91e4b8cfb292b2f9a9e53d3bd1363552a68602746404807e"
+    },
+    {
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-014/geometry-014.json",
+      "sha256": "eeddf1a3360437d79099d06462c19c6cec11a63b1278f7b232f055d78b01b9a9",
+      "geometry_sha256": "50ecb8be518d71674bfecbe17ddb7ae9caf8e838b68e77e7e742cb92bfa1f16f",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 14,
+        "name": "vertical-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-014/geometry-014.json",
+        "sha256": "eeddf1a3360437d79099d06462c19c6cec11a63b1278f7b232f055d78b01b9a9",
+        "geometry_sha256": "50ecb8be518d71674bfecbe17ddb7ae9caf8e838b68e77e7e742cb92bfa1f16f",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-014.json",
+      "extension_sha256": "8b571e9ccc70e70c8b12e2ffc00b5465f3e7b9b98d73441cb71e96d52270cfa8"
+    },
+    {
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-015/geometry-015.json",
+      "sha256": "fc0f4566ef6056fb2e3825073d52aeeb68c5f5a48e7fdb3a600d67f7e9d78657",
+      "geometry_sha256": "94b6a9e241009e76f0c50c502df82d7096880714f4401580be09890fce63bcc9",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-015.json",
+      "extension_sha256": "1f06bfc287bed9f77f2ecbef6d559e6620e7e5519fafefe44e4dd4bc95fa0a91",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 15,
+        "name": "vertical-right-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-015/geometry-015.json",
+        "sha256": "fc0f4566ef6056fb2e3825073d52aeeb68c5f5a48e7fdb3a600d67f7e9d78657",
+        "geometry_sha256": "94b6a9e241009e76f0c50c502df82d7096880714f4401580be09890fce63bcc9",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-015.json",
+        "extension_sha256": "6cba3b59aebd7ee75911c060ec43c77d3a7fdd12ece645ee116029f736ac2f09",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "geometry_sha256": "5f827d646198df35e1fd341343b07e5dc3f830349f371ff63073a246865fa4b5",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-016/geometry-016.json",
+      "sha256": "db5f846364cbb5ff17ff7028b2f39472afffc5a637f90639167580a728dbf564",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "geometry_sha256": "9dbf30d86457031780f7ab64e6d96e5315f6848cb725252b76db989ce1badda8",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-017/geometry-017.json",
+      "sha256": "abd5c371f02adf04b616b15b2f35077ec0868a318bdcb05d7958f5ce2821e70a",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-018/geometry-018.json",
+      "sha256": "06b0b9a189e307488f6942b400aab7266b5950d40c24820c6e170418426af10a",
+      "geometry_sha256": "2529fab760f8ebc4e13f2cc4193dbb1381b4795cff47cd0ad02378ee53f150d7",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 18,
+        "name": "matching-4x2-0-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-018/geometry-018.json",
+        "sha256": "06b0b9a189e307488f6942b400aab7266b5950d40c24820c6e170418426af10a",
+        "geometry_sha256": "2529fab760f8ebc4e13f2cc4193dbb1381b4795cff47cd0ad02378ee53f150d7",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-018.json",
+      "extension_sha256": "e17394c93e27867e6ec77dad6a0434cd904e329daf2b3f904d2894eb798deb0c"
+    },
+    {
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "geometry_sha256": "b1765e199dcf64d7f4c1d10b0c43c6253b3b1988a95729baa42ccf421d0bc63c",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-019/geometry-019.json",
+      "sha256": "48f3fbc102ade2a2871b16e9050affe4b1efe435826e5cfaa1abdf37df6f0e99",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-020/geometry-020.json",
+      "sha256": "a5fad0bbf0f40c41d16fb65a61d4c4516d21af8f6b2015cff537f575bb3bdbe4",
+      "geometry_sha256": "a4d03e61632ecec9759f7368f5bb86172f4405f413758cbdc4db3b67a407f4dc",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-020.json",
+      "extension_sha256": "9471b36fe811da8c3c4a4513353c461fe2f00e5e47b66ba5e3556eaedda491be",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 20,
+        "name": "matching-4x2-2-phase1",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-020/geometry-020.json",
+        "sha256": "a5fad0bbf0f40c41d16fb65a61d4c4516d21af8f6b2015cff537f575bb3bdbe4",
+        "geometry_sha256": "a4d03e61632ecec9759f7368f5bb86172f4405f413758cbdc4db3b67a407f4dc",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-020.json",
+        "extension_sha256": "26989bed84be2ad559dcad5d637dcf9b79b626c3b3954627aa6ab89eb306dde8",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "geometry_sha256": "8c94c104f1040f2af1f03c6077887bc9992a5624c476ab6f259fb1edc6a7ea18",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-021/geometry-021.json",
+      "sha256": "c47be0d2487d08a6c3e3c1940d6cd0e64ad98946a93425f5fdc5ea672051b58b",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "geometry_sha256": "890550f584cf8af2a841f252ba8abbfac0ec20bb058f76f648b684d3212bee02",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-022/geometry-022.json",
+      "sha256": "257ab3afaec705aab32afa930d6f1692113a22c82a60a7408faec044d1da448a",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "geometry_sha256": "042429f011b69dd6939e5bbbfeb98a06d79d47a3c12fbafae85b4135158e32b0",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-023/geometry-023.json",
+      "sha256": "758d3a78b2aa840d3846e54add4ab30b05356e6108f504b33ea51c1eeae0d899",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-024/geometry-024.json",
+      "sha256": "f92496fab68cee257ef0b08b1394f0bf417becbf80eb35b4e15148ecdf847dc3",
+      "geometry_sha256": "aa56e0e28987898f01e5dc6827ac8369b9f6e14f5ccd4019278399c357a7c4be",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-024.json",
+      "extension_sha256": "738a738f43dd7f2edab075d458596aa655f4de7e167dea0eb79d837a5688247a",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 24,
+        "name": "horizontal-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-024/geometry-024.json",
+        "sha256": "f92496fab68cee257ef0b08b1394f0bf417becbf80eb35b4e15148ecdf847dc3",
+        "geometry_sha256": "aa56e0e28987898f01e5dc6827ac8369b9f6e14f5ccd4019278399c357a7c4be",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-024.json",
+        "extension_sha256": "49aba9004a11c671a0b6b80aeab4350e83ec41f36f1e4d249d855f037f92224e",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-025/geometry-025.json",
+      "sha256": "4130e11ee3a03e75f2879c9d548e0fa02ff04c9f51fc394874fe620d2071d2d9",
+      "geometry_sha256": "addef3a6e48e4cec7d3cf6743f2cfbc0618c0ba5023e6a70fe830fcadee3559a",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-025.json",
+      "extension_sha256": "ac37c39ecedd00cd7f3eec6f434b56fc3ea3cea34fbaa55c5bab2b9bf585df46",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 25,
+        "name": "horizontal-staggered-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-025/geometry-025.json",
+        "sha256": "4130e11ee3a03e75f2879c9d548e0fa02ff04c9f51fc394874fe620d2071d2d9",
+        "geometry_sha256": "addef3a6e48e4cec7d3cf6743f2cfbc0618c0ba5023e6a70fe830fcadee3559a",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-025.json",
+        "extension_sha256": "03b68ea811dbcf015b89a56f65e86e1afb5c60939db581c12266ed5e75a77550",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-026/geometry-026.json",
+      "sha256": "dd01fae9596deac6a4d0279f92a305127dbd69fc513c5b72b659fd0cd677380e",
+      "geometry_sha256": "d58fcf4b814ed815a1086414878c8407a37722fd41d547f81cc7b650e9bc9720",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-026.json",
+      "extension_sha256": "7ebe202636682f987162fe217d8a74cd0b0b6936610656e18eb2e49edf7c462d",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 26,
+        "name": "vertical-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-026/geometry-026.json",
+        "sha256": "dd01fae9596deac6a4d0279f92a305127dbd69fc513c5b72b659fd0cd677380e",
+        "geometry_sha256": "d58fcf4b814ed815a1086414878c8407a37722fd41d547f81cc7b650e9bc9720",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-026.json",
+        "extension_sha256": "9ff5006d4b69690b60336bc6fbd52e863b5aeb29d1bfcd0fd79b971b800407c4",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "geometry_sha256": "31e94f1f1dc69a9348d41020fa9d11a09bdf59ee87abd0676fba1db586bae824",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-027/geometry-027.json",
+      "sha256": "b255b2ac10786bf2ec0c12427535472e7f20dbe038997e4437e1af928112e39b",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-028/geometry-028.json",
+      "sha256": "41f366caa44b5e3116a7c8a958746d715d7ee6592406e1d7e864e0be407f08cf",
+      "geometry_sha256": "14600e992e41be42cedbd0c94e84b00cb50da308f19837a085aaada505c1f981",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-028.json",
+      "extension_sha256": "57dd56061720e7a7009562f32b5767b8498bf228cdcf476e53aa8c4c2d8c6e52",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 28,
+        "name": "matching-4x2-0-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-028/geometry-028.json",
+        "sha256": "41f366caa44b5e3116a7c8a958746d715d7ee6592406e1d7e864e0be407f08cf",
+        "geometry_sha256": "14600e992e41be42cedbd0c94e84b00cb50da308f19837a085aaada505c1f981",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-028.json",
+        "extension_sha256": "812bffe5474e58ea1cbf11879255358385c51ad83674e49ef7b20a79c1b7ed9e",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-029/geometry-029.json",
+      "sha256": "6705320d35866078f22de80ff26314c785f05b23f365884ee5a267ad46f86d43",
+      "geometry_sha256": "b74f56d88d3c874250f1a303ab0a4842291377bbedb75e2bb354db4d0ea0861d",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-029.json",
+      "extension_sha256": "ecf954a1029177a538e4e816d5c1794cfc9c6348c4e2b7449d675c62c0eff469",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 29,
+        "name": "matching-4x2-1-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-029/geometry-029.json",
+        "sha256": "6705320d35866078f22de80ff26314c785f05b23f365884ee5a267ad46f86d43",
+        "geometry_sha256": "b74f56d88d3c874250f1a303ab0a4842291377bbedb75e2bb354db4d0ea0861d",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-029.json",
+        "extension_sha256": "976d595a982a8e6da5b8799429474ccf965031f6ad4f18804a3488098d05b41a",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-030/geometry-030.json",
+      "sha256": "589957b2dbabf7b71fbb1fe05e2f49a170d1e346fe6ed2a94516e31a8e7516dc",
+      "geometry_sha256": "81667af52965a99583ae90f985050ad28e2c9610b6b69f8aa3facc0894e0be39",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-030.json",
+      "extension_sha256": "e56e25649bee7de3040f3ff2ea3dcebe68a6b792a4e243b484234325ab545b12",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 30,
+        "name": "matching-4x2-2-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-030/geometry-030.json",
+        "sha256": "589957b2dbabf7b71fbb1fe05e2f49a170d1e346fe6ed2a94516e31a8e7516dc",
+        "geometry_sha256": "81667af52965a99583ae90f985050ad28e2c9610b6b69f8aa3facc0894e0be39",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-030.json",
+        "extension_sha256": "257e7d44f0fd7e666c7fe9a13fce59e803542b00d98a75867be1792a7f384631",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-031/geometry-031.json",
+      "sha256": "add65700863f20f464849d4947184e9c6cbd60e0e33a2c5c551d8e120985b635",
+      "geometry_sha256": "519bb2108629f77ff12221e2f7e912e2c33cfef3a93cd1d9559744db641851ec",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-031.json",
+      "extension_sha256": "345ffc03c245a2d10eefa3c04186bd6ec48c8a337c3009410b334456799d8f6d",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 31,
+        "name": "matching-4x2-3-phase2",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-031/geometry-031.json",
+        "sha256": "add65700863f20f464849d4947184e9c6cbd60e0e33a2c5c551d8e120985b635",
+        "geometry_sha256": "519bb2108629f77ff12221e2f7e912e2c33cfef3a93cd1d9559744db641851ec",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-031.json",
+        "extension_sha256": "4bf4048cc36bddfa69dec285f1b0e7056d90b6301cd4eedab4060a5bfeffb7ea",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "geometry_sha256": "4be2c553e7eac607aeafabb270ceb17bc7455bfe07431fc9d23ab93970ef3d49",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-032/geometry-032.json",
+      "sha256": "6742e36748a5f0b9036669a52985f0ffa096533be5d8dbcc7cebef1a3042d679",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "geometry_sha256": "73be697712c24f85985ee9e41b26dac7af4379877c9728b6b322fdc2925b2155",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-033/geometry-033.json",
+      "sha256": "6cd5a475e4dcf37a3ee2cc32072bee138f18ac24f7160b742a4d399873780b4b",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "geometry_sha256": "5a98fdef2303c628514679dc814ef7106e2fe7dd3114d65764a32f624b0bcc6d",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-034/geometry-034.json",
+      "sha256": "dc8bc095217166288a11b13a47ba1edd6412204782e465eb4f4424b25315214b",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "geometry_sha256": "d91e21ed4647239bba56bbf57ef3512755be29c2a991e4777b2ef5b85f6235c4",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-035/geometry-035.json",
+      "sha256": "02195466c847b87417b9c625beff5d9b13a44b50163b5c258ed63445bc9bc2cc",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-036/geometry-036.json",
+      "sha256": "54206ae85c6f13412398bcdde86d35c68c19839ad9bc629470fa07e0bd1b6351",
+      "geometry_sha256": "15f9c8ee27b49ac1e535f84db5dd58064c57ed47f16d42c63810333fb4aabc04",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 36,
+        "name": "horizontal-phase3",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-036/geometry-036.json",
+        "sha256": "54206ae85c6f13412398bcdde86d35c68c19839ad9bc629470fa07e0bd1b6351",
+        "geometry_sha256": "15f9c8ee27b49ac1e535f84db5dd58064c57ed47f16d42c63810333fb4aabc04",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-036.json",
+      "extension_sha256": "c9b50a9095c0bf1636f9f81a3b1d2daec6660be94bc09c6cb0df43af3ddb1011"
+    },
+    {
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-037/geometry-037.json",
+      "sha256": "45a18707a0dea0311b7f58328007a8023542402e2bb80e49533fb6babb6ed86d",
+      "geometry_sha256": "c9009de6d551c68d85f3ce1a5e9ebc81500bffdfb77ca26684f82c30aa8efbaf",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-037.json",
+      "extension_sha256": "2614c5cbdfbe505959d8c0c9883fd67e3f9a7ac39befa5c67552aba35dfc924f",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 37,
+        "name": "horizontal-staggered-phase3",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-037/geometry-037.json",
+        "sha256": "45a18707a0dea0311b7f58328007a8023542402e2bb80e49533fb6babb6ed86d",
+        "geometry_sha256": "c9009de6d551c68d85f3ce1a5e9ebc81500bffdfb77ca26684f82c30aa8efbaf",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-037.json",
+        "extension_sha256": "0d7d755345f3c24463a961e2e51ee9d7b2b90165d464443c57e2730a6dcd2515",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-038/geometry-038.json",
+      "sha256": "a1b648d510bd5a05ce485a9e36b786fd0909b3979f31fd95a4d922e0a99ad882",
+      "geometry_sha256": "17e42eb12ad886a7b3448e1a5ab1b4d4fc49981d29afa792d05379f9e1ecfb58",
+      "line_count": 192,
+      "upper_bound": [
+        176,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 6,
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-038.json",
+      "extension_sha256": "88631c98eafd57b1ffd399bae496c989ad38cc19eb238ccc9166112c0718eb43",
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 38,
+        "name": "vertical-phase3",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v6/completed/results/case-038/geometry-038.json",
+        "sha256": "a1b648d510bd5a05ce485a9e36b786fd0909b3979f31fd95a4d922e0a99ad882",
+        "geometry_sha256": "17e42eb12ad886a7b3448e1a5ab1b4d4fc49981d29afa792d05379f9e1ecfb58",
+        "line_count": 192,
+        "upper_bound": [
+          176,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 6,
+        "extension_path": "certificates/defense-periodic-highs-v1/extend11020-v2/geometry-038.json",
+        "extension_sha256": "3e926e402bdd00130ac9b1c844e7c594f2ccc39248b2a9997df14220d8d7db75",
+        "proof_kind": "three_column_extension_of_prior_exact_bound"
+      }
+    },
+    {
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "geometry_sha256": "8e6d108987df94a9083b98316e261e97a7c33157b61fde4aadfdc54fff826ad6",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-039/geometry-039.json",
+      "sha256": "5626c0d1a140284fab53dae105edefef3f9935d6951b420a9888772862534001",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "geometry_sha256": "9a6f4024128fc9101ce47609d86e8c30cd6b111f1f1ef0a455edd96f08309c1c",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-040/geometry-040.json",
+      "sha256": "63531ca6270d0ec3547b6877bffe67fe2bc476fe7e7808a9a528166921cd6f1f",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "geometry_sha256": "eb416363da64f2df70089660784f278be79a5554c6e48f5e60314f56e96ef01d",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-041/geometry-041.json",
+      "sha256": "41119621d8774766e0cd1b8e5371861cffa34735005ec8b325ceba7b242deb6c",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-042/geometry-042.json",
+      "sha256": "36a234ec09002bb98c5a2ed4a41ef4d77201d5376ad2b43a98254a75a07972f9",
+      "geometry_sha256": "946c988beb611d8b2ba045e925a5a3106a38c85edf32a0de9dfff4b2addaf64e",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 42,
+        "name": "matching-4x2-2-phase3",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-042/geometry-042.json",
+        "sha256": "36a234ec09002bb98c5a2ed4a41ef4d77201d5376ad2b43a98254a75a07972f9",
+        "geometry_sha256": "946c988beb611d8b2ba045e925a5a3106a38c85edf32a0de9dfff4b2addaf64e",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-042.json",
+      "extension_sha256": "3a88a79d0d73e500da345287da8c2abd065327322f6f76a957583f40087f52ed"
+    },
+    {
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "geometry_sha256": "f9c97962d54c257ea8e8b1b2d7d73a16ae65c22af0c0c18196acbddad3621bd7",
+      "line_count": 384,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-043/geometry-043.json",
+      "sha256": "ebd434b9b2de702257ae36562bdb82a042b098a4b175d61bc5b60ad5cb15bc27",
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-044/geometry-044.json",
+      "sha256": "cded4895f2cc0ec8904047e32e69494ee4a22238600011aa63ec06d58ceecd0e",
+      "geometry_sha256": "b6d69b65ef9e6239a1df36f8e16feea85dcc4d79f58c67912087a5c37adb9156",
+      "line_count": 384,
+      "upper_bound": [
+        352,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 8,
+      "proof_kind": "six_column_extension_of_prior_exact_bound",
+      "parent_index_entry": {
+        "geometry_index": 44,
+        "name": "matching-4x2-4-phase3",
+        "path": "certificates/defense-periodic-highs-v1/deployment-v8/completed/results/case-044/geometry-044.json",
+        "sha256": "cded4895f2cc0ec8904047e32e69494ee4a22238600011aa63ec06d58ceecd0e",
+        "geometry_sha256": "b6d69b65ef9e6239a1df36f8e16feea85dcc4d79f58c67912087a5c37adb9156",
+        "line_count": 384,
+        "upper_bound": [
+          352,
+          1
+        ],
+        "density_upper_bound": [
+          11,
+          12
+        ],
+        "source_batch": 8,
+        "proof_kind": "direct_complete_library_bound"
+      },
+      "extension_path": "certificates/defense-periodic-highs-v1/extend11026-v1/geometry-044.json",
+      "extension_sha256": "e9ee1686a8559868b55ffd9f531f2c36f5de291f0974f78805e48b2928c7af74"
+    },
+    {
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "geometry_sha256": "64a27cffe7e26607c3b127c548c79fcbe336de1db7c4f92c9ccbb025f95540f0",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-045/geometry-045.json",
+      "sha256": "361f739a64abe934dba2ffdf545ee63e395117c316842332f907a51719dc761d",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "geometry_sha256": "cb73ff6c5b59626016511223acdeba6fd166b8e241d3747372be805b25753ff3",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-046/geometry-046.json",
+      "sha256": "bbad5cf1f556c2bd2879e1b0d5f8f0bad6d31b9973a4dcfb8b9651d14742bf1e",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    },
+    {
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "geometry_sha256": "88134597f5ac5f6c196da0adb1174d572dd470329cd05be92ee24c85649e2a81",
+      "line_count": 768,
+      "path": "certificates/defense-periodic-highs-v1/deployment-v9/completed/results/case-047/geometry-047.json",
+      "sha256": "ac7fb38092e3996e5563210ede93d5f5d4e9cb5a2006fda37137af67b2548198",
+      "upper_bound": [
+        704,
+        1
+      ],
+      "density_upper_bound": [
+        11,
+        12
+      ],
+      "source_batch": 9,
+      "proof_kind": "direct_complete_library_bound"
+    }
+  ]
+}

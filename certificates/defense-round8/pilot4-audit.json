@@ -1,0 +1,23 @@
+{
+  "templates": 3,
+  "counts": {
+    "unknown_template_time": 2,
+    "excluded_pair_constraints": 1
+  },
+  "cores": 1150,
+  "seed_cores": 228,
+  "new_cores": 922,
+  "replayed_states": 546819,
+  "parent_sha256": "b4f713257814bb500481828dfb166deaf2ab373ff4544e0cc3b67f9c4e1be23e",
+  "hashes": {
+    "deep-00/results.jsonl.gz": "e729686fc4c1449882429eb46a0e3507ea6b448b86160fa76e5223ff39088beb",
+    "deep-00/summary.json": "457093e1d8350759a859c8a30240d59088f8c285173fae43090dccce9ebe6f40",
+    "deep-00/verification.json": "bedb7fbc78cc29f2378ebf8f0124f2c403b982cb6e879a64429581540fefdf76",
+    "deep-01/results.jsonl.gz": "e9f379d2aa6b40f43b68fd81352bc29e57d220a0d4252dca3a1f937e42e171ae",
+    "deep-01/summary.json": "f20089573f96677ecf8118a23dd9b38eafa8b58ff05c16e7f52ef3d75279ebe1",
+    "deep-01/verification.json": "bedb7fbc78cc29f2378ebf8f0124f2c403b982cb6e879a64429581540fefdf76",
+    "deep-02/results.jsonl.gz": "476bea98dc943f15b419d1a27931e16104e2d638614c20fc8c8d23703697586a",
+    "deep-02/summary.json": "fa1f3ca7794da37eacdda573fa9810050b2dd86bbbf58b04c9774d98ef925939",
+    "deep-02/verification.json": "19c812be6ae8d915dc19c6e87293618d01008e6b29ec16f278d83aa060048437"
+  }
+}

@@ -1,0 +1,710 @@
+[
+  {
+    "n": 4,
+    "corner": "upper",
+    "complete": true,
+    "covered": 64,
+    "total": 64,
+    "target_count": 16,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 10
+    }
+  },
+  {
+    "n": 4,
+    "corner": "lower",
+    "complete": true,
+    "covered": 64,
+    "total": 64,
+    "target_count": 16,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 10
+    }
+  },
+  {
+    "n": 4,
+    "corner": "left",
+    "complete": true,
+    "covered": 64,
+    "total": 64,
+    "target_count": 16,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 10
+    }
+  },
+  {
+    "n": 4,
+    "corner": "right",
+    "complete": true,
+    "covered": 64,
+    "total": 64,
+    "target_count": 16,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 10
+    }
+  },
+  {
+    "n": 5,
+    "corner": "upper",
+    "complete": true,
+    "covered": 80,
+    "total": 80,
+    "target_count": 23,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 17
+    }
+  },
+  {
+    "n": 5,
+    "corner": "lower",
+    "complete": true,
+    "covered": 80,
+    "total": 80,
+    "target_count": 23,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 17
+    }
+  },
+  {
+    "n": 5,
+    "corner": "left",
+    "complete": true,
+    "covered": 80,
+    "total": 80,
+    "target_count": 23,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 17
+    }
+  },
+  {
+    "n": 5,
+    "corner": "right",
+    "complete": true,
+    "covered": 80,
+    "total": 80,
+    "target_count": 23,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 17
+    }
+  },
+  {
+    "n": 6,
+    "corner": "upper",
+    "complete": true,
+    "covered": 96,
+    "total": 96,
+    "target_count": 26,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 20
+    }
+  },
+  {
+    "n": 6,
+    "corner": "lower",
+    "complete": true,
+    "covered": 96,
+    "total": 96,
+    "target_count": 26,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 20
+    }
+  },
+  {
+    "n": 6,
+    "corner": "left",
+    "complete": true,
+    "covered": 96,
+    "total": 96,
+    "target_count": 26,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 20
+    }
+  },
+  {
+    "n": 6,
+    "corner": "right",
+    "complete": true,
+    "covered": 96,
+    "total": 96,
+    "target_count": 26,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 20
+    }
+  },
+  {
+    "n": 7,
+    "corner": "upper",
+    "complete": true,
+    "covered": 112,
+    "total": 112,
+    "target_count": 29,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 23
+    }
+  },
+  {
+    "n": 7,
+    "corner": "lower",
+    "complete": true,
+    "covered": 112,
+    "total": 112,
+    "target_count": 29,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 23
+    }
+  },
+  {
+    "n": 7,
+    "corner": "left",
+    "complete": true,
+    "covered": 112,
+    "total": 112,
+    "target_count": 29,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 23
+    }
+  },
+  {
+    "n": 7,
+    "corner": "right",
+    "complete": true,
+    "covered": 112,
+    "total": 112,
+    "target_count": 29,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 23
+    }
+  },
+  {
+    "n": 8,
+    "corner": "upper",
+    "complete": true,
+    "covered": 128,
+    "total": 128,
+    "target_count": 32,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 26
+    }
+  },
+  {
+    "n": 8,
+    "corner": "lower",
+    "complete": true,
+    "covered": 128,
+    "total": 128,
+    "target_count": 32,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 26
+    }
+  },
+  {
+    "n": 8,
+    "corner": "left",
+    "complete": true,
+    "covered": 128,
+    "total": 128,
+    "target_count": 32,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 26
+    }
+  },
+  {
+    "n": 8,
+    "corner": "right",
+    "complete": true,
+    "covered": 128,
+    "total": 128,
+    "target_count": 32,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 26
+    }
+  },
+  {
+    "n": 9,
+    "corner": "upper",
+    "complete": true,
+    "covered": 144,
+    "total": 144,
+    "target_count": 39,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "7": 4
+    }
+  },
+  {
+    "n": 9,
+    "corner": "lower",
+    "complete": true,
+    "covered": 144,
+    "total": 144,
+    "target_count": 39,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "7": 4
+    }
+  },
+  {
+    "n": 9,
+    "corner": "left",
+    "complete": true,
+    "covered": 144,
+    "total": 144,
+    "target_count": 39,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "7": 4
+    }
+  },
+  {
+    "n": 9,
+    "corner": "right",
+    "complete": true,
+    "covered": 144,
+    "total": 144,
+    "target_count": 39,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 29,
+      "7": 4
+    }
+  },
+  {
+    "n": 10,
+    "corner": "upper",
+    "complete": true,
+    "covered": 160,
+    "total": 160,
+    "target_count": 46,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 32,
+      "7": 8
+    }
+  },
+  {
+    "n": 10,
+    "corner": "lower",
+    "complete": true,
+    "covered": 160,
+    "total": 160,
+    "target_count": 46,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 32,
+      "7": 8
+    }
+  },
+  {
+    "n": 10,
+    "corner": "left",
+    "complete": true,
+    "covered": 160,
+    "total": 160,
+    "target_count": 46,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 32,
+      "7": 8
+    }
+  },
+  {
+    "n": 10,
+    "corner": "right",
+    "complete": true,
+    "covered": 160,
+    "total": 160,
+    "target_count": 46,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 32,
+      "7": 8
+    }
+  },
+  {
+    "n": 11,
+    "corner": "upper",
+    "complete": true,
+    "covered": 176,
+    "total": 176,
+    "target_count": 53,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 35,
+      "7": 12
+    }
+  },
+  {
+    "n": 11,
+    "corner": "lower",
+    "complete": true,
+    "covered": 176,
+    "total": 176,
+    "target_count": 53,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 35,
+      "7": 12
+    }
+  },
+  {
+    "n": 11,
+    "corner": "left",
+    "complete": true,
+    "covered": 176,
+    "total": 176,
+    "target_count": 53,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 35,
+      "7": 12
+    }
+  },
+  {
+    "n": 11,
+    "corner": "right",
+    "complete": true,
+    "covered": 176,
+    "total": 176,
+    "target_count": 53,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 35,
+      "7": 12
+    }
+  },
+  {
+    "n": 12,
+    "corner": "upper",
+    "complete": true,
+    "covered": 192,
+    "total": 192,
+    "target_count": 60,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 38,
+      "7": 16
+    }
+  },
+  {
+    "n": 12,
+    "corner": "lower",
+    "complete": true,
+    "covered": 192,
+    "total": 192,
+    "target_count": 60,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 38,
+      "7": 16
+    }
+  },
+  {
+    "n": 12,
+    "corner": "left",
+    "complete": true,
+    "covered": 192,
+    "total": 192,
+    "target_count": 60,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 38,
+      "7": 16
+    }
+  },
+  {
+    "n": 12,
+    "corner": "right",
+    "complete": true,
+    "covered": 192,
+    "total": 192,
+    "target_count": 60,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 38,
+      "7": 16
+    }
+  },
+  {
+    "n": 13,
+    "corner": "upper",
+    "complete": true,
+    "covered": 208,
+    "total": 208,
+    "target_count": 67,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 41,
+      "7": 20
+    }
+  },
+  {
+    "n": 13,
+    "corner": "lower",
+    "complete": true,
+    "covered": 208,
+    "total": 208,
+    "target_count": 67,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 41,
+      "7": 20
+    }
+  },
+  {
+    "n": 13,
+    "corner": "left",
+    "complete": true,
+    "covered": 208,
+    "total": 208,
+    "target_count": 67,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 41,
+      "7": 20
+    }
+  },
+  {
+    "n": 13,
+    "corner": "right",
+    "complete": true,
+    "covered": 208,
+    "total": 208,
+    "target_count": 67,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 41,
+      "7": 20
+    }
+  },
+  {
+    "n": 14,
+    "corner": "upper",
+    "complete": true,
+    "covered": 224,
+    "total": 224,
+    "target_count": 74,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 44,
+      "7": 24
+    }
+  },
+  {
+    "n": 14,
+    "corner": "lower",
+    "complete": true,
+    "covered": 224,
+    "total": 224,
+    "target_count": 74,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 44,
+      "7": 24
+    }
+  },
+  {
+    "n": 14,
+    "corner": "left",
+    "complete": true,
+    "covered": 224,
+    "total": 224,
+    "target_count": 74,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 44,
+      "7": 24
+    }
+  },
+  {
+    "n": 14,
+    "corner": "right",
+    "complete": true,
+    "covered": 224,
+    "total": 224,
+    "target_count": 74,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 44,
+      "7": 24
+    }
+  },
+  {
+    "n": 15,
+    "corner": "upper",
+    "complete": true,
+    "covered": 240,
+    "total": 240,
+    "target_count": 81,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 47,
+      "7": 28
+    }
+  },
+  {
+    "n": 15,
+    "corner": "lower",
+    "complete": true,
+    "covered": 240,
+    "total": 240,
+    "target_count": 81,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 47,
+      "7": 28
+    }
+  },
+  {
+    "n": 15,
+    "corner": "left",
+    "complete": true,
+    "covered": 240,
+    "total": 240,
+    "target_count": 81,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 47,
+      "7": 28
+    }
+  },
+  {
+    "n": 15,
+    "corner": "right",
+    "complete": true,
+    "covered": 240,
+    "total": 240,
+    "target_count": 81,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 47,
+      "7": 28
+    }
+  },
+  {
+    "n": 16,
+    "corner": "upper",
+    "complete": true,
+    "covered": 256,
+    "total": 256,
+    "target_count": 88,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 50,
+      "7": 32
+    }
+  },
+  {
+    "n": 16,
+    "corner": "lower",
+    "complete": true,
+    "covered": 256,
+    "total": 256,
+    "target_count": 88,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 50,
+      "7": 32
+    }
+  },
+  {
+    "n": 16,
+    "corner": "left",
+    "complete": true,
+    "covered": 256,
+    "total": 256,
+    "target_count": 88,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 50,
+      "7": 32
+    }
+  },
+  {
+    "n": 16,
+    "corner": "right",
+    "complete": true,
+    "covered": 256,
+    "total": 256,
+    "target_count": 88,
+    "target_length_counts": {
+      "2": 2,
+      "3": 4,
+      "4": 50,
+      "7": 32
+    }
+  }
+]

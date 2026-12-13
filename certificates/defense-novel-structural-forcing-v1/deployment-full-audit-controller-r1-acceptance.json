@@ -1,0 +1,52 @@
+{
+  "schema": "connectplay-novel-full-audit-controller-deployment-acceptance-v1",
+  "accepted": true,
+  "deployment_sha256": "d58b5c934c379cd6b98ff688d08aaa4620ef2b7de3cfcdc28b4190839d4f706e",
+  "archive_sha256": "3776b4ed6883bfbb514ebddd6267667c54acc823a2333d03781090814cff768f",
+  "source_manifest_sha256": "8e5d9a3bd79e81e477f9b22340c6ec26992e02bcd70ba795ebaf53244a9ece8c",
+  "controller_sha256": "d8368a51d30434cd3468ed3dea9857d215c32e6f2263efaafb2534f2eb24fad1",
+  "rolling_auditor_sha256": "ed09a6056a7491f88a8bb80c3f625e8a9ba0567a1ebddbe52e77f62723fa1594",
+  "checkpoint_builder_sha256": "16174e7bfd2c7f4aaf6cfec3ff30126414a3157f3e8d7c56d66b4b5821e42d0c",
+  "proof_manifest_sha256": "66637e5b7eca5af0ad8c10aa03cba5556aaeee420b1408c89a260d8ab6b625ec",
+  "base_checkpoint_sha256": "65703f862eabf5ce169d787999b8fd1b8fecc6cb9cf225d468da69120bcaa00c",
+  "external_unsat_acceptance_sha256": "7d1f4b6e22c9b66fe1d67664b774764071a1fdefa151ca224f04645e3ca9c54f",
+  "files": 1391,
+  "archive_members": 1392,
+  "safe_archive_members": true,
+  "deterministic_refreeze": true,
+  "authorized_physical_cores": [
+    7,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    31
+  ],
+  "authorized_logical_cpus": [
+    39,
+    42,
+    43,
+    44,
+    45,
+    59,
+    60,
+    63
+  ],
+  "smt_siblings_excluded": [
+    7,
+    10,
+    11,
+    12,
+    13,
+    27,
+    28,
+    31
+  ],
+  "workers_min": 1,
+  "workers_max": 8,
+  "memory_floor_bytes": 137438953472,
+  "final_hard_deadline_utc": "2026-09-06T22:08:00Z",
+  "no_delete_operations": true
+}

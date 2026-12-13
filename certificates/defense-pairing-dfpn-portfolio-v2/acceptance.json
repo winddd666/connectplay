@@ -1,0 +1,110 @@
+{
+  "schema": "connectplay-pairing-dfpn-portfolio-acceptance-v2",
+  "accepted": true,
+  "semantic_change": "none; CONNECTPLAY_ORDER_SEED deterministically permutes only equal-score DFPN child visits",
+  "default_seed": 0,
+  "selected_seed": 8,
+  "certificate_format": "residual-hypergraph-pairing64-v1",
+  "algorithm": "dfpn-pairing64-portfolio-v2",
+  "build": {
+    "command": [
+      "g++",
+      "-O3",
+      "-DNDEBUG",
+      "-static",
+      "-static-libgcc",
+      "-static-libstdc++",
+      "-march=x86-64",
+      "-mtune=generic",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "tools/local_game_pairing_dfpn_v2.cpp",
+      "-o",
+      "pairing-dfpn-portfolio-static"
+    ],
+    "compiler": "g++ (GCC) 16.2.1 20260810",
+    "static": true,
+    "x86_64_baseline": true,
+    "linux_abi_minimum": "4.4.0",
+    "byte_identical_rebuild": true,
+    "binary_sha256": "b6fe59509c2bb1412d2bbb17fa1a72c5e786ca62eb2ab98928284855cd7888db"
+  },
+  "sources": {
+    "tools/local_game_pairing_dfpn.cpp": {
+      "sha256": "4cc4390615d19dee9419127c830b97718a6928212704d05074f5c62b3d3bab5c"
+    },
+    "tools/local_game_pairing_dfpn_v2.cpp": {
+      "sha256": "23ef71cbf8502ee3dd8bf01318a1887419e981b129e56a9bad3c9ce89a18bd5b"
+    },
+    "tools/residual_pairing.hpp": {
+      "sha256": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e"
+    },
+    "src/connectplay/pairing_residual.py": {
+      "sha256": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b"
+    },
+    "tests/test_pairing_dfpn_portfolio.py": {
+      "sha256": "374d6402babceddf3e272557db8125a1779fe939eb496ff4d72e0da03b32ebd1"
+    }
+  },
+  "old_v1_source_unchanged": true,
+  "tests": {
+    "pytest": "9 passed",
+    "pytest_log_sha256": "eca0f6cc04aee137ddbf02a1ec387e3fdf3597d759de8564f92b377e6e29426f",
+    "seed_zero_exact_v1_search_and_proof": true,
+    "random_labelled_oracle_and_replay_static_and_ubsan": true,
+    "finite_budget_exhaustion_unknown": true,
+    "invalid_seed_rejected": true
+  },
+  "exhaustive_four_cell_audit_sha256": "23328bb11ec5a1ae29eaa9f7f4d0f775cc819537cb706ba5ca7ba71031633e0c",
+  "seed_screen_sha256": "c9c333bd625c0757a9d801596fbceef267a4b465799c1616b1bcf02ea3e48053",
+  "strip_controls": [
+    {
+      "directory": "certificates/defense-pairing-dfpn-portfolio-v2/strip-08-upper-nodes000-seed008",
+      "result_sha256": "1e10a2a80c5e7a6afc8bb3221003ec63c9a746780ddb22daecdf65702d177b78",
+      "native_output_sha256": "65cbe953aa5f3ebd72a223697761bc2d5087df66b204bef10a37f3fa6d14dd55",
+      "width": 8,
+      "pairing_nodes": 0,
+      "visited": 488504,
+      "certificate_states": 1868,
+      "replayed_states": 1868,
+      "proof_checked": true
+    },
+    {
+      "directory": "certificates/defense-pairing-dfpn-portfolio-v2/strip-08-upper-nodes032-seed008",
+      "result_sha256": "1551179d04aedd13711db7a5285ea6efb17d93e06a4f28104bbd172de119c1c3",
+      "native_output_sha256": "e73a302cccee0be402f1089e5d681ad6b4dee8188013fcc785e7f2ba90a2d40d",
+      "width": 8,
+      "pairing_nodes": 32,
+      "visited": 539073,
+      "certificate_states": 1694,
+      "replayed_states": 1694,
+      "proof_checked": true
+    },
+    {
+      "directory": "certificates/defense-pairing-dfpn-portfolio-v2/strip-09-upper-nodes000-seed008",
+      "result_sha256": "6e506b5607bf5bd968fad1a2a877b2124fb925c8b4de417dd18313aa5f7c8cbd",
+      "native_output_sha256": "09c245689bdfe7cc5d1bff014c2df3560470370f3a0e6bca1860ef13ac591970",
+      "width": 9,
+      "pairing_nodes": 0,
+      "visited": 3522011,
+      "certificate_states": 5253,
+      "replayed_states": 5253,
+      "proof_checked": true
+    },
+    {
+      "directory": "certificates/defense-pairing-dfpn-portfolio-v2/strip-09-upper-nodes032-seed008",
+      "result_sha256": "82f07f4e74d90f16f11a728b305c88e3e77f8083e039dca1d99d7ba2739f0c03",
+      "native_output_sha256": "b5e44dd4c3f79584ec8caa5628e973960271843898e41a6a441fbb8fce83e92d",
+      "width": 9,
+      "pairing_nodes": 32,
+      "visited": 891283,
+      "certificate_states": 2769,
+      "replayed_states": 2769,
+      "proof_checked": true
+    }
+  ],
+  "remote_execution": false,
+  "unknown_remains_inconclusive": true
+}

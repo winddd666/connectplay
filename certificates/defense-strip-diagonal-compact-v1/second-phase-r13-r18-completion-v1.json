@@ -1,0 +1,82 @@
+{
+  "schema": "connectplay-strip-diagonal-compact-second-phase-completion-v1",
+  "created_utc": "2026-09-06T16:03:00Z",
+  "plan_sha256": "864e955f74588f9db1a5e9ec43ef1c474757fe8eb046b50baf4ba411cf9b77de",
+  "completed_cases": 6,
+  "all_lifecycles_clean": true,
+  "all_cold_audits_verified": true,
+  "cold_audit_tool_sha256": "75e1a46fb34c581922f2af7f2906f14c507f03a22ff35d713d723a4a9e9777ba",
+  "cases": [
+    {
+      "revision": "r13",
+      "width": 12,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "b590d6a947e528fe54e0635ed221bea8218c789ddbd4d1a69080b330cbaf6a7c",
+      "cold_audit_sha256": "3e29440bf40cfa7a99f4c1bd845223b8e17247d2afe03fe375a4e3c65eabe6ab"
+    },
+    {
+      "revision": "r14",
+      "width": 13,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "3b59583074b151c72b661713c75e6dedc24134c5868490c029cebc72f128914b",
+      "cold_audit_sha256": "e5c30ac0c08c1ba5b7328651c3bf9af9dcf7f7d95d658cd3e4503ca60bc26609"
+    },
+    {
+      "revision": "r15",
+      "width": 14,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "915eb10b66316c5f13bf70ee047a8b924f987da03e90669e70a28c406a06baec",
+      "cold_audit_sha256": "87d13174278c67f42127e605e1c7287fbd87ea951118b0e1eac146aab3e125ed"
+    },
+    {
+      "revision": "r16",
+      "width": 15,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "6badb16ffff9aaf6559ad5decf363c8f786a7d3a98a225a7ba077b73c85b2a65",
+      "cold_audit_sha256": "a3949218fedae338adc240615592fac609fc4b1655a0644fca201d400dcdec82"
+    },
+    {
+      "revision": "r17",
+      "width": 16,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "555bad64b93f8972c7d1c5f6dfaa2d970b2eae98fba6e43a23dc724f9a21dd04",
+      "cold_audit_sha256": "e214559918e9d1e7eb62d302d2d638498cf935fde165a00b915db7de10fc3358"
+    },
+    {
+      "revision": "r18",
+      "width": 12,
+      "order_seed": 8,
+      "pairing_nodes": 32,
+      "seconds": 3540,
+      "status": "unknown_native_time_limit",
+      "archive_sha256": "1632af43ab2edbf64c3f0830e79742c7b6ee8bc58375bf25b5016ce0410bc1c4",
+      "cold_audit_sha256": "35748cec6803c1309255a681eda03597ea3c8853923019a922454d1ca5d72fe8"
+    }
+  ],
+  "deadline_metadata_deviation": {
+    "operational_runner_constants_match_deployment": true,
+    "summary_labels_are_one_hour_stale": true,
+    "operational_soft_stop_utc": "2026-09-06T15:59:00Z",
+    "operational_hard_deadline_utc": "2026-09-06T16:00:00Z",
+    "summary_soft_stop_utc": "2026-09-06T14:59:00Z",
+    "summary_hard_deadline_utc": "2026-09-06T15:00:00Z",
+    "original_artifacts_modified": false,
+    "auditor_regression_r12_sha256": "98f578956c144514d5bfdf19c56ee8a90122e91bf3417e0d0a6fcffb9f833d6d"
+  },
+  "boundary": "All six unknown statuses remain inconclusive and do not establish either a G7 defense or an exclusion."
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "connectplay-strip-corner-left-deployment-acceptance-v1",
+  "created_utc": "2026-09-06T17:33:41.905342+00:00",
+  "verified": true,
+  "deployment": "certificates/defense-strip-corner-pairing-v1/deployment-amax77-r8-left",
+  "archive_sha256": "13a9bff833e1049b8c2d9ff0393d552e02fe8eda6f4aa5047ca573ede8151047",
+  "refreeze_sha256": "13a9bff833e1049b8c2d9ff0393d552e02fe8eda6f4aa5047ca573ede8151047",
+  "manifest_sha256": "b96b930af2b4fa1106de474d9527a3f936a1495414751961dd0e1b2ea5fc56a9",
+  "matrix_sha256": "a73266efd77669c2ad3bb44bcff49837c3d08c35ef4072d516f9441569c7b8a1",
+  "runner_sha256": "5fe91c75caab4db8c16618295b927a1074526a9e884edb55cce984c41f3d861a",
+  "archive_file_count": 207,
+  "manifest_file_count": 206,
+  "changed_from_r7": [
+    "matrix.json",
+    "tools/run_strip_corner_pairing_manifest.py"
+  ],
+  "case": {
+    "name": "width11-left-nodes032-seed008",
+    "width": 11,
+    "corner": "left",
+    "pairing_nodes": 32,
+    "order_seed": 8,
+    "max_states": 1000000000,
+    "seconds": 15000
+  },
+  "resource_guards": {
+    "physical_cpu": 23,
+    "smt_sibling": 55,
+    "nice": 19,
+    "memory_floor_gib": 128,
+    "disk_floor_gib": 100,
+    "address_limit_gib": 160
+  },
+  "auditor_sha256": "9402d80ef2105631f7ef59f9e3d0166c1beb1189d0153a53f3e140bb30eb207a",
+  "boundary": "This accepts the immutable package before launch. Terminal safe or unsafe still requires a separate cold proof replay; unknown is inconclusive."
+}

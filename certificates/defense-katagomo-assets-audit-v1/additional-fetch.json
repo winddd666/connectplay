@@ -1,0 +1,32 @@
+[
+  {
+    "path": "master-README.md",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/master/README.md",
+    "bytes": 13880,
+    "sha256": "5abd1f180a9d882cdfd0de871f93258b5398046023664f82b399a71669545b78"
+  },
+  {
+    "path": "master-README_old.md",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/master/README_old.md",
+    "bytes": 15629,
+    "sha256": "532c13da0461f1ba35b17344653fa7e620d2440cb4fd634265c5d900ebb4b792"
+  },
+  {
+    "path": "question-with-body.json",
+    "url": "https://api.stackexchange.com/2.3/questions/471302?site=mathoverflow&filter=withbody",
+    "bytes": 7724,
+    "sha256": "921660dadd96c568222b6406b404dc8dcd04fa1412a495651f8763e00e4a908b"
+  },
+  {
+    "path": "question-comments.json",
+    "url": "https://api.stackexchange.com/2.3/questions/471302/comments?site=mathoverflow&filter=withbody&pagesize=100",
+    "bytes": 7966,
+    "sha256": "a9194224686caff6caf6a2ba15a08339efac06f288568b1f397c45b94ba95795"
+  },
+  {
+    "path": "current-tree.json",
+    "url": "https://api.github.com/repos/hzyhhzy/KataGomo/git/trees/e8b3ab960f649302db1798eda30f737dfba7a328?recursive=1",
+    "bytes": 86035,
+    "sha256": "368d791abf861001258534479c83eb8d46166a31608e8069c2232ef512a7d41a"
+  }
+]

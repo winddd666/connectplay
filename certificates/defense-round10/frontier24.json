@@ -1,0 +1,322 @@
+{
+  "schema": "connectplay-discovery-frontier-v1",
+  "parent_sha256": "5ab77a831a4e696b590c261fd32e2ac7906e0138c6ca0a5d210acb7aabf83e76",
+  "checked": 425,
+  "unknown_templates": [
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-09",
+      "case_index": 3,
+      "max_local_states": 10000000,
+      "rounds": 392,
+      "cores": 391,
+      "local_calls": 54,
+      "local_states": 321019172,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-31",
+      "case_index": 3,
+      "max_local_states": 10000000,
+      "rounds": 325,
+      "cores": 324,
+      "local_calls": 68,
+      "local_states": 353309623,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-19",
+      "case_index": 4,
+      "max_local_states": 10000000,
+      "rounds": 768,
+      "cores": 767,
+      "local_calls": 116,
+      "local_states": 346486790,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-17",
+      "case_index": 5,
+      "max_local_states": 10000000,
+      "rounds": 242,
+      "cores": 241,
+      "local_calls": 119,
+      "local_states": 373263573,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-01",
+      "case_index": 6,
+      "max_local_states": 10000000,
+      "rounds": 249,
+      "cores": 248,
+      "local_calls": 64,
+      "local_states": 337263623,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-27",
+      "case_index": 9,
+      "max_local_states": 10000000,
+      "rounds": 445,
+      "cores": 444,
+      "local_calls": 127,
+      "local_states": 381286423,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-12",
+      "case_index": 10,
+      "max_local_states": 10000000,
+      "rounds": 652,
+      "cores": 651,
+      "local_calls": 144,
+      "local_states": 400363952,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-18",
+      "case_index": 10,
+      "max_local_states": 10000000,
+      "rounds": 525,
+      "cores": 524,
+      "local_calls": 102,
+      "local_states": 372170053,
+      "limit_reason": "template time budget exhausted"
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "area": 24,
+      "status": "unknown_template_time",
+      "source": "certificates/defense-round10/remote/discovery24/deep-07",
+      "case_index": 11,
+      "max_local_states": 10000000,
+      "rounds": 153,
+      "cores": 152,
+      "local_calls": 123,
+      "local_states": 351266825,
+      "limit_reason": "template time budget exhausted"
+    }
+  ],
+  "totals": {
+    "recursive_hits": 48564,
+    "recursive_calls": 51278,
+    "recursive_limits": 0,
+    "local_calls": 2392,
+    "local_states": 7987092823,
+    "rounds": 48657,
+    "exact_cores": 84
+  }
+}

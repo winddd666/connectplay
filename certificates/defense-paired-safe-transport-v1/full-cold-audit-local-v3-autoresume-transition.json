@@ -1,0 +1,26 @@
+{
+  "schema": "connectplay-paired-retry-full-cold-autoresume-transition-v1",
+  "transition_time": "2026-09-06T23:59:15+08:00",
+  "initial_runner_pid": 1007440,
+  "completed_minimization_checkpoints_before_transition": 243,
+  "autoresume_supervisor_pid": 1016221,
+  "autoresume_session_id": 1016221,
+  "resume_timeout_pid": 1025480,
+  "resume_runner_pid": 1025484,
+  "resume_runner_parent_pid": 1025480,
+  "remaining_seconds_to_soft_stop": 22065,
+  "soft_deadline": "2026-09-07T06:07:00+08:00",
+  "hard_deadline": "2026-09-07T06:08:00+08:00",
+  "term_then_kill_seconds": 60,
+  "logical_cpu_affinity": [
+    6
+  ],
+  "workers": 1,
+  "nice": 19,
+  "address_space_limit_bytes": 8589934592,
+  "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+  "checkpoint_root": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints",
+  "resume_log": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3-resume.log",
+  "final_result": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/audit.json",
+  "amax77_load_added": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "connectplay-strip-corner-pairing-width11-upper-terminal-acceptance-v3",
+  "created_utc": "2026-09-06T17:25:32Z",
+  "verified": true,
+  "supersedes_acceptance_sha256": "d6e63c8e8de2aae4259b195735cbde69bbd901f1bc6dfc5f6b2cbd5ca8db69a9",
+  "result_sha256": "aa890058221585b9b81ddbb0528fcfcfd71aa408763a3b2be407ae7b3bfa4a75",
+  "collection_manifest_sha256": "01f81ceba9e9bdd910ff67d790a48bd88e8f4887bb1611d607a49ddccf91977e",
+  "frozen_source_cold_audit_sha256": "620175353d249d03e09df01224490e4436dc88ad5da241ca1440b47f9cf7da67",
+  "terminal_audit_v4_sha256": "d3d26aa34fd824018bf6546a24fe0aac83e246a5973c4ef74b1f1f13f218ba15",
+  "terminal_auditor_sha256": "20771e371d56cee86927b9a3168cf267b7b57a76d0222cdba138cf9b601690bd",
+  "historical_auditor_snapshots": {
+    "terminal_audit_v2_auditor_sha256": "add9398346ecaf9c2588477459518c85aa819b0cb69b48486a498adb894219a0",
+    "terminal_audit_v3_auditor_sha256": "4812a10b4737ff4a99e5db5605988780aaa51e317c410fd166974d01e02ee1f7",
+    "terminal_audit_v2_source_snapshot": "auditor-terminal-v2-source.txt",
+    "terminal_audit_v3_source_snapshot": "auditor-terminal-v3-source.txt"
+  },
+  "validation": {
+    "terminal_auditor_ruff_clean": true,
+    "full_certificate_replay_states": 24776,
+    "independent_physical_lines_checked": 1584,
+    "tamper_rejections": 7,
+    "frozen_archive_regular_files_rehashed": 207,
+    "frozen_manifest_entries_rehashed": 206,
+    "remote_terminal_hashes_rechecked": true,
+    "remote_terminal_pids_absent": true
+  },
+  "outcome": "unsafe",
+  "scope": "width-11 uniform-upper fixed periodic local model only",
+  "boundary": "This excludes one fixed local strategy family. It is not a global G7 impossibility result."
+}

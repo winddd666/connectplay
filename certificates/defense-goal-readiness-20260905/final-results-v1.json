@@ -1,0 +1,41 @@
+{
+  "schema": "connectplay-goal-final-results-v1",
+  "date_beijing": "2026-09-06",
+  "complete_g7_defense_found": false,
+  "best_global_coverage": "11/12",
+  "best_global_period_count": "176/192",
+  "best_local_capacity": 96,
+  "capacity97_status": "unresolved_time_limit",
+  "periodic_48_library_count": 11026,
+  "static_extended_g0_g1_library_count": 11030,
+  "new_profile_geometry_count": 192,
+  "new_profile_library_count": 11017,
+  "rational_weighted_new_verified_policies": 8,
+  "capacity96_composed_defense_states": 1304,
+  "capacity96_identical_core_states": 652,
+  "single_core_declared_d4_coverage_upper_bound": "23/24",
+  "last_partial_periods": [
+    [
+      12,
+      12
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      24,
+      24
+    ]
+  ],
+  "last_partial_results": [
+    "unknown",
+    "unknown",
+    "unknown"
+  ],
+  "server_compute_active_at_final_audit": false,
+  "server_final_audit": "certificates/defense-anchored-final-audit-v1/final-cutoff-v1/handoff.json",
+  "quota_final_read": "quota-final-20260906T005545.json",
+  "known_constraint_deviation": "Earlier local uv run automatically cleaned its ephemeral interpreter; this workflow was stopped and enumerated original research files passed SHA integrity audit. No claim about unenumerated files.",
+  "report": "docs/DEFENSE_GOAL_RESULTS_20260906.md"
+}

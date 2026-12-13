@@ -1,0 +1,29 @@
+{
+  "schema": "connectplay-paired-retry-full-cold-final-acceptance-deployment-v1",
+  "launched_at_utc": "2026-09-06T18:07:56Z",
+  "project_root": "/home/xzq/projects/connectplay",
+  "supervisor_pid": 1084279,
+  "supervisor_parent_pid": 642,
+  "supervisor_session_id": 1084279,
+  "supervisor_nice_after_launch": 19,
+  "host_boot_id": "b250bedf-392c-4f83-8710-420415963cad",
+  "supervisor_start_ticks": 25912310,
+  "audit_root": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+  "proof_root": "certificates/defense-paired-safe-transport-v1/remote-mining-r3/artifacts-r3/proofs-v1",
+  "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-v1",
+  "launcher": "certificates/defense-paired-safe-transport-v1/run_full_cold_final_acceptance_until_reset.sh",
+  "launcher_sha256": "97614bfba1eb4e64ee54821bec8557172390881928316456a00da0f8e60a2853",
+  "finalizer": "tools/finalize_paired_retry_full_cold_audit.py",
+  "finalizer_sha256": "00ce2089988880b60fbda5dc3ec34bf0425c5620712701e5a41dd0540ceac88c",
+  "proof_manifest_sha256": "935710b3eb810ec4a4beca6c9aed6fedb21af17e242793783eaf3104560b3b63",
+  "types_file_sha256": "7e7f931b7d8235e1f0628a76fecf5988aa8e41499ecb5e09a7592e3f9b23f350",
+  "logical_cpu_affinity_after_audit": [
+    6
+  ],
+  "nice_after_audit": 19,
+  "address_space_limit_bytes": 8589934592,
+  "soft_deadline_utc": "2026-09-06T22:07:00Z",
+  "hard_deadline_utc": "2026-09-06T22:08:00Z",
+  "status": "detached_waiting_for_final_audit",
+  "boundary": "The detached supervisor consumes negligible resources while waiting. It launches the final acceptance only after audit.json exists, on the cold-audit CPU after that audit has released it."
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "connectplay-strip-diagonal-compact-final-horizon-plan-v1",
+  "authorization_sha256": "f3dc9dd058891b5946bda5405fdaf73dc5a5231879a7f7ddeec3e43a236ef361",
+  "hard_stop_utc": "2026-09-06T22:08:00Z",
+  "hard_stop_asia_shanghai": "2026-09-07T06:08:00+08:00",
+  "rationale": "Three width-12 nodes32 trajectories get the largest uninterrupted tables; width13 and nodes0 side bets self-stop at higher MemAvailable floors so the most promising lower-width tracks survive memory pressure.",
+  "cases": [
+    {
+      "revision": "r25",
+      "physical_cpu": 15,
+      "start_after": "r13",
+      "width": 12,
+      "order_seed": 0,
+      "pairing_nodes": 32,
+      "seconds": 21000,
+      "memory_floor_gib": 320,
+      "address_limit_gib": 190,
+      "deployment_sha256": "e548c7061076bf475e28c595b79e9f9997a87ab1ffdc813a2ba90e33f4152a0b",
+      "archive_sha256": "ea476eafbaa73920c0788cff0e2ea677fdf66b05fa34f6d408cd32d28c155084"
+    },
+    {
+      "revision": "r26",
+      "physical_cpu": 4,
+      "start_after": "r15",
+      "width": 12,
+      "order_seed": 1,
+      "pairing_nodes": 32,
+      "seconds": 21000,
+      "memory_floor_gib": 220,
+      "address_limit_gib": 220,
+      "deployment_sha256": "fc2311fa989f9c74238b025e96211ed0404e6300c3513912bbe1d3f88f1b1dcf",
+      "archive_sha256": "f1aaf053c328d7061e15de9c248782637b0de14cbaade9ec7bff1829902e969d"
+    },
+    {
+      "revision": "r27",
+      "physical_cpu": 3,
+      "start_after": "r14",
+      "width": 12,
+      "order_seed": 8,
+      "pairing_nodes": 32,
+      "seconds": 21000,
+      "memory_floor_gib": 128,
+      "address_limit_gib": 250,
+      "deployment_sha256": "3607eae6548cb690d82524dd5fe69874e42d450d24b905d7c1818c0c4f5d2ba0",
+      "archive_sha256": "6eacb2d34fd6973f0b20acd31ca0660a2e520b6e7f4764e1ce4ea00138384c3b"
+    },
+    {
+      "revision": "r28",
+      "physical_cpu": 2,
+      "start_after": "r16",
+      "width": 13,
+      "order_seed": 8,
+      "pairing_nodes": 32,
+      "seconds": 21000,
+      "memory_floor_gib": 450,
+      "address_limit_gib": 160,
+      "deployment_sha256": "44044de09959cb582c3143bdc50d58fcd921d198bde76d294fca5bdcdbc1bf23",
+      "archive_sha256": "72590098eeccd48c7d82b5fe63eb09512b901d36888a00d0d846a3bb03a96d7a"
+    },
+    {
+      "revision": "r29",
+      "physical_cpu": 0,
+      "start_after": "r17",
+      "width": 12,
+      "order_seed": 8,
+      "pairing_nodes": 0,
+      "seconds": 21000,
+      "memory_floor_gib": 650,
+      "address_limit_gib": 64,
+      "deployment_sha256": "7424be1d587bf536f3eae71721b8c6e210387eb08535ca38cf244871f1c707f0",
+      "archive_sha256": "488052452ba5e3229e1a8da9c1cc339885c1aefbd7f7746dc9b1bbd412de8465"
+    },
+    {
+      "revision": "r30",
+      "physical_cpu": 20,
+      "start_after": "r18",
+      "width": 12,
+      "order_seed": 1,
+      "pairing_nodes": 0,
+      "seconds": 21000,
+      "memory_floor_gib": 600,
+      "address_limit_gib": 64,
+      "deployment_sha256": "f610536165bbbca6e97ce3bb8f5e3232776be06b4963a9492d235e15de5802ed",
+      "archive_sha256": "e789444f44a3020442de0c8c1d452d155f2d09760877d8603f9d26097c6a8ddc"
+    }
+  ],
+  "prepared_but_superseded_revisions": [
+    "r19",
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24"
+  ],
+  "boundary": "Launch only after each predecessor is reaped; unknown and resource-stopped outcomes remain inconclusive."
+}

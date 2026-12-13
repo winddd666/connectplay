@@ -1,0 +1,72 @@
+{
+  "accepted": true,
+  "claim": "A/B period has full physical coverage; A and B local games are reflection-isomorphic",
+  "controls": [
+    {
+      "coverage_sha256": "017ffd31ee0fe6ccfa8df13c3b21cefa39cd69f8ce3009c841797780ef978733",
+      "directory": "certificates/defense-strip-geometry-v1/diagonal-wrapper-control-w7-seed0-nodes0-v1",
+      "native_output_sha256": "a096eb93660067fc932e1931b14bb1b220bf52279883234180363ec845c396aa",
+      "order_seed": 0,
+      "pairing_nodes": 0,
+      "replayed_states": 974,
+      "result_sha256": "6e857152d9539886a06a6825c29eda2f8c1026b4b6d0cc8090a96bcc281e68fc",
+      "searched_states": 14536,
+      "status": "unsafe",
+      "width": 7
+    },
+    {
+      "coverage_sha256": "ec8200fb5728d35e6388c9a69b57b4e82401778c28f68497655e9cb2bcdcdd34",
+      "directory": "certificates/defense-strip-geometry-v1/diagonal-wrapper-control-w8-seed8-nodes32-v1",
+      "native_output_sha256": "29e730a1f6dc67f7f2c3bda2c64dec2535e8c21f6587bd9c3be9fffaeb626e5a",
+      "order_seed": 8,
+      "pairing_nodes": 32,
+      "replayed_states": 1521,
+      "result_sha256": "275bd75418db9092ead69b1f2ee2184a072bfbcfb116783773d7b3683cbb06fb",
+      "searched_states": 28229,
+      "status": "unsafe",
+      "width": 8
+    },
+    {
+      "coverage_sha256": "05d92e618628fc9c4c4c678a4c2f65b35af4f23e54e4fedc4134ca5d638283b2",
+      "directory": "certificates/defense-strip-geometry-v1/diagonal-wrapper-control-w9-seed8-nodes32-v1",
+      "native_output_sha256": "22bf5843fc6a27b7a337991362b18ab8fc27497ff19bf8c9a9fbe015832c4189",
+      "order_seed": 8,
+      "pairing_nodes": 32,
+      "replayed_states": 2735,
+      "result_sha256": "203cb20e653694c392cedd8057d829af9bf7e0bfe2480b0711973757eb455729",
+      "searched_states": 908772,
+      "status": "unsafe",
+      "width": 9
+    }
+  ],
+  "geometry_enumeration": {
+    "path": "certificates/defense-strip-geometry-v1/periods-width10-p6-v2.json",
+    "sha256": "7fb1847cd47a0cc19e754cf0232a7a7c3c20ab98298c3aedd0ac19da6be2e4d7"
+  },
+  "native": {
+    "path": "certificates/defense-pairing-dfpn-portfolio-v2/pairing-dfpn-portfolio-static",
+    "sha256": "b6fe59509c2bb1412d2bbb17fa1a72c5e786ca62eb2ab98928284855cd7888db",
+    "upstream_acceptance": "certificates/defense-pairing-dfpn-portfolio-v2/acceptance.json",
+    "upstream_acceptance_sha256": "9e26d56fc1214ae20ea33e40615fcd79ad3e122eb7021b5ab1a2665aa7e7a557"
+  },
+  "pytest": {
+    "passed": 11,
+    "path": "certificates/defense-strip-geometry-v1/pytest-strip-periodic-v1.log",
+    "sha256": "4490dc5039522b0f963d8e174e084d437819b59d09ff67215b5592a8a3f514de"
+  },
+  "schema": "connectplay-strip-diagonal-wrapper-acceptance-v1",
+  "sources": {
+    "src/connectplay/block_native.py": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+    "src/connectplay/block_search.py": "23c8348e62bc413789cd48e91384be6b3b2dff3952edb2c74930a48a755e9341",
+    "src/connectplay/game.py": "544b561543b998f338d2296dce85bd08bea00ee7774925ca201608785fd4a046",
+    "src/connectplay/pairing_residual.py": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+    "src/connectplay/strip_defense.py": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2",
+    "src/connectplay/strip_periodic.py": "e2e13b5889a8cb628d83fcb4b6b805e04ac0a4e4245f2f6ac117acd8c7ad1ea1",
+    "src/connectplay/wide_residual.py": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+    "tests/test_strip_periodic.py": "a072a0a3186e40d9b02cae17128ae7e095730ce6c311d75794d0804a888550cf",
+    "tools/enumerate_strip_corner_periods.py": "a4abafb69b354730ae857c7bb483b0d336f5d977d65ca5480e908fabd507dcc2",
+    "tools/local_game_pairing_dfpn_v2.cpp": "23ef71cbf8502ee3dd8bf01318a1887419e981b129e56a9bad3c9ce89a18bd5b",
+    "tools/residual_pairing.hpp": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+    "tools/solve_strip_diagonal_periodic.py": "b24c278066ba198c97802d238f56eb463fe6d7e32558a97ed1625219eebe0b4f"
+  }
+}

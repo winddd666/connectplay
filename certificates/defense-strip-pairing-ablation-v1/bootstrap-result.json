@@ -1,0 +1,16 @@
+{
+  "root": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+  "supervisor_pid": 26301,
+  "source_archive_sha256": "c4b239bb9867ce6ae2d7979d3c04332734c0d220e157c2c13223f1437aaaf78a",
+  "source_files_verified": 49,
+  "candidate_cpus": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

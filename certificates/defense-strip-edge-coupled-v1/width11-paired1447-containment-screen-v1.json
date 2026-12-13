@@ -1,0 +1,80 @@
+{
+  "schema": "connectplay-ecp11-paired1447-containment-screen-v1",
+  "status": "no_direct_containment",
+  "candidate_targets": 106,
+  "inherited_types": 1438,
+  "rescreened_cycle09_types": 1,
+  "incremental_cycle10_through_17_types": 8,
+  "tested_cycle09_through_17_types": 9,
+  "combined_types": 1447,
+  "rows": [
+    {
+      "type_id": "fresh-exact24-cycle-09-00",
+      "target_count": 13,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-10-00",
+      "target_count": 12,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-11-00",
+      "target_count": 9,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-12-00",
+      "target_count": 8,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-13-00",
+      "target_count": 8,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-14-00",
+      "target_count": 8,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-15-00",
+      "target_count": 11,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-16-00",
+      "target_count": 10,
+      "status": "no_direct_containment",
+      "witness": null
+    },
+    {
+      "type_id": "fresh-exact24-cycle-17-00",
+      "target_count": 8,
+      "status": "no_direct_containment",
+      "witness": null
+    }
+  ],
+  "hit": null,
+  "elapsed_seconds": 0.751,
+  "old_screen": "certificates/defense-strip-edge-coupled-v1/width11-paired1439-containment-screen-v1.json",
+  "old_screen_sha256": "632e175f39c8443a2a3814966b2a9911a44d13c24bc1c7bfddc0a52aa6f2e9ec",
+  "old_type_set_sha256": "8feb2ca0b143cf499c62019c0afb4607f4117eb1b1ae2cd5acf103f2686c1b91",
+  "full1447_job": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-17-full1447-r1/job.json.gz",
+  "full1447_job_sha256": "9c9a09313b03f5f7746e1ca6beb3a59ad3ac3d77515cefbfabef0e0d3a3ff847",
+  "full1447_library_sha256": "e0c2246c33c33642bf04e28d3fba298c4ce3e1517cea51d29998a6933b0a9ba7",
+  "full1447_type_set_sha256": "f40b1a716f3253e1fd2ddd3805c890b427984f7edc990cee25b626b1f0269320",
+  "source_prefix_identity_checked": true,
+  "containment_tool_sha256": "cc10b86883e31b9704efa4b06104bb21b16b8e8a6faba7e1113eab3ae9cbbccd",
+  "tool_sha256": "24c88317333c5b295524da34225dc567e7479f67ee3e1854ddb77f717ac363ed",
+  "independent_solver_audit": false,
+  "boundary": "A combined miss excludes direct incidence-containment transport of these 1447 types only; it is not a LocalGame safety certificate."
+}

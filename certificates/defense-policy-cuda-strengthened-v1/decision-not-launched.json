@@ -1,0 +1,12 @@
+{
+  "launched": false,
+  "reason": "Exact independently checked physical capacity bound for all proposed inputs is 11/12 on every candidate geometry",
+  "scope": "280 declared complete target families, 48 frozen geometries, any strategy period or individual physical block choices; undeclared latent strategy capabilities and other shapes are outside scope",
+  "capacity_summary_sha256": "31f1a99d89560a6747b50556cb2047fbacdef529e17f39e29d32ccbf50432504",
+  "independent_physical_and_complete_intersection_verification_sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51",
+  "strengthened_library_sha256": "127af9c6a1567436ece7e7259e056bc38605d6e2a147ad1911555d261d056686",
+  "planned_cases": 192,
+  "planned_seconds": 5400,
+  "gpu_seconds_used": 0,
+  "replacement_task": "Synthesize a safe 24-cell target family with physical capacity at least 89 using complete >=2-cell real line intersections"
+}

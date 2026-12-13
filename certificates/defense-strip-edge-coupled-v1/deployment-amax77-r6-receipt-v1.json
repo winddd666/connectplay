@@ -1,0 +1,127 @@
+{
+  "schema": "connectplay-ecp11-pairing128-amax-deployment-receipt-v1",
+  "deployed_at": "2026-09-06T19:07:56Z",
+  "remote_root": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+  "remote_run_root": "/home/amax/xzq/connectplay-ecp11-pairing128-run-r2",
+  "manifest_sha256": "7c8db8efb8fcbaadb5a80e2458cfcdcc87d0a546c45d558d5ec51ddf22e3ee79",
+  "remote_tree": {
+    "entry_count": 19,
+    "files_exact": true,
+    "tree_exact": true
+  },
+  "python": {
+    "path": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+    "sha256": "d778d0b551287fb5f06c4464f78b616c086f8d42e94d8cfc209b12324cf937a1",
+    "version": "3.12.13"
+  },
+  "first_attempt": {
+    "remote_root": "/home/amax/xzq/connectplay-ecp11-pairing128-r1",
+    "remote_run_root": "/home/amax/xzq/connectplay-ecp11-pairing128-run-r1",
+    "outcome": "guardian_readiness_gate_rejected",
+    "reason": "/usr/bin/python3 was Python 3.8 and could not import datetime.UTC",
+    "lanes_started": 0,
+    "paths_preserved": true
+  },
+  "controller": {
+    "pid": 2607544,
+    "ppid": 1,
+    "pgrp": 2607544,
+    "start_ticks": 141931728,
+    "nice": 19,
+    "affinity": [
+      6
+    ],
+    "python": "3.12.13"
+  },
+  "guardian": {
+    "pid": 2607551,
+    "ppid": 1,
+    "pgrp": 2607550,
+    "start_ticks": 141931732,
+    "nice": 19,
+    "affinity": [
+      0
+    ],
+    "registered_lanes": 4
+  },
+  "lanes": [
+    {
+      "lane": 0,
+      "seed": 0,
+      "pid": 2607557,
+      "ppid": 2607544,
+      "pgrp": 2607557,
+      "start_ticks": 141932353,
+      "nice": 19,
+      "affinity": [
+        2
+      ],
+      "address_limit": 206158430208
+    },
+    {
+      "lane": 1,
+      "seed": 1,
+      "pid": 2607558,
+      "ppid": 2607544,
+      "pgrp": 2607558,
+      "start_ticks": 141932354,
+      "nice": 19,
+      "affinity": [
+        3
+      ],
+      "address_limit": 206158430208
+    },
+    {
+      "lane": 2,
+      "seed": 8,
+      "pid": 2607559,
+      "ppid": 2607544,
+      "pgrp": 2607559,
+      "start_ticks": 141932354,
+      "nice": 19,
+      "affinity": [
+        4
+      ],
+      "address_limit": 206158430208
+    },
+    {
+      "lane": 3,
+      "seed": 18446744073709551615,
+      "pid": 2607560,
+      "ppid": 2607544,
+      "pgrp": 2607560,
+      "start_ticks": 141932354,
+      "nice": 19,
+      "affinity": [
+        15
+      ],
+      "address_limit": 206158430208
+    }
+  ],
+  "preflight": {
+    "utc": "2026-09-06T19:08:07.016511+00:00",
+    "memory_available": 1062780923904,
+    "disk_available": 282252132352,
+    "max_busy_fraction": 0.003389830508474523
+  },
+  "post_launch": {
+    "utc": "2026-09-06T19:08:45.858074+00:00",
+    "memory_available": 1055310086144,
+    "disk_available": 282252103680,
+    "lane_physical_busy_fraction": 1.0,
+    "max_smt_sibling_busy_fraction": 0.003322
+  },
+  "guards": {
+    "global_memory_floor": 137438953472,
+    "disk_floor": 107374182400,
+    "soft_stop_utc": "2026-09-06T22:07:00Z",
+    "guardian_term_cutoff_utc": "2026-09-06T22:07:55Z",
+    "hard_stop_utc": "2026-09-06T22:08:00Z"
+  },
+  "watcher": {
+    "service": "connectplay-ecp11-amax77-readonly-watcher-v3.service",
+    "remote_roots": "exact r2 deployment/run",
+    "deadline": "2026-09-06T22:15:00Z"
+  },
+  "review": "paired_exact9 ACCEPT before deployment and independent live identity check after deployment"
+}

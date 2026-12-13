@@ -1,0 +1,268 @@
+{
+  "schema": "connectplay-strip-corner-periodic-closure-v1",
+  "verified": true,
+  "width": 11,
+  "assignment_model": "exactly one endpoint per boundary and diagonal slope",
+  "small_period_enumeration": {
+    "periods": [
+      1,
+      2
+    ],
+    "symmetry_classes": [
+      2,
+      5
+    ],
+    "translation_and_rectangle_reflection_reduced": true,
+    "enumeration_sha256": "8aecdaacf33b2a9f8041ecf349495a20efe3099a819cda0818565d764eb80979",
+    "classes": [
+      {
+        "period": 1,
+        "class_index": 0,
+        "assignment": [
+          [
+            "lower_left",
+            "lower_right"
+          ]
+        ],
+        "physical_lines_checked": 176,
+        "corner_incidences": 2,
+        "unsafe_block_index": 0,
+        "unsafe_block_corners": [
+          "lower_left",
+          "lower_right"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "lower_right"
+        ],
+        "accepted_orbit": {
+          "source": "horizontal",
+          "transform": "reflect_y"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 1,
+        "class_index": 1,
+        "assignment": [
+          [
+            "upper_left",
+            "lower_left"
+          ]
+        ],
+        "physical_lines_checked": 176,
+        "corner_incidences": 2,
+        "unsafe_block_index": 0,
+        "unsafe_block_corners": [
+          "lower_left",
+          "upper_left"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "upper_left"
+        ],
+        "accepted_orbit": {
+          "source": "vertical",
+          "transform": "identity"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 2,
+        "class_index": 0,
+        "assignment": [
+          [],
+          [
+            "upper_left",
+            "upper_right",
+            "lower_left",
+            "lower_right"
+          ]
+        ],
+        "physical_lines_checked": 352,
+        "corner_incidences": 4,
+        "unsafe_block_index": 1,
+        "unsafe_block_corners": [
+          "lower_left",
+          "lower_right",
+          "upper_left",
+          "upper_right"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "lower_right"
+        ],
+        "accepted_orbit": {
+          "source": "horizontal",
+          "transform": "reflect_y"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 2,
+        "class_index": 1,
+        "assignment": [
+          [
+            "lower_left"
+          ],
+          [
+            "upper_left",
+            "lower_left",
+            "lower_right"
+          ]
+        ],
+        "physical_lines_checked": 352,
+        "corner_incidences": 4,
+        "unsafe_block_index": 1,
+        "unsafe_block_corners": [
+          "lower_left",
+          "lower_right",
+          "upper_left"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "lower_right"
+        ],
+        "accepted_orbit": {
+          "source": "horizontal",
+          "transform": "reflect_y"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 2,
+        "class_index": 2,
+        "assignment": [
+          [
+            "lower_left",
+            "lower_right"
+          ],
+          [
+            "lower_left",
+            "lower_right"
+          ]
+        ],
+        "physical_lines_checked": 352,
+        "corner_incidences": 4,
+        "unsafe_block_index": 0,
+        "unsafe_block_corners": [
+          "lower_left",
+          "lower_right"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "lower_right"
+        ],
+        "accepted_orbit": {
+          "source": "horizontal",
+          "transform": "reflect_y"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 2,
+        "class_index": 3,
+        "assignment": [
+          [
+            "upper_left",
+            "lower_left"
+          ],
+          [
+            "upper_left",
+            "lower_left"
+          ]
+        ],
+        "physical_lines_checked": 352,
+        "corner_incidences": 4,
+        "unsafe_block_index": 0,
+        "unsafe_block_corners": [
+          "lower_left",
+          "upper_left"
+        ],
+        "contained_two_corner_family": [
+          "lower_left",
+          "upper_left"
+        ],
+        "accepted_orbit": {
+          "source": "vertical",
+          "transform": "identity"
+        },
+        "monotone_dominance_checked": true
+      },
+      {
+        "period": 2,
+        "class_index": 4,
+        "assignment": [
+          [
+            "upper_left",
+            "lower_right"
+          ],
+          [
+            "upper_right",
+            "lower_left"
+          ]
+        ],
+        "physical_lines_checked": 352,
+        "corner_incidences": 4,
+        "unsafe_block_index": 0,
+        "unsafe_block_corners": [
+          "lower_right",
+          "upper_left"
+        ],
+        "contained_two_corner_family": [
+          "lower_right",
+          "upper_left"
+        ],
+        "accepted_orbit": {
+          "source": "diagonal",
+          "transform": "identity"
+        },
+        "monotone_dominance_checked": true
+      }
+    ]
+  },
+  "accepted_local_orbits": {
+    "horizontal_upper": "5457994271c1ecf36d5dc6f2ac149fd406e0eb1133290c5fced717e0d81e550c",
+    "vertical_left": "00a6a9bb667a4ce3686fe09d935f83439d1e16b440f142da583e7a5462e5c5f4",
+    "diagonal_a": "22ca6ccb362f3e0ea6bc286396f18410d08f700e4cbc58e56118ce02a4879e7c"
+  },
+  "all_two_corner_subsets": {
+    "upper_left+upper_right": {
+      "source": "horizontal",
+      "transform": "identity"
+    },
+    "upper_left+lower_left": {
+      "source": "vertical",
+      "transform": "identity"
+    },
+    "upper_left+lower_right": {
+      "source": "diagonal",
+      "transform": "identity"
+    },
+    "upper_right+lower_left": {
+      "source": "diagonal",
+      "transform": "reflect_x"
+    },
+    "upper_right+lower_right": {
+      "source": "vertical",
+      "transform": "reflect_x"
+    },
+    "lower_left+lower_right": {
+      "source": "horizontal",
+      "transform": "reflect_y"
+    }
+  },
+  "general_counting_argument": {
+    "corner_targets_for_period_p": "2*p",
+    "blocks": "p",
+    "pigeonhole": "some block has at least two corner targets",
+    "monotonicity": "adding corner win targets can only help Maker; minimized target families were checked by upward-closure containment",
+    "consequence": "that block contains one of six two-corner families, all unsafe via the three accepted reflection orbits"
+  },
+  "conclusion": "No finite-period exact-one-endpoint corner assignment at width 11 can produce a blockwise-independent defense.",
+  "boundary": "This does not exclude cross-block coupled replies, different target choices, different partitions, or an unrestricted global G7 defense.",
+  "sources": {
+    "tools/audit_strip_corner_periodic_closure.py": "14fe6de3f58f3b3b6bf8b85da4085dc9120deb733dcd0635ed06ce4c8acc571a",
+    "src/connectplay/strip_periodic.py": "e2e13b5889a8cb628d83fcb4b6b805e04ac0a4e4245f2f6ac117acd8c7ad1ea1"
+  }
+}

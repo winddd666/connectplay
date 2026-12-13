@@ -1,0 +1,4832 @@
+{
+  "schema": "connectplay-block-search-aggregate-v1",
+  "batches": [
+    {
+      "directory": "control",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "candidate": 1,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "frontier12",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 7
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "larger",
+      "planned": 224,
+      "processed": 224,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 44,
+        "excluded_singleton_line": 24,
+        "unknown_local_budget": 156
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "periods",
+      "planned": 64,
+      "processed": 64,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 60,
+        "excluded_local_games": 4
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "shapes",
+      "planned": 1724,
+      "processed": 489,
+      "completed": false,
+      "counts": {
+        "excluded_singleton_line": 86,
+        "excluded_pair_constraints": 291,
+        "excluded_local_games": 39,
+        "unknown_local_budget": 73
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "shapes-screen",
+      "planned": 1724,
+      "processed": 1724,
+      "completed": true,
+      "counts": {
+        "excluded_singleton_line": 90,
+        "excluded_pair_constraints": 337,
+        "unknown_local_budget": 1294,
+        "unknown_round_budget": 2,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round2"
+    },
+    {
+      "directory": "control",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "candidate": 1,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round3"
+    },
+    {
+      "directory": "frontier16",
+      "planned": 56,
+      "processed": 56,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 56
+      },
+      "archive_root": "certificates/defense-round3"
+    },
+    {
+      "directory": "frontier16-forks",
+      "planned": 56,
+      "processed": 56,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 45,
+        "excluded_pair_constraints": 11
+      },
+      "archive_root": "certificates/defense-round3"
+    },
+    {
+      "directory": "control",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "candidate": 1,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round4"
+    },
+    {
+      "directory": "frontier18",
+      "planned": 86,
+      "processed": 86,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 86
+      },
+      "archive_root": "certificates/defense-round4"
+    },
+    {
+      "directory": "frontier18-screen",
+      "planned": 388,
+      "processed": 388,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 302,
+        "unknown_round_budget": 86
+      },
+      "archive_root": "certificates/defense-round4"
+    },
+    {
+      "directory": "control",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "candidate": 1,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 13,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 9,
+        "excluded_local_games": 3,
+        "unknown_local_budget": 3
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 14,
+        "unknown_local_budget": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_local_budget": 1,
+        "unknown_template_time": 13,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 12,
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 14,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 15,
+      "processed": 15,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 11,
+        "unknown_local_budget": 2,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 11,
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 13,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 8,
+        "unknown_local_budget": 2,
+        "excluded_local_games": 4
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 10,
+        "unknown_local_budget": 2,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 12,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 12,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 13,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 12,
+        "unknown_local_budget": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 12,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "frontier20-baseline",
+      "planned": 234,
+      "processed": 234,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 231,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "frontier20-screen",
+      "planned": 234,
+      "processed": 234,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 231,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "pilot20",
+      "planned": 1,
+      "processed": 1,
+      "completed": true,
+      "counts": {
+        "unknown_local_budget": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "pilot20-bounded",
+      "planned": 1,
+      "processed": 1,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "pilot20-core",
+      "planned": 1,
+      "processed": 1,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 1
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "remote-control",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "candidate": 1,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round5"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 2,
+        "excluded_pair_constraints": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 7
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 2,
+        "unknown_round_budget": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 7
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 4,
+        "unknown_round_budget": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 7,
+      "processed": 7,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 5,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 4,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 4,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 3,
+        "unknown_round_budget": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 2,
+        "unknown_round_budget": 4
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 2,
+        "unknown_round_budget": 4
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 5,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 1,
+        "unknown_round_budget": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 1,
+        "unknown_round_budget": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 2,
+        "unknown_round_budget": 4
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 5,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 3,
+        "unknown_round_budget": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 1,
+        "unknown_round_budget": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 4,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 6
+      },
+      "archive_root": "certificates/defense-round6/remote/screen"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 4,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 6,
+      "processed": 6,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 4,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 5
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 3,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 2,
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 4,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 3,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 3,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 4,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 1,
+        "unknown_template_time": 4
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 3,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 2,
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 4,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 3,
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3,
+        "unknown_template_time": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3,
+        "unknown_template_time": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 4,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3,
+        "unknown_template_time": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 1,
+        "excluded_local_games": 4
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3,
+        "unknown_template_time": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 2,
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2,
+        "unknown_template_time": 3
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3,
+        "unknown_template_time": 2
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 5,
+      "processed": 5,
+      "completed": true,
+      "counts": {
+        "unknown_template_time": 4,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round6/remote/deep"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 3,
+      "processed": 3,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 3
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "unknown_structural_filter": 1,
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round7/remote/structural-fixed"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 1,
+      "processed": 1,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 1
+      },
+      "archive_root": "certificates/defense-round7/remote/final"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 5,
+        "unknown_round_budget": 14
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 18,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 14,
+        "excluded_pair_constraints": 5
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 15,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 15,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 19,
+      "processed": 19,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 15,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 11,
+        "excluded_pair_constraints": 7
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 7,
+        "unknown_round_budget": 11
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 14,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 5,
+        "unknown_round_budget": 13
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 15,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 14,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 15,
+        "excluded_pair_constraints": 3
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 14,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "excluded_pair_constraints": 5,
+        "unknown_round_budget": 13
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 17,
+        "excluded_pair_constraints": 1
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 16,
+        "excluded_pair_constraints": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 18,
+      "processed": 18,
+      "completed": true,
+      "counts": {
+        "unknown_round_budget": 14,
+        "excluded_pair_constraints": 4
+      },
+      "archive_root": "certificates/defense-round9/remote/screen24"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 2,
+      "processed": 2,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 2
+      },
+      "archive_root": "certificates/defense-round9/remote/discovery24"
+    },
+    {
+      "directory": "deep-00",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-01",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-02",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-03",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-04",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-05",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-06",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-07",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-08",
+      "planned": 14,
+      "processed": 14,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 14
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-09",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-10",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-11",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-12",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-13",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-14",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-15",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-16",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-17",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-18",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-19",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-20",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-21",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-22",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-23",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-24",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-25",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-26",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-27",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-28",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-29",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-30",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 13
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    },
+    {
+      "directory": "deep-31",
+      "planned": 13,
+      "processed": 13,
+      "completed": true,
+      "counts": {
+        "excluded_local_games": 12,
+        "unknown_template_time": 1
+      },
+      "archive_root": "certificates/defense-round10/remote/discovery24"
+    }
+  ],
+  "g7_distinct_parameter_templates": 1941,
+  "g7_status_counts": {
+    "excluded_pair_constraints": 884,
+    "excluded_local_games": 864,
+    "excluded_singleton_line": 114,
+    "unknown_local_budget": 79
+  },
+  "g7_by_area": {
+    "4": {
+      "examined": 4,
+      "excluded": 4,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "6": {
+      "examined": 16,
+      "excluded": 16,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "8": {
+      "examined": 36,
+      "excluded": 36,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "10": {
+      "examined": 92,
+      "excluded": 92,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "12": {
+      "examined": 379,
+      "excluded": 379,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "14": {
+      "examined": 14,
+      "excluded": 14,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "16": {
+      "examined": 70,
+      "excluded": 70,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "18": {
+      "examined": 406,
+      "excluded": 406,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "20": {
+      "examined": 244,
+      "excluded": 244,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "22": {
+      "examined": 10,
+      "excluded": 10,
+      "unknown": 0,
+      "candidate": 0
+    },
+    "24": {
+      "examined": 600,
+      "excluded": 591,
+      "unknown": 9,
+      "candidate": 0
+    },
+    "28": {
+      "examined": 20,
+      "excluded": 0,
+      "unknown": 20,
+      "candidate": 0
+    },
+    "30": {
+      "examined": 30,
+      "excluded": 0,
+      "unknown": 30,
+      "candidate": 0
+    },
+    "32": {
+      "examined": 20,
+      "excluded": 0,
+      "unknown": 20,
+      "candidate": 0
+    }
+  },
+  "unknown_templates": [
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1051,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1143,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1243,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1367,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1439,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1045,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1117,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1141,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "shapes-screen",
+      "case_index": 1257,
+      "area": 24,
+      "max_local_states": 3000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 120,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 192,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 122,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 194,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 124,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 196,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 198,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 126,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 128,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 200,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 121,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 123,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 125,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 127,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 129,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 193,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 195,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 197,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 199,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 201,
+      "area": 28,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 80,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 150,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 178,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 82,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 152,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 180,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 84,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 154,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 182,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 184,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 156,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 86,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 88,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 158,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 186,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 81,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 83,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 85,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 87,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 89,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 151,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 153,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 155,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 157,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 159,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 179,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 181,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 183,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 185,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 187,
+      "area": 30,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 130,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 214,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 132,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 216,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 134,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 218,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 220,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 136,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 138,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 222,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 131,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 133,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 135,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 137,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 139,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 215,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 217,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 219,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 221,
+      "area": 32,
+      "max_local_states": 10000
+    },
+    {
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "status": "unknown_local_budget",
+      "batch": "larger",
+      "case_index": 223,
+      "area": 32,
+      "max_local_states": 10000
+    }
+  ],
+  "note": "Exact parameter duplicates merged; geometric isomorphisms not factored out.",
+  "refinement": {
+    "parent": "certificates/defense-round9/aggregate.json",
+    "parent_sha256": "5ab77a831a4e696b590c261fd32e2ac7906e0138c6ca0a5d210acb7aabf83e76",
+    "newly_decided": 416
+  }
+}

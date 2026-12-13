@@ -1,0 +1,82 @@
+{
+  "schema": "connectplay-full404-systemd-watchdogs-deployment-v1",
+  "verified": true,
+  "launched_at_utc": "2026-09-06T18:41:57Z",
+  "host": "local",
+  "user_manager_pid": 642,
+  "user_manager_linger": true,
+  "isolation_basis": "Each transient service has its own systemd user-manager ControlGroup under app.slice; PPID 642 is expected for a user service.",
+  "common_envelope": {
+    "nice": 19,
+    "cpu_affinity": [
+      6
+    ],
+    "memory_max_bytes": 8589934592,
+    "address_space_limit_bytes_for_computation": 8589934592,
+    "cpu_weight": 1,
+    "io_weight": 1,
+    "io_scheduling_class": "idle",
+    "timeout_stop_seconds": 60,
+    "kill_mode": "control-group",
+    "oom_policy": "stop",
+    "runtime_max_seconds_at_launch": 12364,
+    "soft_deadline_utc": "2026-09-06T22:07:00Z",
+    "hard_deadline_utc": "2026-09-06T22:08:00Z"
+  },
+  "audit_watchdog": {
+    "unit": "connectplay-full404-audit-watchdog-v1.service",
+    "invocation_id": "6479632c7c9845cc8c2e5defc7d91604",
+    "main_pid": 1100489,
+    "parent_pid": 642,
+    "session_id": 1100489,
+    "start_ticks": 26116340,
+    "control_group": "/user.slice/user-1000.slice/user@1000.service/app.slice/connectplay-full404-audit-watchdog-v1.service",
+    "predecessor_tokens": {
+      "supervisor_pid": 1016221,
+      "supervisor_start_ticks": 24968158,
+      "auditor_pid": 1025484,
+      "auditor_start_ticks": 25140259
+    },
+    "policy": "Wait until both predecessor tokens are gone. If audit.json is absent before the soft deadline, resume the same immutable checkpoint root exactly once.",
+    "script": "certificates/defense-paired-safe-transport-v1/run_full404_systemd_audit_watchdog_v1.sh",
+    "script_sha256": "3e0fb8fda636ccc9d060e66ed352a7c6247055107a8aa0c6fc07d55a41a4f1e6",
+    "log": "certificates/defense-paired-safe-transport-v1/full404-systemd-audit-watchdog-v1.log"
+  },
+  "acceptance_watchdog": {
+    "unit": "connectplay-full404-acceptance-watchdog-v1.service",
+    "invocation_id": "66cc0d5aa2cc42e393261b7675c0aa48",
+    "main_pid": 1100497,
+    "parent_pid": 642,
+    "session_id": 1100497,
+    "start_ticks": 26116478,
+    "control_group": "/user.slice/user-1000.slice/user@1000.service/app.slice/connectplay-full404-acceptance-watchdog-v1.service",
+    "predecessor_token": {
+      "waiter_pid": 1084279,
+      "waiter_start_ticks": 25912310
+    },
+    "policy": "Wait until the predecessor token and any matching child finalizer are gone. If no acceptance exists after audit.json appears, run final acceptance once; use a new fallback output if the primary path exists incompletely.",
+    "script": "certificates/defense-paired-safe-transport-v1/run_full404_systemd_acceptance_watchdog_v1.sh",
+    "script_sha256": "10e55929e27066c9f27c22082a2c37a312eefdff478bab424317018a2858f014",
+    "log": "certificates/defense-paired-safe-transport-v1/full404-systemd-acceptance-watchdog-v1.log"
+  },
+  "preflight": {
+    "path": "certificates/defense-paired-safe-transport-v1/full404-systemd-preflight-v8-acceptance.json",
+    "sha256": "7dbe73d85c4ff922c652dfdad9156312ce1750e338ec2b542b8f2f217de6cfb4"
+  },
+  "lineage": {
+    "proof_manifest_sha256": "935710b3eb810ec4a4beca6c9aed6fedb21af17e242793783eaf3104560b3b63",
+    "types_file_sha256": "7e7f931b7d8235e1f0628a76fecf5988aa8e41499ecb5e09a7592e3f9b23f350",
+    "checkpointed_auditor_sha256": "0660535a784bee7d8414fe84ab7f92625faa5832763675c03ff1a0dfaf11120c",
+    "base_cold_auditor_sha256": "11db01f9a024d32f00f13944204ba73d047c38380aa1c0392ba3d2d92049d2bd",
+    "finalizer_sha256": "00ce2089988880b60fbda5dc3ec34bf0425c5620712701e5a41dd0540ceac88c",
+    "monitor_baseline_sha256": "83ca0a9a50c82e409a9a60cc930c9059342c72821721d26af504125ece563090",
+    "prior_final_waiter_deployment_sha256": "327cf7c49e8cd077cc528857a03639728c24611c23bfba984c8a08b16874dfa3"
+  },
+  "launch_observation": {
+    "existing_checkpointed_auditors": 1,
+    "existing_final_acceptance_processes": 0,
+    "new_watchdogs_only_waiting": true,
+    "duplicate_research_computation_started": false
+  },
+  "boundary": "These services protect continuity only. They wait for exact predecessor PID/start-token pairs and cannot promote a mathematical result unless the full audit and independent final acceptance both publish successfully."
+}

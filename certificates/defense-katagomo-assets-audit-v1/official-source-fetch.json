@@ -1,0 +1,68 @@
+[
+  {
+    "path": "scripts/run.sh",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/scripts/run.sh",
+    "bytes": 685,
+    "sha256": "2b38d7f209b225cdde272ba6f4aa07d948f3af31f9a2f175ced9a25e45b1c5b6"
+  },
+  {
+    "path": "scripts/selfplay.cfg",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/scripts/selfplay.cfg",
+    "bytes": 2615,
+    "sha256": "063d3ddf5ef6925afdb6607ec71ea46fb80806451f8f4caefe53c70111923cb0"
+  },
+  {
+    "path": "SelfplayTraining.md",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/SelfplayTraining.md",
+    "bytes": 13165,
+    "sha256": "51fe5697950f22dd8048266303f29e985be269ffbfcc0ab7ee2ea8193a5fb72f"
+  },
+  {
+    "path": "TrainingHistory.md",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/TrainingHistory.md",
+    "bytes": 16009,
+    "sha256": "0cdd8a333b78fe345a44303b7a51a3f57c43e82f30fb604d44f593830b0acc25"
+  },
+  {
+    "path": ".gitattributes",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/.gitattributes",
+    "bytes": 46,
+    "sha256": "072147bcceb8f37cf02862cdfc466fb6293b24bc90174ded15ce569a483e2000"
+  },
+  {
+    "path": ".gitignore",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/.gitignore",
+    "bytes": 1019,
+    "sha256": "de6ee4f17bf176dffba5d5d4bf0a173cbd83235521e4b285f16e8bd2df5e3237"
+  },
+  {
+    "path": "cpp/game/board.h",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/cpp/game/board.h",
+    "bytes": 7484,
+    "sha256": "070f8952d8194b4d20bebff2018c3a62bf9b5c2e277a43d63aac0e81814870af"
+  },
+  {
+    "path": "cpp/game/board.cpp",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/cpp/game/board.cpp",
+    "bytes": 20053,
+    "sha256": "d6bd657b4e3312273c25b2ac09a8b22d774066ae5fe19afb430e1b73cf66df1a"
+  },
+  {
+    "path": "cpp/game/boardhistory.cpp",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/cpp/game/boardhistory.cpp",
+    "bytes": 7065,
+    "sha256": "6b80f25fa8b8bf4835d2fd9f75422c4c204374656892c2885aef4bdfc234e619"
+  },
+  {
+    "path": "cpp/neuralnet/nninputs.cpp",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/cpp/neuralnet/nninputs.cpp",
+    "bytes": 19056,
+    "sha256": "9537f7baf6fdbfc27ff992e1612bf65addbbbb2b4aca323575d848618c278d33"
+  },
+  {
+    "path": "README.md",
+    "url": "https://raw.githubusercontent.com/hzyhhzy/KataGomo/e8b3ab960f649302db1798eda30f737dfba7a328/README.md",
+    "bytes": 28385,
+    "sha256": "f6e7cc107a077c3558ff1e2cca799a94e3226a842208d116633460a3524af8f4"
+  }
+]

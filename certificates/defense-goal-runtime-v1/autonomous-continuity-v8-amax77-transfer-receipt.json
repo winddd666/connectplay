@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "local_path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v8.json",
+      "local_sha256": "08c2f82740151701246de56cbb076f210dc27c8df1850d67a72a372514819cb6",
+      "remote_path": "/home/amax/xzq/autonomous-continuity-deployment-20260906-v8.json",
+      "remote_sha256_observed_equal": true,
+      "size_bytes": 11459
+    },
+    {
+      "local_path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V8.md",
+      "local_sha256": "bcc259d0b3348f6e1646e4ee4a504d2e8bdda5fa9d56cf429971e06ea37aebfa",
+      "remote_path": "/home/amax/xzq/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V8.md",
+      "remote_sha256_observed_equal": true,
+      "size_bytes": 2845
+    },
+    {
+      "local_path": "certificates/defense-goal-runtime-v1/continuity-prefix-manifest-20260906T1815Z-v7.json",
+      "local_sha256": "20556854d66e81facf005316743f101e1ec6d878dbe1bcee10ccd87433e7972a",
+      "remote_path": "/home/amax/xzq/continuity-prefix-manifest-20260906T1815Z-v7.json",
+      "remote_sha256_observed_equal": true,
+      "size_bytes": 161666
+    }
+  ],
+  "no_delete_operations": true,
+  "no_overwrite_preflight": true,
+  "recorded_utc": "2026-09-06T18:18:32.309887Z",
+  "remote_host_alias": "amax77",
+  "remote_root": "/home/amax/xzq",
+  "schema": "connectplay-defense-continuity-amax77-transfer-receipt-v1",
+  "verification": "Remote sha256sum values were byte-for-byte equal to local SHA-256 values after copy."
+}

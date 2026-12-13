@@ -1,0 +1,139 @@
+{
+  "base_archive_sha256": "9a7fc7714f8e56626004fe112626768f4f954b3f3dee18e0afc3129c8a8b615d",
+  "remote_root": "/home/amax/xzq/connectplay-policy-cuda-resume-acceptance-v1-20260906",
+  "files": {
+    "guard.py": {
+      "sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+      "bytes": 16397
+    },
+    "inputs/geometries.json": {
+      "sha256": "03c9d857f94c2bed46e88b9c67c6b5c3c68f028eaebc4a089382d9423125dc8b",
+      "bytes": 71
+    },
+    "inputs/old-library.json.gz": {
+      "sha256": "cc3fd30e50a15e53ea6c0c6dacc1e071bd02a79ca839e967ef438dc8feb26afd",
+      "bytes": 279977
+    },
+    "inputs/old-parent.json.gz": {
+      "sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "bytes": 46835
+    },
+    "launch-config.json": {
+      "sha256": "284bc64c2582bb33f095e3f766897dd2670ea9a13e7c807f7d002d5d95ce881e",
+      "bytes": 753
+    },
+    "src/connectplay/__init__.py": {
+      "sha256": "72f6d4f7fd63804d3c67ba4d599fc14a02f8d51961639d0ad8b3878b7cb198be",
+      "bytes": 546
+    },
+    "src/connectplay/analysis.py": {
+      "sha256": "265422b56b0f325af6ee35ab3312858de17a849ebc8c9ce954925f12bb791a4f",
+      "bytes": 4743
+    },
+    "src/connectplay/block_coverage.py": {
+      "sha256": "5ed9a245d179161d9fc8b20c43173b8c6628fe765b3c4d0f1d8f9c8ce1197f6c",
+      "bytes": 29207
+    },
+    "src/connectplay/block_geometry.py": {
+      "sha256": "772db3249c80947f3ea0fa174e5575133675e74cf9dfc66d3e287564ea78a457",
+      "bytes": 1595
+    },
+    "src/connectplay/block_grouped.py": {
+      "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+      "bytes": 9173
+    },
+    "src/connectplay/block_hybrid.py": {
+      "sha256": "a882774d864a55947a4a4335a9c85fa5f0da7c909d6576635b3548049b931b4a",
+      "bytes": 2248
+    },
+    "src/connectplay/block_native.py": {
+      "sha256": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+      "bytes": 2588
+    },
+    "src/connectplay/block_proof_cache.py": {
+      "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+      "bytes": 5006
+    },
+    "src/connectplay/block_records.py": {
+      "sha256": "2a0bb1e4b5db6ffcc5b6e80f99c41b2f5ad53d70be570faae156662c544061c3",
+      "bytes": 627
+    },
+    "src/connectplay/block_recursive.py": {
+      "sha256": "6f6901978545d2bd0db138887a953d5014d6b81af35a3e01971f651d875677e6",
+      "bytes": 6694
+    },
+    "src/connectplay/block_residual.py": {
+      "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+      "bytes": 6895
+    },
+    "src/connectplay/block_search.py": {
+      "sha256": "f87bb2b5f33eba8b4c0658d8aabdeec0652c80bd76f5d78f0f9d597946a03473",
+      "bytes": 26342
+    },
+    "src/connectplay/block_windows.py": {
+      "sha256": "015259268fd674fc67334bd8f889d457cbc8702f919292faa09887e8a47cd436",
+      "bytes": 1282
+    },
+    "src/connectplay/game.py": {
+      "sha256": "f656a0f9484ab28da1f62048f91cafb40cf84492e2b4c6d5ee3233886eb7ac67",
+      "bytes": 7169
+    },
+    "src/connectplay/joint_defense.py": {
+      "sha256": "84d4dd89924c71813835d758b80043f908f4a2418a0ea76387fdd023a9f77512",
+      "bytes": 5756
+    },
+    "src/connectplay/joint_structure.py": {
+      "sha256": "8211bc66bf0354614b553c92c8ffedf933069d42572fd6488e948dcba225d0d8",
+      "bytes": 26396
+    },
+    "src/connectplay/pairing.py": {
+      "sha256": "432fe1a8ef7fcdcf53ed32ca2684f97c8b5c6c41f7026b910c0b5bfb8df6b471",
+      "bytes": 1918
+    },
+    "src/connectplay/policy_campaign_resume.py": {
+      "sha256": "9444bd781a7677163157a95466ed9a78d0112c4624d8e811e39d7994b83f3caf",
+      "bytes": 2975
+    },
+    "src/connectplay/policy_recombine.py": {
+      "sha256": "0c3460151f2c2aa11bc4bf16fc5da21f6f98b9116f44abe182324a13f60e07e5",
+      "bytes": 11707
+    },
+    "src/connectplay/reference.py": {
+      "sha256": "f7ee52a8f145885fc848cc95f138e8b78c316024ec2ac8e4d03b0c14d3bceaf7",
+      "bytes": 1482
+    },
+    "src/connectplay/search.py": {
+      "sha256": "529bb41953097ee8df91ae41e7481e6565d3a97de4f83ea05e2647ea93bdaed7",
+      "bytes": 13695
+    },
+    "src/connectplay/web.py": {
+      "sha256": "056e0c1856adc1d538a3aced908c8ff671113e3c13bbbde8930bf4d81df1afbf",
+      "bytes": 7573
+    },
+    "src/connectplay/zetters.py": {
+      "sha256": "ddc0b6da8c065eba6dfe5e82a7af42909b841dff768ada0fdf1f52d8a74db316",
+      "bytes": 8617
+    },
+    "tools/run_guarded_research.py": {
+      "sha256": "ba08707f6441063ea7408fe8ad4d135e19319bed7e32ff0f837d872037ce01ec",
+      "bytes": 10419
+    },
+    "tools/run_policy_cuda_resume.py": {
+      "sha256": "d019969a05cb440d88b7461af6077b352493db4d7e5a46b759f33b1dc8604e34",
+      "bytes": 7020
+    },
+    "tools/search_policy_recombine.py": {
+      "sha256": "f5a7e7c8c4dd393be444cb02f61806eecd9a82288a697ffd7b9b5edc83f9a113",
+      "bytes": 10310
+    },
+    "tools/verify_policy_cuda.py": {
+      "sha256": "06beb332c6f9bfa1d21a3961987c5e4cdb18661d262bd92e93414fad444c449d",
+      "bytes": 3759
+    },
+    "tools/verify_policy_cuda_resume.py": {
+      "sha256": "59efea777dc687164edcca8b1bd53b534c7c2ce4dd0c151bd1cf3c267b57a2bf",
+      "bytes": 1969
+    }
+  },
+  "archive_sha256": "b623ab74e2a77cfe1db89e41fdfe12a5872951905f70efffb61ff21ef91c9eb5"
+}

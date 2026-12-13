@@ -1,0 +1,118 @@
+{
+  "sources": {
+    "tools/search_rational_weighted_capacity.py": {
+      "sha256": "c33c6bc8de6bf5e4d6c4c4fc69d12d08370f5c015db02a5bbb5a0b3170d0cab6",
+      "bytes": 9547
+    },
+    "tools/verify_rational_weighted_capacity.py": {
+      "sha256": "6600b2d4e2884c10ba0636d7925c98678cb1e00f222f28eadeed562c1fc5ee3b",
+      "bytes": 1675
+    },
+    "tools/prepare_rational_weighted_round.py": {
+      "sha256": "7ea89dd0ca9fec9e43d26c2bab757f402203c4e6590fac0b3de6f092e9b9b203",
+      "bytes": 7927
+    },
+    "tools/run_rational_weighted_round.py": {
+      "sha256": "95eac964e3d6afe87710736fdf9367a32a6f389c57b2265db6140ad2c2e70238",
+      "bytes": 9499
+    },
+    "src/connectplay/rational_weighted_capacity.py": {
+      "sha256": "354d8a5efe93eaf8dee3d203399e0b1f2464312a6ad6480201a3ac2ff50beae5",
+      "bytes": 26338
+    }
+  },
+  "controls": {
+    "cli-native-controls-v1": {
+      "positive": {
+        "summary_sha256": "2acd8209bf4597397825d72ef69bdb1aa9b86e3f07f21d741a5e4f81a0901f90",
+        "result_sha256": "b8e9c67cb307e69646d128e8c430174ce8bc4c31bcf6135d2c88cc76b134ff4d",
+        "verification_sha256": "469862fa08be11665e9232fe29b22802c8125ac4a902f1daca7ade162300588d",
+        "status": "safe",
+        "weight_scale": 2,
+        "weighted_capacity": 2,
+        "rational_upper": null,
+        "attack_states": 0,
+        "defense_states": 4
+      },
+      "negative": {
+        "summary_sha256": "1ec167b50221dda4587bbda966317ffe35a8a303ddbb1c0770c96a8da2855efe",
+        "result_sha256": "062e16d9c7c9106085b36a80879ab83f657eeb32d8755a736623bdd512ab4a7a",
+        "verification_sha256": "31bd706ea70b7f49f04e9f6d5bcc16f3e071168082e287be0a4b828f7753fc57",
+        "status": "threshold_infeasible",
+        "weight_scale": 2,
+        "weighted_capacity": 0,
+        "rational_upper": [
+          1,
+          1
+        ],
+        "attack_states": 5,
+        "defense_states": 9
+      },
+      "unresolved": {
+        "summary_sha256": "e6146c5853fe69dda35c8ecb2744a2b197b83b1aa24ccc2e2f484982c9ec3499",
+        "result_sha256": "81696a59e6f4c5245473650f66cafdfe6e8bb7fc0ca6a5f1c02dfedc04eb890f",
+        "verification_sha256": "e01fb3386398869c20309cc3c44473145ffd9283de1c08fe998316ff3528c400",
+        "status": "local_limit",
+        "weight_scale": 2,
+        "weighted_capacity": 0,
+        "rational_upper": null,
+        "attack_states": 0,
+        "defense_states": 9
+      },
+      "resume": {
+        "summary_sha256": "686b19c55f885f3e6add08aa5db7247a5a269253538ba4b272f5d0ca16ad3056",
+        "result_sha256": "dc5fcfc1be43f4edf3d276b4c23132ab2ec9e0a90720483d5925601bf66607b5",
+        "verification_sha256": "d44adc6e03a625ab019d600d28d50c9cd3153d015ac020f892df78716a91019b",
+        "status": "threshold_infeasible",
+        "weight_scale": 2,
+        "weighted_capacity": 0,
+        "rational_upper": [
+          1,
+          1
+        ],
+        "attack_states": 5,
+        "defense_states": 9
+      }
+    },
+    "generic-native-controls-v1": {
+      "control-positive": {
+        "summary_sha256": "f8bf2abe17593a47f83a6ca521768dc645036efb84292f37cd4f6fc15c5b76e2",
+        "result_sha256": "b8e9c67cb307e69646d128e8c430174ce8bc4c31bcf6135d2c88cc76b134ff4d",
+        "verification_sha256": "6f029527b8f2e1cb30ae362b82760def3fcb970c91e3def247f5e8333ba9aba9",
+        "status": "safe",
+        "weight_scale": 2,
+        "weighted_capacity": 2,
+        "rational_upper": null,
+        "attack_states": 0,
+        "defense_states": 4
+      },
+      "control-negative": {
+        "summary_sha256": "890ccbff87f7b64d204627dbdf158834e75dd39387ae31829904e11f67875574",
+        "result_sha256": "b7f8f3cc9bbfc2f0459d1e4c2178b74a3379a128e09af096d064125797682525",
+        "verification_sha256": "c77cacc297f9863cf78168ed2c8ac6bae309413b39a032b22074edfa4d2a98fa",
+        "status": "threshold_infeasible",
+        "weight_scale": 2,
+        "weighted_capacity": 0,
+        "rational_upper": [
+          1,
+          1
+        ],
+        "attack_states": 5,
+        "defense_states": 9
+      },
+      "control-unresolved": {
+        "summary_sha256": "ce03750626c60117a56d8796ff03704051ac6ab1501889a492a147d8b4d402c6",
+        "result_sha256": "7725bc0e519312cf6b1d0ff45cb6c408693726d4792ce07e393265579c7c1faf",
+        "verification_sha256": "ebb74ddfd0367ed3a9418e5dda4c02b4989bed80df50eba42d04e2d8e404eff8",
+        "status": "local_limit",
+        "weight_scale": 2,
+        "weighted_capacity": 0,
+        "rational_upper": null,
+        "attack_states": 0,
+        "defense_states": 9
+      }
+    }
+  },
+  "real_matrix_sha256": "84fe217d9e419c9a29d5b4352d75d25d48cc11893a1c682caec6f71188622201",
+  "scope": "Thin CLI and runner controls only. All native game calls are on four cells; real L2 geometry preparation reconstructs all physical lines but performs no real-board oracle search or large game-proof replay locally."
+}

@@ -1,0 +1,416 @@
+{
+  "authorization_boundary": {
+    "hard_stop_utc": "2026-09-06T22:08:00Z",
+    "host": "amax77",
+    "minimum_disk_available_bytes": 107374182400,
+    "minimum_mem_available_bytes": 137438953472,
+    "nice": 19,
+    "no_delete_or_overwrite": true,
+    "remote_root_prefix": "/home/amax/xzq"
+  },
+  "ecp_r6": {
+    "local_exact_tree_audit_sha256": "a0f58f46356be930aabd3f37101872e12e81150a3fd2fd659cf6a873b9aec00e",
+    "local_manifest_sha256": "7c8db8efb8fcbaadb5a80e2458cfcdcc87d0a546c45d558d5ec51ddf22e3ee79",
+    "mathematical_boundary": "Live search only; no ECP mathematical conclusion is asserted by this snapshot.",
+    "proc_progress_sampler": {
+      "acceptance": {
+        "path": "certificates/defense-strip-edge-coupled-v1/amax77-proc-progress-v1/acceptance/acceptance-v1.json",
+        "sha256": "f2f58a345e86a0fb326f04bb252686eaec9d244f96e11ab4c6bd932655a65d86",
+        "size_bytes": 1706
+      },
+      "boundary": "Read-only exact PID/start_ticks resource and output-metadata sampling; no mathematical conclusion.",
+      "deployment": {
+        "path": "certificates/defense-strip-edge-coupled-v1/amax77-proc-progress-v1/deployment-v1.json",
+        "sha256": "82c59ee1eb9280959ebc095d27e069753c55780f1b064f40af8dd55bd0213614",
+        "size_bytes": 2142
+      },
+      "first_milestone": {
+        "path": "certificates/defense-strip-edge-coupled-v1/amax77-proc-progress-v1/progress-milestone-v1.json",
+        "sha256": "8032ae2f44e6d066c44676e37bada3abef45df687e49dd33fd15147657beb702",
+        "size_bytes": 2016
+      },
+      "service_observation": {
+        "ActiveState": "active",
+        "ExecMainStatus": "0",
+        "MainPID": "1117446",
+        "Result": "success",
+        "SubState": "running",
+        "allowed_cpus": "3",
+        "nice": 19,
+        "pgrp": 1117446,
+        "pid": 1117446,
+        "ppid": 642,
+        "start_ticks": 26338544,
+        "unit": "connectplay-ecp11-proc-progress-v1.service"
+      }
+    },
+    "remote": {
+      "deployment_manifest_sha256": "7c8db8efb8fcbaadb5a80e2458cfcdcc87d0a546c45d558d5ec51ddf22e3ee79",
+      "disk_available_bytes": 282251153408,
+      "first_attempt_r1": {
+        "conclusion": "fail_closed_zero_lanes_due_to_system_python_3_8_datetime_UTC_import",
+        "deployment_exists": true,
+        "run_root_entries": [],
+        "run_root_exists": true
+      },
+      "hard_cutoffs_utc": {
+        "final_kill": "2026-09-06T22:08:00Z",
+        "guardian_term": "2026-09-06T22:07:55Z"
+      },
+      "host": "amax",
+      "memory_available_bytes": 929318821888,
+      "observed_utc": "2026-09-06T19:23:17.209891+00:00",
+      "processes": [
+        {
+          "address_space_hard": "unlimited",
+          "address_space_soft": "unlimited",
+          "allowed_cpus": "6",
+          "cmdline": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12 /home/amax/xzq/connectplay-ecp11-pairing128-r2/run_guarded.py",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+          "last_processor": 6,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607544,
+          "pid": 2607544,
+          "ppid": 1,
+          "start_ticks": 141931728
+        },
+        {
+          "address_space_hard": "unlimited",
+          "address_space_soft": "unlimited",
+          "allowed_cpus": "0",
+          "cmdline": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12 /home/amax/xzq/connectplay-ecp11-pairing128-r2/guard_ecp11_pairing128_amax.py --daemonize",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+          "last_processor": 0,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607550,
+          "pid": 2607551,
+          "ppid": 1,
+          "start_ticks": 141931732
+        },
+        {
+          "address_space_hard": "206158430208",
+          "address_space_soft": "206158430208",
+          "allowed_cpus": "2",
+          "cmdline": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "last_processor": 2,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607557,
+          "pid": 2607557,
+          "ppid": 2607544,
+          "start_ticks": 141932353
+        },
+        {
+          "address_space_hard": "206158430208",
+          "address_space_soft": "206158430208",
+          "allowed_cpus": "3",
+          "cmdline": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "last_processor": 3,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607558,
+          "pid": 2607558,
+          "ppid": 2607544,
+          "start_ticks": 141932354
+        },
+        {
+          "address_space_hard": "206158430208",
+          "address_space_soft": "206158430208",
+          "allowed_cpus": "4",
+          "cmdline": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "last_processor": 4,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607559,
+          "pid": 2607559,
+          "ppid": 2607544,
+          "start_ticks": 141932354
+        },
+        {
+          "address_space_hard": "206158430208",
+          "address_space_soft": "206158430208",
+          "allowed_cpus": "15",
+          "cmdline": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "cwd": "/home/amax/xzq/connectplay-ecp11-pairing128-r2",
+          "exe": "/home/amax/xzq/connectplay-ecp11-pairing128-r2/pairing-dfpn128-static",
+          "last_processor": 15,
+          "live": true,
+          "nice": 19,
+          "pgrp": 2607560,
+          "pid": 2607560,
+          "ppid": 2607544,
+          "start_ticks": 141932354
+        }
+      ],
+      "python": {
+        "path": "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+        "sha256": "d778d0b551287fb5f06c4464f78b616c086f8d42e94d8cfc209b12324cf937a1"
+      },
+      "run_files": {
+        "controller-heartbeats.jsonl": {
+          "sha256": "e6fec6a47d31f5ab9223eff477feb78b5dc7fd56b79e3459dcae947443858798",
+          "size_bytes": 16966
+        },
+        "events.jsonl": {
+          "sha256": "f7db537beac3c4d58165a4ea9d5564c92cb9dc544e97fe375a1415c7cb1fd2a9",
+          "size_bytes": 1268
+        },
+        "guardian-events.jsonl": {
+          "sha256": "d7a434d7f588f71538f70c9120482debd868c3243901e0ce9acc1fb5f43b1e1a",
+          "size_bytes": 634
+        },
+        "guardian-ready.json": {
+          "sha256": "2abf2f2f9af7ad486e460d14c4d13dd88f2e3d54b8ff20c66719abc7ae805dd4",
+          "size_bytes": 467
+        },
+        "preflight.json": {
+          "sha256": "66cf6e05512d913fda2e259ef525c241c26dccc639210e3ac719fd20b2759b6a",
+          "size_bytes": 763
+        }
+      }
+    },
+    "status": "running_under_guarded_resource_envelope",
+    "watcher_v3": {
+      "acceptance": {
+        "path": "certificates/defense-strip-edge-coupled-v1/amax77-readonly-watcher-v3/acceptance/acceptance-v3.json",
+        "sha256": "799644a6f9282f28a84e99771538639552a990ddd6c466d3784009173466aa43",
+        "size_bytes": 1101
+      },
+      "latest_snapshot": {
+        "path": "certificates/defense-strip-edge-coupled-v1/amax77-readonly-watcher-v3/live-v3/snapshots/snapshot-0016-20260906T192234.312459Z.json",
+        "sha256": "be7646aeb36a4147b115006c070ac5995f6d682537433f17517778a805ca9b50",
+        "size_bytes": 15188
+      },
+      "service_observation": {
+        "ActiveState": "active",
+        "ExecMainStatus": "0",
+        "MainPID": "1112465",
+        "Result": "success",
+        "SubState": "running",
+        "allowed_cpus": "3",
+        "nice": 19,
+        "pgrp": 1112465,
+        "pid": 1112465,
+        "ppid": 642,
+        "start_ticks": 26268716,
+        "unit": "connectplay-ecp11-amax77-readonly-watcher-v3.service"
+      }
+    }
+  },
+  "full404": {
+    "acceptance": {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-v1/acceptance.json",
+      "sha256": "a18e81822cdd951b21c51192e9cd3ed7c89cf8a90917059dafd6702133197341",
+      "size_bytes": 2946
+    },
+    "acceptance_summary": {
+      "boundary": "The completed cold audit independently reran every bounded game and single-target deletion. This final acceptance independently accounts for all such immutable checkpoints and replays every retained forcing tree, representative source attack, and current-model embedding. Model hits are structural exclusions only and do not prove exact LocalGame safety or settle G7.",
+      "checkpoint_files_verified": {
+        "all_sha256_and_identity_bindings": true,
+        "continuous_prefixes": true,
+        "minimization": 405,
+        "retained": 404,
+        "total": 809
+      },
+      "independently_rebuilt": {
+        "bounded_single_target_deletions_accounted": 3073,
+        "cold_bounded_game_states_accounted": 1466658518,
+        "distinct_source_result_files": 43,
+        "forcing_tree_nodes_per_board_size": 5377636,
+        "forcing_trees_replayed_on_board_sizes": [
+          24,
+          36,
+          48
+        ],
+        "minimization_outcomes": {
+          "reduced_to_5": 1,
+          "retained_minimal_7": 159,
+          "retained_minimal_8": 245
+        },
+        "minimization_tasks": 405,
+        "model_type_embedding_decisions": 24644,
+        "models_hit": 60,
+        "models_reconstructed": 61,
+        "raw_core_target_count_histogram": {
+          "10": 412,
+          "11": 545,
+          "12": 583,
+          "13": 597,
+          "14": 556,
+          "15": 456,
+          "16": 267,
+          "17": 143,
+          "18": 47,
+          "19": 22,
+          "20": 6,
+          "21": 2,
+          "3": 168,
+          "4": 129,
+          "5": 183,
+          "6": 206,
+          "7": 277,
+          "8": 273,
+          "9": 338
+        },
+        "raw_selected_core_counts": {
+          "7": 277,
+          "8": 273
+        },
+        "raw_selected_cores": 550,
+        "representative_attack_states": 44656,
+        "retained_type_counts": {
+          "7": 159,
+          "8": 245
+        },
+        "retained_types": 404,
+        "source_attacks_replayed": 404,
+        "source_rows_reconstructed": 43
+      },
+      "tamper_rejections": {
+        "audit_sha256_binding": 1,
+        "checkpoint_sha256_binding": 1,
+        "illegal_tree_move": 1,
+        "minimization_catalog_binding": 1,
+        "minimization_task_index": 1,
+        "missing_source_attack_choice": 1,
+        "model_hit_list": 1,
+        "retained_type_identity": 1
+      },
+      "verified": true
+    },
+    "audit": {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/audit.json",
+      "sha256": "e388a33f0f3af65315bdebbcbfb24e5647abd32bb3448d3b4ac0b17f819391e6",
+      "size_bytes": 1594
+    },
+    "checkpoint_manifest": {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoint-manifest.json",
+      "sha256": "746dd02ec01b6c4f44b8460fc0612f7382e8e3e31051b753149c8975234332db",
+      "size_bytes": 127321
+    },
+    "checkpoint_prefix": {
+      "contiguous": true,
+      "minimization": 405,
+      "retained": 404,
+      "total": 809
+    },
+    "status": "complete_and_finally_accepted"
+  },
+  "full785_committed_prefix": {
+    "boundary": "A task is committed only when result, independently verified audit, and lifecycle exist and bind one another. Partial files and the next running task are excluded.",
+    "contiguous": true,
+    "count": 99,
+    "index_range": [
+      0,
+      98
+    ]
+  },
+  "global_boundary": "Global G7 remains open. Unknown is not a conclusion. Paired closure and full404 acceptance have their stated scoped meanings; full785 is incomplete and ECP is live.",
+  "immutable_payload": {
+    "companion": {
+      "path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md",
+      "sha256": "dcbe85f27cdbbb5183273fb63eda4929ce22384b5ed86d8c66d71f1be1c29c53",
+      "size_bytes": 4365
+    },
+    "prefix": {
+      "path": "certificates/defense-goal-runtime-v1/continuity-prefix-manifest-20260906T1922Z-v9-r2.json",
+      "sha256": "8414eab47054f0764cd2ac16db2566abfc19353eb0d0c00462540c6c4a30fe78",
+      "size_bytes": 459712
+    }
+  },
+  "paired_final1447": {
+    "accepted_structural_unsat_after_full404_acceptance": {
+      "status": "61_of_61_accepted_structural_UNSAT",
+      "total": 61,
+      "with_new404_dependency_now_accepted": 28,
+      "without_new404_dependency": 33
+    },
+    "base_frontier": {
+      "sat": 9,
+      "types": 1410,
+      "unsat": 52
+    },
+    "current_files_hashed": 513,
+    "current_total_bytes": 15355292,
+    "dependency_boundary": "The nine raw1410 survivors are closed. The 28 paired conclusions using new404 clauses remain conditional on its separate full cold-audit acceptance.",
+    "exact_totals": {
+      "attack_states": 4078,
+      "distinct_new_incidence_types": 37,
+      "exact24_safe": 0,
+      "fresh_models": 37,
+      "single_deletion_defenses": 337,
+      "status_counts": {
+        "exact24_unsafe": 37
+      },
+      "tamper_rejections": 148,
+      "unknown": 0
+    },
+    "final": {
+      "audit_sha256": "cef539f408df961b52354dc7d5998ab8d3707aed09fce3e3228234092d9d65db",
+      "job_sha256": "9c9a09313b03f5f7746e1ca6beb3a59ad3ac3d77515cefbfabef0e0d3a3ff847",
+      "last_hnf": [
+        4,
+        0,
+        3
+      ],
+      "last_pairing": "axis-1",
+      "last_shape_class": 864,
+      "last_unsat_clauses": 38,
+      "library_sha256": "e0c2246c33c33642bf04e28d3fba298c4ce3e1517cea51d29998a6933b0a9ba7",
+      "sat": 0,
+      "summary_sha256": "f487c52fcc1d5826fc35d92e73d8b36d93aab9f85fa8cb9b0ed96ad741b29f51",
+      "type_count": 1447,
+      "unsat": 9
+    },
+    "manifest": {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/sealed-collection-final1447-r1/manifest.json",
+      "sha256": "84107e195a17b1c9c0c2b97edfd0fd6e5ac3f61e98b5ef98b64e322761a195f2",
+      "size_bytes": 161217
+    },
+    "paired_61_frontier": {
+      "sat": 0,
+      "unsat": 61,
+      "with_new404_clause_conditional": 28,
+      "without_new404_clause": 33
+    },
+    "post_seal_append_only_document_changes": [
+      {
+        "current_sha256": "ec40c5017b50f8e5d5dab80bd6efcc60d66ee60f2be55c32158ac56bcb85c4f9",
+        "current_size_bytes": 2311,
+        "path": "docs/DEFENSE_PAIRED_RAW1410_EXACT24_FINAL_V1.md",
+        "sealed_sha256": "eb6d35f478d2a45f18ba8c51170e9cb4c8c3363926bbb54da4d2cb9bdaaa6937",
+        "sealed_size_bytes": 1757
+      }
+    ],
+    "sealed_entries_still_exact": 512,
+    "sealed_manifest_declared_file_count": 513,
+    "sealed_manifest_declared_total_bytes": 15354738,
+    "stop_reason": "audited full1447 closure has zero SAT tasks; do not start cycle 18"
+  },
+  "purpose": "Append-only dual-machine continuity snapshot after paired final1447 closure, full404 terminal acceptance, full785 prefix advancement, successful ECP r6 launch, and deployment of the exact-identity proc sampler.",
+  "recorded_utc": "2026-09-06T19:23:16.241846Z",
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v9-r2",
+  "supersedes_without_modifying": {
+    "initial_v9": {
+      "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v9.json",
+      "sha256": "1abe5a33749506acd0c9264951e95d4dba029ba05e9f7810051eba43b54a8058",
+      "size_bytes": 14580
+    },
+    "reason": "Authorized ECP proc-sampler documentation was appended after initial V9 transfer, so V9-r2 re-freezes the final shared documents and sampler artifacts. Prior snapshots remain immutable.",
+    "v8": {
+      "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v8.json",
+      "sha256": "08c2f82740151701246de56cbb076f210dc27c8df1850d67a72a372514819cb6",
+      "size_bytes": 11459
+    }
+  }
+}

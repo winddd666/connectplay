@@ -1,0 +1,105 @@
+{
+  "schema": "connectplay-strip-diagonal-compact-second-phase-plan-v1",
+  "authorized_host": "amax77",
+  "remote_root": "/home/amax/xzq",
+  "nice": 19,
+  "memory_floor_bytes": 137438953472,
+  "soft_stop_utc": "2026-09-06T15:59:00Z",
+  "hard_deadline_utc": "2026-09-06T16:00:00Z",
+  "no_delete_operations": true,
+  "cpu_partition": {
+    "root_compact_physical": [
+      0,
+      2,
+      3,
+      4,
+      15,
+      20
+    ],
+    "four_physical": [
+      1,
+      5,
+      6,
+      8,
+      9,
+      14
+    ],
+    "novel_physical": [
+      7,
+      10,
+      11,
+      12,
+      13,
+      17,
+      24,
+      25,
+      26,
+      27,
+      28,
+      31
+    ]
+  },
+  "cases": [
+    {
+      "revision": "r13",
+      "width": 12,
+      "order_seed": 1,
+      "seconds": 3540,
+      "physical_cpu": 15,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r13/deployment.json",
+      "deployment_sha256": "564884a34e113acf0185f7691313ae5234ec7c3c3a7a34f9cded69976ce3ebdb",
+      "archive_sha256": "c733f21d222aea67f4feb80647afecfe84bc50cfa5b0e4aa1922e94e3f123d8e"
+    },
+    {
+      "revision": "r14",
+      "width": 13,
+      "order_seed": 1,
+      "seconds": 3540,
+      "physical_cpu": 3,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r14/deployment.json",
+      "deployment_sha256": "fe5cdc458563cb03b260dabd44cfc07cb72a4ae94e5b12509435535d07d81635",
+      "archive_sha256": "e6154417d3b920b7acb83572a68421b78f219b212601df564d8264d5a51c0143"
+    },
+    {
+      "revision": "r15",
+      "width": 14,
+      "order_seed": 1,
+      "seconds": 3540,
+      "physical_cpu": 4,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r15/deployment.json",
+      "deployment_sha256": "49907c5b8685ecaf6620b99431b9d79a5aa2c77e279b8b98d192ff1461dc5313",
+      "archive_sha256": "fa64042641b780ce4d710161f7df7993613c1ae2cf8b9a9fbe48e65e9002c3d5"
+    },
+    {
+      "revision": "r16",
+      "width": 15,
+      "order_seed": 1,
+      "seconds": 3540,
+      "physical_cpu": 2,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r16/deployment.json",
+      "deployment_sha256": "fae4ab1544e8039c7622f24f16d1bbabc214ae887259c9d7cc58ce3538df7cad",
+      "archive_sha256": "e59a8db3503b3cdf6cede95dddf43ac4c58b8b3614a160a65b12269940bae220"
+    },
+    {
+      "revision": "r17",
+      "width": 16,
+      "order_seed": 1,
+      "seconds": 3540,
+      "physical_cpu": 0,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r17/deployment.json",
+      "deployment_sha256": "b533bde0e2efe5f0c486dc6a6dc91a66be116727931e4a963beeb59b452a3524",
+      "archive_sha256": "8be361873e8ae4c95a3a9e966baa085f869ae297ce6c1f337f36501b4ebc41f1"
+    },
+    {
+      "revision": "r18",
+      "width": 12,
+      "order_seed": 8,
+      "seconds": 3540,
+      "physical_cpu": 20,
+      "deployment": "certificates/defense-strip-diagonal-compact-v1/deployment-r18/deployment.json",
+      "deployment_sha256": "f23485c7af52af5177b654952bd0d0a50131d0f4b3150479db7b30860137aa4e",
+      "archive_sha256": "b777b3f2e25f8c921f287072a7e6e125f2258f007c08cd4d8313f28c584ac6d0"
+    }
+  ],
+  "boundary": "Every unknown remains inconclusive; every terminal proof requires independent cold replay."
+}

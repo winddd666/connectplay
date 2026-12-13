@@ -1,0 +1,23 @@
+{
+  "schema": "connectplay-ecp11-pairing128-amax-deployment-audit-v1",
+  "verified": true,
+  "deployment": "certificates/defense-strip-edge-coupled-v1/deployment-amax77-r2",
+  "manifest_sha256": "5c7e32767db302fd6790b579d1dde21b8973345b572eecc0f644fb86f40658a0",
+  "checks": {
+    "manifest_exact_files": true,
+    "remote_roots": true,
+    "target_identity": true,
+    "backend_acceptance": true,
+    "prototype_boundary": true,
+    "paired1447_gate": true,
+    "paired1447_manifest": true,
+    "resources": true,
+    "guardian_identity_and_deadline": true,
+    "guardian_liveness_in_controller": true,
+    "lane_self_registration": true,
+    "launcher": true,
+    "binary": true
+  },
+  "tool_sha256": "f56d4d5c4dd6b27175aece9ef853ee0595074937703faaca1f342fa15dd896eb",
+  "boundary": "This verifies the frozen local deployment only. It neither copies the bundle nor starts remote computation."
+}

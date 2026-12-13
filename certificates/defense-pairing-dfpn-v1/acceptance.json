@@ -1,0 +1,96 @@
+{
+  "schema": "connectplay-pairing-dfpn-acceptance-v1",
+  "verified": true,
+  "utc": "2026-09-05T19:56:34.727597+00:00",
+  "sources": {
+    "tools/local_game_pairing_dfpn.cpp": {
+      "sha256": "4cc4390615d19dee9419127c830b97718a6928212704d05074f5c62b3d3bab5c",
+      "bytes": 20077
+    },
+    "tools/residual_pairing.hpp": {
+      "sha256": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+      "bytes": 2213
+    },
+    "src/connectplay/wide_residual.py": {
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    "src/connectplay/pairing_residual.py": {
+      "sha256": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+      "bytes": 10727
+    },
+    "src/connectplay/strip_defense.py": {
+      "sha256": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2",
+      "bytes": 4168
+    },
+    "tools/solve_strip_pairing.py": {
+      "sha256": "7d27d9873a12d6d2aa6e3bcddd5c4cb6594d527190e41ab9cf10a5564a3304bd",
+      "bytes": 7842
+    },
+    "tools/run_strip_pairing_batch.py": {
+      "sha256": "8d9b0fe0a1c92b86f7a408144e76427a81709602206ecdf07623a67bfdcc3e27",
+      "bytes": 5195
+    },
+    "tests/test_pairing_dfpn.py": {
+      "sha256": "1fc872959b453b1e661603c4824a5657e7c15ff6e3cf8fe149c8454dedba4da0",
+      "bytes": 10426
+    }
+  },
+  "binary_sha256": "cb28f865559d5c306f361b402c6ace9a5f589ab7853df612f891d7e349ca2ec0",
+  "binary_bytes": 2563400,
+  "binary_build": [
+    "g++",
+    "-O2",
+    "-static",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "binary_file_description": "/home/xzq/projects/connectplay/certificates/defense-pairing-dfpn-v1/pairing-dfpn-static: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=00c93c00406c8b6ee761f77017d65b3487112304, for GNU/Linux 4.4.0, not stripped",
+  "tests": 20,
+  "tests_seconds": 26.038,
+  "four_cell_families": 32768,
+  "full_four_cell_proofs": 196608,
+  "independent_oracle": "original labelled LocalGame",
+  "independent_replay": "unchanged Python set/integer pairing checker",
+  "pairing_node_budgets_exhaustive": [
+    0,
+    32,
+    128
+  ],
+  "random_six_eight_families": 256,
+  "random_pairing_budgets": [
+    0,
+    1,
+    32,
+    128
+  ],
+  "zero_budget_old_dfpn_identical_fields_cases": 195,
+  "local_cpu_affinity": [
+    0,
+    1
+  ],
+  "test_outer_seconds": 119,
+  "junit_sha256": "dea0444beb87ca05bb905ab2da0abef265f2185c465133138ad1ff4dba1badc1",
+  "test_log_sha256": "31fd01fdd0d08349342a3918a9217564240724a9d9f1012ed31a8084a80def53",
+  "wrapper_controls": [
+    {
+      "name": "control-7-upper",
+      "result_sha256": "ec5f4372d973bbd0805d81d42b8b68f1e425bc7426eb0b1a82298705f0810e53",
+      "states": 16571,
+      "checked_states": 1048,
+      "native_seconds": 0.11590329499449581,
+      "pairing_leaves": 117
+    },
+    {
+      "name": "control-8-upper",
+      "result_sha256": "2a2265df65e95469c21815ef64ad24ef49bd1f94bd13d1465ee0afcaadcc979d",
+      "states": 677044,
+      "checked_states": 1801,
+      "native_seconds": 2.8267226699972525,
+      "pairing_leaves": 37506
+    }
+  ],
+  "unknown_is_not_exclusion": true
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "connectplay-strip-corner-single-lane-prelaunch-acceptance-v1",
+  "verified": true,
+  "source_archive_sha256": "a5db57cbc7ff191063d0c91617006eccc3ae3efd9e72ece372d732cf12de02ac",
+  "source_manifest_sha256": "7cdd5f2bbe718914e07e4e33805410247bb6ea85729a2899e8b159ec180fadaf",
+  "runner_sha256": "fea2de36bc66a5990eb9ae6b0aa8683a8a0a52371687cf55767aa0195d047a25",
+  "matrix_sha256": "323db77a6e5f882b963b120e97418fc28ba8fb98e2ad5bf5077a34af8ca7ea7d",
+  "inherited_r6_acceptance_sha256": "2df2dfdb3a2773335d749409b39aef9f12f8261bad876d12347a35e90c50ee7e",
+  "remote_runtime_control_cold_audit_sha256": "c6730ea1b8066a91b6c9b82c9aebef447f7ffd6e6dc340107172a7ced207d80a",
+  "changed_manifest_entries": [
+    "matrix.json",
+    "tools/run_strip_corner_pairing_manifest.py"
+  ],
+  "runner_diff": "--- \n+++ \n@@ -181,20 +181,13 @@\n             raise ValueError(f\"frozen source differs: {relative}\")\n     matrix = json.loads((source / \"matrix.json\").read_text())\n     cases = matrix.get(\"cases\", [])\n-    expected_configs = {\n-        (32, 0),\n-        (32, 1),\n-        (32, 8),\n-        (0, 0),\n-        (0, 1),\n-        (0, 8),\n-    }\n+    expected_configs = {(32, 8)}\n     actual_configs = {\n         (row.get(\"pairing_nodes\"), row.get(\"order_seed\")) for row in cases\n     }\n     if (\n         matrix.get(\"schema\") != \"connectplay-strip-corner-pairing-matrix-v1\"\n-        or len(cases) != 6\n+        or len(cases) != 1\n         or actual_configs != expected_configs\n         or any(\n             row.get(\"width\") != 11\n",
+  "case": {
+    "name": "width11-upper-nodes032-seed008",
+    "width": 11,
+    "corner": "upper",
+    "pairing_nodes": 32,
+    "order_seed": 8,
+    "max_states": 1000000000,
+    "seconds": 19800
+  },
+  "boundary": "One idle physical core required. Every previous host/path/resource/SMT/cleanup guard preserved. No width11 mathematical conclusion until terminal proof replay."
+}

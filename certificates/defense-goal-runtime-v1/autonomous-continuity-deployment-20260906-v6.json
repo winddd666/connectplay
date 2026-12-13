@@ -1,0 +1,438 @@
+{
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v6",
+  "recorded_utc": "2026-09-06T17:38:10Z",
+  "supersedes": {
+    "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v5.json",
+    "sha256": "c92d97c843dc10fd1c4c384431d76e0128dba307545ba9f3ce95be6b3fab7361",
+    "immutable": true
+  },
+  "authorization_boundary": {
+    "remote_host_alias": "amax77",
+    "remote_reported_hostname": "amax",
+    "remote_work_root": "/home/amax/xzq",
+    "final_hard_stop_utc": "2026-09-06T22:08:00Z",
+    "final_hard_stop_beijing": "2026-09-07T06:08:00+08:00",
+    "minimum_mem_available_bytes": 137438953472,
+    "minimum_disk_available_bytes": 107374182400,
+    "nice": 19,
+    "idle_physical_cpu_and_smt_sibling_guards": true,
+    "no_delete_operations": true,
+    "append_only_evidence": true
+  },
+  "quota_observation": {
+    "observed_utc": "2026-09-06T17:37:32.791957Z",
+    "remaining_percent": 11.0,
+    "reset_utc": "2026-09-06T22:08:00Z",
+    "warning_remaining_percent": 4,
+    "stop_new_model_directed_work_remaining_percent": 2,
+    "provisional": true,
+    "continuity_rule": "Detached OS jobs and the read-only watcher continue without a Codex turn; at 2% freeze model-directed exploration and documentation, while already-frozen jobs continue under their guards to terminal state or hard cutoff."
+  },
+  "machine_observations": {
+    "remote_amax77": {
+      "observed_utc": "2026-09-06T17:37:41.348043766Z",
+      "hostname": "amax",
+      "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+      "mem_available_bytes": 513809575936,
+      "mem_available_gib": 478.52245712280273,
+      "disk_available_bytes_at_work_root": 283495141376,
+      "disk_available_gib_at_work_root": 264.0255368947983,
+      "above_authorized_floors": true,
+      "provisional": true
+    },
+    "local": {
+      "observed_utc": "2026-09-06T17:37:32.873183597Z",
+      "hostname": "acrh",
+      "boot_id": "b250bedf-392c-4f83-8710-420415963cad",
+      "mem_available_bytes": 6445346816,
+      "disk_available_bytes_at_project": 179609391104,
+      "note": "The 128 GiB remote safety floor is enforced for amax77 deployments; this local reading is recorded only to make the snapshot machine-specific.",
+      "provisional": true
+    }
+  },
+  "quota_independent_recovery": {
+    "existing_companion": {
+      "path": "certificates/defense-goal-runtime-v1/quota-zero-readonly-recovery-companion-20260907-v1.json",
+      "sha256": "4ea9f33e0abb4a1e1007878edbd912149d389dd095ef95df70290cee449c9835"
+    },
+    "existing_document": {
+      "path": "docs/DEFENSE_GOAL_RECOVERY_READONLY_WATCHER_20260907.md",
+      "sha256": "eff36bfd39f62c073d120fcb2bf2fd8ba0ce71a0ff4033356f7514cfb717ab94"
+    },
+    "emergency_companion_v6": {
+      "path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V6.md",
+      "sha256": "cc1064ce4ad1e1321b5f4df47a5ba2f45177f2517c5ba0a91084b1122757efa5"
+    },
+    "watcher": {
+      "path": "tools/watch_amax77_authorized_metadata.py",
+      "sha256": "882581d43ccf4f1af96fa3ea6f28d5af7cde7b7317e940ee5438522b7a44f914",
+      "acceptance_sha256": "00a32475558021055800391bfbf1471609455f167e5e93d389690b56aa3f173d",
+      "deployment_sha256": "36a44b8153163b70b9fd53e5a460c5edc1569831d63dcecfc818f6bde392edaf",
+      "process": {
+        "pid": 1050652,
+        "ppid": 642,
+        "sid": 1050652,
+        "pgid": 1050652,
+        "start_ticks": 25488637,
+        "nice": 19,
+        "cpu_at_observation": 0
+      },
+      "local_run_root": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1",
+      "poll_interval_seconds": 180,
+      "polling_stop_no_later_than_utc": "2026-09-06T22:18:30Z",
+      "finalization_deadline_utc": "2026-09-06T22:20:00Z",
+      "remote_behavior": "read_only",
+      "latest_snapshot": {
+        "observed_utc": "2026-09-06T17:36:36.024675Z",
+        "path": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1/snapshots/snapshot-0014-20260906T173636.024675Z.json",
+        "sha256": "43d6a445e22c3c0997eebf03d181f75a636bebd8be2af5b825e99f7e71734b6d",
+        "inventory_items": 201,
+        "current_items": 201,
+        "fetched_this_poll": 0,
+        "read_errors": 0,
+        "skips_total": 0,
+        "provisional": true
+      }
+    }
+  },
+  "mathematical_frontier": {
+    "global_g7_status": "unresolved",
+    "paired_full_union_progression": [
+      {
+        "library_types": 671,
+        "population_cases": 61,
+        "sat_survivors": 13,
+        "unsat": 48,
+        "audit_sha256": "e3c3499980f126d967c13071405321c17224bce80a58baf7ebf2398acb819525"
+      },
+      {
+        "library_types": 679,
+        "population_cases": 61,
+        "sat_survivors": 10,
+        "unsat": 51,
+        "job_sha256": "c2e0de8f14d3aeefa2fba386de70f64a04735bd07441d0a6c343055563c067eb",
+        "audit_sha256": "602a6917d1919b4310806f64080f076985188ce6922415395f1a0d7619a073ba"
+      },
+      {
+        "library_types": 1410,
+        "population_cases": 61,
+        "sat_survivors": 9,
+        "unsat": 52,
+        "job_sha256": "4f6bad89f80ba0f79b5594ac7991c4758a18c730108a96aa104ea321277cbb08",
+        "audit_sha256": "63f72d50334ed4f8bd05dc797ae2388f8b090d62ae02162f174dd976f63970e7"
+      },
+      {
+        "library_types": 1419,
+        "population_cases": 61,
+        "sat_survivors": 6,
+        "unsat": 55,
+        "job_sha256": "cc4e6025ce4e39466b91558bb7efbcfd33e06af4364ed549c8307bf10fdd54a0",
+        "audit_sha256": "c0c51265a8347c7b84def4a464efef855646d770a77232329a695faf4295593d"
+      }
+    ],
+    "paired_current_iteration": {
+      "observed_utc": "2026-09-06T17:38:00Z",
+      "status": "cycle_02_exact24_attacker_cores_completed_for_all_6_current_survivors; next full-union refinement not yet accepted",
+      "cases": 6,
+      "exact24_unsafe": 6,
+      "summary_path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-02-exact24-r1/summary.json",
+      "summary_sha256": "6b74137f0f390ff1f1b60181f1c6278723d90e2308f6333d38c94769c473094c",
+      "provisional": true
+    },
+    "paired_boundary": "The six SAT rows are structural-library survivors, not LocalGame safety. New404-dependent UNSAT rows remain conditional on completion of the full404 source/tree/minimality cold audit; monotonic UNSAT logic otherwise applies.",
+    "width11_uniform_upper": {
+      "outcome": "unsafe",
+      "scope": "width-11 uniform-upper fixed periodic local model only",
+      "global_implication": "excludes this strategy family only",
+      "terminal_acceptance_v3_path": "certificates/defense-strip-corner-pairing-v1/remote-r7-width11-upper-terminal-acceptance-v3.json",
+      "terminal_acceptance_v3_sha256": "5457994271c1ecf36d5dc6f2ac149fd406e0eb1133290c5fced717e0d81e550c",
+      "full_certificate_replay_states": 24776,
+      "independent_physical_lines_checked": 1584,
+      "tamper_rejections": 7
+    },
+    "compact_r29_r30": {
+      "outcome": "unknown",
+      "conclusive": false,
+      "r29_status": "unknown_memory_limit",
+      "r30_status": "unknown_memory_limit",
+      "acceptance_path": "certificates/defense-strip-diagonal-compact-v1/final-audit-r29-r30-v2/acceptance.json",
+      "acceptance_sha256": "3a43c35dbd020bb7939af7f151bf9b1c03471f3e871c75b2cdbd4e3189ebd009"
+    }
+  },
+  "local_detached_streams": [
+    {
+      "name": "paired-new404-full-cold-audit",
+      "observed_utc": "2026-09-06T17:37:54.404133Z",
+      "provisional": true,
+      "processes": [
+        {
+          "role": "supervisor-shell",
+          "pid": 1016221,
+          "ppid": 642,
+          "sid": 1016221,
+          "pgid": 1016221,
+          "start_ticks": 24968158,
+          "nice": 5
+        },
+        {
+          "role": "timeout",
+          "pid": 1025480,
+          "ppid": 1016221,
+          "sid": 1016221,
+          "pgid": 1025480,
+          "start_ticks": 25140258,
+          "nice": 5
+        },
+        {
+          "role": "auditor",
+          "pid": 1025484,
+          "ppid": 1025480,
+          "sid": 1016221,
+          "pgid": 1025480,
+          "start_ticks": 25140259,
+          "nice": 19,
+          "cpu": 6
+        }
+      ],
+      "address_space_limit_bytes": 8589934592,
+      "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+      "minimization_checkpoint_files": 332,
+      "checkpoint_index_range": [
+        0,
+        331
+      ],
+      "total_minimization_items": 405,
+      "checkpoint_prefix_manifest_sha256": "652bd5a112a7a002bfce3c7717c0a8d5b0c97852b461ef4b3a390339aa4aa17e",
+      "latest_checkpoint_sha256": "88205bd1349637d72314d6e1c0e23a7e698458b2d5f6f5d8d44efdf8e56faaff"
+    },
+    {
+      "name": "triple-four-full785-domain-repair-main",
+      "observed_utc": "2026-09-06T17:37:54Z",
+      "provisional": true,
+      "job_sha256": "23b15b6021b9d006fb6fb401418ae57be0d87a9f8356845dbf4474c5589ae568",
+      "library_types": 785,
+      "tasks": 123,
+      "scheduled_domains": {
+        "triple": 113,
+        "four": 10
+      },
+      "frozen_source_binding_sha256": "840c5f82fa608699c59e21920793f62aaa8c64f7b3fda9b6805e08ddf8bbda66",
+      "runtime_acceptance_sha256": "a8bd94ca76a17c6a61048999c69a331f107fe5cd79a3efaa7a6ac7d54e31657e",
+      "completed_results_audits_lifecycles": 46,
+      "processes": [
+        {
+          "role": "timeout",
+          "pid": 1048373,
+          "ppid": 642,
+          "sid": 1048373,
+          "pgid": 1048373,
+          "start_ticks": 25459739,
+          "nice": 0
+        },
+        {
+          "role": "runner",
+          "pid": 1048374,
+          "ppid": 1048373,
+          "sid": 1048373,
+          "pgid": 1048373,
+          "start_ticks": 25459739,
+          "nice": 19,
+          "cpu": 4
+        },
+        {
+          "role": "session_guard",
+          "pid": 1048972,
+          "ppid": 642,
+          "sid": 1048972,
+          "pgid": 1048972,
+          "start_ticks": 25468167,
+          "nice": 19
+        }
+      ],
+      "output": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2"
+    },
+    {
+      "name": "triple-four-full785-domain-repair-supplemental-waiter",
+      "observed_utc": "2026-09-06T17:37:32Z",
+      "provisional": true,
+      "status": "waiting_for_cpu0_or2_or5_under10percent_twice; supplemental compute not launched",
+      "process": {
+        "pid": 1053047,
+        "ppid": 642,
+        "sid": 1053047,
+        "pgid": 1053047,
+        "start_ticks": 25518868,
+        "nice": 19
+      },
+      "supplemental_job_sha256": "7960432d371e1924f71b5db60872365aea7ed5a6025b812eac489b55b55b7ab7",
+      "deployment_sha256": "ebbfb93d14b1e4e951f0b4e6f0e78fd603e176e10a3338660f27bb9f02edf4f5",
+      "hard_cutoff_utc": "2026-09-06T22:08:00Z"
+    }
+  ],
+  "remote_detached_streams": [
+    {
+      "name": "novel-triple-full-audit",
+      "observed_utc": "2026-09-06T17:37:41.348043766Z",
+      "provisional": true,
+      "acceptance_sha256": "ff7e8d989f67fe01336abd1c9b257443ef2a70ac56ceddd511d5c7cbf62f54a6",
+      "controller": {
+        "pid": 2568965,
+        "ppid": 1,
+        "sid": 2568964,
+        "pgid": 2568964,
+        "start_ticks": 140646864,
+        "nice": 19
+      },
+      "current_audit": {
+        "pid": 2588463,
+        "ppid": 2568965,
+        "sid": 2588463,
+        "pgid": 2588463,
+        "start_ticks": 141158099,
+        "nice": 19,
+        "workers": 6
+      },
+      "latest_validated_checkpoint": {
+        "label": "0200",
+        "completed_case_records": 49,
+        "remaining_cases": 35,
+        "sha256": "f13ae9b1eb963b05b2a52b92624cff3aedb94d74230379e80a1bb49e3f5d2037",
+        "event_utc": "2026-09-06T16:59:02.512256Z"
+      },
+      "events_sha256_at_observation": "7623fb7ceb16822b7b1f11b869fc20b2e85c73374e4212a395022e152ab3e036",
+      "state": "/home/amax/xzq/connectplay-novel-full-audit-controller-v1-20260906-state-r1"
+    },
+    {
+      "name": "compact-strip-final-horizon-r25-r28",
+      "observed_utc": "2026-09-06T17:37:41.348043766Z",
+      "provisional": true,
+      "plan_sha256": "355e4729db0960557c3d07abdc8b601bacf65a0a3f2e54792fc6432f9bac2f9e",
+      "controllers": [
+        {
+          "stream": "r25",
+          "pid": 2566756,
+          "ppid": 1,
+          "sid": 2566756,
+          "pgid": 2566756,
+          "start_ticks": 140585092,
+          "nice": 19,
+          "cpu": 15,
+          "native_pid": 2576754,
+          "native_sid": 2576753
+        },
+        {
+          "stream": "r26",
+          "pid": 2566757,
+          "ppid": 1,
+          "sid": 2566757,
+          "pgid": 2566757,
+          "start_ticks": 140585092,
+          "nice": 19,
+          "cpu": 4,
+          "native_pid": 2573612,
+          "native_sid": 2573611
+        },
+        {
+          "stream": "r27",
+          "pid": 2566758,
+          "ppid": 1,
+          "sid": 2566758,
+          "pgid": 2566758,
+          "start_ticks": 140585092,
+          "nice": 19,
+          "cpu": 3,
+          "native_pid": 2574763,
+          "native_sid": 2574762
+        },
+        {
+          "stream": "r28",
+          "pid": 2566759,
+          "ppid": 1,
+          "sid": 2566759,
+          "pgid": 2566759,
+          "start_ticks": 140585092,
+          "nice": 19,
+          "cpu": 2,
+          "native_pid": 2573074,
+          "native_sid": 2573073
+        }
+      ],
+      "status": "running; no terminal lifecycle at observation",
+      "output_prefix": "/home/amax/xzq/connectplay-strip-diagonal-compact-v1-20260906-run-r"
+    },
+    {
+      "name": "four-incremental-rollover-v2",
+      "observed_utc": "2026-09-06T17:37:41.348043766Z",
+      "provisional": true,
+      "rollover_acceptance_sha256": "cb6a1f49107f6530ff2fe936efb2f6c46d2d6b1cf17301b011c5fbede408781a",
+      "r9": {
+        "controller": {
+          "pid": 2590683,
+          "ppid": 1,
+          "sid": 2590683,
+          "pgid": 2590683,
+          "start_ticks": 141246785,
+          "nice": 19
+        },
+        "supervisor": {
+          "pid": 2590541,
+          "ppid": 1,
+          "sid": 2590541,
+          "pgid": 2590541,
+          "start_ticks": 141244004,
+          "nice": 19,
+          "cpu": 1
+        },
+        "watched_smt_sibling": 33,
+        "run": "/home/amax/xzq/connectplay-four-batch-incremental-rollover-v2-r9-g02-20260906-1800-run"
+      },
+      "r10": {
+        "controller": {
+          "pid": 2590747,
+          "ppid": 1,
+          "sid": 2590747,
+          "pgid": 2590747,
+          "start_ticks": 141247838,
+          "nice": 19
+        },
+        "supervisor": {
+          "pid": 2590611,
+          "ppid": 1,
+          "sid": 2590611,
+          "pgid": 2590611,
+          "start_ticks": 141245319,
+          "nice": 19,
+          "cpu": 14
+        },
+        "watched_smt_sibling": 46,
+        "run": "/home/amax/xzq/connectplay-four-batch-incremental-rollover-v2-r10-g02-20260906-1800-run"
+      },
+      "first_new_result": {
+        "stream": "r9",
+        "rank": 247,
+        "status": "incremental_unsat",
+        "separation_rounds": 1450,
+        "new_clauses": 2376,
+        "proof_sha256": "0c561b5a45494b56c9befc62e266fd95214599c74fca096a4e844a86abc73480",
+        "cold_audit_sha256": "6293d025f3b33f0d2653849da204516d98f817c997dc7d33baeb473ad6c530f1"
+      },
+      "sat_scope_warning": "SAT means the finite stored old-clause baseline plus complete new518 avoidance, not full old267+new518 closure; UNSAT remains monotonic-valid."
+    },
+    {
+      "name": "width11-uniform-upper-r7",
+      "observed_utc": "2026-09-06T17:37:41.348043766Z",
+      "provisional": false,
+      "terminal": true,
+      "controller_pid": 2585956,
+      "controller_present": false,
+      "outcome": "unsafe",
+      "terminal_acceptance_v3_sha256": "5457994271c1ecf36d5dc6f2ac149fd406e0eb1133290c5fced717e0d81e550c"
+    }
+  ],
+  "immutability_notes": [
+    "This v6 path was created exclusively and does not edit v5 or either earlier companion.",
+    "Values that can change after their observation carry provisional=true and an observed_utc timestamp.",
+    "Terminal mathematical claims cite independently verified acceptance or audit hashes.",
+    "No process was signaled, stopped, migrated, or otherwise mutated while creating this snapshot."
+  ]
+}

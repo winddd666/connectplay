@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "release_path": "certificates/defense-local-capacity93-v1/releases/universe-000-capacity93-v1/release.json",
+      "release_sha256": "62e046fcfefa432422f8a9a98b614ace5d79208206fdc182ed4bca4abfad7b3f",
+      "target_identity_sha256": "232a4b64aad998f1a43ea4a602a4834ef12846e799126b2abaa249bb57bb5e61",
+      "status": "unsat",
+      "seconds": 0.0031831109954509884,
+      "unsat_target_core": [
+        320,
+        292,
+        1092
+      ],
+      "core_rebuilt_verified": true
+    },
+    {
+      "release_path": "certificates/defense-local-capacity94-v1/releases/universe-000-capacity95-v1/release.json",
+      "release_sha256": "6ff952c6be9e1cefdb0284d0619438a9947da4c30110727dca45d3549877cf15",
+      "target_identity_sha256": "676811cac68afc11b6533bc94c26f24b49756ce87301fa8830cba7fdc9022395",
+      "status": "unsat",
+      "seconds": 0.002564489986980334,
+      "unsat_target_core": [
+        1092,
+        292,
+        320
+      ],
+      "core_rebuilt_verified": true
+    }
+  ],
+  "scope": "Only whether one complete static pairing certifies every target in each exact family. UNSAT does not refute their already-proved adaptive defense or exclude other safe target families."
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "connectplay-boundary-capacity-evidence-manifest-v1",
+  "utc": "2026-09-05T19:40:50.509568+00:00",
+  "files": [
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-28/library.json.gz",
+      "bytes": 2387,
+      "sha256": "31709d4cc08a0220d296a4fc0d5b9850d3780acc665b877ae9ca9451f9d17d88"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-28/recombined.json.gz",
+      "bytes": 3125,
+      "sha256": "969d08f3096b1d3525fc823259325a4e538b19640074785bceed05f76be904e4"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-28/sources.json",
+      "bytes": 18045,
+      "sha256": "03deb4f37fb57375cf625e2217354ac2ca7c2537f5cb97eb1ba10dd9dc66a04f"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-28/summary.json",
+      "bytes": 1083,
+      "sha256": "1761bb5d4b0217177d1e9b42a465910cb4db37e890c10496bea28529abe4a9d5"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-30/library.json.gz",
+      "bytes": 2595,
+      "sha256": "1ae830ee0c715f452b136d90d35ccc35878c7f920e443c1d4cbcb9895811f49d"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-30/recombined.json.gz",
+      "bytes": 3035,
+      "sha256": "2b6279b868263b6ea6450d6a92ae9a314baacd9386332445c6b39900c216c967"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-30/sources.json",
+      "bytes": 22940,
+      "sha256": "7fa30e2d95607ab362d334ac1f26073f243889f10d0274ce371eb5ffaa5a3c9d"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-30/summary.json",
+      "bytes": 1080,
+      "sha256": "a812d89e2f588a6a78b9b63739980f4a9cff922b39ca7d5a8345b43e278e7a1e"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-32/library.json.gz",
+      "bytes": 2143,
+      "sha256": "072d80c4b996012cb3f1c95de4a5efe9f9f9f8f82957d7b11901e6966d3bbe1b"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-32/recombined.json.gz",
+      "bytes": 3233,
+      "sha256": "30f2cbc2234ae4a9735f51d9cf2b2af9419edb4d59be63b420ebfd289d322315"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-32/sources.json",
+      "bytes": 15921,
+      "sha256": "554e47e51c411b8ab1a0f703ca7ce242a2917edd2fb5d0c82985fdf56f05a3ae"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/area-32/summary.json",
+      "bytes": 1078,
+      "sha256": "28779622077d77a1dbc95eff98226b4859c91c917ac2f32253c152420a520ff2"
+    },
+    {
+      "path": "certificates/defense-boundary-analysis-v1/remote-results/results/artifact-manifest.json",
+      "bytes": 111972,
+      "sha256": "c3dccdf84a26a75d1c60f915335e0bd7bfc1a0da6ddfbc44bc336f56573dee5c"
+    },
+    {
+      "path": "certificates/defense-boundary-capacity-v1/area-28.json",
+      "bytes": 359681,
+      "sha256": "25a43be4a451f8b37f4d239a8bae501cbb4d065716965518b072124e29fa1050"
+    },
+    {
+      "path": "certificates/defense-boundary-capacity-v1/area-30.json",
+      "bytes": 384180,
+      "sha256": "5305dbc1d0fa84105a9adced6baef743240211379d4ed5e05e3b4aae11b0a81a"
+    },
+    {
+      "path": "certificates/defense-boundary-capacity-v1/area-32.json",
+      "bytes": 313795,
+      "sha256": "38ca864306aff9b16ac8ef9f9c4342ce3a489e3eab287d7d7f034b5ae51bcc78"
+    },
+    {
+      "path": "certificates/defense-boundary-capacity-v1/summary.json",
+      "bytes": 4623,
+      "sha256": "9abdbff20b5a69f4b93a1ffdb8cdca70bb2f7534a5741f76cba261a864fb9f00"
+    },
+    {
+      "path": "certificates/defense-boundary-followup-v1/new-safe-targets.json",
+      "bytes": 40314,
+      "sha256": "9cc64530a6b3bfeac429ff01968208869f6f52350c3062a9c7456e8d588b878d"
+    },
+    {
+      "path": "docs/DEFENSE_BOUNDARY_CAPACITY_V1.md",
+      "bytes": 5610,
+      "sha256": "c8ced29aa2b9fa9af60a901f9fbb870b3e498611b80d3810e132f8b569919fd6"
+    },
+    {
+      "path": "tools/audit_boundary_capacities.py",
+      "bytes": 14588,
+      "sha256": "5e5d230ea6edc37a1cbf55f36955711d0a95d4932a1f1aea738a97d2bef2eaea"
+    }
+  ],
+  "originals_retained": true,
+  "large_proofs_replayed": false,
+  "new_remote_jobs": false
+}

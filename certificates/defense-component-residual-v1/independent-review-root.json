@@ -1,0 +1,23 @@
+{
+  "reviewed": true,
+  "acceptance_sha256": "7c87eaffd407b99f2a860c6eebd577dbaed033d1a17699cfd8f139874d30693b",
+  "files": {
+    "src/connectplay/component_residual.py": "225b2db62aaedff0020036670ddc598dfec2fc9539dc3d8b0a49ce8ac9689c50",
+    "tools/residual_components.hpp": "7a3a83cb6514a6c6df9cba0f841d70cb1dfbf5af45529285164de095ddeb091d",
+    "tools/local_game_component_dfpn.cpp": "a821137a2a40c2abcc0bbf6caf34a77d6c818380dc90137167599d0012452e31",
+    "tests/test_component_residual.py": "084b5c15a501a5cc7a1a49a2a43aea682e44627d1fb46fdc2801289b806c4321"
+  },
+  "mathematical_review": [
+    "Every live target belongs to exactly one truly disjoint active component.",
+    "Each odd active component consumes one distinct actual neutral cell; the total even local budget cannot exceed exact empty_count.",
+    "Each subgame is Maker-first on an even board; an odd Breaker root has a spare real neutral to consume before applying immediate within-component responses.",
+    "Subgame counts strictly fall, so shared residual DAG states cannot create cycles."
+  ],
+  "implementation_review": [
+    "SmallGame uses independent labelled minimax and explicit <=8 even board validation; its unsafe or budget-unknown verdict rejects only this sufficient detector.",
+    "Native collector expands an actual complete winning subgame DAG for every proposed component and emits no verdict until collection succeeds.",
+    "Python independent set replay verifies partition, neutral accounting, parity, side, every opposing active/neutral move and rejects conflicting/unreachable rows."
+  ],
+  "testing_basis": "Agent bound 17 targeted tests, static and UBSan exhaustive controls, randomized small games and forged-safe rejection; root independently inspected mathematical and native/replayer code.",
+  "performance_conclusion": "n8 saves primary states but adds auxiliary minimax states and takes longer; six-case bounded ablation measures total wall time without assuming acceleration."
+}

@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-09-06T00:55:45.669101+00:00",
+  "live_api_read": true,
+  "remaining_percent": 38.0,
+  "window_minutes": 10080,
+  "source": "local Codex app-server account/rateLimits/read",
+  "snapshot_only": true,
+  "warning_remaining_percent": 15,
+  "stop_remaining_percent": 13,
+  "user_reserve_percent": 12
+}

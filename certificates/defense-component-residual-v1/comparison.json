@@ -1,0 +1,133 @@
+{
+  "verified": true,
+  "new_final_audit_sha256": "5aff6b998bca8fb46eefe810e1a1a31c90e481cd0ac33ad4005b411944c792d5",
+  "old_final_audit_sha256": "baa39f267e686daabec013cd6988f36885f29d30415e96903f7831d5dccb9bed",
+  "disabled_regressions": [
+    {
+      "width": 9,
+      "targets_sha256": "3484bb649618c644efed30c0d79e36fd14310f663f4c8aa5bf1b3c6f8e1770a8",
+      "old_result_sha256": "02af4ac81339cd6aefcd37fc47a9b67bb6c48f16872c896e96d0099b4430ac68",
+      "new_result_sha256": "d8c6d6e117cb3778fac1c51ce1cb3ca7f95ffaaf4a8ce54c0bbee0cc3fe20ab4",
+      "old_native_sha256": "3f07810d3ec0b9d726fab4d0740309e2badcc1719f8034118d4474decf2b0d84",
+      "new_native_sha256": "ad2da69d4db29af9b27f2f2801ff4c2adaa1866271e9be908b853828751abede",
+      "all_original_native_statistics_and_choices_exactly_equal": true,
+      "all_component_statistics_zero": true
+    },
+    {
+      "width": 10,
+      "targets_sha256": "fe122af30343a66b1d7b714272a847cd44383685c38992f719e963494bff970a",
+      "old_result_sha256": "c91ac3ed95a2130ed5794b97a4d3a56c0c70cd9e03078945efdf07ed6614e559",
+      "new_result_sha256": "825455dea0ea48f6558dc9f0d611635b41fcf63e5d9cadc6d4c19fc45f7c4443",
+      "old_native_sha256": "ab8464e2dfac9c445a7102113cecb38c929e6053d0e015939140a2ad17fa074d",
+      "new_native_sha256": "5bb7771a3b2f65ea3e4103a8206f73d7fc5bb29d888136b9eb4bacdbaa442fc9",
+      "all_original_native_statistics_and_choices_exactly_equal": true,
+      "all_component_statistics_zero": true
+    }
+  ],
+  "same_frozen_batch_comparisons": [
+    {
+      "width": 9,
+      "component_budget": 0,
+      "status": "unsafe",
+      "main_states": 1002314,
+      "auxiliary_small_game_states": 0,
+      "certificate_auxiliary_states": 0,
+      "proof_states": 2799,
+      "native_seconds": 2.3100524980109185,
+      "replay_seconds": 0.38669715099968016,
+      "whole_seconds": 2.7091404711827636,
+      "main_states_ratio": 1.0,
+      "native_time_ratio": 1.0,
+      "whole_time_ratio": 1.0,
+      "unknown_auxiliary_games": 0
+    },
+    {
+      "width": 9,
+      "component_budget": 128,
+      "status": "unsafe",
+      "main_states": 999352,
+      "auxiliary_small_game_states": 3449765,
+      "certificate_auxiliary_states": 1139,
+      "proof_states": 2799,
+      "native_seconds": 2.6866227379068732,
+      "replay_seconds": 0.3904314541723579,
+      "whole_seconds": 3.0864231130108237,
+      "main_states_ratio": 0.9970448382443027,
+      "native_time_ratio": 1.1630137151515831,
+      "whole_time_ratio": 1.139262856925003,
+      "unknown_auxiliary_games": 26277
+    },
+    {
+      "width": 9,
+      "component_budget": 8192,
+      "status": "unsafe",
+      "main_states": 988155,
+      "auxiliary_small_game_states": 1237113,
+      "certificate_auxiliary_states": 1695,
+      "proof_states": 2761,
+      "native_seconds": 2.5743341560009867,
+      "replay_seconds": 0.38486346090212464,
+      "whole_seconds": 2.970895790029317,
+      "main_states_ratio": 0.9858736882853077,
+      "native_time_ratio": 1.1144050441354165,
+      "whole_time_ratio": 1.096619323224785,
+      "unknown_auxiliary_games": 0
+    },
+    {
+      "width": 10,
+      "component_budget": 0,
+      "status": "unknown_state_limit",
+      "main_states": 50000001,
+      "auxiliary_small_game_states": 0,
+      "certificate_auxiliary_states": 0,
+      "proof_states": null,
+      "native_seconds": 217.05733611108735,
+      "replay_seconds": null,
+      "whole_seconds": 217.0581239759922,
+      "main_states_ratio": 1.0,
+      "native_time_ratio": 1.0,
+      "whole_time_ratio": 1.0,
+      "unknown_auxiliary_games": 0
+    },
+    {
+      "width": 10,
+      "component_budget": 128,
+      "status": "unknown_state_limit",
+      "main_states": 50000001,
+      "auxiliary_small_game_states": 18837564,
+      "certificate_auxiliary_states": 0,
+      "proof_states": null,
+      "native_seconds": 235.94484286685474,
+      "replay_seconds": null,
+      "whole_seconds": 235.9454817478545,
+      "main_states_ratio": 1.0,
+      "native_time_ratio": 1.0870162100676524,
+      "whole_time_ratio": 1.087015207843367,
+      "unknown_auxiliary_games": 144359
+    },
+    {
+      "width": 10,
+      "component_budget": 8192,
+      "status": "unknown_state_limit",
+      "main_states": 50000001,
+      "auxiliary_small_game_states": 8293059,
+      "certificate_auxiliary_states": 0,
+      "proof_states": null,
+      "native_seconds": 234.33813600614667,
+      "replay_seconds": null,
+      "whole_seconds": 234.33893602411263,
+      "main_states_ratio": 1.0,
+      "native_time_ratio": 1.0796139868141348,
+      "whole_time_ratio": 1.0796137538258268,
+      "unknown_auxiliary_games": 0
+    }
+  ],
+  "conclusion": "No measured wall-time gain or newly solved width in this ablation; retain the verified sufficient mechanism, use budget zero for the present strip solver.",
+  "timing_scope": "Single bounded batch on idle CPUs; these are observed costs, not universal performance guarantees.",
+  "bounded_retry_cache_followup": {
+    "implemented": false,
+    "rationale": "Budget 128 repeated many unresolved exact small games; 8192 completed and cached their truths with less auxiliary work.",
+    "semantics": "A future optional cache may remember only that a given full small-game key exhausted budget b, and skip the sufficient test for an equal/smaller budget. It must never label the game unsafe or make a parent proof/disproof; completed truth lookup comes first, and larger budgets remain eligible.",
+    "deployment_recommendation": "Do not prioritize another strip batch: budget 8192 had zero unresolved auxiliary games and was still slower."
+  }
+}

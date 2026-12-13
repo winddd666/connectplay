@@ -1,0 +1,82 @@
+{
+  "finished_utc": "2026-09-05T18:37:35.627697+00:00",
+  "passed": 18,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 11.302,
+  "four_cell_families": 32768,
+  "native_builds_checked": 2,
+  "full_four_cell_proofs_checked": 65536,
+  "random_six_eight_games": 192,
+  "core_files_unchanged": true,
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "timeout_triggered": false,
+  "finding": "no soundness discrepancy found in the audited scope",
+  "source_hashes": [
+    {
+      "path": "tools/local_game_wide_residual.cpp",
+      "sha256": "d4ccf2d2a69a3773f36f6c677876a52f0f11a9b723d2f1d1a04393ff0eccd3b8",
+      "bytes": 12467
+    },
+    {
+      "path": "src/connectplay/wide_residual.py",
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    {
+      "path": "tests/test_wide_residual.py",
+      "sha256": "3e5aa4e06bafe5e1a16ba057365b6c7bfd1e85f5d2baf5b3fd5e0d5a7eb868f3",
+      "bytes": 11416
+    },
+    {
+      "path": "certificates/defense-strip-literature-v1/wide-residual-control",
+      "sha256": "e1890faf0b88d2ba9f25dea567a81122b8c1b145ce8b2bc81b35c550083fe6a4",
+      "bytes": 50424
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "audit-inputs.json",
+      "bytes": 1036,
+      "sha256": "f1ad518d0ea36cd6b2363f7520f8097236a152991ae290fd5f56768fd39360e9"
+    },
+    {
+      "path": "junit-run01.xml",
+      "bytes": 2755,
+      "sha256": "0df52466e6058bf93512b9cb28f636c4b319996c246a5faa7ae094fc4876847b"
+    },
+    {
+      "path": "pytest-basetemp-run01/wide-residual/wide-residual-ubsan",
+      "bytes": 176488,
+      "sha256": "488e79caaa1f99d47b55d13ab6fb82e6eb8a43c48eed20926ebc8dcc473a9674"
+    },
+    {
+      "path": "pytest-run01.log",
+      "bytes": 984,
+      "sha256": "dfc12e7a664c3a2d4ba4c6400622fde9602eaaa506969f37c4be402010194f16"
+    },
+    {
+      "path": "source/local_game_wide_residual.cpp",
+      "bytes": 12467,
+      "sha256": "d4ccf2d2a69a3773f36f6c677876a52f0f11a9b723d2f1d1a04393ff0eccd3b8"
+    },
+    {
+      "path": "source/test_wide_residual.py",
+      "bytes": 11416,
+      "sha256": "3e5aa4e06bafe5e1a16ba057365b6c7bfd1e85f5d2baf5b3fd5e0d5a7eb868f3"
+    },
+    {
+      "path": "source/wide-residual-control",
+      "bytes": 50424,
+      "sha256": "e1890faf0b88d2ba9f25dea567a81122b8c1b145ce8b2bc81b35c550083fe6a4"
+    },
+    {
+      "path": "source/wide_residual.py",
+      "bytes": 8106,
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f"
+    }
+  ]
+}

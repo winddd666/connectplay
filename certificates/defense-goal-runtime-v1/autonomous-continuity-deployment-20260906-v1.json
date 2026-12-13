@@ -1,0 +1,55 @@
+{
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v1",
+  "recorded_utc": "2026-09-06T15:34:30Z",
+  "final_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "final_hard_stop_asia_shanghai": "2026-09-07T06:08:00+08:00",
+  "quota_remaining_percent_at_last_live_read": 18,
+  "remote_memavailable_gib_at_last_read": 609.5,
+  "streams": [
+    {
+      "name": "compact-strip-final-horizon",
+      "host": "amax77",
+      "controller_pids": [2566756, 2566757, 2566758, 2566759, 2566760, 2566761],
+      "controller_ppid": 1,
+      "revisions": ["r25", "r26", "r27", "r28", "r29", "r30"],
+      "state_pattern": "/home/amax/xzq/connectplay-strip-diagonal-compact-handoff-rNN-v1",
+      "plan_sha256": "355e4729db0960557c3d07abdc8b601bacf65a0a3f2e54792fc6432f9bac2f9e"
+    },
+    {
+      "name": "four-triple-incremental-r9",
+      "host": "amax77",
+      "controller_pid": 2568402,
+      "controller_ppid": 1,
+      "state": "/home/amax/xzq/connectplay-four-batch-incremental-autocontroller-v1-20260906-r9",
+      "builder_manifest_sha256": "5ac90252ff2bb161ae5538b722759fca3dc8b3975c7f948ba2e62d2a9f6c07f8"
+    },
+    {
+      "name": "four-incremental-tail-r10",
+      "host": "amax77",
+      "controller_pid": 2568404,
+      "controller_ppid": 1,
+      "state": "/home/amax/xzq/connectplay-four-batch-incremental-autocontroller-v1-20260906-r10",
+      "builder_manifest_sha256": "fdc0461dd02a55230b3263e8bc555994fee24f58b1a8d1054827a20e85f3725c"
+    },
+    {
+      "name": "novel-triple-full-audit",
+      "host": "amax77",
+      "controller_pid": 2568965,
+      "controller_ppid": 1,
+      "state": "/home/amax/xzq/connectplay-novel-full-audit-controller-v1-20260906-state-r1",
+      "deployment_sha256": "d58b5c934c379cd6b98ff688d08aaa4620ef2b7de3cfcdc28b4190839d4f706e",
+      "acceptance_sha256": "ff7e8d989f67fe01336abd1c9b257443ef2a70ac56ceddd511d5c7cbf62f54a6"
+    },
+    {
+      "name": "paired-404-full-cold-audit",
+      "host": "local",
+      "controller_pid": 1016221,
+      "controller_session_id": 1016221,
+      "logical_cpu": 6,
+      "state": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+      "launcher_sha256": "db04d3c5eda712cefdaa8f49277b7ece55a11dfd44ea3adeb1d2c76efaf11e5b"
+    }
+  ],
+  "continuity_claim": "All listed streams persist state independently of the active Codex turn. Each has a hard deadline or a supervising timeout no later than the authorization cutoff.",
+  "no_delete_operations": true
+}

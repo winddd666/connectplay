@@ -1,0 +1,65 @@
+{
+  "schema": "connectplay-strip-corner-left-terminal-acceptance-v1",
+  "created_utc": "2026-09-06T17:36:05.394343+00:00",
+  "verified": true,
+  "status": "unsafe",
+  "mathematical_scope": "width-11 four-row uniform-left fixed periodic local game",
+  "visited": 463,
+  "replayed_states": 241,
+  "independent_physical_lines_checked": 1584,
+  "case_result_sha256": "cf85c1c545fe21e368d42c9755973e92d406d15361375c12774b957901812386",
+  "case_cold_audit_sha256": "ad4355f7f2636b032f064f678643a957cf980eb8409653f6bfae3eb43e9f218c",
+  "control_cold_audit_sha256": "ba74d255cb6affaedad46bc4bbbfd07fe7876b4151d07731c20889320d2dc530",
+  "prelaunch_acceptance_sha256": "5ef99a31366e149549816ca3aa02eb21e50380a452fcb94ab589f35224d59eb7",
+  "package_archive_sha256": "13a9bff833e1049b8c2d9ff0393d552e02fe8eda6f4aa5047ca573ede8151047",
+  "package_manifest_sha256": "b96b930af2b4fa1106de474d9527a3f936a1495414751961dd0e1b2ea5fc56a9",
+  "raw_collection": {
+    "batch-summary.json": "d2f5213b1f3cadf48fc25589249d4d84f6e9f74fdaaf9527f3118ba020522742",
+    "control-width09-left-nodes032-seed008/config.json": "33496c97c86ce991605eaf0c8df94024054bc7df42a0ffd252efc3ceb1ce4f78",
+    "control-width09-left-nodes032-seed008/geometric-coverage.json": "353db0810a5b2d7fd6ab114d6f62cfc93f9c6229a89cb5cbda584073dc958744",
+    "control-width09-left-nodes032-seed008/native-output.json.gz": "4a0114469f797cafbe69ca5520d78b77893dbe2985ec0a987545b249f3ac8025",
+    "control-width09-left-nodes032-seed008/native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "control-width09-left-nodes032-seed008/result.json": "d0bc7cb9e2dcabcdf6e1ad3de20e7d04c002d7f6550b6aaa428e3ec99f319e58",
+    "control-width09-left-nodes032-seed008-lifecycle.json": "28b005538d46ea089f9e793ec56d5ef3b5e308644f829dd803dfe2b056049cdf",
+    "control-width09-left-nodes032-seed008.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "control-width09-left-nodes032-seed008.stdout": "0ad44b14fe1b0cde6b9d3be6b6243f9591fb207d1b9a666173799996fa533ee7",
+    "events.jsonl": "a7b42cc5552f1359e8b261e55b90c5850e596bc31fd72a78f2d84b05d8164ce7",
+    "runtime-import.json": "b1dd20864bb2a048c97f4db18346cc64f44e87b2989226331ca7941f968977b9",
+    "width11-left-nodes032-seed008/config.json": "38796f66a1ad239d0c6a84396dd990c27113fdc881482488c2aba41f9bd37da7",
+    "width11-left-nodes032-seed008/geometric-coverage.json": "072d3b9bd5f51c875fde4a0d5fb437f8a5a5482f75b882387316e7f2e5f558a2",
+    "width11-left-nodes032-seed008/native-output.json.gz": "81b137ab97ec0afc83c847b0c51b1531a3670f77be3efbb37ba9e02e728e351b",
+    "width11-left-nodes032-seed008/native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "width11-left-nodes032-seed008/result.json": "cf85c1c545fe21e368d42c9755973e92d406d15361375c12774b957901812386",
+    "width11-left-nodes032-seed008-lifecycle.json": "c258c6783e2df00d9c85d4e73e0e8170eaca873203b74bcaf25d48e6e5c3e4d9",
+    "width11-left-nodes032-seed008.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "width11-left-nodes032-seed008.stdout": "a6b7cf00afe9f7d96ab505d1cd500cac587ecbcc331575f6c5d1c578b21fda27"
+  },
+  "raw_collection_digest": "7b5db4ce8f2c8f6e979fd63ecaab0870849389e275ee208449c8f6ff8a34eee1",
+  "resource_launch": {
+    "event": "portfolio_launch",
+    "utc": "2026-09-06T17:34:17.275893+00:00",
+    "cpus": [
+      23
+    ],
+    "cpu_busy": {
+      "23": 0.0,
+      "55": 0.0
+    },
+    "memory_available": 518368665600,
+    "disk_available": 283495227392
+  },
+  "lifecycle": {
+    "case": "width11-left-nodes032-seed008",
+    "cpu": 23,
+    "sibling_cpu": 55,
+    "pid": 2595888,
+    "exit_code": 0,
+    "finish_reason": "completed",
+    "elapsed_seconds": 0.366,
+    "result_sha256": "cf85c1c545fe21e368d42c9755973e92d406d15361375c12774b957901812386",
+    "direct_child_reaped": true,
+    "process_group_cleared": true
+  },
+  "auditor_sha256": "8300ea41596e459b34357e7a11bffc5ab861bc949b4c07b628464481749525d4",
+  "boundary": "The checked attack certificate excludes only this fixed local family. It is not an unrestricted global Maker strategy and does not settle G7."
+}

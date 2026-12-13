@@ -1,0 +1,30 @@
+{
+  "schema": "connectplay-strip-corner-uniform-width11-closure-v1",
+  "created_utc": "2026-09-06T17:36:55.564823+00:00",
+  "verified": true,
+  "width": 11,
+  "direct_terminal_exclusions": {
+    "upper": "5457994271c1ecf36d5dc6f2ac149fd406e0eb1133290c5fced717e0d81e550c",
+    "left": "00a6a9bb667a4ce3686fe09d935f83439d1e16b440f142da583e7a5462e5c5f4"
+  },
+  "reflection_audit_sha256": "551f1f75c4cb6966fa05cb7d38a57d28f4147d2a776c070a884bb3ed41745550",
+  "transferred_exclusions": {
+    "lower": {
+      "source": "upper",
+      "map": "vertical_reflection: (x,y) -> (x,3-y)"
+    },
+    "right": {
+      "source": "left",
+      "map": "horizontal_reflection: (x,y) -> (10-x,y)"
+    }
+  },
+  "outcomes": {
+    "upper": "unsafe",
+    "lower": "unsafe",
+    "left": "unsafe",
+    "right": "unsafe"
+  },
+  "conclusion": "All four uniform corner assignments in the width-11 by 4 fixed rectangular periodic local family are excluded.",
+  "boundary": "This closes the four uniform corner choices only. Nonuniform periodic corner patterns, other target assignments, and global adaptive defenses remain open.",
+  "auditor_sha256": "b3aa4eda9fd85f41a84fea4d844459f1f5d74a8f5bba425ed1d5ea78455b37aa"
+}

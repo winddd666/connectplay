@@ -1,0 +1,27 @@
+{
+  "schema": "connectplay-ecp11-pairing128-prototype-audit-v2",
+  "prototype_original_acceptance_sha256": "ae2249943fb0ea7db2add2028b8bece634baea5ac4bc3e5455f840dc8794c047",
+  "verified": true,
+  "run": "certificates/defense-strip-edge-coupled-v1/width11-pairing128-prototype-v1.json",
+  "run_sha256": "709aabccd8049452351aef4148bd636a0935c9b59e6d1f03e3ef39da7eddc9c9",
+  "acceptance_sha256": "1622f9283c15aeef288b0f0f626aca7f482769df84f00e2561b3cfdbf4834ea1",
+  "checks": {
+    "acceptance": true,
+    "tamper_rejections": true,
+    "native_binding": true,
+    "target_binding": true,
+    "coverage": true,
+    "budget": true,
+    "unknown_boundary": true,
+    "clean_exit": true,
+    "scheduling_deviation_disclosed": true
+  },
+  "status": "unknown_memory_limit",
+  "elapsed_seconds": 182.323,
+  "visited": 5574720,
+  "proof_checked": false,
+  "scheduling_deviation": "certificates/defense-strip-edge-coupled-v1/width11-prototype-scheduling-deviation-v1.json",
+  "scheduling_deviation_sha256": "95d9a29ada314d4cdbe604380ea53f55294f324c40b8ac533792e8614c42cff1",
+  "tool_sha256": "fc35d59e4f8a5ddf0d33a17dab00fcc98f7b4edfc6203a9816a11ef8690e5372",
+  "boundary": "The run is a verified unknown caused by its 4 GiB address-space limit; no game result is claimed."
+}

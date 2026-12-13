@@ -1,0 +1,7259 @@
+{
+  "verified": true,
+  "reviewed_sources": {
+    "src/connectplay/periodic_capacity_highs.py": "6ea87394b9e35e37e178f4708050f4c1d9f3326a71907b4e33afb729146079b1",
+    "src/connectplay/periodic_capacity.py": "1eb6b4706d66304df3c5748aaa49fa243dcafe13ff0bc2326428959da8f12eb6",
+    "tools/check_capacity89_periodic_bound.py": "3820509c6a7676fcd875af1c4f50f8aced3a0c9d00124cf5f083af1c0965065b",
+    "tools/run_periodic_highs_batch.py": "3bcbc181c6cc9265e97194671075adec3285078e2857b8f4132fc5a17f883622",
+    "tools/run_periodic_bound_batch.py": "f73e302a834556b4d6d231ee3594c5162010d38eec966af92e7ad546d35ea291"
+  },
+  "review_source_sha256": "12112530a46cdfad32fefc8b6c72eb48a76abf5fa1e313dbc61c167dd829968f",
+  "case_count": 64,
+  "actual_assignments_checked": 4096,
+  "cases_with_multiplicity": 58,
+  "reports": [
+    {
+      "case": 0,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.16666666666666666,
+        0.8333333333333334,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 1,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        1.0,
+        1.0,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 2,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.5,
+        0.5,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 3,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 4,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.5,
+        0.16666666666666666,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          15,
+          4
+        ],
+        "density_upper_bound": [
+          15,
+          16
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 7
+    },
+    {
+      "case": 5,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.8333333333333334,
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "kind_maxima": [
+          [
+            13,
+            6
+          ],
+          [
+            17,
+            12
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          65,
+          12
+        ],
+        "density_upper_bound": [
+          65,
+          48
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 6,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        1.0,
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 7,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.5,
+        0.6666666666666666,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 8,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          27,
+          4
+        ],
+        "density_upper_bound": [
+          27,
+          16
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 9,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        1.0,
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          7,
+          1
+        ],
+        "density_upper_bound": [
+          7,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 10,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.6666666666666666,
+        0.0,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          9,
+          2
+        ],
+        "density_upper_bound": [
+          9,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 11,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.8333333333333334,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "kind_maxima": [
+          [
+            17,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          20,
+          3
+        ],
+        "density_upper_bound": [
+          5,
+          3
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 12,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5,
+        0.16666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 13,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.8333333333333334,
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          9,
+          2
+        ],
+        "density_upper_bound": [
+          9,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 14,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.3333333333333333,
+        0.6666666666666666,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 15,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.3333333333333333,
+        1.0,
+        0.16666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 16,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 17,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          9,
+          2
+        ],
+        "density_upper_bound": [
+          9,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 18,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.6666666666666666,
+        1.0,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 19,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.6666666666666666,
+        1.0,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 20,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.8333333333333334,
+        0.0,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            7,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          27,
+          4
+        ],
+        "density_upper_bound": [
+          27,
+          16
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 21,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.8333333333333334,
+        0.3333333333333333,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 22,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        0.5,
+        1.0,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 23,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        1.0,
+        0.3333333333333333,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "kind_maxima": [
+          [
+            31,
+            12
+          ],
+          [
+            11,
+            4
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          13,
+          2
+        ],
+        "density_upper_bound": [
+          13,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 24,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 25,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.16666666666666666,
+        0.0,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 26,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.16666666666666666,
+        1.0,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 27,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.8333333333333334,
+        1.0,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          3,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 28,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        1.0,
+        0.5,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            5,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          23,
+          4
+        ],
+        "density_upper_bound": [
+          23,
+          16
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 29,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 30,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.6666666666666666,
+        1.0,
+        0.16666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          11,
+          2
+        ],
+        "density_upper_bound": [
+          11,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 31,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        0.16666666666666666,
+        0.5,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 32,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.5,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 33,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        1.0,
+        0.3333333333333333,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          7,
+          1
+        ],
+        "density_upper_bound": [
+          7,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 34,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.3333333333333333,
+        0.5,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 7
+    },
+    {
+      "case": 35,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.8333333333333334,
+        0.3333333333333333,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          17,
+          3
+        ],
+        "density_upper_bound": [
+          17,
+          12
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 36,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.0,
+        0.6666666666666666,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 37,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.6666666666666666,
+        1.0,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          7,
+          1
+        ],
+        "density_upper_bound": [
+          7,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 38,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        1.0,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 39,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.16666666666666666,
+        0.5,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 40,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.16666666666666666,
+        0.8333333333333334,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 41,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.8333333333333334,
+        1.0,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 42,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.0,
+        0.8333333333333334,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 43,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.0,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 44,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "kind_maxima": [
+          [
+            7,
+            6
+          ],
+          [
+            11,
+            6
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          19,
+          4
+        ],
+        "density_upper_bound": [
+          19,
+          16
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 45,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 46,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        1.0,
+        0.16666666666666666,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          5,
+          1
+        ],
+        "density_upper_bound": [
+          5,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 47,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        0.16666666666666666,
+        0.3333333333333333,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          15,
+          2
+        ],
+        "density_upper_bound": [
+          15,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 48,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        0.5,
+        0.0,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 49,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.5,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 50,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.3333333333333333,
+        0.16666666666666666,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          101,
+          12
+        ],
+        "density_upper_bound": [
+          101,
+          48
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 51,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.0,
+        0.3333333333333333,
+        0.0,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 52,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          7,
+          1
+        ],
+        "density_upper_bound": [
+          7,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 53,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.6666666666666666,
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "kind_maxima": [
+          [
+            5,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          35,
+          6
+        ],
+        "density_upper_bound": [
+          35,
+          24
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 3,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 54,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        0.16666666666666666,
+        1.0,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 55,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              -2,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          11,
+          2
+        ],
+        "density_upper_bound": [
+          11,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 56,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.5
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 6
+    },
+    {
+      "case": 57,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        1.0,
+        0.0,
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          3,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 58,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          3,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          4
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 59,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.8333333333333334,
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "kind_maxima": [
+          [
+            4,
+            3
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          17,
+          3
+        ],
+        "density_upper_bound": [
+          17,
+          12
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 60,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.16666666666666666,
+        0.0,
+        0.0,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "upper_bound": [
+          4,
+          1
+        ],
+        "density_upper_bound": [
+          1,
+          1
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 9
+    },
+    {
+      "case": 61,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.6666666666666666,
+        1.0,
+        0.6666666666666666,
+        1.0
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "kind_maxima": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          6,
+          1
+        ],
+        "density_upper_bound": [
+          3,
+          2
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 62,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.8333333333333334,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "kind_maxima": [
+          [
+            17,
+            12
+          ],
+          [
+            13,
+            12
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "upper_bound": [
+          29,
+          6
+        ],
+        "density_upper_bound": [
+          29,
+          24
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 1,
+      "exact_three_copy_maximum": 12
+    },
+    {
+      "case": 63,
+      "actual_policy_line_sets": [
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -3,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              -2,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "floating_weight_proposal": [
+        0.3333333333333333,
+        0.16666666666666666,
+        0.8333333333333334,
+        0.6666666666666666
+      ],
+      "certificate": {
+        "line_count": 4,
+        "weights": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "kind_maxima": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "maximizing_policies": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "upper_bound": [
+          9,
+          2
+        ],
+        "density_upper_bound": [
+          9,
+          8
+        ],
+        "claim": "Any periodic assignment, and upper density on growing rectangular windows for arbitrary assignments, from these declared target abilities"
+      },
+      "max_folded_multiplicity": 2,
+      "exact_three_copy_maximum": 12
+    }
+  ],
+  "scope": "Independent finite translated-set controls of exact weight recovery; not a claim about any new local-game policy or LP optimality"
+}

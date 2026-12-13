@@ -1,0 +1,130 @@
+{
+  "verified": true,
+  "universe_catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+  "equivalence": "Exact same labelled candidate target masks and total line multiplicities; scalar capacity objective and local game identical, while direction-specific vectors remain separately recorded",
+  "classes": [
+    {
+      "representative_universe": 0,
+      "equivalent_universes": [
+        0,
+        7
+      ],
+      "identity_sha256": "e3972433deade2514e60bc294f22328627cfb689b75e36af8b26bda328c62aff"
+    },
+    {
+      "representative_universe": 1,
+      "equivalent_universes": [
+        1,
+        6
+      ],
+      "identity_sha256": "bfa38347c68884bb5a557ecb0dff000f5b8a5860d03be8b40f4dcbec80147ec6"
+    },
+    {
+      "representative_universe": 2,
+      "equivalent_universes": [
+        2,
+        9
+      ],
+      "identity_sha256": "0d1b1d341475115962844a6c9d910ac0ca7bdb075a372beb4d041889024c01c2"
+    },
+    {
+      "representative_universe": 3,
+      "equivalent_universes": [
+        3,
+        4
+      ],
+      "identity_sha256": "944f1646fc4f67dfd14352475f81324c3386ded633292a9ae3e8456c74260bfa"
+    },
+    {
+      "representative_universe": 5,
+      "equivalent_universes": [
+        5,
+        10
+      ],
+      "identity_sha256": "1d871ff09704f6e32e764bba7b273bcaf2d715e77111bc23a2573f7fa7af5341"
+    },
+    {
+      "representative_universe": 8,
+      "equivalent_universes": [
+        8
+      ],
+      "identity_sha256": "7c233e6ba8ffb6ed8d653bb5d8d2d495d7db34dc1bc0704b9785b1ffc50c384a"
+    },
+    {
+      "representative_universe": 11,
+      "equivalent_universes": [
+        11,
+        15
+      ],
+      "identity_sha256": "667ec413ae00703c6e16c76fedc0d7f2c75d7ccdae85542c29e8577057c3111a"
+    },
+    {
+      "representative_universe": 12,
+      "equivalent_universes": [
+        12,
+        16
+      ],
+      "identity_sha256": "c857a2a21a22700d11a4915b4e7469c7c6a80fe44e75ddec8953d8f34e32733b"
+    },
+    {
+      "representative_universe": 13,
+      "equivalent_universes": [
+        13
+      ],
+      "identity_sha256": "442defe63c7213b3c462e1935dcd03be61fa52ebaa3595b1f51a60c74b4dc8ff"
+    },
+    {
+      "representative_universe": 14,
+      "equivalent_universes": [
+        14,
+        17
+      ],
+      "identity_sha256": "d29e7abbbe77116b3029a760e89ba8c8ac6c726acb1c369e54255534aff6a1a4"
+    },
+    {
+      "representative_universe": 18,
+      "equivalent_universes": [
+        18,
+        20
+      ],
+      "identity_sha256": "781e22727e190067584d2e47fb6e3553385bdeb40b1d6b2f0c0677d899d9ae09"
+    },
+    {
+      "representative_universe": 19,
+      "equivalent_universes": [
+        19
+      ],
+      "identity_sha256": "68b350544ddf3b2e5138bd3ac7cb49e1887b99dc9b48ed8f73dd454aebf48b2f"
+    },
+    {
+      "representative_universe": 21,
+      "equivalent_universes": [
+        21,
+        26
+      ],
+      "identity_sha256": "2e8aa12245e4bfd2907182663b9fde54f96565a602b30c54167543d8086378f9"
+    },
+    {
+      "representative_universe": 22,
+      "equivalent_universes": [
+        22
+      ],
+      "identity_sha256": "5407e6798ce9d1c817916248759626b0558ea39c08225b36324a34be66d54836"
+    },
+    {
+      "representative_universe": 23,
+      "equivalent_universes": [
+        23,
+        25
+      ],
+      "identity_sha256": "e2ec1d9f5d746419fcb362577e13784d1710d30f7575fe28c8327032d2adceab"
+    },
+    {
+      "representative_universe": 24,
+      "equivalent_universes": [
+        24
+      ],
+      "identity_sha256": "a01c868f463eba7955147901eb32ada6f7151654f89e164285b34823fc50f0a9"
+    }
+  ]
+}

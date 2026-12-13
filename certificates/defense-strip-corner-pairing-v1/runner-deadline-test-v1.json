@@ -1,0 +1,9 @@
+{
+  "schema": "connectplay-strip-corner-runner-deadline-test-v1",
+  "verified": true,
+  "runner_sha256": "af7c3924564c1f96a17cda680a21b550e81e1ac53126d7b62c4c000b127ef5e5",
+  "case": "Owned subprocess ignores SIGTERM; 30-second requested grace is clamped to 0.2-second hard stop",
+  "exit_code": -9,
+  "elapsed_seconds": 0.20110688501154073,
+  "process_group_absent": true
+}

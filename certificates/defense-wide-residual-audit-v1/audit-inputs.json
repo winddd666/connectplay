@@ -1,0 +1,35 @@
+{
+  "started_utc": "2026-09-05T18:29:19.452761+00:00",
+  "files": [
+    {
+      "path": "tools/local_game_wide_residual.cpp",
+      "sha256": "d4ccf2d2a69a3773f36f6c677876a52f0f11a9b723d2f1d1a04393ff0eccd3b8",
+      "bytes": 12467
+    },
+    {
+      "path": "src/connectplay/wide_residual.py",
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    {
+      "path": "tests/test_wide_residual.py",
+      "sha256": "3e5aa4e06bafe5e1a16ba057365b6c7bfd1e85f5d2baf5b3fd5e0d5a7eb868f3",
+      "bytes": 11416
+    },
+    {
+      "path": "certificates/defense-strip-literature-v1/wide-residual-control",
+      "sha256": "e1890faf0b88d2ba9f25dea567a81122b8c1b145ce8b2bc81b35c550083fe6a4",
+      "bytes": 50424
+    }
+  ],
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "timeout_seconds": 119,
+  "kill_after_seconds": 1,
+  "pytest_basetemp": "certificates/defense-wide-residual-audit-v1/pytest-basetemp-run01",
+  "all_four_cell_families": 32768,
+  "native_builds": 2,
+  "random_six_eight": 192
+}

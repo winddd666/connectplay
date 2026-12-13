@@ -1,0 +1,445 @@
+{
+  "verified": true,
+  "geometry_count": 48,
+  "physical_blocks": 212,
+  "independent_policy_direction_vectors": 59360,
+  "policy_count": 280,
+  "capacity_summary_sha256": "31f1a99d89560a6747b50556cb2047fbacdef529e17f39e29d32ccbf50432504",
+  "policy_targets_sha256": "77ec8deb1bb2712fee6536155ae7ab95494b0002258a0588f82d09df16b852cf",
+  "geometries": [
+    {
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    },
+    {
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "union_bound": {
+        "numerator": 11,
+        "denominator": 12
+      },
+      "full_coverage_excluded": true
+    }
+  ],
+  "method": "Independent target collinearity and exact allowable line-start intervals",
+  "large_proofs_replayed_locally": false
+}

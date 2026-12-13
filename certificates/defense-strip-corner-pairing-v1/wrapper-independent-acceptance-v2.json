@@ -1,0 +1,38 @@
+{
+  "schema": "connectplay-strip-corner-wrapper-independent-acceptance-v1",
+  "verified": true,
+  "old_native_json_identical": true,
+  "new_native_sha256": "69fa624a4208cce20c8dc0a2b28dfe659bd555c8869c824b6c8a577648d49e3d",
+  "old_native_sha256": "b5e44dd4c3f79584ec8caa5628e973960271843898e41a6a441fbb8fce83e92d",
+  "cold_control_audit_sha256": "56ad28d77e821b97aa00a58c3fa4d418a8e7da93dc27224a8af977c74626a2a3",
+  "wrapper_sha256": "eee656649116cf3324e2309300e3f4bad79cf5c91d44a9299e4078850cf9068f",
+  "auditor_sha256": "37e1486b7fe01397a8e433e0da850167e060a02c76f2fdc796eeb5b7cc14b4f9",
+  "rejected_tampers": {
+    "missing_root_choice": "missing residual proof choice",
+    "duplicate_choice": "duplicate pairing proof state",
+    "illegal_move": "choice is not an available cell",
+    "flipped_defender": "pairing proof identity mismatch",
+    "wrong_targets": "pairing proof target mismatch",
+    "wrong_size": "pairing proof identity mismatch",
+    "attack_pairing_leaf": "an attack cannot claim a safe pairing leaf",
+    "missing_physical_targets": "uncovered physical seven-line (-11, -4, 1, 0)"
+  },
+  "physical_lines_by_width": {
+    "4": 576,
+    "5": 720,
+    "6": 864,
+    "7": 1008,
+    "8": 1152,
+    "9": 1296,
+    "10": 1440,
+    "11": 1584,
+    "12": 1728,
+    "13": 1872,
+    "14": 2016,
+    "15": 2160,
+    "16": 2304
+  },
+  "boundary": "Geometry and control validate wiring; width11 remains unsolved until an independently replayed terminal proof.",
+  "supersedes_sha256": "814854da180aeb54d407cc023c1d2e7851e6647dfbebd06b9a5c0b23d2d4be7c",
+  "revision_reason": "Style-only nested-if simplification; control cold audit rerun."
+}

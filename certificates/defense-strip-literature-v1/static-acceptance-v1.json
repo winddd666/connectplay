@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "source_sha256": "d4ccf2d2a69a3773f36f6c677876a52f0f11a9b723d2f1d1a04393ff0eccd3b8",
+  "binary_sha256": "cea2593c5b0354b3c1380773f7779146aaef71c1687ba358a9918798d97589cb",
+  "all_four_cell_families": 32768,
+  "random_six_eight": 192,
+  "full_width_boundaries": true,
+  "seconds": 3.702389816986397,
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-static"
+  ]
+}

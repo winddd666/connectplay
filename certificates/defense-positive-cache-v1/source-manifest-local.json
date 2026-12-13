@@ -1,0 +1,19 @@
+{
+  "schema": "connectplay-positive-cache-sources-v1",
+  "sources": [
+    {
+      "id": "s118-c00498",
+      "certificate": "../defense-potential-compression-v1/real-control-s118-c00498/certificate.json.gz",
+      "certificate_sha256": "909ea13af4f16a12685f4085df4ffc9abaae9b2ab9c671ba81c3a1a2b73881b9",
+      "verification": "../defense-potential-compression-v1/real-control-s118-c00498/result.json",
+      "verification_sha256": "aab417959c28e0a2867912ba7e58270d3b4de6f3c12097d1671df7faa2bc7034"
+    },
+    {
+      "id": "old-library-28",
+      "certificate": "../defense-potential-compression-v1/completed-control-old-library-28/potential/certificate.json.gz",
+      "certificate_sha256": "ff5fefcd01811e3a8f9fc8e8f85f5efc32adb2f12c7d8ff13154d0d7cc072f87",
+      "verification": "../defense-potential-compression-v1/completed-control-old-library-28/potential/result.json",
+      "verification_sha256": "cb4f612c70b6c6a232f3f648b28d9a7f6a5a58a85e255a884f2edfcd5a9d0dd1"
+    }
+  ]
+}

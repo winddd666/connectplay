@@ -1,0 +1,90 @@
+{
+  "schema": "connectplay-residual-local-checks-v1",
+  "source_frontier": "certificates/defense-joint-v1/next-local-frontier.json",
+  "tests": {
+    "pytest_command": ".venv/bin/python -m pytest tests/test_block_residual.py -q",
+    "passed": 6,
+    "seconds": 21.28,
+    "four_cell_hypergraphs": 32768,
+    "four_cell_partial_cases": 35840,
+    "larger_random_dual_certificate_cases": 72,
+    "undefined_behavior_sanitizer": true,
+    "ruff": "passed"
+  },
+  "query_results": [
+    {
+      "frontier_position": 0,
+      "status": "safe",
+      "search_only_states": 188304,
+      "search_only_seconds": 0.6,
+      "dag_search_states": 200827,
+      "dag_choices": 158649,
+      "dag_checked_states": 184978,
+      "dag_generation_seconds": 1.697,
+      "dag_check_and_gzip_seconds": 21.429
+    },
+    {
+      "frontier_position": 2,
+      "status": "safe",
+      "search_only_states": 133828,
+      "search_only_seconds": 0.381,
+      "dag_search_states": 142806,
+      "dag_choices": 115276,
+      "dag_checked_states": 134513,
+      "dag_generation_seconds": 1.314,
+      "dag_check_and_gzip_seconds": 15.994
+    },
+    {
+      "frontier_position": 12,
+      "status": "safe",
+      "search_only_states": 218510,
+      "search_only_seconds": 0.729,
+      "dag_search_states": 237042,
+      "dag_choices": 185760,
+      "dag_checked_states": 217108,
+      "dag_generation_seconds": 1.982,
+      "dag_check_and_gzip_seconds": 24.487
+    }
+  ],
+  "original_coordinate_crosscheck": {
+    "frontier_position": 0,
+    "status": "safe",
+    "search_states": 200827,
+    "choices": 10500594,
+    "checked_states": 4313518,
+    "generation_and_parse_seconds": 45.837499,
+    "generation_parse_and_replay_seconds": 304.386482,
+    "temporary_certificate": "/tmp/connectplay-residual-question0.json"
+  },
+  "binary": {
+    "temporary_path": "/tmp/connectplay-local-residual-v2",
+    "sha256": "8a99c3186a787c72147b38934551e856aad91e90409c07b6c42a79f845794b6c",
+    "build": "g++ -O3 -std=c++20 -Wall -Wextra -Werror -static tools/local_game_residual.cpp -o /tmp/connectplay-local-residual-v2"
+  },
+  "artifacts": {
+    "question-00.json.gz": {
+      "sha256": "11e38bff557384f9c584ad696eed2d2f36792d7a316636d8e2e88df761db7e9b",
+      "bytes": 943155
+    },
+    "question-02.json.gz": {
+      "sha256": "e080313f0e3c23a9f934dc249b0e5d8b03993421c21d99253e7f9336a61f5577",
+      "bytes": 658731
+    },
+    "question-12.json.gz": {
+      "sha256": "6d6ea089911ee9c0faba5f0e543910390bed19b0e0134fffdc99827654d8258b",
+      "bytes": 1110654
+    },
+    "sources/block_residual.py": {
+      "sha256": "0e55dbca518c223a31267c60aa3708fc87be8dde0cfedba7cf659134cd7b9bc7",
+      "bytes": 6119
+    },
+    "sources/local_game_residual.cpp": {
+      "sha256": "a63c849241dff2ed3377ec761a6418d7542f503c8133bfff17583fc8f1715a2b",
+      "bytes": 13647
+    },
+    "sources/test_block_residual.py": {
+      "sha256": "baf001a3083e8bc81ac533798f89954af8ea4082c9d1a258391c6df068eaf081",
+      "bytes": 7626
+    }
+  }
+}

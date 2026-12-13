@@ -1,0 +1,143 @@
+{
+  "sources": {
+    "src/connectplay/pairing_residual.py": {
+      "sha256": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+      "bytes": 10727
+    },
+    "src/connectplay/wide_residual.py": {
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    "tools/residual_pairing.hpp": {
+      "sha256": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+      "bytes": 2213
+    },
+    "tools/local_game_pairing_residual.cpp": {
+      "sha256": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb",
+      "bytes": 15266
+    },
+    "tools/compress_residual_pairing.py": {
+      "sha256": "745dc23463208b3e49199fd9168cc1b80ee459ab1f3cd07a18307f9566f317da",
+      "bytes": 4835
+    },
+    "tools/solve_strip_pairing.py": {
+      "sha256": "7d27d9873a12d6d2aa6e3bcddd5c4cb6594d527190e41ab9cf10a5564a3304bd",
+      "bytes": 7842
+    },
+    "tools/run_strip_pairing_batch.py": {
+      "sha256": "8d9b0fe0a1c92b86f7a408144e76427a81709602206ecdf07623a67bfdcc3e27",
+      "bytes": 5195
+    },
+    "tests/test_pairing_residual.py": {
+      "sha256": "98813dbf553b65e42b4dc153f01c66dc0d66e01abe4671a1f90d39cc0141ca13",
+      "bytes": 7756
+    },
+    "tests/test_pairing_native.py": {
+      "sha256": "018089189a644725f41baf5537b73e40a97b8fc18701f602596771064ef53f11",
+      "bytes": 4429
+    }
+  },
+  "binary_sha256": "371118e91251dcde1208135f5b62eeb0230cfd5020ea2fe919cc062a468597b4",
+  "python_tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_pairing_residual.py --basetemp=certificates/defense-pairing-residual-v1/pytest-initial-20260906",
+    "reported_stdout": "14 passed in 2.81s",
+    "tool_exit_code": 0
+  },
+  "native_tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_pairing_native.py --basetemp=certificates/defense-pairing-residual-v1/pytest-native-initial-20260906",
+    "reported_stdout": "4 passed in 13.21s",
+    "tool_exit_code": 0,
+    "static_and_ubsan_full_four_cell_replays": 65536,
+    "random_six_eight_games": 256,
+    "pairing_node_budgets": [
+      0,
+      1,
+      32,
+      128
+    ]
+  },
+  "post_test_changes": "only Python import ordering and line wrapping; no C++ or checker semantic changes",
+  "ruff": "all checks passed",
+  "wrapper_control": {
+    "schema": "connectplay-strip-pairing-result-v1",
+    "started_utc": "2026-09-05T19:31:21.838907+00:00",
+    "width": 7,
+    "height": 4,
+    "size": 28,
+    "corner": "upper",
+    "targets": [
+      130,
+      8224,
+      16644,
+      1052688,
+      8421504,
+      34086912,
+      15,
+      120,
+      1920,
+      15360,
+      245760,
+      1966080,
+      2113665,
+      2130440,
+      4227330,
+      4260880,
+      8454660,
+      8521760,
+      16843009,
+      16909320,
+      17043520,
+      31457280,
+      33686018,
+      33818640,
+      67372036,
+      67637280,
+      134744072,
+      135274560,
+      251658240
+    ],
+    "targets_sha256": "cb928c5b22d0013ade08db1c94e6dd4658ec17bcaca03217620fecaa1957aa4c",
+    "native_sha256": "371118e91251dcde1208135f5b62eeb0230cfd5020ea2fe919cc062a468597b4",
+    "status": "unsafe",
+    "native_source_path": "/home/xzq/projects/connectplay/tools/local_game_pairing_residual.cpp",
+    "native_source_sha256": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb",
+    "proof_checked": true,
+    "full_g7_defense": false,
+    "max_states": 100000,
+    "native_wall_seconds": 30.0,
+    "pairing_nodes": 128,
+    "scope": "this fixed periodic partition and assigned target family",
+    "unknown_is_not_exclusion": true,
+    "sources": {
+      "tools/solve_strip_pairing.py": "1cbcfb2c9d0d409c7ef7e0762f94b7a5dfcbbd0b9cb3427a17ef551e9bf8349e",
+      "src/connectplay/wide_residual.py": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "src/connectplay/strip_defense.py": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2",
+      "src/connectplay/pairing_residual.py": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+      "tools/residual_pairing.hpp": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+      "tools/local_game_pairing_residual.cpp": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb"
+    },
+    "native_seconds": 0.009221567015629262,
+    "native_exit_code": 0,
+    "native_output_sha256": "4c2b1a94c23b80e6e0e13712b354f2a4e485ca7628f739ebb9ed06f89b46f677",
+    "native_statistics": {
+      "status": "unsafe",
+      "visited": 959,
+      "certificate_format": "residual-hypergraph-pairing64-v1",
+      "memo_hits": 97,
+      "pass_branches": 0,
+      "twin_moves_skipped": 48,
+      "potential_leaves": 0,
+      "pairing_attempts": 96,
+      "pairing_nodes": 463,
+      "pairing_leaves": 2,
+      "pairing_certificate_nodes": 1313,
+      "certificate_states": 965
+    },
+    "replayed_states": 965,
+    "replay_seconds": 0.13040856199222617,
+    "seconds": 0.14351679000537843,
+    "peak_rss_kib": 212924,
+    "finished_utc": "2026-09-05T19:31:21.988471+00:00"
+  },
+  "verified": true
+}

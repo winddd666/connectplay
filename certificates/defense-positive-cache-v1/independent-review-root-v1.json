@@ -1,0 +1,12 @@
+{
+  "reviewed": true,
+  "mathematics": "Exact odd empty count and canonical minimal live-edge identity; each imported move occurs in a fully replayed safe source. Choosing among proven replies remains safe because count strictly falls; final ordinary potential64 proof expands all opposing moves and is independently replayed with no cache access.",
+  "reviewed_source_sha256": {
+    "src/connectplay/positive_cache.py": "6ee36b9383c89ce5bc593bd2c15e0a0ba575bbc2ec3bde9e5e2939374ed1533b",
+    "tools/local_game_positive_cache.cpp": "620290842c532364812067d18fc3acc5ebf964581800cd410c42c6cae3e56f53",
+    "tools/run_positive_cache_case.py": "3901b1bab7b343cd37bc4328a4eac2b3e1d13264f479696382d41eb05dae2938",
+    "tools/prepare_positive_cache.py": "8e698e6234e9f54c53b6e2f58dd87b58627eda864363d2e9b78b57fd95129366"
+  },
+  "initial_deployment_issue": "v1 batch compiled C++20 with the known old default remote g++; not deployed. v2 uses a locally built static ELF with before/after source and binary checks.",
+  "actual_bounded_ablation": "Agent reports exact source controls and all final verdict checks passed; tiny n9 transfer gains were outweighed by lookup cost, n10 remains unknown. No enlarged cache campaign authorized as useful next work."
+}

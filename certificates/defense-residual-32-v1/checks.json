@@ -1,0 +1,41 @@
+{
+  "schema": "connectplay-residual-32-checks-v1",
+  "oracle_binary": "/tmp/connectplay-local-residual-v3",
+  "oracle_binary_sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69",
+  "tests": {
+    "command": ".venv/bin/python -m pytest tests/test_block_residual.py -q",
+    "passed": 12,
+    "seconds": 19.04,
+    "sanitizer": "undefined behavior",
+    "ruff": "passed"
+  },
+  "sparse_component_proofs": {
+    "count": 24,
+    "sizes": [
+      26,
+      28,
+      30,
+      32
+    ],
+    "checked_states": 132,
+    "seconds": 0.24905334098730236
+  },
+  "source_artifacts": {
+    "sources/block_residual.py": {
+      "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+      "bytes": 6895
+    },
+    "sources/local_game_residual.cpp": {
+      "sha256": "96e15af4fe8229a8deb126fab39913d5deea8c8a74e27982b211f76c4069bae8",
+      "bytes": 14279
+    },
+    "sources/test_block_residual.py": {
+      "sha256": "0473fc39e83a5892d4619483b109632a0f8960c9fb3cb2ce8f6950a7c9202472",
+      "bytes": 10108
+    },
+    "sparse-component-proofs.json.gz": {
+      "sha256": "06eaadce6046b561fe27ce9f063354db134cc60eff0a5e6a6b40914dda90389b",
+      "bytes": 944
+    }
+  }
+}

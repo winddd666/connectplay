@@ -1,0 +1,118 @@
+{
+  "schema": "connectplay-components64-acceptance-v1",
+  "verified": true,
+  "utc": "2026-09-05T20:46:10.845963+00:00",
+  "sources": {
+    "src/connectplay/component_residual.py": {
+      "sha256": "225b2db62aaedff0020036670ddc598dfec2fc9539dc3d8b0a49ce8ac9689c50",
+      "bytes": 8767
+    },
+    "tools/residual_components.hpp": {
+      "sha256": "7a3a83cb6514a6c6df9cba0f841d70cb1dfbf5af45529285164de095ddeb091d",
+      "bytes": 6492
+    },
+    "tools/local_game_component_dfpn.cpp": {
+      "sha256": "a821137a2a40c2abcc0bbf6caf34a77d6c818380dc90137167599d0012452e31",
+      "bytes": 23747
+    },
+    "src/connectplay/wide_residual.py": {
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    "src/connectplay/pairing_residual.py": {
+      "sha256": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+      "bytes": 10727
+    },
+    "tools/residual_pairing.hpp": {
+      "sha256": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+      "bytes": 2213
+    },
+    "src/connectplay/strip_defense.py": {
+      "sha256": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2",
+      "bytes": 4168
+    },
+    "tools/solve_strip_components.py": {
+      "sha256": "f667d055609921f7090957df74b4d660ee93dbaf49aaa4e70105990cbfa93386",
+      "bytes": 8360
+    },
+    "tools/run_strip_components_batch.py": {
+      "sha256": "86d5146e99095199dbbaa67e0a826c8f86cd10b1f30008d838c3e43cd8c72a6b",
+      "bytes": 5276
+    },
+    "tests/test_component_residual.py": {
+      "sha256": "084b5c15a501a5cc7a1a49a2a43aea682e44627d1fb46fdc2801289b806c4321",
+      "bytes": 16695
+    }
+  },
+  "binary_sha256": "08f33f2b70904734b5fa8dbcda79cc5a7675202a5ffa353c526eda00fadb769d",
+  "binary_bytes": 2576968,
+  "binary_name": "component-dfpn-static-v2",
+  "binary_build": [
+    "g++",
+    "-O2",
+    "-static",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "binary_file_description": "/home/xzq/projects/connectplay/certificates/defense-component-residual-v1/component-dfpn-static-v2: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=ad9d7eb8272262fc615befe662ec7aee7ae784f8, for GNU/Linux 4.4.0, not stripped",
+  "tests": 17,
+  "test_seconds": 26.683,
+  "test_junit_sha256": "e560a0569e0bb09339f508347b7b6bb009275ad878e226ec7037b03ce3a8cd33",
+  "test_log_sha256": "6bbe09c511a8efddfd231634638fd7c4cb4e42e915d8d263a10192ee6ef65dbc",
+  "complete_four_cell_proofs": 131072,
+  "small_solver_four_cell_truths": 32768,
+  "disconnected_family_parity_controls": 17472,
+  "random_six_eight_families": 256,
+  "disabled_exact_old_counter_cases": 130,
+  "static_ubsan_certificate_budget_controls": 4,
+  "certificate_budget_control_sha256": "c78a1c31c12474452d74aa73cab5d1c5982d16abd3e03285ef003ded32703cf6",
+  "proof_control_manifest_sha256": "42d1965bbbb6eb37eaf2ac417ea167be5a7791b3657bfed993dc747adf35011c",
+  "false_safe_control_sha256": "4eec8478516942a0f2bc249ea9757f797e2b4a199f88f4247ea367a2926d0b69",
+  "local_cpu_affinity": [
+    0,
+    1
+  ],
+  "pytest_outer_seconds": 119,
+  "wrapper_controls": [
+    {
+      "name": "control-7-upper",
+      "result_sha256": "5b45cc6bd8c0e1c0535de0bc12011defd2c0ea6097416b1b85281062dcbb0a7c",
+      "component_budget": 8192,
+      "main_states": 16571,
+      "component_nodes": 7087,
+      "component_certificate_nodes": 3844,
+      "proof_states": 1048,
+      "native_seconds": 0.11590092600090429,
+      "replay_seconds": 0.13463883000076748,
+      "whole_seconds": 0.254273122001905
+    },
+    {
+      "name": "control-8-components-0000",
+      "result_sha256": "f0756de93a21cff6e52663fca8d83aa219f77acb3c15ef5127f2bdaca7a96a2a",
+      "component_budget": 0,
+      "main_states": 677044,
+      "component_nodes": 0,
+      "component_certificate_nodes": 0,
+      "proof_states": 1801,
+      "native_seconds": 2.779808760009473,
+      "replay_seconds": 0.34200498400605284,
+      "whole_seconds": 3.130269129993394
+    },
+    {
+      "name": "control-8-components-8192",
+      "result_sha256": "4c54c14a7e9ba41df0167c078d678f588d068f8f5a8d891f9887ac9b3d79436c",
+      "component_budget": 8192,
+      "main_states": 644675,
+      "component_nodes": 1302010,
+      "component_certificate_nodes": 131,
+      "proof_states": 1983,
+      "native_seconds": 3.0292565719864797,
+      "replay_seconds": 0.36196783499326557,
+      "whole_seconds": 3.398388150992105
+    }
+  ],
+  "original_sources_retained": true,
+  "unsafe_or_unknown_child_is_not_parent_disproof": true
+}

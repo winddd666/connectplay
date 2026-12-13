@@ -1,0 +1,284 @@
+[
+  {
+    "name": "cross-p1-phase0",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      0
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "cross-p1-phase1",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "cross-p1-phase2",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      2
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "cross-p1-phase3",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      3
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "cross-p2-phase0",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      0
+    ],
+    "period": 2,
+    "k": 7
+  },
+  {
+    "name": "cross-p2-phase1",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "period": 2,
+    "k": 7
+  },
+  {
+    "name": "cross-p2-phase2",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      2
+    ],
+    "period": 2,
+    "k": 7
+  },
+  {
+    "name": "cross-p2-phase3",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      3
+    ],
+    "period": 2,
+    "k": 7
+  },
+  {
+    "name": "profile-001",
+    "profile": [
+      0,
+      0,
+      1
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "profile-011",
+    "profile": [
+      0,
+      1,
+      1
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "profile-010",
+    "profile": [
+      0,
+      1,
+      0
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "four-bands-0000",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "phases": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "four-bands-0123",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "four-bands-0011",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "phases": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "period": 1,
+    "k": 7
+  },
+  {
+    "name": "control-eight",
+    "profile": [
+      0,
+      1,
+      2
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "phases": [
+      0,
+      0
+    ],
+    "period": 1,
+    "k": 8
+  }
+]

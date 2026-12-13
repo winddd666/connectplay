@@ -1,0 +1,1389 @@
+{
+  "schema": "connectplay-four-rational-pricing-release-index-v1",
+  "all_full_replays_completed": true,
+  "all_local_bytes_checked": true,
+  "entries": [
+    {
+      "geometry": 1,
+      "kind": 0,
+      "release": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/releases/kind-000-v1/release.json",
+        "sha256": "b943b34b5bcfab85e67211a178cbce1232567e7c77ba03f9358576a998308940"
+      },
+      "ordinary_pool": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/releases/kind-000-v1/policy.json.gz",
+        "sha256": "74e6dba776bd4a9287841ede5866f75f94c9f420aaa248f18d64ecb08c1679ed"
+      },
+      "original_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/priority-replays/kind-000/verification.json",
+        "sha256": "27021da2392df9d2e2597ad79c456995a32c193ab8fd059e288bd66ae0795f2a"
+      },
+      "remote_full_result": {
+        "path": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906/rational-weighted-output/kind-000/result.json.gz",
+        "sha256": "3154f89590be86de9045d2304509aa4efd93612636e894f86d15e761118260f1"
+      },
+      "certificate_semantic_sha256": "3e5424f548e99d07671f6222187e20ae39c47cee40636cb9cf7203fcbbc5a27e",
+      "targets": [
+        20,
+        320,
+        73728,
+        4718592,
+        546,
+        2184,
+        8832,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        3840,
+        61440,
+        983040,
+        15728640,
+        4111,
+        65776
+      ],
+      "capacity": {
+        "total": 81,
+        "by_direction": [
+          22,
+          12,
+          30,
+          17
+        ],
+        "covered_line_indices": [
+          6,
+          8,
+          13,
+          15,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          32,
+          33,
+          34,
+          35,
+          37,
+          38,
+          41,
+          42,
+          44,
+          45,
+          47,
+          48,
+          49,
+          51,
+          52,
+          58,
+          60,
+          62,
+          65,
+          67,
+          68,
+          70,
+          71,
+          73,
+          74,
+          81,
+          83,
+          85,
+          87,
+          88,
+          91,
+          95,
+          96,
+          97,
+          104,
+          106,
+          108,
+          110,
+          111,
+          113,
+          114,
+          118,
+          119,
+          127,
+          129,
+          131,
+          132,
+          134,
+          135,
+          139,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          152,
+          153,
+          154,
+          158,
+          167,
+          170,
+          175,
+          184,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195
+        ],
+        "weighted_total": 4396,
+        "weighted_by_direction": [
+          1422,
+          928,
+          916,
+          1130
+        ],
+        "weighted_covered_line_indices": [
+          6,
+          15,
+          23,
+          30,
+          32,
+          33,
+          34,
+          41,
+          42,
+          45,
+          47,
+          49,
+          51,
+          58,
+          62,
+          68,
+          71,
+          74,
+          85,
+          88,
+          106,
+          111,
+          114,
+          118,
+          132,
+          139,
+          144,
+          145,
+          147,
+          148,
+          153,
+          154,
+          192,
+          194
+        ],
+        "weight_scale": 270,
+        "rational_weighted_total": [
+          2198,
+          135
+        ],
+        "rational_weighted_by_direction": [
+          [
+            79,
+            15
+          ],
+          [
+            464,
+            135
+          ],
+          [
+            458,
+            135
+          ],
+          [
+            113,
+            27
+          ]
+        ]
+      },
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "physical_source": {
+        "geometry_index": 1,
+        "name": "horizontal-staggered-phase0",
+        "kind": 0,
+        "tile": [
+          0,
+          0,
+          0
+        ],
+        "tiling": {
+          "base": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "columns": 2,
+          "bands": 2,
+          "groups": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          ]
+        },
+        "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+        "parent_path": "/home/amax/xzq/connectplay-policy-capacity-v1-20260906/inputs/geometries/parent-001.json.gz",
+        "catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+        "physical_occurrence_index": 2,
+        "universe_index": 0,
+        "independent_catalog_verification_sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51"
+      },
+      "problem_sha256": "34c5001330bc0ed99de39ef14978f7511f7aac8b512e5adb0725e0cb45a4eeeb",
+      "source_bound_sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "replayed_defense_states": 120508,
+      "replayed_attack_states": 1719757
+    },
+    {
+      "geometry": 1,
+      "kind": 1,
+      "release": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/releases/kind-001-v1/release.json",
+        "sha256": "f5fd8dda03f34574522352d044076b97ccfec5dd3b060d2eb198c67f7ec7fc95"
+      },
+      "ordinary_pool": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/releases/kind-001-v1/policy.json.gz",
+        "sha256": "6a0c4e39bec8e5060ed276fd7269b4a88c7e054f5924c785e648d2acc0ea04b7"
+      },
+      "original_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g1/priority-replays/kind-001/verification.json",
+        "sha256": "03a317df2d3b1818f86a839e1ff9ce3767aa5eab8217547360b14c06c6290cb5"
+      },
+      "remote_full_result": {
+        "path": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906/rational-weighted-output/kind-001/result.json.gz",
+        "sha256": "2d78ed93432a8b8719aedae1b24699c1c38ec7686d4a91f078e7c3891d708908"
+      },
+      "certificate_semantic_sha256": "df51725b0ca89c0a76ba97b00162e005cb4deef132975889a504373a5facb5ca",
+      "targets": [
+        36,
+        72,
+        272,
+        640,
+        3072,
+        73728,
+        294912,
+        2228224,
+        4718592,
+        1310721,
+        8388626,
+        49167
+      ],
+      "capacity": {
+        "total": 66,
+        "by_direction": [
+          8,
+          35,
+          11,
+          12
+        ],
+        "covered_line_indices": [
+          0,
+          2,
+          4,
+          9,
+          12,
+          19,
+          22,
+          26,
+          31,
+          34,
+          38,
+          46,
+          48,
+          52,
+          57,
+          64,
+          69,
+          74,
+          77,
+          78,
+          80,
+          82,
+          83,
+          84,
+          86,
+          88,
+          89,
+          97,
+          100,
+          102,
+          103,
+          105,
+          107,
+          108,
+          109,
+          112,
+          119,
+          122,
+          125,
+          126,
+          128,
+          130,
+          131,
+          133,
+          142,
+          145,
+          146,
+          147,
+          149,
+          152,
+          153,
+          155,
+          160,
+          162,
+          163,
+          164,
+          165,
+          166,
+          169,
+          176,
+          190,
+          191,
+          192,
+          193,
+          194,
+          196
+        ],
+        "weighted_total": 4408,
+        "weighted_by_direction": [
+          300,
+          2537,
+          711,
+          860
+        ],
+        "weighted_covered_line_indices": [
+          0,
+          4,
+          19,
+          26,
+          31,
+          34,
+          64,
+          74,
+          77,
+          78,
+          80,
+          84,
+          97,
+          102,
+          107,
+          108,
+          109,
+          128,
+          130,
+          142,
+          147,
+          152,
+          155,
+          162,
+          164,
+          192,
+          193
+        ],
+        "weight_scale": 270,
+        "rational_weighted_total": [
+          2204,
+          135
+        ],
+        "rational_weighted_by_direction": [
+          [
+            10,
+            9
+          ],
+          [
+            2537,
+            270
+          ],
+          [
+            79,
+            30
+          ],
+          [
+            86,
+            27
+          ]
+        ]
+      },
+      "cells": [
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "physical_source": {
+        "geometry_index": 1,
+        "name": "horizontal-staggered-phase0",
+        "kind": 1,
+        "tile": [
+          0,
+          0,
+          1
+        ],
+        "tiling": {
+          "base": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "columns": 2,
+          "bands": 2,
+          "groups": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          ]
+        },
+        "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+        "parent_path": "/home/amax/xzq/connectplay-policy-capacity-v1-20260906/inputs/geometries/parent-001.json.gz",
+        "catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+        "physical_occurrence_index": 3,
+        "universe_index": 1,
+        "independent_catalog_verification_sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51"
+      },
+      "problem_sha256": "861ea6af493d889284463873c09a45f01f9360f190efeafc7bf2412b26571725",
+      "source_bound_sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "replayed_defense_states": 13475,
+      "replayed_attack_states": 1809755
+    },
+    {
+      "geometry": 0,
+      "kind": 0,
+      "release": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/releases/kind-000-v1/release.json",
+        "sha256": "cc4ddb13b52d5ca284f8b82421e0a7c0c799b6896fb0271ef4c6ac8ad3fd68b6"
+      },
+      "ordinary_pool": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/releases/kind-000-v1/policy.json.gz",
+        "sha256": "fb42c1693b23e9ce10816b6382d94f0696fcb9e67e6c93233aaff6b11eb39866"
+      },
+      "original_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/priority-replays/kind-000/verification.json",
+        "sha256": "cf74c91dea71bde42b76baa3424b0834f386d7e10aac805b8ec9aba488cfb39b"
+      },
+      "remote_full_result": {
+        "path": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906/rational-weighted-output/kind-000/result.json.gz",
+        "sha256": "9019cdf73a0085dc31e3a049cb68f30a142827d373b9f5b72ed983c94723fd8b"
+      },
+      "certificate_semantic_sha256": "105bd684b2a5ddda54f58cafabb50ffd6eeb832727c1a8823deb631cd529218b",
+      "targets": [
+        20,
+        34,
+        136,
+        1088,
+        294912,
+        1114112,
+        2228224,
+        8912896,
+        4416,
+        8832,
+        3840,
+        61448
+      ],
+      "capacity": {
+        "total": 65,
+        "by_direction": [
+          7,
+          6,
+          36,
+          16
+        ],
+        "covered_line_indices": [
+          2,
+          6,
+          8,
+          13,
+          16,
+          17,
+          18,
+          23,
+          25,
+          28,
+          29,
+          30,
+          34,
+          35,
+          37,
+          38,
+          41,
+          42,
+          43,
+          44,
+          48,
+          49,
+          51,
+          52,
+          58,
+          60,
+          62,
+          64,
+          65,
+          67,
+          70,
+          71,
+          73,
+          74,
+          83,
+          85,
+          87,
+          88,
+          90,
+          95,
+          96,
+          97,
+          104,
+          108,
+          110,
+          111,
+          113,
+          116,
+          119,
+          127,
+          131,
+          134,
+          148,
+          153,
+          156,
+          167,
+          173,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          196
+        ],
+        "weighted_total": 2911,
+        "weighted_by_direction": [
+          287,
+          273,
+          1698,
+          653
+        ],
+        "weighted_covered_line_indices": [
+          2,
+          6,
+          8,
+          16,
+          23,
+          29,
+          34,
+          44,
+          49,
+          51,
+          62,
+          64,
+          71,
+          74,
+          85,
+          88,
+          108,
+          111,
+          113,
+          116,
+          148,
+          156,
+          173,
+          178,
+          180,
+          196
+        ],
+        "weight_scale": 180,
+        "rational_weighted_total": [
+          2911,
+          180
+        ],
+        "rational_weighted_by_direction": [
+          [
+            287,
+            180
+          ],
+          [
+            91,
+            60
+          ],
+          [
+            283,
+            30
+          ],
+          [
+            653,
+            180
+          ]
+        ]
+      },
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "physical_source": {
+        "geometry_index": 0,
+        "name": "horizontal-phase0",
+        "kind": 0,
+        "tile": [
+          0,
+          0,
+          0
+        ],
+        "tiling": {
+          "base": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "columns": 2,
+          "bands": 2,
+          "groups": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ]
+        },
+        "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+        "parent_path": "/home/amax/xzq/connectplay-policy-capacity-v1-20260906/inputs/geometries/parent-000.json.gz",
+        "catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+        "physical_occurrence_index": 0,
+        "universe_index": 0,
+        "independent_catalog_verification_sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51"
+      },
+      "problem_sha256": "32d2028d02b9f7a4b354da36d5219c73e6da46af653c00e3f0b782ea6a08c05f",
+      "source_bound_sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "replayed_defense_states": 10565,
+      "replayed_attack_states": 1775183
+    },
+    {
+      "geometry": 0,
+      "kind": 1,
+      "release": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/releases/kind-001-v1/release.json",
+        "sha256": "d4e2e289be738f27aeadb99504f5b6e1803ff40ca6cad3048f688ec3af359cd8"
+      },
+      "ordinary_pool": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/releases/kind-001-v1/policy.json.gz",
+        "sha256": "99a422cc65a9c3502942eada22f49af8708ac12252c2450b8e878cf60c1ba13c"
+      },
+      "original_verification": {
+        "path": "certificates/defense-rational-weighted-pricing-v5-g0/priority-replays/kind-001/verification.json",
+        "sha256": "5605195585c708fb8e6317ea2493086e6bcc784ff7b945cbad628422b6a5b63d"
+      },
+      "remote_full_result": {
+        "path": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906/rational-weighted-output/kind-001/result.json.gz",
+        "sha256": "0c635123a4907195ef636ee1b76301b35be86db34231ef19e664c93f87655a79"
+      },
+      "certificate_semantic_sha256": "146479406e8b1882a2212a493d1e8dfc62aaebdb40c141d3d3a606896807f50e",
+      "targets": [
+        40,
+        73728,
+        278528,
+        4718592,
+        224,
+        273,
+        546,
+        584,
+        1092,
+        1118208,
+        2236416,
+        8945664,
+        15728640,
+        983056,
+        49167,
+        61443,
+        12586752
+      ],
+      "capacity": {
+        "total": 77,
+        "by_direction": [
+          18,
+          17,
+          6,
+          36
+        ],
+        "covered_line_indices": [
+          7,
+          11,
+          14,
+          17,
+          21,
+          24,
+          25,
+          29,
+          33,
+          34,
+          36,
+          37,
+          38,
+          43,
+          47,
+          48,
+          50,
+          51,
+          52,
+          53,
+          63,
+          64,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          80,
+          82,
+          84,
+          86,
+          88,
+          89,
+          90,
+          91,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          111,
+          114,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          132,
+          135,
+          139,
+          140,
+          141,
+          142,
+          143,
+          145,
+          146,
+          147,
+          149,
+          152,
+          155,
+          159,
+          160,
+          161,
+          174,
+          176,
+          177,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          196
+        ],
+        "weighted_total": 2909,
+        "weighted_by_direction": [
+          928,
+          777,
+          293,
+          911
+        ],
+        "weighted_covered_line_indices": [
+          7,
+          11,
+          21,
+          34,
+          36,
+          38,
+          43,
+          47,
+          51,
+          64,
+          67,
+          71,
+          74,
+          82,
+          88,
+          91,
+          95,
+          98,
+          99,
+          100,
+          111,
+          114,
+          118,
+          132,
+          135,
+          139,
+          147,
+          152,
+          155,
+          159,
+          174,
+          176,
+          177,
+          193,
+          194
+        ],
+        "weight_scale": 180,
+        "rational_weighted_total": [
+          2909,
+          180
+        ],
+        "rational_weighted_by_direction": [
+          [
+            232,
+            45
+          ],
+          [
+            259,
+            60
+          ],
+          [
+            293,
+            180
+          ],
+          [
+            911,
+            180
+          ]
+        ]
+      },
+      "cells": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          -1,
+          5
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "physical_source": {
+        "geometry_index": 0,
+        "name": "horizontal-phase0",
+        "kind": 1,
+        "tile": [
+          0,
+          0,
+          1
+        ],
+        "tiling": {
+          "base": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "columns": 2,
+          "bands": 2,
+          "groups": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ]
+        },
+        "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+        "parent_path": "/home/amax/xzq/connectplay-policy-capacity-v1-20260906/inputs/geometries/parent-000.json.gz",
+        "catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+        "physical_occurrence_index": 1,
+        "universe_index": 1,
+        "independent_catalog_verification_sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51"
+      },
+      "problem_sha256": "54f211f822d5fc01341fc5530e4aa5957254b2f387b38713bcb4300e461611b8",
+      "source_bound_sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "replayed_defense_states": 142279,
+      "replayed_attack_states": 1730032
+    }
+  ],
+  "scope": "Four independent safe24-cell target families above their exact11020-source rational thresholds; no complete global defense claim."
+}

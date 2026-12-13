@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "weighted_source_sha256": "0b879be468a15e865a0c9125b9c53b4ec4cecf2af737754ee5a1103755a5bbc5",
+  "matrix_sha256": "18511bbc22d3ef39cdcaf71b18d8021bb784b1f27f7e769ece594e9328205af3",
+  "root_weight_file_sha256": "c987ebcb6bf7d44f7cf948013225c95c2c87bbba2063598189d04e1aec4439de",
+  "rows": [
+    {
+      "kind": 0,
+      "problem_file_sha256": "df660f9ee2c4a7cb4556a90e0de4310f07e5b68f1b9bbbe9bdc42c5723a54644",
+      "problem_semantic_sha256": "4ddeb5193e261b9c87e9c2d566ce03125ebf5cd52d4af1052fb9ede86bbf6c7d",
+      "real_lines": 198,
+      "sum_real_line_weights": 62,
+      "initial_raw": 88,
+      "initial_weighted": 17,
+      "threshold": 18
+    },
+    {
+      "kind": 1,
+      "problem_file_sha256": "f2014b1924d7f30f538f8d99592115f8d0c77f1fb6420136e960b5a47504b9f9",
+      "problem_semantic_sha256": "e53ea7112912c564f819eae75602f89e869508eaf3bdc3b8fb3b586d3aae7a00",
+      "real_lines": 198,
+      "sum_real_line_weights": 73,
+      "initial_raw": 88,
+      "initial_weighted": 25,
+      "threshold": 26
+    }
+  ],
+  "all_actual_source_indices_and_per_real_line_weights_recomputed": true,
+  "actual_root_source_bytes_and_embedded_complete_record_match": true,
+  "semantic_review": {
+    "multiplicity": "Aggregate by intersection mask and sum all actual real-line weights, not folded set cardinality.",
+    "objective": "Only weighted threshold18/26, no unweighted capacity floor or upper claim.",
+    "proof_solver": "Exact weighted feasibility and replayed attack cuts only; phase and unknown skipping do not constrain the proof solver.",
+    "completeness": "Full-intersection replacement preserves the complete physical protected-line set, hence also its nonnegative weighted sum.",
+    "large_proofs_replayed": false
+  }
+}

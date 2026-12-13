@@ -1,0 +1,61 @@
+[
+  {
+    "width": 7,
+    "name": "basic",
+    "seconds": 0.005141658999491483,
+    "status": "unsafe",
+    "visited": 227,
+    "choices": [],
+    "memo_hits": 17,
+    "pass_branches": 7,
+    "twin_moves_skipped": 74,
+    "potential_leaves": 13,
+    "certificate_states": 0
+  },
+  {
+    "width": 7,
+    "name": "dfpn",
+    "seconds": 0.36260997800854966,
+    "status": "unknown",
+    "visited": 100001,
+    "memo_hits": 378019,
+    "pass_branches": 1236,
+    "twin_moves_skipped": 3173,
+    "potential_leaves": 0,
+    "certificate_states": 0,
+    "algorithm": "dfpn64-v1",
+    "dfpn_calls": 7909,
+    "dfpn_updates": 15807,
+    "threshold_returns": 7596,
+    "max_depth": 11
+  },
+  {
+    "width": 8,
+    "name": "basic",
+    "seconds": 0.29378725501010194,
+    "status": "unknown",
+    "visited": 100001,
+    "memo_hits": 83902,
+    "pass_branches": 11366,
+    "twin_moves_skipped": 126853,
+    "potential_leaves": 20453,
+    "certificate_states": 0
+  },
+  {
+    "width": 8,
+    "name": "dfpn",
+    "seconds": 0.4087838019768242,
+    "status": "unknown",
+    "visited": 100001,
+    "memo_hits": 365684,
+    "pass_branches": 737,
+    "twin_moves_skipped": 3504,
+    "potential_leaves": 0,
+    "certificate_states": 0,
+    "algorithm": "dfpn64-v1",
+    "dfpn_calls": 6563,
+    "dfpn_updates": 13114,
+    "threshold_returns": 6319,
+    "max_depth": 11
+  }
+]

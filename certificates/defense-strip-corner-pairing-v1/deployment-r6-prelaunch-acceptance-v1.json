@@ -1,0 +1,22 @@
+{
+  "schema": "connectplay-strip-corner-prelaunch-independent-acceptance-v2",
+  "verified": true,
+  "deployment_directory": "certificates/defense-strip-corner-pairing-v1/deployment-amax77-r6",
+  "source_archive_sha256": "d664a36d31e4035905c58e703f5a2a5547147e8e4c968a6d4ede52cce3875c44",
+  "source_manifest_sha256": "085ca60674286befcb726fc045cf1822b3dd6aaefa4d033fc5106d6481f46581",
+  "runner_sha256": "77646776d605fe4f05c65765c61d7f02737ea32f6982bbeb025842d3ca999354",
+  "matrix_sha256": "6fe4882d99ed8156a9f6316e42fef96cac1efba2e1998bf831248762248f8667",
+  "inherited_guard_acceptance_sha256": "c069157a2b6c2dc5af55c928bbf8f7304ce7bf2614230eee00e5fff9ac0dcc6b",
+  "r5_failure_observation_sha256": "f84ea28a10ebe252c430f037071f85ade9a3b1db138195cf1e81ceb3b8eedcad",
+  "changes": [
+    "Frozen vendor/z3 package and native library included and hash-bound",
+    "Both import check and actual wrapper use frozen src plus vendor PYTHONPATH",
+    "Before control launch runtime import is recorded and must return z3 version 4.16.0"
+  ],
+  "checks": {
+    "all_manifest_and_tar_files_match": true,
+    "group_and_deadline_helpers_unchanged_from_tested_r5": true,
+    "mathematical_wrapper_native_and_matrix_unchanged": true
+  },
+  "boundary": "Static acceptance only; requires successful exact-environment runtime import and remote width9 control before long cases. No mathematical conclusion for width11."
+}

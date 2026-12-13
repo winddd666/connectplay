@@ -1,0 +1,19 @@
+{
+  "schema": "connectplay-ecp11-prototype-scheduling-deviation-v1",
+  "scope": "local width11 pairing128 prototype only",
+  "launcher_pid": 1093304,
+  "native_pid": 1093317,
+  "initial_observation": {
+    "nice": 0,
+    "cpu_affinity": "0-7"
+  },
+  "correction": {
+    "method": "in-place scheduling adjustment without restarting the search",
+    "nice": 19,
+    "cpu_affinity": "3"
+  },
+  "evidence_origin": "parent operator observation and correction during the live local run",
+  "terminal_process_check": "no pairing-dfpn128 or run_strip_edge process remained after result publication",
+  "impact": "Scheduling priority and affinity do not change the deterministic game recurrence, but this run is not represented as compliant from process start.",
+  "followup": "All later launch commands must apply nice 19 and one physical CPU in the initial exec command."
+}

@@ -1,0 +1,1247 @@
+{
+  "schema": "connectplay-owned-research-final-process-audit-v1",
+  "utc": "2026-09-06T00:38:14.781530+00:00",
+  "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+  "uid": 1000,
+  "root_prefixes": [
+    "connectplay-anchored-coverage-",
+    "connectplay-anchored-strict-",
+    "connectplay-enhanced-037-",
+    "connectplay-local-capacity",
+    "connectplay-local-u2-capacity",
+    "connectplay-weighted-capacity-",
+    "connectplay-rational-weighted-pricing-"
+  ],
+  "roots": [
+    {
+      "root": "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T17:06:30.860770+00:00",
+        "supervisor_pid": 3994059,
+        "exit_code": null,
+        "candidate_cpu_affinity": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "identity": {
+          "pid": 3994059,
+          "start_ticks": 132562633,
+          "session": 3994059,
+          "pgrp": 3994059,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906",
+          "state": "S"
+        },
+        "current_cpu_affinity": [
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "nice": 19
+      },
+      "bootstrap.json_sha256": "6c52328f0686f2a44efff7accdcbb6d70371f348117ac2494a7e3f401c1ea003",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "anchored-coverage-gain-30",
+            "identity": {
+              "pid": 3994061,
+              "start_ticks": 132562664,
+              "session": 3994061,
+              "pgrp": 3994061,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T19:11:20.166163+00:00",
+        "deadline_utc": "2026-09-05T19:11:30.166163+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "9934981abdbb01a5eb6799891dde3cfa7d763be676109a86f406f16d50bf1ab9",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 1553.094462841982,
+        "successful": true,
+        "session": 3994061,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "7becd46bad686d677ea1a043f94c40a5749f0ccbfee3ed0b5c7e52c9d14465df",
+      "source_manifest_sha256": "a8123640a09a605cb691b5d54ba5642ee0cf1551eae1b1e9310c0f4706fbf958"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-anchored-strict-2x2-v1-20260906",
+      "bootstrap.json": {
+        "created_utc": "2026-09-05T17:55:26.288996+00:00",
+        "supervisor": {
+          "pid": 4085836,
+          "start_ticks": 132856276,
+          "session": 4085836,
+          "pgrp": 4085836,
+          "nice": 0,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-anchored-strict-2x2-v1-20260906",
+          "affinity": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ]
+        },
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      "bootstrap.json_sha256": "c0b07f5a7e3f79ca25b139b403dd53d582b474815e7e87070136b71fb933a90e",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-anchored-strict-2x2-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-anchored-strict-2x2-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "strict-anchors-582-598-2x2-random-0-1",
+            "identity": {
+              "pid": 4085837,
+              "start_ticks": 132856306,
+              "session": 4085837,
+              "pgrp": 4085837,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-anchored-strict-2x2-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T19:55:16.587620+00:00",
+        "deadline_utc": "2026-09-05T19:55:26.587620+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "44320740b2d6a1d49868d83c9def7a7d64f3102e6499454752535eab9e85cd9c",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 179.22855373308994,
+        "successful": true,
+        "session": 4085837,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "3de64572b8a5ca9cbe33a67761cceb1af2d83a2547c37473c01dd93c53e3ec38",
+      "source_manifest_sha256": "47f92d39ad4469de5b4d542b38bd3efcc8d35042fa162c48cfe4c0194f5402f3"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T18:37:13.501485+00:00",
+        "supervisor_pid": 4144221,
+        "start_ticks": 133106997,
+        "pgrp": 4144221,
+        "session": 4144221,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "948a785d114721da67eff85ce88171c1be55a36c648a9019a4d95792e95622cf"
+      },
+      "bootstrap.json_sha256": "8bcc9e0a7137971017e207a08893f791ce29c7ce91fa7cfcb72f3dd2c0cf2a9a",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "enhanced37-1x2-strict-random-0-1",
+            "identity": {
+              "pid": 4144224,
+              "start_ticks": 133107028,
+              "session": 4144224,
+              "pgrp": 4144224,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T20:07:03.808094+00:00",
+        "deadline_utc": "2026-09-05T20:07:13.808094+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "44f78a3103e5dc27afebfbb4a103ed39868655b654279c75d1305e7e0f0b7d2b",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 510.1478031571023,
+        "successful": true,
+        "session": 4144224,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "cca354996fac9ee43c8e10e7ead701174dd38d2aaace6d3613c26049d3727815",
+      "source_manifest_sha256": "948a785d114721da67eff85ce88171c1be55a36c648a9019a4d95792e95622cf"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T19:31:20.946575+00:00",
+        "supervisor_pid": 4170521,
+        "start_ticks": 133431741,
+        "pgrp": 4170521,
+        "session": 4170521,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "a955f90e41e7ccca50abee589be460968df367feade71b8a45ff1f01e1c8fdaf",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "8383608204130c164ef0ccc0efeab01343ca963e0615c348554f3552229999e5",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity89-universes0-2",
+            "identity": {
+              "pid": 4170522,
+              "start_ticks": 133431772,
+              "session": 4170522,
+              "pgrp": 4170522,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T20:31:11.244968+00:00",
+        "deadline_utc": "2026-09-05T20:31:21.244968+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "234bb7c1f1f942068816da88de9bb585510bb04ecef92a2188c962586d14856b",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 1265.6859428130556,
+        "successful": true,
+        "session": 4170522,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "99fe0fd948fb0d8e2f7c5dd48da6578bdf4c4640f71366ca865214c0773c5efc",
+      "source_manifest_sha256": "a955f90e41e7ccca50abee589be460968df367feade71b8a45ff1f01e1c8fdaf"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity-v2-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T20:02:50.861974+00:00",
+        "supervisor_pid": 57627,
+        "start_ticks": 133620733,
+        "pgrp": 57627,
+        "session": 57627,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity-v2-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "39f993d7dafc5ad4ed7cd9d3ff471cdf6cd695d45d2b8ba98c46982545d08d5d",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "5262ac7511f3b5af6aa5d60499a20faf3f0d036afb18d5b36bfeb063ceaa2eeb",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity-v2-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity-v2-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity89-seeded-universes0-2",
+            "identity": {
+              "pid": 57630,
+              "start_ticks": 133620763,
+              "session": 57630,
+              "pgrp": 57630,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity-v2-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T21:02:41.162542+00:00",
+        "deadline_utc": "2026-09-05T21:02:51.162542+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "c89ccfc3607712ad06c910b6f6f7551fbdf31d158f985806fb442deb52b2d215",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 1615.9248681820463,
+        "successful": true,
+        "session": 57630,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "f6cda196ff423bd5178165302ff22e4eb2bc84dd55bc919e372395c3328ff0d7",
+      "source_manifest_sha256": "39f993d7dafc5ad4ed7cd9d3ff471cdf6cd695d45d2b8ba98c46982545d08d5d"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity90-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T20:23:45.906262+00:00",
+        "supervisor_pid": 119635,
+        "start_ticks": 133746237,
+        "pgrp": 119635,
+        "session": 119635,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity90-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          22,
+          23
+        ],
+        "source_manifest_sha256": "4bdf402a923e387d3d965b5a312bb08ef1c5b812ee2496a67290a79c08258253",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "9d1722143a181473124fc66007934d6e1ac5a9f51ed327d3f6d11e40adca7d58",
+      "source_manifest_sha256": "4bdf402a923e387d3d965b5a312bb08ef1c5b812ee2496a67290a79c08258253"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity90-v2-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T20:31:40.605912+00:00",
+        "supervisor_pid": 122594,
+        "start_ticks": 133793707,
+        "pgrp": 122594,
+        "session": 122594,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity90-v2-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "source_manifest_sha256": "de07a8efbf9697b56e1b6af94d53a61781c02bbd8851ebcb209eef7b16d16a95",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "d42d4c3c21b19c09a292a905a4a0820ed843358d6812d604b7b2e519f16fff34",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity90-v2-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity90-v2-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity90-universe0",
+            "identity": {
+              "pid": 122597,
+              "start_ticks": 133793738,
+              "session": 122597,
+              "pgrp": 122597,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity90-v2-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T21:11:30.910312+00:00",
+        "deadline_utc": "2026-09-05T21:11:40.910312+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "c02b158305b364afeb90365d57e51e2bcc5b65494c23e6e48125c560d2bbc9c7",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 315.841097664088,
+        "successful": true,
+        "session": 122597,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "b82115324135acfd0fda7c97bebc106a812c75472d45ae964636214a12f9937c",
+      "source_manifest_sha256": "de07a8efbf9697b56e1b6af94d53a61781c02bbd8851ebcb209eef7b16d16a95"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity91-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T21:04:17.027027+00:00",
+        "supervisor_pid": 137212,
+        "start_ticks": 133989349,
+        "pgrp": 137212,
+        "session": 137212,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity91-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "66d39ae62c4122bc44e0e12f9d093a4e5b40d4ad305b1db5d5e2d157aa1ac5cc",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "e255e3855aa4447f26f84b35673190405fa081b8001d2f74cbb88f5d06b93d44",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity91-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity91-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity91-universe0",
+            "identity": {
+              "pid": 137215,
+              "start_ticks": 133989380,
+              "session": 137215,
+              "pgrp": 137215,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity91-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T21:44:07.325968+00:00",
+        "deadline_utc": "2026-09-05T21:44:17.325968+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "26611338f798ec6716c3bcff63b42a4bc2362d0560ff7d5dac271289f8f873e9",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 199.30941390409134,
+        "successful": true,
+        "session": 137215,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "5b73e73b9fe5a6b0a02003cb3f325c6889cb916b3fb58e23edb04ae95beabecc",
+      "source_manifest_sha256": "66d39ae62c4122bc44e0e12f9d093a4e5b40d4ad305b1db5d5e2d157aa1ac5cc"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity92-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T21:20:15.651823+00:00",
+        "supervisor_pid": 140118,
+        "start_ticks": 134085212,
+        "pgrp": 140118,
+        "session": 140118,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity92-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "4a739f5afb243851b1a8b0b36cff577c77621c5cd0268b75a876c46445a21fe1",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "a40d74392454ff2c5c4154c5de9410a1710a6c3cde6e7659092260709f0e4aec",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity92-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity92-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity92-universe0",
+            "identity": {
+              "pid": 140119,
+              "start_ticks": 134085242,
+              "session": 140119,
+              "pgrp": 140119,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity92-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T22:00:05.950297+00:00",
+        "deadline_utc": "2026-09-05T22:00:15.950297+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "e989ded5ba246a4794d3387dad3f80281407e1f553883a7c46c8bbc5b59bf299",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 209.2960365009494,
+        "successful": true,
+        "session": 140119,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "2fadb3dea4b8771bffe55ce247eb9e231aa84d837167e8f9b522a0faab4c435d",
+      "source_manifest_sha256": "4a739f5afb243851b1a8b0b36cff577c77621c5cd0268b75a876c46445a21fe1"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity93-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T21:35:12.919386+00:00",
+        "supervisor_pid": 143018,
+        "start_ticks": 134174939,
+        "pgrp": 143018,
+        "session": 143018,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity93-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "9f791431c037131de4b5a297467cd933e477a9be301520ba8ec8698c9f2d8f10",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "8ff680479f2367d4362a01dadff2218ce4aaa95c81ea5fcf54e7e4853b415a7d",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity93-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity93-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity93-universe0",
+            "identity": {
+              "pid": 143019,
+              "start_ticks": 134174968,
+              "session": 143019,
+              "pgrp": 143019,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity93-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T22:15:03.212092+00:00",
+        "deadline_utc": "2026-09-05T22:15:13.212092+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "20a40bb7bd601b84a5feb6d14bb1b9edf6330321057e888fdd5980260e9eced5",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 297.7547617619857,
+        "successful": true,
+        "session": 143019,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "ab6c8a3029a9e4769d0246978b54471cccb10f03e5b7536bdae5389906fb63e5",
+      "source_manifest_sha256": "9f791431c037131de4b5a297467cd933e477a9be301520ba8ec8698c9f2d8f10"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity94-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T22:07:59.691142+00:00",
+        "supervisor_pid": 150697,
+        "start_ticks": 134371616,
+        "pgrp": 150697,
+        "session": 150697,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity94-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "a5b1993986ffe035bce98896bf20b414fbfc1a069baf968f722578bf5ed29d42",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "ea8c73512a2a64bbcff39f722128085ef9045ed6fbbfd44b4ddaca92e8a5c25a",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity94-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity94-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity94-universe0",
+            "identity": {
+              "pid": 150700,
+              "start_ticks": 134371646,
+              "session": 150700,
+              "pgrp": 150700,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity94-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T22:47:49.990278+00:00",
+        "deadline_utc": "2026-09-05T22:47:59.990278+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "dfd6d32ec6550d2326fa26a100bfec9e8ec273362fd9278caf8efdef7766d1f1",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 481.1255809520371,
+        "successful": true,
+        "session": 150700,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "f0b9e7d45dc5b9f9aab4a2d768ceeb31f182428ad0ef4b6e431d3ff63f2879ae",
+      "source_manifest_sha256": "a5b1993986ffe035bce98896bf20b414fbfc1a069baf968f722578bf5ed29d42"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity96-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T22:21:31.994359+00:00",
+        "supervisor_pid": 165902,
+        "start_ticks": 134452846,
+        "pgrp": 165902,
+        "session": 165902,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity96-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "e1c2a08a26a854c3327c6fbfeb25a085d450c7c048b5764580a80ee75e5a41c1",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "5e1332db5b7b24478ef613c7bd7544eb7e69d428c067f5b2fed40a685315d16e",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity96-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity96-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity96-universe0",
+            "identity": {
+              "pid": 165903,
+              "start_ticks": 134452876,
+              "session": 165903,
+              "pgrp": 165903,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity96-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T23:01:22.294223+00:00",
+        "deadline_utc": "2026-09-05T23:01:32.294223+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "5b16adcaa3866d80395e5c9dda06536bd61d20aaf307bf88e9d9a565104f9a91",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 420.7728911181912,
+        "successful": true,
+        "session": 165903,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "4d9c957a3e02a944fa3388bc052e2d77424496c93e0dd532954474c4d7077281",
+      "source_manifest_sha256": "e1c2a08a26a854c3327c6fbfeb25a085d450c7c048b5764580a80ee75e5a41c1"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-capacity97-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T22:35:45.003204+00:00",
+        "supervisor_pid": 168523,
+        "start_ticks": 134538147,
+        "pgrp": 168523,
+        "session": 168523,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-capacity97-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "source_manifest_sha256": "ef21d240ff61690e1e06efc0f009d39876b3d8fb96d26de203957d4c8a75964a",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "f7f46d426bb6ce1ac44e50f10bcec0cded98cc1e0d7b200c54fcf90ef90cf79b",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-capacity97-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-capacity97-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "capacity97-universe0",
+            "identity": {
+              "pid": 168524,
+              "start_ticks": 134538177,
+              "session": 168524,
+              "pgrp": 168524,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-capacity97-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T23:15:35.301504+00:00",
+        "deadline_utc": "2026-09-05T23:15:45.301504+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "a218c7244a2ac5e782edf4fed8afe9786be411555d0eb9ca218f3ee8e59ddcb2",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 1789.85964470217,
+        "successful": true,
+        "session": 168524,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "99fe62d239ebaeea5a3af5ffef1bdf76cb51b5005f8f4b7742ad81e156d8bacf",
+      "source_manifest_sha256": "ef21d240ff61690e1e06efc0f009d39876b3d8fb96d26de203957d4c8a75964a"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T22:08:00.650700+00:00",
+        "supervisor_pid": 150756,
+        "start_ticks": 134371712,
+        "pgrp": 150756,
+        "session": 150756,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "source_manifest_sha256": "dec9d3af161a69daf443a4ea9a2d72465813c245d4bea0f2134a5d6f478ec724",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "8ac9a9d7a4b3968de795cb7934b545adfb7487cbeacd17c4b08c91edc7c1ef2c",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "u2-capacity90-universe2",
+            "identity": {
+              "pid": 150757,
+              "start_ticks": 134371742,
+              "session": 150757,
+              "pgrp": 150757,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T22:47:50.950474+00:00",
+        "deadline_utc": "2026-09-05T22:48:00.950474+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "da9e724d523b6b6f63abbef4179b5819cec39dcc1792da7e9cb50c3257d36f1d",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 1161.531036061002,
+        "successful": true,
+        "session": 150757,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "a3dc37eaa311b8168004d882ff8c0ba06f1bf8b8b4618764c50e294a65d1d788",
+      "source_manifest_sha256": "dec9d3af161a69daf443a4ea9a2d72465813c245d4bea0f2134a5d6f478ec724"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T23:54:19.667372+00:00",
+        "supervisor_pid": 218686,
+        "start_ticks": 135009613,
+        "pgrp": 218686,
+        "session": 218686,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "source_manifest_sha256": "1a20b94494ed6fb987e62c93fdc2b6a048fad39b620c1b8846e666d0066b4d29",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "b3cf4112ccb8cfa7e0c8cc546048c30795815348c0d67469f1666c9f6bb3c203",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "connectplay-rational-weighted-pricing-v5-g0-20260906",
+            "identity": {
+              "pid": 218691,
+              "start_ticks": 135009644,
+              "session": 218691,
+              "pgrp": 218691,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-06T00:29:09.967352+00:00",
+        "deadline_utc": "2026-09-06T00:29:19.967352+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "6ffc0d6ddce405f44e143ec0518b0427b1322d01de1d07b2cbe4dcbeaf5dcf2a",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 424.5397800831124,
+        "successful": true,
+        "session": 218691,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "4633d48a753a09f0ee206d449b17e01615910398b4c54e6a554a837a57767f75",
+      "source_manifest_sha256": "1a20b94494ed6fb987e62c93fdc2b6a048fad39b620c1b8846e666d0066b4d29"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T23:54:19.761860+00:00",
+        "supervisor_pid": 218688,
+        "start_ticks": 135009623,
+        "pgrp": 218688,
+        "session": 218688,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "source_manifest_sha256": "ac280b94e0d72806e845ed00aa52304b93223b77eae50c4e696dbaf6dd30159a",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "bf4e21c0d332fba55f62c34131bccd2eb689a772b0ed9879b8f35c9046974369",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "connectplay-rational-weighted-pricing-v5-g1-20260906",
+            "identity": {
+              "pid": 218693,
+              "start_ticks": 135009653,
+              "session": 218693,
+              "pgrp": 218693,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-06T00:29:10.062163+00:00",
+        "deadline_utc": "2026-09-06T00:29:20.062163+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "da8dd4934961f1a2c99b7360d95595598a9226ac58cd11f1d2a98dc160c81702",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 404.3200691600796,
+        "successful": true,
+        "session": 218693,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "7e2b2f749b0f5f55e498251b6ecde678fcbf74da999b3f583886e4d5c861afc5",
+      "source_manifest_sha256": "ac280b94e0d72806e845ed00aa52304b93223b77eae50c4e696dbaf6dd30159a"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-06T00:15:44.874963+00:00",
+        "supervisor_pid": 231154,
+        "start_ticks": 135138134,
+        "pgrp": 231154,
+        "session": 231154,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "source_manifest_sha256": "35d66f5a742f5a1abb441db1a562f84b23471bcf686e0566114188ef5ed65b99",
+        "additional_absolute_deadline_utc": "2026-09-06T00:50:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "a06649c25153985f3b6a0cbc3a314f15abe1e41de2d8c8d9ceaeeb2c00e4af34",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "connectplay-rational-weighted-pricing-v6-g0-20260906",
+            "identity": {
+              "pid": 231158,
+              "start_ticks": 135138164,
+              "session": 231158,
+              "pgrp": 231158,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-06T00:45:35.173673+00:00",
+        "deadline_utc": "2026-09-06T00:45:45.173673+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "277d0b96ea9d0d43d9fea29dbd4f7552c926694afa381040f7e649e201219a52",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 434.9554686390329,
+        "successful": true,
+        "session": 231158,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "d1fe464ab6f1cc64aa7451048446a4666cb54af6388af073c96dd7e91ce5b6f5",
+      "source_manifest_sha256": "35d66f5a742f5a1abb441db1a562f84b23471bcf686e0566114188ef5ed65b99"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-06T00:15:44.823927+00:00",
+        "supervisor_pid": 231152,
+        "start_ticks": 135138129,
+        "pgrp": 231152,
+        "session": 231152,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "source_manifest_sha256": "21712a3bd626e46714b8e9d6b1aab4d5c3d24e16fbd6a752bea2f44843147249",
+        "additional_absolute_deadline_utc": "2026-09-06T00:50:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "1ea5baabfde67d92b336b6f6a6f50afd3703f76acac1242c2c9c42aabccbbed1",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "connectplay-rational-weighted-pricing-v6-g1-20260906",
+            "identity": {
+              "pid": 231157,
+              "start_ticks": 135138159,
+              "session": 231157,
+              "pgrp": 231157,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-06T00:45:35.119323+00:00",
+        "deadline_utc": "2026-09-06T00:45:45.119323+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "a6d2e65c9d572fd93463184330631b2b59acb90f8226983dc3298c174bc86129",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 410.4631441391539,
+        "successful": true,
+        "session": 231157,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "cae6c1319ce3f695570c83ed5cda74d1202358b29454015f8bb6e6921dede0a7",
+      "source_manifest_sha256": "21712a3bd626e46714b8e9d6b1aab4d5c3d24e16fbd6a752bea2f44843147249"
+    },
+    {
+      "root": "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906",
+      "bootstrap.json": {
+        "utc": "2026-09-05T21:03:30.459792+00:00",
+        "supervisor_pid": 136774,
+        "start_ticks": 133984693,
+        "pgrp": 136774,
+        "session": 136774,
+        "uid": 1000,
+        "root": "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "candidate_cpus": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "source_manifest_sha256": "cb58b4154fa86700638b4505691cd8fe5fd52734a826318a7ea2e8930b745a74",
+        "additional_absolute_deadline_utc": "2026-09-06T00:30:00+00:00",
+        "launch_interval_checked_before_cutoff": true
+      },
+      "bootstrap.json_sha256": "5ae3683173766726b07f8ea7b54ddbb42bc0d8e5d2faeef55069d51d6ba3a474",
+      "guard-config.json": {
+        "schema": "connectplay-research-guard-v1",
+        "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "xzq_root": "/home/amax/xzq",
+        "allowed_roots": [
+          "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906"
+        ],
+        "log": "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906/guard-events.jsonl",
+        "jobs": [
+          {
+            "name": "weighted58-kind0-and-kind1",
+            "identity": {
+              "pid": 136777,
+              "start_ticks": 133984723,
+              "session": 136777,
+              "pgrp": 136777,
+              "uid": 1000,
+              "cwd": "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906",
+              "state": "T"
+            }
+          }
+        ],
+        "stop_at_utc": "2026-09-05T21:43:20.757580+00:00",
+        "deadline_utc": "2026-09-05T21:43:30.757580+00:00",
+        "grace_seconds": 5,
+        "poll_seconds": 2,
+        "memory_floor_bytes": 68719476736,
+        "disk_floor_bytes": 8589934592
+      },
+      "guard-config.json_sha256": "ee42231bd376b28bb1e23e4245ff7db0565a802e5f97681f4d15e9c9fb06ea6b",
+      "exit.json": {
+        "reason": "completed",
+        "exit_code": 0,
+        "seconds": 158.9354702278506,
+        "successful": true,
+        "session": 136777,
+        "remaining_members": 0
+      },
+      "exit.json_sha256": "803a62208dd2f8fe0f9126a055a142f6ed8da8865c85fb273e059b74fd371775",
+      "source_manifest_sha256": "cb58b4154fa86700638b4505691cd8fe5fd52734a826318a7ea2e8930b745a74"
+    }
+  ],
+  "current_members_with_owned_working_directory": [],
+  "scope": "Read-only scan of all listed frozen research roots and current /proc identities. A completed exit record plus no current member is recorded; no signals or deletions were issued. Prepared directories without a registered research session are not reported as executed."
+}

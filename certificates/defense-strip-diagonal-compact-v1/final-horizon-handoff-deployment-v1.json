@@ -1,0 +1,22 @@
+{
+  "schema": "connectplay-strip-diagonal-compact-handoff-deployment-v1",
+  "authorized_host": "amax77",
+  "remote_root": "/home/amax/xzq",
+  "remote_script": "/home/amax/xzq/connectplay-strip-diagonal-compact-handoff-v1.py",
+  "script_sha256": "ad77c3eadcb57db877e74705c39fa0b426d7b2d5e3a05123c59575afb21ca95e",
+  "remote_plan": "/home/amax/xzq/connectplay-strip-diagonal-compact-final-horizon-r25-r30-plan-v1.json",
+  "plan_sha256": "355e4729db0960557c3d07abdc8b601bacf65a0a3f2e54792fc6432f9bac2f9e",
+  "authorization_sha256": "f3dc9dd058891b5946bda5405fdaf73dc5a5231879a7f7ddeec3e43a236ef361",
+  "revisions": [
+    "r25",
+    "r26",
+    "r27",
+    "r28",
+    "r29",
+    "r30"
+  ],
+  "hard_stop_utc": "2026-09-06T22:08:00Z",
+  "nice": 19,
+  "behavior": "Each watcher waits for a clean predecessor batch summary and idle CPU plus SMT sibling, then runs the frozen successor in the foreground; every retry and final lifecycle is append-only.",
+  "no_delete_operations": true
+}

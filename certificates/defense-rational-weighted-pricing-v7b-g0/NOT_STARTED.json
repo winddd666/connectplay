@@ -1,0 +1,47 @@
+{
+  "schema": "connectplay-prepared-research-not-started-v1",
+  "status": "NOT_STARTED",
+  "utc": "2026-09-06T00:39:49.064530+00:00",
+  "geometry": 0,
+  "payload": {
+    "path": "certificates/defense-rational-weighted-pricing-v7b-g0/g0/deployment-amax77/payload-summary.json",
+    "sha256": "8f256190435f7cf03937610d43f325e8bdf12f6687c8d9217e66b9fce7e66923",
+    "record": {
+      "archive_bytes": 477201,
+      "archive_sha256": "36fc2e1c48ff2e952b2d1b49a87a25a2d63dc64e610d66c10cd3239218991ee2",
+      "binding_sha256": "1c4da124213324bbfd36aa69391cd7e548924fd7051c9780150e65e1d7431d6d",
+      "matrix_sha256": "ee03f93abcaeb3b269a0cccb022601c8ced7a6ce0867042f2bc984b791b028a6",
+      "bound_sha256": "2e7d576e6959b204e1d2dff65f3c78e1ce6606bb5864ead5dc8fe894b6065248",
+      "files": 25,
+      "remote_copies": 2,
+      "thresholds": [
+        727,
+        727
+      ],
+      "max_seconds": 1260,
+      "search_seconds": 300,
+      "verification_seconds": 600,
+      "absolute_deadline_utc": "2026-09-06T00:55:00+00:00",
+      "cpu_candidate_affinity": [
+        24,
+        25,
+        26,
+        27
+      ]
+    }
+  },
+  "ordinary_policy_count": 299,
+  "ordinary_metadata_sha256": "c506a537dc84eaf39326c222192421d7b147a86d5ad826c2c6ed6d17d74da928",
+  "failed_original_prepare_script": {
+    "path": "certificates/defense-rational-weighted-pricing-v7-g0/prepare_inputs.py",
+    "sha256": "08011d105bb2f95bfae2990d7923e03f658f739f5b89c85ea84a74fa5f47a4d9"
+  },
+  "failure": "Initial generation used a broad numeric replacement for policy count, altering a SHA literal in the replacement expression. The generated preparation retained the old expected metadata SHA and stopped at its exact-hash assertion. No remote research process was created. Corrected preparation uses exact source-field replacements and passed all byte and physical bindings.",
+  "decision": "The parent08:34Beijing last-launch cutoff passed before corrected preparation. Per parent instruction no v7 long oracle was started; preserve this corrected package for review only.",
+  "remote_created": false,
+  "research_started": false,
+  "source_replay_executed": false,
+  "case_controls_executed": false,
+  "oracle_executed": false,
+  "no_final_safe_or_unsat_result": true
+}

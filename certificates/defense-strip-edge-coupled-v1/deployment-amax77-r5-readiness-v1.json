@@ -1,0 +1,60 @@
+{
+  "schema": "connectplay-ecp11-amax77-r5-readiness-v1",
+  "observed_utc": "2026-09-06T19:01:55.435612+00:00",
+  "deployment_manifest_sha256": "0946990fc514905acba15f5ee3830dd94147425cb4340dd1223a5e4d11d55394",
+  "host": "amax",
+  "boot": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+  "physical": [
+    0,
+    6,
+    2,
+    3,
+    4,
+    15
+  ],
+  "siblings": [
+    32,
+    38,
+    34,
+    35,
+    36,
+    47
+  ],
+  "sample_seconds": 3,
+  "sample1": {
+    "0": 0.003378,
+    "6": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "15": 0.0,
+    "32": 0.0,
+    "38": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "47": 0.0
+  },
+  "sample2": {
+    "0": 0.00339,
+    "6": 0.0,
+    "2": 0.009901,
+    "3": 0.003322,
+    "4": 0.003322,
+    "15": 0.0,
+    "32": 0.006645,
+    "38": 0.003333,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.0,
+    "47": 0.003322
+  },
+  "max_busy_fraction": 0.009901,
+  "memory_available": 1062798712832,
+  "disk_available": 282257616896,
+  "remote_roots_exist": [
+    false,
+    false
+  ],
+  "boundary": "Read-only readiness snapshot only; controller repeats two 3-second samples immediately before lane launch."
+}

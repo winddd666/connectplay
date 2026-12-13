@@ -1,0 +1,23 @@
+{
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v3",
+  "supersedes_snapshot_sha256": "63cdde915541dbdcc3486d984c05031b5a29af2ca4d61089a08f77f00a9a42dc",
+  "recorded_utc": "2026-09-06T16:04:30Z",
+  "final_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "unchanged_streams": [
+    "compact-strip-final-horizon",
+    "four-triple-incremental-low-rank-r9",
+    "four-incremental-upper-mid-rank-r10",
+    "novel-triple-full-audit",
+    "paired-404-full-cold-audit"
+  ],
+  "added_stream": {
+    "name": "paired-9-10-target-survivor-directed-mining",
+    "host": "amax77",
+    "controller_pid": 2577753,
+    "controller_ppid": 1,
+    "state": "/home/amax/xzq/connectplay-paired-large-forcing-survivors-v1-20260906-controller-r4",
+    "output": "/home/amax/xzq/connectplay-paired-large-forcing-survivors-v1-20260906-run-r3",
+    "deployment": "certificates/defense-paired-safe-transport-v1/large-type-followup-v1/deployment-amax77-r1.json"
+  },
+  "no_delete_operations": true
+}

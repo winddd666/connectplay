@@ -1,0 +1,271 @@
+{
+  "cases": 13,
+  "counts": {
+    "unsafe": 228,
+    "unknown": 64
+  },
+  "results": [
+    {
+      "index": 0,
+      "name": "horizontal-phase0",
+      "k": 7,
+      "planned": 16,
+      "processed": 16,
+      "complete": true,
+      "counts": {
+        "unsafe": 16
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 6.825,
+      "sha256": "ebd8d8341c8a914d74aac31b0c913dce28ccf577190b04b8f1bc13952ee11445",
+      "verified": true
+    },
+    {
+      "index": 1,
+      "name": "horizontal-staggered-phase0",
+      "k": 7,
+      "planned": 16,
+      "processed": 16,
+      "complete": true,
+      "counts": {
+        "unsafe": 16
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 6.868,
+      "sha256": "e645b46dcc10c6c0f161bf067d6956245da1d96e23eb56e4253a68c5f4c5f973",
+      "verified": true
+    },
+    {
+      "index": 2,
+      "name": "vertical-phase0",
+      "k": 7,
+      "planned": 22,
+      "processed": 22,
+      "complete": true,
+      "counts": {
+        "unsafe": 14,
+        "unknown": 8
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 27.544,
+      "sha256": "e258f7ea0bc20be0a8f5ac31856b75aee01bcbb81aa9cee6ca14cc019fe12315",
+      "verified": true
+    },
+    {
+      "index": 3,
+      "name": "vertical-right-phase0",
+      "k": 7,
+      "planned": 22,
+      "processed": 22,
+      "complete": true,
+      "counts": {
+        "unsafe": 12,
+        "unknown": 10
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 30.475,
+      "sha256": "3dc4864f1792e8ede2530fd9b18480b56449da1ef021bb3940b302e81792944a",
+      "verified": true
+    },
+    {
+      "index": 4,
+      "name": "mixed-phase0",
+      "k": 7,
+      "planned": 38,
+      "processed": 38,
+      "complete": true,
+      "counts": {
+        "unsafe": 30,
+        "unknown": 8
+      },
+      "initial": 352,
+      "covered": 352,
+      "total": 384,
+      "seconds": 34.625,
+      "sha256": "96380e97fc791a3812b4cb21a0bad3d13bc28ced8f4e7c3daa534f48c706b449",
+      "verified": true
+    },
+    {
+      "index": 5,
+      "name": "mixed-staggered-phase0",
+      "k": 7,
+      "planned": 38,
+      "processed": 38,
+      "complete": true,
+      "counts": {
+        "unsafe": 28,
+        "unknown": 10
+      },
+      "initial": 352,
+      "covered": 352,
+      "total": 384,
+      "seconds": 36.715,
+      "sha256": "58f109b4ff96043e64c1ae50cc0d318ad9b959dee26e0c9b9f5242e7f0ab854b",
+      "verified": true
+    },
+    {
+      "index": 6,
+      "name": "horizontal-phase1",
+      "k": 7,
+      "planned": 16,
+      "processed": 16,
+      "complete": true,
+      "counts": {
+        "unsafe": 15,
+        "unknown": 1
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 10.769,
+      "sha256": "031732bb74a4758bf0f6399148c6b294391cd4da8531e3a3fad57154e92b3d0b",
+      "verified": true
+    },
+    {
+      "index": 7,
+      "name": "horizontal-staggered-phase1",
+      "k": 7,
+      "planned": 16,
+      "processed": 16,
+      "complete": true,
+      "counts": {
+        "unsafe": 15,
+        "unknown": 1
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 11.071,
+      "sha256": "28cfb222b47821487323bc74afd5f84e0c37a3119ea4e53eef90deca3e51c595",
+      "verified": true
+    },
+    {
+      "index": 8,
+      "name": "vertical-phase1",
+      "k": 7,
+      "planned": 20,
+      "processed": 20,
+      "complete": true,
+      "counts": {
+        "unsafe": 14,
+        "unknown": 6
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 27.153,
+      "sha256": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d",
+      "verified": true
+    },
+    {
+      "index": 9,
+      "name": "vertical-right-phase1",
+      "k": 7,
+      "planned": 18,
+      "processed": 18,
+      "complete": true,
+      "counts": {
+        "unsafe": 12,
+        "unknown": 6
+      },
+      "initial": 176,
+      "covered": 176,
+      "total": 192,
+      "seconds": 24.125,
+      "sha256": "26d5673bb04b4db6df6487093fd8cae463885be6ed5c291f8f8eab96491a4413",
+      "verified": true
+    },
+    {
+      "index": 10,
+      "name": "mixed-phase1",
+      "k": 7,
+      "planned": 36,
+      "processed": 36,
+      "complete": true,
+      "counts": {
+        "unsafe": 29,
+        "unknown": 7
+      },
+      "initial": 352,
+      "covered": 352,
+      "total": 384,
+      "seconds": 37.075,
+      "sha256": "3e83968c120a50c419ee752ae4bffe4a88d399a0ef1330eb2e40ffd0b2e04f3d",
+      "verified": true
+    },
+    {
+      "index": 11,
+      "name": "mixed-staggered-phase1",
+      "k": 7,
+      "planned": 34,
+      "processed": 34,
+      "complete": true,
+      "counts": {
+        "unsafe": 27,
+        "unknown": 7
+      },
+      "initial": 352,
+      "covered": 352,
+      "total": 384,
+      "seconds": 33.99,
+      "sha256": "70efd34241b79f5bd565e2ab680ba8151de7918d64dc99e34d4ccc5b8c1ac5ba",
+      "verified": true
+    },
+    {
+      "index": 12,
+      "name": "control-eight-vertical",
+      "k": 8,
+      "planned": 0,
+      "processed": 0,
+      "complete": true,
+      "counts": {},
+      "initial": 192,
+      "covered": 192,
+      "total": 192,
+      "seconds": 0.0,
+      "sha256": "3671dafe39a48d6b7582d95d993d0f5770458345c654e06cb77a16bb6272e355",
+      "verified": true
+    }
+  ],
+  "hashes": {
+    "case-00/result.json.gz": "ebd8d8341c8a914d74aac31b0c913dce28ccf577190b04b8f1bc13952ee11445",
+    "case-00/summary.json": "dd3a9d03e8c0a5ada8e92475de673c734a906ff7a3916af5ca2b984741b1cd0f",
+    "case-01/result.json.gz": "e645b46dcc10c6c0f161bf067d6956245da1d96e23eb56e4253a68c5f4c5f973",
+    "case-01/summary.json": "14142b4df608e31216e5622b41b92b9e4539353d6abdd0cd5af0db5dcf3c10bd",
+    "case-02/result.json.gz": "e258f7ea0bc20be0a8f5ac31856b75aee01bcbb81aa9cee6ca14cc019fe12315",
+    "case-02/summary.json": "3f9b57c18537b70ce60ab338f2dc223bcfc5953d9959b7fbce84152ba3621de0",
+    "case-03/result.json.gz": "3dc4864f1792e8ede2530fd9b18480b56449da1ef021bb3940b302e81792944a",
+    "case-03/summary.json": "ef41585c6a2bc31ca8b925beb5bb86d48c20b9c0ee081e3cebb809bf77909e5f",
+    "case-04/result.json.gz": "96380e97fc791a3812b4cb21a0bad3d13bc28ced8f4e7c3daa534f48c706b449",
+    "case-04/summary.json": "c4594c6885af8497d78aad5df47b1842c90061e3bebf369025c0ac150b7fc79e",
+    "case-05/result.json.gz": "58f109b4ff96043e64c1ae50cc0d318ad9b959dee26e0c9b9f5242e7f0ab854b",
+    "case-05/summary.json": "ed7b9209df7b602e8acaef6150078090a4e8189983b8594219461414b2ace859",
+    "case-06/result.json.gz": "031732bb74a4758bf0f6399148c6b294391cd4da8531e3a3fad57154e92b3d0b",
+    "case-06/summary.json": "de60b54b9f4eec1980221a7f077d0adb5635ca737a9edb92fab237a6e51d210d",
+    "case-07/result.json.gz": "28cfb222b47821487323bc74afd5f84e0c37a3119ea4e53eef90deca3e51c595",
+    "case-07/summary.json": "66ce8203144a0b80d689c81ea2beb81e58585740754688fcb7182163691821d5",
+    "case-08/result.json.gz": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d",
+    "case-08/summary.json": "750313fa2afa6e0577ea5107c2da0577d45b76adb2c1b94e8cb69c380f5ad51a",
+    "case-09/result.json.gz": "26d5673bb04b4db6df6487093fd8cae463885be6ed5c291f8f8eab96491a4413",
+    "case-09/summary.json": "439546bcf996e81cf843bd3ca14454fd67d42458bc20ab6e0da00b0f1c79b3ed",
+    "case-10/result.json.gz": "3e83968c120a50c419ee752ae4bffe4a88d399a0ef1330eb2e40ffd0b2e04f3d",
+    "case-10/summary.json": "6a94bf8e98da1bcb4b8e36bfa112cccf8061781434c7f62a0aadfdd805c44f1b",
+    "case-11/result.json.gz": "70efd34241b79f5bd565e2ab680ba8151de7918d64dc99e34d4ccc5b8c1ac5ba",
+    "case-11/summary.json": "b9bcc19e55eff34aef5fd61ffe3c3a932a60aee465116f24bc46d3d7c88f6908",
+    "case-12/result.json.gz": "3671dafe39a48d6b7582d95d993d0f5770458345c654e06cb77a16bb6272e355",
+    "case-12/summary.json": "2daa99836efc7c0b67303b40bf6e9e5060169b15fd62d40e3c0dcc0088dcc9a5"
+  },
+  "checker_source_sha256": {
+    "src/connectplay/joint_defense.py": "1fa35ff6ab4a423c01109d7677cefb0dc45cab7b6204cbcfb8b67251d5c122e1",
+    "src/connectplay/block_grouped.py": "39ef566d12d5f464241a90a713226a4c54d954025b06cf7445f34b3ff53aaf08",
+    "src/connectplay/block_coverage.py": "96b74d4458c6c158102249b0906d3c4a2ebcaef6100a2c2a3df6c323001b877e"
+  }
+}

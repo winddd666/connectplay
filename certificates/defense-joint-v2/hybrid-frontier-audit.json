@@ -1,0 +1,84 @@
+{
+  "results": [
+    {
+      "index": 0,
+      "format": "component-local-defense-v1",
+      "checked_states": 2590,
+      "seconds": 0.1503
+    },
+    {
+      "index": 1,
+      "format": "component-local-defense-v1",
+      "checked_states": 2569,
+      "seconds": 0.1239
+    },
+    {
+      "index": 2,
+      "format": "component-local-defense-v1",
+      "checked_states": 2420,
+      "seconds": 0.1716
+    },
+    {
+      "index": 3,
+      "format": "component-local-defense-v1",
+      "checked_states": 2562,
+      "seconds": 0.1217
+    },
+    {
+      "index": 4,
+      "format": "component-local-defense-v1",
+      "checked_states": 2562,
+      "seconds": 0.0851
+    },
+    {
+      "index": 5,
+      "format": "component-local-defense-v1",
+      "checked_states": 2491,
+      "seconds": 0.122
+    },
+    {
+      "index": 6,
+      "format": "component-local-defense-v1",
+      "checked_states": 2528,
+      "seconds": 0.1104
+    },
+    {
+      "index": 7,
+      "format": "component-local-defense-v1",
+      "checked_states": 2441,
+      "seconds": 0.108
+    },
+    {
+      "index": 8,
+      "format": "component-local-defense-v1",
+      "checked_states": 2522,
+      "seconds": 0.1154
+    },
+    {
+      "index": 9,
+      "format": "component-local-defense-v1",
+      "checked_states": 2489,
+      "seconds": 0.1452
+    },
+    {
+      "index": 10,
+      "format": "component-local-defense-v1",
+      "checked_states": 2489,
+      "seconds": 0.0855
+    },
+    {
+      "index": 11,
+      "format": "component-local-defense-v1",
+      "checked_states": 2363,
+      "seconds": 0.1084
+    },
+    {
+      "index": 12,
+      "format": "component-local-defense-v1",
+      "checked_states": 2363,
+      "seconds": 0.0824
+    }
+  ],
+  "seconds": 1.5308,
+  "cache_entries": 14
+}

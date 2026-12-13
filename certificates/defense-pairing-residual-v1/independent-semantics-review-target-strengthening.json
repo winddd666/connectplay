@@ -1,0 +1,57 @@
+{
+  "schema": "connectplay-independent-pairing-semantics-review-v1",
+  "reviewer": "/root/target_strengthening",
+  "utc": "2026-09-05T19:38:19.828600+00:00",
+  "source_sha256": {
+    "src/connectplay/pairing_residual.py": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+    "tools/residual_pairing.hpp": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+    "tools/local_game_pairing_residual.cpp": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb",
+    "tools/compress_residual_pairing.py": "745dc23463208b3e49199fd9168cc1b80ee459ab1f3cd07a18307f9566f317da"
+  },
+  "scope": "Read-only independent semantic review; no original source changes, native deployment, or repeat exhaustive tests.",
+  "outcome": "No semantic proof soundness or unsafe/unknown classification error found in the reviewed source.",
+  "proof_obligations": [
+    {
+      "name": "Maker-to-move pairing leaf",
+      "finding": "Every live target contains a pair of currently empty cells. Reply to an attack in an intact pair with its mate. If that pair already contains a Breaker cell, targets using it are already blocked; an arbitrary reply can only remove further targets."
+    },
+    {
+      "name": "Breaker-to-move pairing leaf",
+      "finding": "A first legal Breaker move removes all targets containing the chosen cell. Pairs that lose a cell can only cover removed targets; all remaining targets still contain an intact pair, giving the Maker-to-move invariant."
+    },
+    {
+      "name": "Neutral empty cells",
+      "finding": "The residual count retains all neutral cells. All neutral moves have the same residual-family successor and decrease the count once; one neutral representative is sufficient. No active-cell response is omitted."
+    },
+    {
+      "name": "Leaf checker",
+      "finding": "Each pair has two distinct available active vertices; pairs are disjoint; every live edge contains an entire pair. Attack proofs cannot claim safe pairing leaves. Choice/leaf overlap, duplicate or unreachable rows are rejected."
+    },
+    {
+      "name": "Opponent moves",
+      "finding": "The independent checker enumerates every active cell, including incidence twins, plus one neutral representative when available. Native certificate generation likewise enumerates all opposing active cells."
+    },
+    {
+      "name": "Budget exhaustion",
+      "finding": "Matching budget exhaustion returns no discovered leaf and continues exact game search. Native game or certificate budget exhaustion throws Limit and prints unknown. Safe/unsafe output is emitted only after certificate collection has completed."
+    },
+    {
+      "name": "Compression proof obligation",
+      "finding": "Conversion preserves source Breaker choices, traverses every Maker move, and truncates only at exact potential or validated concrete matching leaves. The new output is fully checked by replay_pairing_residual; source and implementation hashes are rechecked."
+    }
+  ],
+  "minor_binding_observation": {
+    "location": "tools/compress_residual_pairing.py:41,53,79",
+    "finding": "The previous verification report is read for its verified/output hash fields, then independently reread for its file hash, and is not rechecked at the end. A concurrent report update could make the recorded report hash differ from the report whose fields were checked.",
+    "impact": "A provenance-version binding gap only; the new certificate is still independently replayed. No claim that any report actually changed.",
+    "suggestion": "Read verification bytes once, parse and hash those bytes, then either save those exact bytes or recheck their hash at completion."
+  },
+  "additional_read_dependencies": [
+    "src/connectplay/wide_residual.py",
+    "src/connectplay/block_native.py",
+    "tests/test_pairing_residual.py"
+  ],
+  "tests_run_this_review": [],
+  "originals_modified": false,
+  "remote_jobs_started": false
+}

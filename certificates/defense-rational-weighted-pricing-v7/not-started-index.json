@@ -1,0 +1,16 @@
+{
+  "status": "NOT_STARTED",
+  "items": [
+    {
+      "geometry": 0,
+      "path": "certificates/defense-rational-weighted-pricing-v7b-g0/NOT_STARTED.json",
+      "sha256": "2dd5c5a47f58127de1ba293074eb714eae449780cd0c65dca872cf5ebd1f3853"
+    },
+    {
+      "geometry": 1,
+      "path": "certificates/defense-rational-weighted-pricing-v7b-g1/NOT_STARTED.json",
+      "sha256": "e0a5c19769a6e2f82394bb3e2654469c3b468ad332acb6d43b82c3611c4893cf"
+    }
+  ],
+  "scope": "No v7 existence result; all actual terminal game results remain the released v6 four cases."
+}

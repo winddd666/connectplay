@@ -1,0 +1,716 @@
+{
+  "root": "/home/amax/xzq/connectplay-boundary-extension-v1-20260906",
+  "exit": {
+    "reason": "completed",
+    "exit_code": 1,
+    "seconds": 2710.0285344391596,
+    "successful": false,
+    "session": 3954713,
+    "remaining_members": 0
+  },
+  "batch": {
+    "schema": "connectplay-boundary-batch-v1",
+    "results": [
+      {
+        "case_index": 0,
+        "name": "core-037-area-28",
+        "returncode": 0,
+        "wall_seconds": 78.258305,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 0,
+          "name": "core-037-area-28",
+          "status": "round_limit",
+          "covered": 164,
+          "total": 224,
+          "control_covered": 164,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 1000,
+          "unknown": 0,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1000,
+            "local_states": 115145,
+            "reused_defenses": 0,
+            "decision_seconds": 0.6061839123722166,
+            "proof_generation_seconds": 0.863586185965687,
+            "independent_replay_seconds": 12.233535271370783,
+            "artifact_seconds": 0.3830889656674117,
+            "smt_seconds": 5.849915946368128
+          },
+          "setup_seconds": 4.379126,
+          "search_seconds": 33.584667,
+          "parent_replay_seconds": 22.711961,
+          "final_verification_seconds": 5.320627,
+          "sha256": "a2c15dcdc2146cd7783e35dcb90df86f0dabd6c77f65524e53a03db78bf37455"
+        },
+        "result_sha256": "a2c15dcdc2146cd7783e35dcb90df86f0dabd6c77f65524e53a03db78bf37455",
+        "verification_sha256": "1b55c129683dd065afaa6f57051e76854411b95e18b6f3f824693b9285beda40"
+      },
+      {
+        "case_index": 1,
+        "name": "core-037-area-30",
+        "returncode": 1,
+        "wall_seconds": 2574.099634,
+        "status": "process_failed",
+        "independently_verified": false
+      },
+      {
+        "case_index": 2,
+        "name": "core-037-area-32",
+        "returncode": 1,
+        "wall_seconds": 2398.450523,
+        "status": "process_failed",
+        "independently_verified": false
+      },
+      {
+        "case_index": 3,
+        "name": "core-086-area-28",
+        "returncode": 0,
+        "wall_seconds": 475.612984,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 3,
+          "name": "core-086-area-28",
+          "status": "round_limit",
+          "covered": 164,
+          "total": 224,
+          "control_covered": 164,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 1000,
+          "unknown": 0,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1015,
+            "local_states": 3935394,
+            "reused_defenses": 4,
+            "decision_seconds": 5.883093687705696,
+            "proof_generation_seconds": 12.630260345293209,
+            "independent_replay_seconds": 162.3500461652875,
+            "artifact_seconds": 11.84437576495111,
+            "smt_seconds": 11.053376361029223
+          },
+          "setup_seconds": 3.679289,
+          "search_seconds": 219.337052,
+          "parent_replay_seconds": 18.991971,
+          "final_verification_seconds": 173.629946,
+          "sha256": "1355435bc67cce51b6a17fd91f56df70bfaadb5390387b9fe013d7ed64b9d6c8"
+        },
+        "result_sha256": "1355435bc67cce51b6a17fd91f56df70bfaadb5390387b9fe013d7ed64b9d6c8",
+        "verification_sha256": "8e8e71da092542525fb4f957d40ae66645346cc2c50f3a4fd27183268ac96ec8"
+      },
+      {
+        "case_index": 4,
+        "name": "core-086-area-30",
+        "returncode": 0,
+        "wall_seconds": 83.282619,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 4,
+          "name": "core-086-area-30",
+          "status": "round_limit",
+          "covered": 168,
+          "total": 240,
+          "control_covered": 168,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 1000,
+          "unknown": 0,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1000,
+            "local_states": 1399339,
+            "reused_defenses": 0,
+            "decision_seconds": 2.409044695086777,
+            "proof_generation_seconds": 2.6329462628345937,
+            "independent_replay_seconds": 14.691009185044095,
+            "artifact_seconds": 0.41528879199177027,
+            "smt_seconds": 8.268291714368388
+          },
+          "setup_seconds": 3.665477,
+          "search_seconds": 44.433361,
+          "parent_replay_seconds": 19.138234,
+          "final_verification_seconds": 5.337495,
+          "sha256": "a80d1d3ba17167f2082fbcc74d92891b1192d4d2959911c725cb5aacb06ab774"
+        },
+        "result_sha256": "a80d1d3ba17167f2082fbcc74d92891b1192d4d2959911c725cb5aacb06ab774",
+        "verification_sha256": "96f72772a275a4bd7a2079d4345bea096be8af8d5493a675f27ec532d73b4afe"
+      },
+      {
+        "case_index": 5,
+        "name": "core-086-area-32",
+        "returncode": 0,
+        "wall_seconds": 168.727836,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 5,
+          "name": "core-086-area-32",
+          "status": "round_limit",
+          "covered": 196,
+          "total": 256,
+          "control_covered": 196,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 996,
+          "unknown": 4,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1000,
+            "local_states": 30304305,
+            "reused_defenses": 0,
+            "decision_seconds": 60.61828708415851,
+            "proof_generation_seconds": 19.829037221847102,
+            "independent_replay_seconds": 18.65786785259843,
+            "artifact_seconds": 0.47845747764222324,
+            "smt_seconds": 14.007935513043776
+          },
+          "setup_seconds": 3.725269,
+          "search_seconds": 129.86084,
+          "parent_replay_seconds": 18.883047,
+          "final_verification_seconds": 5.196129,
+          "sha256": "b5127dcecd09c6ec5ef0637337963231f7dbe6d8f4d6ad05a379912bb28cd860"
+        },
+        "result_sha256": "b5127dcecd09c6ec5ef0637337963231f7dbe6d8f4d6ad05a379912bb28cd860",
+        "verification_sha256": "550b7c4a4491e0a3fd60214649eabe4ee5b2222b5af6e9fcc04311550cbf9aba"
+      },
+      {
+        "case_index": 6,
+        "name": "core-118-area-28",
+        "returncode": 0,
+        "wall_seconds": 106.829682,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 6,
+          "name": "core-118-area-28",
+          "status": "round_limit",
+          "covered": 164,
+          "total": 224,
+          "control_covered": 164,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 1000,
+          "unknown": 0,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1003,
+            "local_states": 2002244,
+            "reused_defenses": 0,
+            "decision_seconds": 3.1078035465907305,
+            "proof_generation_seconds": 4.202787611167878,
+            "independent_replay_seconds": 31.45830392022617,
+            "artifact_seconds": 2.188098222017288,
+            "smt_seconds": 6.9860541052185
+          },
+          "setup_seconds": 4.037806,
+          "search_seconds": 61.234743,
+          "parent_replay_seconds": 20.606736,
+          "final_verification_seconds": 6.152749,
+          "sha256": "89bb2377b18d84a802227049323fda97fbe32a2b6f95de49aeaae13854334cdb"
+        },
+        "result_sha256": "89bb2377b18d84a802227049323fda97fbe32a2b6f95de49aeaae13854334cdb",
+        "verification_sha256": "6ddd4d4140f26f3425587eaa4272e25295ebe038ba5be531f62004f1f789a8c4"
+      },
+      {
+        "case_index": 7,
+        "name": "core-118-area-30",
+        "returncode": 1,
+        "wall_seconds": 2523.721528,
+        "status": "process_failed",
+        "independently_verified": false
+      },
+      {
+        "case_index": 8,
+        "name": "core-118-area-32",
+        "returncode": 0,
+        "wall_seconds": 225.220955,
+        "status": "round_limit",
+        "independently_verified": true,
+        "summary": {
+          "case_index": 8,
+          "name": "core-118-area-32",
+          "status": "round_limit",
+          "covered": 196,
+          "total": 256,
+          "control_covered": 196,
+          "improved_over_core_independent": false,
+          "above_eleven_twelfths": false,
+          "gained_classes": 0,
+          "lost_classes": 0,
+          "required_gain_classes": 4,
+          "required_gains_retained": true,
+          "attacks": 1000,
+          "unknown": 0,
+          "stats": {
+            "rounds": 1000,
+            "local_calls": 1004,
+            "local_states": 2607491,
+            "reused_defenses": 0,
+            "decision_seconds": 4.067297384142876,
+            "proof_generation_seconds": 8.995933000929654,
+            "independent_replay_seconds": 114.32901532924734,
+            "artifact_seconds": 7.014078775187954,
+            "smt_seconds": 14.637787531828508
+          },
+          "setup_seconds": 4.046523,
+          "search_seconds": 165.90505,
+          "parent_replay_seconds": 20.752743,
+          "final_verification_seconds": 10.324939,
+          "sha256": "2119b4fbffe8f5047a6542da3c29b0c7382331f89bb3d202d64a67c8eb009132"
+        },
+        "result_sha256": "2119b4fbffe8f5047a6542da3c29b0c7382331f89bb3d202d64a67c8eb009132",
+        "verification_sha256": "985026df6ecebef12e900b3ec825018bb154d7904c5335964fcd58a687e80609"
+      }
+    ],
+    "submitted_order": [
+      2,
+      5,
+      8,
+      1,
+      0,
+      3,
+      6,
+      4,
+      7
+    ],
+    "counts": {
+      "round_limit": 6,
+      "process_failed": 3
+    },
+    "independently_verified": 6,
+    "elapsed_seconds": 2708.847907
+  },
+  "cases": [
+    {
+      "case_index": 0,
+      "files": {
+        "result.json.gz": {
+          "sha256": "a2c15dcdc2146cd7783e35dcb90df86f0dabd6c77f65524e53a03db78bf37455",
+          "bytes": 4952344
+        },
+        "summary.json": {
+          "sha256": "557713c76831cbc9b1d3d4e179ba455b7de31f628d2e1e4799f0635f30b9d8ce",
+          "bytes": 788
+        },
+        "verification.json": {
+          "sha256": "1b55c129683dd065afaa6f57051e76854411b95e18b6f3f824693b9285beda40",
+          "bytes": 112
+        },
+        "events.jsonl": {
+          "sha256": "b39ece14b40cbc59d454766de8167a869394d8626deaaeb3d3147b760e8160b0",
+          "bytes": 383926
+        }
+      },
+      "summary.json": {
+        "case_index": 0,
+        "name": "core-037-area-28",
+        "status": "round_limit",
+        "covered": 164,
+        "total": 224,
+        "control_covered": 164,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 1000,
+        "unknown": 0,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1000,
+          "local_states": 115145,
+          "reused_defenses": 0,
+          "decision_seconds": 0.6061839123722166,
+          "proof_generation_seconds": 0.863586185965687,
+          "independent_replay_seconds": 12.233535271370783,
+          "artifact_seconds": 0.3830889656674117,
+          "smt_seconds": 5.849915946368128
+        },
+        "setup_seconds": 4.379126,
+        "search_seconds": 33.584667,
+        "parent_replay_seconds": 22.711961,
+        "final_verification_seconds": 5.320627,
+        "sha256": "a2c15dcdc2146cd7783e35dcb90df86f0dabd6c77f65524e53a03db78bf37455"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "a2c15dcdc2146cd7783e35dcb90df86f0dabd6c77f65524e53a03db78bf37455",
+        "seconds": 5.320627
+      },
+      "stderr": ""
+    },
+    {
+      "case_index": 1,
+      "files": {
+        "result.json.gz": {
+          "sha256": "9ff9494c7b9a39066537bad4ae1601b313d7b681494c522b291a0978f43a3669",
+          "bytes": 90642460
+        },
+        "events.jsonl": {
+          "sha256": "f1f68aed85a436c382c663495cd112563520c0888e72f547976f74777398b60b",
+          "bytes": 214965
+        }
+      },
+      "stderr": "Traceback (most recent call last):\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/tools/search_boundary_extension.py\", line 152, in <module>\n    main()\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/tools/search_boundary_extension.py\", line 127, in main\n    verify_case_search(case, result)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/boundary_extension.py\", line 613, in verify_case_search\n    verify_search(result)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/boundary_extension.py\", line 592, in verify_search\n    verify_defense(tiling.size, certificate)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_grouped.py\", line 106, in verify_defense\n    count = verify_local_certificate(size, cert[\"targets\"], cert[\"defense\"], True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_grouped.py\", line 74, in verify_local_certificate\n    return cached_replay(size, targets, certificate, defender, _verify_local_certificate_uncached)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_proof_cache.py\", line 126, in cached_replay\n    return LOCAL_PROOF_CACHE.replay(size, targets, certificate, defender, verifier)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_proof_cache.py\", line 104, in replay\n    count = verifier(size, targets, certificate, defender)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_grouped.py\", line 94, in _verify_local_certificate_uncached\n    return replay_residual(size, targets, certificate, defender)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 125, in replay_residual\n    visit(size, root)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 123, in visit\n    visit(empty_count - 1, _normalize(after))\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 123, in visit\n    visit(empty_count - 1, _normalize(after))\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 123, in visit\n    visit(empty_count - 1, _normalize(after))\n  [Previous line repeated 6 more times]\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 112, in visit\n    used.add(key)\nMemoryError\n"
+    },
+    {
+      "case_index": 2,
+      "files": {
+        "events.jsonl": {
+          "sha256": "9f2ab171586390b4c5d94cd0968dc5a2bbcc71a21da26bd6d8bf170a0b69dfe9",
+          "bytes": 289779
+        }
+      },
+      "stderr": "Traceback (most recent call last):\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/tools/search_boundary_extension.py\", line 152, in <module>\n    main()\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/tools/search_boundary_extension.py\", line 101, in main\n    result = search_joint_boundary(\n             ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/boundary_extension.py\", line 570, in search_joint_boundary\n    verify_search(result)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/boundary_extension.py\", line 592, in verify_search\n    verify_defense(tiling.size, certificate)\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_grouped.py\", line 106, in verify_defense\n    count = verify_local_certificate(size, cert[\"targets\"], cert[\"defense\"], True)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_grouped.py\", line 74, in verify_local_certificate\n    return cached_replay(size, targets, certificate, defender, _verify_local_certificate_uncached)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_proof_cache.py\", line 126, in cached_replay\n    return LOCAL_PROOF_CACHE.replay(size, targets, certificate, defender, verifier)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError\n"
+    },
+    {
+      "case_index": 3,
+      "files": {
+        "result.json.gz": {
+          "sha256": "1355435bc67cce51b6a17fd91f56df70bfaadb5390387b9fe013d7ed64b9d6c8",
+          "bytes": 19043005
+        },
+        "summary.json": {
+          "sha256": "225c322687f1478ea53199d77e91e2b3b18e1a60afe50eccb2897ae6b280461a",
+          "bytes": 791
+        },
+        "verification.json": {
+          "sha256": "8e8e71da092542525fb4f957d40ae66645346cc2c50f3a4fd27183268ac96ec8",
+          "bytes": 114
+        },
+        "events.jsonl": {
+          "sha256": "17b928b77280507563eed22d339b91cd72efbab1e0f9c115d36063a31c23c425",
+          "bytes": 387709
+        }
+      },
+      "summary.json": {
+        "case_index": 3,
+        "name": "core-086-area-28",
+        "status": "round_limit",
+        "covered": 164,
+        "total": 224,
+        "control_covered": 164,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 1000,
+        "unknown": 0,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1015,
+          "local_states": 3935394,
+          "reused_defenses": 4,
+          "decision_seconds": 5.883093687705696,
+          "proof_generation_seconds": 12.630260345293209,
+          "independent_replay_seconds": 162.3500461652875,
+          "artifact_seconds": 11.84437576495111,
+          "smt_seconds": 11.053376361029223
+        },
+        "setup_seconds": 3.679289,
+        "search_seconds": 219.337052,
+        "parent_replay_seconds": 18.991971,
+        "final_verification_seconds": 173.629946,
+        "sha256": "1355435bc67cce51b6a17fd91f56df70bfaadb5390387b9fe013d7ed64b9d6c8"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "1355435bc67cce51b6a17fd91f56df70bfaadb5390387b9fe013d7ed64b9d6c8",
+        "seconds": 173.629946
+      },
+      "stderr": ""
+    },
+    {
+      "case_index": 4,
+      "files": {
+        "result.json.gz": {
+          "sha256": "a80d1d3ba17167f2082fbcc74d92891b1192d4d2959911c725cb5aacb06ab774",
+          "bytes": 4503150
+        },
+        "summary.json": {
+          "sha256": "874f607b1c880a084172244d2836763c2d1ab9a48643e7f0aa71e7b7272bc449",
+          "bytes": 790
+        },
+        "verification.json": {
+          "sha256": "96f72772a275a4bd7a2079d4345bea096be8af8d5493a675f27ec532d73b4afe",
+          "bytes": 112
+        },
+        "events.jsonl": {
+          "sha256": "5d1ba51c84c79eb77f285994d5b08cf52078d5b214352114e6f503dcfd93633b",
+          "bytes": 418538
+        }
+      },
+      "summary.json": {
+        "case_index": 4,
+        "name": "core-086-area-30",
+        "status": "round_limit",
+        "covered": 168,
+        "total": 240,
+        "control_covered": 168,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 1000,
+        "unknown": 0,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1000,
+          "local_states": 1399339,
+          "reused_defenses": 0,
+          "decision_seconds": 2.409044695086777,
+          "proof_generation_seconds": 2.6329462628345937,
+          "independent_replay_seconds": 14.691009185044095,
+          "artifact_seconds": 0.41528879199177027,
+          "smt_seconds": 8.268291714368388
+        },
+        "setup_seconds": 3.665477,
+        "search_seconds": 44.433361,
+        "parent_replay_seconds": 19.138234,
+        "final_verification_seconds": 5.337495,
+        "sha256": "a80d1d3ba17167f2082fbcc74d92891b1192d4d2959911c725cb5aacb06ab774"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "a80d1d3ba17167f2082fbcc74d92891b1192d4d2959911c725cb5aacb06ab774",
+        "seconds": 5.337495
+      },
+      "stderr": ""
+    },
+    {
+      "case_index": 5,
+      "files": {
+        "result.json.gz": {
+          "sha256": "b5127dcecd09c6ec5ef0637337963231f7dbe6d8f4d6ad05a379912bb28cd860",
+          "bytes": 4628100
+        },
+        "summary.json": {
+          "sha256": "dee623318e4b691e54398a4ae403cb535740f64de6da3717eccd737565d7b58a",
+          "bytes": 790
+        },
+        "verification.json": {
+          "sha256": "550b7c4a4491e0a3fd60214649eabe4ee5b2222b5af6e9fcc04311550cbf9aba",
+          "bytes": 112
+        },
+        "events.jsonl": {
+          "sha256": "f1a9c2d303d707c344f6dbb01745a73671e4f56926b2bdc0adf8271bab9b508c",
+          "bytes": 436476
+        }
+      },
+      "summary.json": {
+        "case_index": 5,
+        "name": "core-086-area-32",
+        "status": "round_limit",
+        "covered": 196,
+        "total": 256,
+        "control_covered": 196,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 996,
+        "unknown": 4,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1000,
+          "local_states": 30304305,
+          "reused_defenses": 0,
+          "decision_seconds": 60.61828708415851,
+          "proof_generation_seconds": 19.829037221847102,
+          "independent_replay_seconds": 18.65786785259843,
+          "artifact_seconds": 0.47845747764222324,
+          "smt_seconds": 14.007935513043776
+        },
+        "setup_seconds": 3.725269,
+        "search_seconds": 129.86084,
+        "parent_replay_seconds": 18.883047,
+        "final_verification_seconds": 5.196129,
+        "sha256": "b5127dcecd09c6ec5ef0637337963231f7dbe6d8f4d6ad05a379912bb28cd860"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "b5127dcecd09c6ec5ef0637337963231f7dbe6d8f4d6ad05a379912bb28cd860",
+        "seconds": 5.196129
+      },
+      "stderr": ""
+    },
+    {
+      "case_index": 6,
+      "files": {
+        "result.json.gz": {
+          "sha256": "89bb2377b18d84a802227049323fda97fbe32a2b6f95de49aeaae13854334cdb",
+          "bytes": 6918990
+        },
+        "summary.json": {
+          "sha256": "631c9fd86b10974202fc6051fdd960e62a2544349450651a977f84a0f2c14672",
+          "bytes": 785
+        },
+        "verification.json": {
+          "sha256": "6ddd4d4140f26f3425587eaa4272e25295ebe038ba5be531f62004f1f789a8c4",
+          "bytes": 112
+        },
+        "events.jsonl": {
+          "sha256": "24bc26b66bacb9c5aa4bff3fe377e9a7792d13074b54ace3b304bf42655f6cd1",
+          "bytes": 386189
+        }
+      },
+      "summary.json": {
+        "case_index": 6,
+        "name": "core-118-area-28",
+        "status": "round_limit",
+        "covered": 164,
+        "total": 224,
+        "control_covered": 164,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 1000,
+        "unknown": 0,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1003,
+          "local_states": 2002244,
+          "reused_defenses": 0,
+          "decision_seconds": 3.1078035465907305,
+          "proof_generation_seconds": 4.202787611167878,
+          "independent_replay_seconds": 31.45830392022617,
+          "artifact_seconds": 2.188098222017288,
+          "smt_seconds": 6.9860541052185
+        },
+        "setup_seconds": 4.037806,
+        "search_seconds": 61.234743,
+        "parent_replay_seconds": 20.606736,
+        "final_verification_seconds": 6.152749,
+        "sha256": "89bb2377b18d84a802227049323fda97fbe32a2b6f95de49aeaae13854334cdb"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "89bb2377b18d84a802227049323fda97fbe32a2b6f95de49aeaae13854334cdb",
+        "seconds": 6.152749
+      },
+      "stderr": ""
+    },
+    {
+      "case_index": 7,
+      "files": {
+        "result.json.gz": {
+          "sha256": "8352be5db74523f650f8086039c148b0ff2dc84ccaac5a4e4e2b099f1063636d",
+          "bytes": 84075419
+        },
+        "events.jsonl": {
+          "sha256": "56a036c83f0a83456673bf1d01ee9a301b77f7acd8288780cb7094bdac977d66",
+          "bytes": 251027
+        }
+      },
+      "stderr": "MemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 40, in _validated_targets\n    return _normalize(_family(targets))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906/src/connectplay/block_residual.py\", line 32, in _normalize\n    return tuple(sorted(sum(1 << relabel[v] for v in edge) for edge in minimal))\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n\nDuring handling of the above exception, another exception occurred:\n\nMemoryError\n"
+    },
+    {
+      "case_index": 8,
+      "files": {
+        "result.json.gz": {
+          "sha256": "2119b4fbffe8f5047a6542da3c29b0c7382331f89bb3d202d64a67c8eb009132",
+          "bytes": 15049338
+        },
+        "summary.json": {
+          "sha256": "765909cdc252836d86588131a5a608662a703664e29b124b751a0cd43cba0163",
+          "bytes": 789
+        },
+        "verification.json": {
+          "sha256": "985026df6ecebef12e900b3ec825018bb154d7904c5335964fcd58a687e80609",
+          "bytes": 113
+        },
+        "events.jsonl": {
+          "sha256": "a51154815a34c9a1949aa896074585f7527b94b47af44651959a54f0c8689e30",
+          "bytes": 432040
+        }
+      },
+      "summary.json": {
+        "case_index": 8,
+        "name": "core-118-area-32",
+        "status": "round_limit",
+        "covered": 196,
+        "total": 256,
+        "control_covered": 196,
+        "improved_over_core_independent": false,
+        "above_eleven_twelfths": false,
+        "gained_classes": 0,
+        "lost_classes": 0,
+        "required_gain_classes": 4,
+        "required_gains_retained": true,
+        "attacks": 1000,
+        "unknown": 0,
+        "stats": {
+          "rounds": 1000,
+          "local_calls": 1004,
+          "local_states": 2607491,
+          "reused_defenses": 0,
+          "decision_seconds": 4.067297384142876,
+          "proof_generation_seconds": 8.995933000929654,
+          "independent_replay_seconds": 114.32901532924734,
+          "artifact_seconds": 7.014078775187954,
+          "smt_seconds": 14.637787531828508
+        },
+        "setup_seconds": 4.046523,
+        "search_seconds": 165.90505,
+        "parent_replay_seconds": 20.752743,
+        "final_verification_seconds": 10.324939,
+        "sha256": "2119b4fbffe8f5047a6542da3c29b0c7382331f89bb3d202d64a67c8eb009132"
+      },
+      "verification.json": {
+        "verified": true,
+        "sha256": "2119b4fbffe8f5047a6542da3c29b0c7382331f89bb3d202d64a67c8eb009132",
+        "seconds": 10.324939
+      },
+      "stderr": ""
+    }
+  ],
+  "exit.json_sha256": "371c0343743b8deef28c8a6c19aeb8395932c4dec800de29140e09aaf6e25b52",
+  "guard-events.jsonl_sha256": "5cda9f18f7b96e4fcce1a82478187412afe2e08a009b3c5dd7191790d4667934",
+  "results/batch.json_sha256": "0e6291f7cc45dbab70930d898d34d8ac277f9bd3b6a87e1c53bdbc7e2f159f88",
+  "last_guard_events": [
+    "{\"alive\": 2, \"available_bytes\": 1013048487936, \"disk_available_bytes\": 318872702976, \"event\": \"poll\", \"reason\": null, \"time_utc\": \"2026-09-05T17:26:05.094519+00:00\", \"tracked_members\": 2}",
+    "{\"alive\": 2, \"available_bytes\": 1015709487104, \"disk_available_bytes\": 318840975360, \"event\": \"poll\", \"reason\": null, \"time_utc\": \"2026-09-05T17:26:07.105638+00:00\", \"tracked_members\": 2}",
+    "{\"alive\": 2, \"available_bytes\": 1017655685120, \"disk_available_bytes\": 318840971264, \"event\": \"poll\", \"reason\": null, \"time_utc\": \"2026-09-05T17:26:09.116721+00:00\", \"tracked_members\": 2}",
+    "{\"alive\": 2, \"available_bytes\": 1020914839552, \"disk_available_bytes\": 318840963072, \"event\": \"poll\", \"reason\": null, \"time_utc\": \"2026-09-05T17:26:11.127657+00:00\", \"tracked_members\": 2}",
+    "{\"event\": \"member_exited\", \"identity\": {\"cwd\": \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906\", \"pgrp\": 3954713, \"pid\": 3954713, \"session\": 3954713, \"start_ticks\": 132409958, \"state\": \"T\", \"uid\": 1000}, \"time_utc\": \"2026-09-05T17:26:13.138141+00:00\"}",
+    "{\"event\": \"member_exited\", \"identity\": {\"cwd\": \"/home/amax/xzq/connectplay-boundary-extension-v1-20260906\", \"pgrp\": 3954713, \"pid\": 3967593, \"session\": 3954713, \"start_ticks\": 132428483, \"state\": \"R\", \"uid\": 1000}, \"time_utc\": \"2026-09-05T17:26:13.138202+00:00\"}",
+    "{\"alive\": 0, \"available_bytes\": 1024195436544, \"disk_available_bytes\": 318799761408, \"event\": \"poll\", \"reason\": null, \"time_utc\": \"2026-09-05T17:26:13.138226+00:00\", \"tracked_members\": 0}",
+    "{\"event\": \"guard_finished\", \"reason\": \"jobs_finished\", \"time_utc\": \"2026-09-05T17:26:13.138245+00:00\"}"
+  ]
+}

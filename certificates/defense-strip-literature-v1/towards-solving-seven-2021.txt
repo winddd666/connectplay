@@ -1,0 +1,508 @@
+                     Towards solving the 7-in-a-row game
+             1st Domonkos Czifra                                 2nd Endre Csóka                              3rd Zsolt Zombori
+    Alfréd Rényi Institute of Mathematics           Alfréd Rényi Institute of Mathematics        Alfréd Rényi Institute of Mathematics
+              Budapest, Hungary                                 Budapest, Hungary                           Eötvös Loránd University
+                                                                                                               Budapest, Hungary
+
+  4th Géza Makay
+University of Szeged
+ Szeged, Hungary
+
+
+   Abstract—Our paper explores the game theoretic value of the              search space and increases the computational gain of PNS
+7-in-a-row game. We reduce the problem to solving a finite board            compared to Alpha-Beta [5] pruning in many scenarios.
+game, which we target using Proof Number Search. We present                    Our methods can be grouped into three categories. The first
+a number of heuristic improvements to Proof Number Search
+and examine their effect within the context of this particular              category concerns the reduction of the search space, such as
+game. Although our paper does not solve the 7-in-a-row game,                early recognition of winning states, recognition of mandatory
+our experiments indicate that we have made significant progress             moves, and partitioning of the board. The second category is
+towards it.                                                                 about identifying isomorphic states. Finally, the third category
+   Index Terms—proof number search, (m,n,k)-games, artificial               of heuristics guides the traversal of the search space by
+intelligence, game theoretic value
+                                                                            overriding the static initialization rule of the proof and disproof
+                                                                            number values with heuristic ones. Our initialization uses
+                         I. I NTRODUCTION                                   a simple combination of heuristic features and parameters
+   Our paper explores how Proof Number Search (PNS) can                     learned from previously proven states, foreshadowing the
+be adapted to prove the infinite 7-in-a row game, whose game                potential of enhancing other board game solvers with machine
+theoretic value has long been open. This game belongs to the                learning. Our paper presents a quantitative evaluation of the
+family of (m, n, k)–games – a generalisation of Gomoku and                  effect of these changes on the search space.
+Tic-tac-toe. In these games two players take turns in placing                  The 7-in-a-row game corresponds to the (∞, ∞, 7)–game
+a stone of their color on a rectangular board of size m × n                 and our paper presents work geared towards proving the con-
+(where both m and n can be infinite), the winner being the                  jecture that its game theoretic value is a draw. Our contribution
+player who first gets k stones of their own color in a row,                 can be summarized as follows:
+horizontally, vertically, or diagonally. We focus on a weak                    • We present a tiling technique that allows us to reduce
+variant of (m, n, k)–games, called the maker-breaker setup,                      the infinite board (∞, ∞, 7)–game to (infinitely many)
+where the second player (breaker) cannot win by collecting                       independent finite (4, n, 7tr )–games for some fixed n.
+k stones in a row, hence its objective is to prevent the first                 • We incorporate various search heuristics specific to
+player (maker) from winning.                                                     (m, n, k)–games into PNS. In particular, we introduce
+   On the theoretical side, we present a tiling technique that                   three methods that are – to the best of our knowledge
+can be used to prove that breaker wins on an infinite board by                   – novel: 1) isomorphy detection, 2) breaking the board
+partitioning the board into finite pieces and generalising the                   into components, 3) heuristic proof number and disproof
+breaker strategy on the small boards to the infinite one.                        number initialization.
+   Afterwards, we search for a breaker win strategy on the                     • We empirically evaluate each of our methods.
+finite board using PNS, a technique that has already been                                                        tr
+                                                                               • We prove that the (4, n, 7 )–game is maker win for
+successfully applied to several board games, e.g. Gomoku,                        n ≤ 14. Our experiments, however, suggest that as n
+Hex, and Go. PNS benefits from the non-uniform branching                         increases, the closer we get to a breaker win situation,
+factor of the AND-OR game tree. Exploiting domain specific                       leading to the conjecture that there is a n0 where the
+knowledge of (m, n, k)–games, we develop several methods                         game theoretic value flips, i.e. the game is maker win for
+that increase this non-uniformity, which further reduces the                     n < n0 and breaker win for n ≥ n0 .
+  This work was supported by the European Union, co-financed by the                   II. BACKGROUND AND R ELATED W ORK
+European Social Fund (EFOP-3.6.3-VEKOP-16-2017-00002), the ERC DY-
+NASNET Grant (ERC-2018-SYG 810115), as well as by the Hungarian             A. (m, n, k)–games
+National Excellence Grant 2018-1.2.1-NKP-00008. It was also supported by
+the Hungarian Ministry of Innovation and Technology NRDI Office within        (m, n, k)–games are played on an m × n board, where
+the framework of the Artificial Intelligence National Laboratory Program.   two players take turns in marking one of the empty fields
+978-1-6654-3886-5/21/$31.00 ©2021 European Union                            of the board. The player, who can collect k marks in a
+row (horizontally, vertically, or diagonally) wins the game.                 Definition II.2 (Potential). Suppose board b contains xl
+(m, n, k)–games belong to positional games [3], defined more                 different l-lines for l ∈ 1 . . . k. The potential of b is
+abstractly, as follows. Let H = (V, E) be a hypergraph. The                                                   k
+two players take turns to mark a node with their color and
+                                                                                                              X
+                                                                                                   pot(b) =            xl · 2−(l−1)
+the winner is the player who first colors an entire hyperedge                                                    l=1
+with his color. In particular, an (m, n, k)–game is a positional
+                                                                             B. 7-in-a-row game
+game where V := {v | v ∈ m × n board} and E contains all
+horizontal, vertical and diagonal lines of length k.                            The 7-in-a-row game is an (m, n, k)–game, where m, n =
+   A player is said to have a winning strategy if it can always              ∞, representing the board Z × Z and k = 7, hence it can be
+win, regardless of the opponent’s strategy. A player has a draw              witten as the (∞, ∞, 7)–game. [4] proves that the (∞, ∞, 9)–
+strategy if the other player does not have a winning strategy.               game is a breaker win and [11] proves that the (∞, ∞, 8)–
+Accordingly, the game theoretic value of a game can be 1)                    game is a breaker win, as well. [1] proves that first player
+first player win, 2) second player win, or 3) draw.                          wins the (15, 15, 5)–game, which implies that maker wins the
+                                                                             (∞, ∞, 5)–game.2 These results imply that the (∞, ∞, k)–
+   The strategy stealing argument can be used to show that the
+                                                                             game is maker win for k ≤ 5 and breaker win for k ≥ 8.
+second player cannot have a winning strategy: if it had, the
+                                                                             The cases k ∈ {6, 7} are unknown, generally conjectured
+first player could start with an arbitrary move and then mimic
+                                                                             to be both breaker win. Our primary objective in this paper
+the second player’s strategy to win, leading to contradiction.
+                                                                             is to build techniques and intuition towards proving that the
+This motivates a weaker version of the (m, n, k)–games, called
+                                                                             (∞, ∞, 7)–game is a breaker win, and hence a draw.
+maker-breaker setup, in which the aim of the second player
+(breaker) is to prevent the first player (maker) from winning,               C. Proof Number Search
+i.e., breaker is not rewarded by collecting an entire hyperedge.                Proof number search (PNS) is a widely used alogorithm
+The game theoretic value in the maker-breaker setup is 1)                    for solving games [2], [8]. It is based on conspiracy number
+maker win if the first player has a winning strategy or 2)                   search [10], which proceeds in a minimax tree into the
+breaker win otherwise.                                                       direction where the least number of leafs must be changed in
+   The following observations are easy to prove. If maker                    order to change the root’s minimax value by a given amount.
+wins some (m, n, k)–game, then its winning strategy directly                 PNS follows a similar strategy, applied to AND/OR trees: it
+applies to any games with greater m or n, or smaller k. If                   proceeds into the direction where the given node can be proven
+breaker wins some (m, n, k)–game, then it also wins if m or                  with the least effort.
+n are decreased, or k is increased. If first player wins some
+(m, n, k)–game, then it also holds that maker wins that game.                Definition II.3 (proof/disproof number). Given a rooted
+Conversely, if breaker wins, then the game is a draw. It is,                 AND/OR tree with root r. The proof/disproof number
+however, possible that the maker-breaker variant is a maker                  (P N /DN ) is the minimum number of descendent leafs, which
+win but the original game is a draw: for example, the (3, 3, 3)–             need to be proven/disproven in order to prove/disprove r. If r
+game (or Tic Tac Toe).                                                       is a leaf then the proof and disproof numbers are by definition
+   Several games have been proven to be draws, e.g. the                      1.
+(5, 5, 4)–game by [4], the (6, 6, 5)–game by [14], and the                     It follows, that
+(7, 7, 5)–game by [6]. Recently, [9] prove that the (8, 8, 5)-                          
+                                                                                            PN= 0, DN= ∞ if r is proven
+game is a draw as well. On the other hand, [1] show that first
+                                                                                            PN= ∞, DN= 0 if r is disproven
+player wins the (15, 15, 5)–game, also called Gomoku.1
+   In the maker-breaker setup, a maker-color in some square                     In order to prove an OR node, we only need to prove one
+corresponds to removing that square from all hyperedges. In                  of it’s children, but to disprove it, we need to disprove all of
+contrast, a breaker-color in a square corresponds to removing                it’s children. The contrary is true for AND nodes. This implies
+all hyperedges containing that square. Hence, each move can                  that the proof numbers and disproof numbers can be computed
+be seen to make the hypergraph smaller. We introduce l-lines,                recursively:
+to characterize the active parts of the board:                                            
+                                                                                                  min       PN(ch) if r is an OR node
+                                                                                          
+                                                                                           ch: children(r)
+Definition II.1 (l-line). An l-line is a hyperedge which con-                  P N (r) =
+                                                                                                   X
+                                                                                                            PN(ch) if r is an AND node
+tains no breaker-colored squares and exactly l empty squares.                             
+                                                                                          
+                                                                                               ch: children(r)
+
+   We use l-lines to define an aggregate statistic board measure,                                   X
+called potential, which will be crucial for developing good                                
+                                                                                                              DN(ch) if r is an OR node
+search heuristics. [3] already introduces potential and it is used            DN (r) =         ch: children(r)
+in several works on (m, n, k)–games.                                                       
+                                                                                                   min        DN(ch) if r is an AND node
+                                                                                               ch: children(r)
+
+   1 Gomoku is also played on a 19 × 19 board, but the (19, 19, 5)–game is     2 However, it does not imply that the (∞, ∞, 5)–game is first player win,
+still unsolved.                                                              which is still open.
+   Plain PNS is a best-first algorithm: it selects iteratively      A pairing strategy is a set of pairwise disjunct pairs of
+the most promising leaf, and extends it, until the root is          vertices, such that each hyperedge contains at least one pair.
+proven/disproven. Finding the most promising leaf is com-           Such pairing does not necessarily exist, but if it does, it
+puted by starting from the root, and choosing iteratively the       can be shown that breaker can win the game: it can block
+branch which may need the least effort to prove. We measure         all hyperedges by always marking vertex v after maker has
+this effort by the P N ,DN values: we choose the child with         selected the pair of v. Identifying a pairing strategy is a
+minimal P N value at OR nodes, and minimal DN value at              useful method for early termination of proof search. When
+AND nodes. For further details of PNS and its variants see          a pairing strategy is not available, partial pairings can be
+[15].                                                               used to eliminate parts of the hypergraph. Given hypergraph
+                                                                    (V, E) and some subset Vpair ⊆ V , let Epair ⊆ E denote
+D. Search space reduction techniques                                the hyperedges restricted to Vpair . If (Vpair , Epair ) contains a
+   Solving a game typically involves traversing a large space,      pairing strategy, then the proof theoretical value of (V, E) is
+hence success is heavily dependent on techniques that reduce        the same as that of (V − Vpair , E − Epair ) ( [9]).
+search. In the following, we summarize the heuristics that have        Vertex domination was proposed in [9]. We say that vertex
+been successfully applied to solve (m, n, k)–games.                 vi dominates vertex vj if E(vi ) ⊇ E(vj ). [9] proves that if
+   In any game with confluent branches, i.e., when different        vi dominates vj , then we can always select vi instead of vj .
+move sequences can result in identical game state, one can          Furthermore, if two vertices mutually dominate each other,
+save a lot of computation by collapsing identical states, i.e.,     then they form a partial pairing and hence can be removed,
+turning the search tree into a directed acyclic graph (DAG).        along with the containing hyperedges.
+This is typically implemented using a transposition table (see         Board potential provides another powerful technique to
+e.g. [13]). [1] and [9] both report using transposition tables.     discover that breaker has won the game.
+   Threat space search [1] revolves around the observation that
+                                                                    Theorem II.1. Consider board b, with breaker moving next.
+in situations where the non-current player has an immediate
+                                                                    If pot(b) < 1 then breaker wins in b.
+win option – a threat – the current player is forced to block
+that move, hence its effective branching factor is reduced to       Proof. Consider all lines n1 . . . nr containing some square
+1. Any strategy that creates threats has the potential to greatly   s. Suppose their lengths are l1 . . . lr , respectively. The con-
+reduce the proof search effort. While threats have proven to        tribution of these lines to the total potential is cont(s) =
+                                                                    Pr      −(li −1)
+be very useful for proving first player (maker) victory, their         i=i 2         . If maker moves to s, all lines turn shorter by
+use is less clear for proving draw.                                 one, doubling their contribution to 2 · cont(s). If, on the other
+   A relevance-zone, also called R-zone is a generalisation of      hand breaker moves to s, the lines become dead, making their
+threats and captures the part of the game board in which a          contribution 0. In either case, the change in potential is the
+player has to move into in order to win. Identifying R-zones        same (cont(s)), but with different sign.
+often allows for reducing the branching factor. R-zones have           If breaker comes next on board b, he can always select the
+been used to speed up proof search both in maker win games          square s with the largest corresponding potential contribution.
+[16], [17] and breaker win games [9].                               Any square s0 that maker subsequently selects has at most
+   Heuristic ordering of game states allows for first exploring     the same contribution, i.e., cont(s) ≥ cont(s0 ). This means
+more promising moves. A more promising move is more likely          that the potential of the resulting board b0 cannot increase:
+to lead to victory, after which there is no need to explore         pot(b0 ) ≤ pot(b) − cont(s) + cont(s0 ) ≤ pot(b). Breaker
+alternative moves. [1] use simple manual heuristics to select       hence has a strategy that ensures that the potential is mono-
+the top best moves of first player. [9] uses board potential to     tonic decreasing in every two steps. This, combined with the
+order moves. In the context of PNS, heuristic ordering can          assumption that pot(b) < 1, entails that for any successor
+be implemented via better initialization of P N /DN values in       board b0 of b pot(b0 ) < 1. Assume, for contradiction that
+leaf nodes: instead of 1 it can be an estimate of how many          maker wins. This can only happen if his last move was into
+descendents of the leaf need to be proven/disproven in order        a 1-line. However, the potential contribution of that line is 1,
+to prove/disprove it. A perfect estimate would ensure that          contradicting the assumption that breaker can always ensure
+PNS finds the smallest solution tree without extending any          that the potential is strictly less than 1.
+node outside of the solution. While such perfect estimate is
+infeasible, in many scenarios we have a more accurate estimate      III. R EDUCTION OF THE (∞, ∞, 7)– GAME TO THE F INITE
+than 1. [1] use 1 + d/2 for initial P N /DN values, where d is                         (4, n, 7tr )– GAME
+the depth of the leaf, encouraging more shallow search.               We aim to prove that the (∞, ∞, 7)–game is a draw by
+   Another simple but important heuristic is to eliminate           proving that breaker wins this game. Finding a breaker strategy
+squares that are not contained in any l-line: all hyperedges        on an infinite board can be difficult, but in some cases breaker
+that contain such squares are already blocked by breaker so         can partition its strategy into pieces. Such partition involves
+neither player benefits from moving there.                          partitioning the board itself and dealing with each partition
+   Pairing strategies [4], [7], [11], [14] yield a useful tool      independently: when maker colors a node in one of the
+for proving that a board position is a draw or breaker win.         partitions, breaker answers in the same partition, regardless of
+the other partitions. Beyond node partitioning, we also have
+to partition the edges of the hypergraph: for every hyperedge
+there should be a hyperedge in one of the partitions, which is
+a subset of the initial hyperedge. Formally:
+Theorem III.1. Let H = (V, E) be a hypergraph and
+let V1 , V2 , . . . denote a (possibly infinite) partitioning of its
+vertex set. Let E1 , E2 , . . . denote edges defined on V1 , V2 , . . . ,    Fig. 1: There are 6 4-lines which cross the horizontal border
+respectively, such that ∀e ∈ E(∃i(∃e0 ∈ Ei (e0 ⊆ e))). If                    of two neighbouring blocks. We choose a subline, and we add
+breaker wins in each (Vi , Ei ) then it wins (V, E) as well.                 it to the respective block. We choose the larger one by the 3-1
+                                                                             split, and we choose the upper ones by the 2-2 split. In the
+Remark III.2. Note that in case breaker cannot win in some                   left figure you can see, how a 4-line can cross the horizontal
+of the partitions, this does not imply that maker wins (V, E).               border, and in the right the respective subparts, which we add
+Proof. Consider an edge e ∈ E. We know that there is an edge                 to the respective blocks.
+e0 contained among the edges Ek of some subgraph (Vk , Ek )
+                                                                             In C.1, l must be horizontal (because a block has 4 rows) and
+such that e0 ⊆ e. Each time maker moves, it colors a vertex
+                                                                             hence it is covered by (2) obviously.
+that is contained in exactly one Vi . Breaker can respond by
+                                                                             In C.2, l has at least 4 nodes in one block and is covered by
+following his winning strategy in the same subgraph (Vi , Ei ).
+                                                                             (1), (4), (5) or (6).
+This ensures that in each subgraph (Vi , Ei ) breaker will
+                                                                             In C.3, consider the 4 × ∞ region, where l has four nodes.
+eventually block all hyperedges. Hence breaker will eventually
+                                                                             If all these nodes are in one block, then (5) or (6) covers l.
+block e0 as well, which implies that it also blocks e.
+                                                                             Otherwise, this 4-line crosses the horizontal separator between
+  We partition the board into finite (4, n) blocks with nodes                neighbouring blocks (see figure 1). If the separator splits the
+x(i,j) i ∈ [1 . . 4], j ∈ [1 . . n], with the following hyperedges:          nodes 2-2, the upper two is covered by (8). Otherwise, the
+Horizontal edges, for i ∈ [1 . . 4]                                          split is 3-1 and the 3-subline is covered by (7).
+   {x(i,1) , x(i,2) , x(i,3) , x(i,4) }                                (1)
+                                                                             Definition III.1. Let (4, n, 7tr )–game denote the maker-
+   {x(i,n−3) , x(i,n−2) , x(i,n−1) , x(i,n) }                          (2)   breaker game on hypergraph H = (V, E), H = {v(i,j) | i ∈
+   {x(i,j) , . . . , x(i,j+6) }                    j ∈ [2 . . n − 7]   (3)   [1 . . . 4], j ∈ [1 . . . n]} and (truncated) hyperedges defined
+                                                                             above.
+Vertical edges:
+                                                                             Conjecture III.1. There is a breaker win strategy for the
+         {x(1,j) , x(2,j) , x(3,j) , x(4,j) }        j ∈ [1 . . n]     (4)   (4, n, 7tr )–game if n is large enough.
+Diagonal edges:                                                                 It is an easy consequence of Conjecture III.1 and Theorems
+  {x(i+1,1) , x(i+2,2) , x(i+3,3) , x(i+4,4) }     i ∈ [0 . . . n − 4] (5)   III.1 and III.3 that the (∞, ∞, 7)–game is a draw. Hence, we
+                                                                             have reduced our proof task from the infinite (∞, ∞, 7)–game
+  {x(i−1,1) , x(i−2,2) , x(i−3,3) , x(i−4,4) }     i ∈ [n + 1 . . . 5] (6)
+                                                                             to finding some n for which the finite (4, n, 7tr )–game is
+Extra edges:                                                                 breaker win. In the following we present our results towards
+                                                                             proving the latter conjecture.
+          {x(3,1) , x(2,2) , x(1,3) }, {x(2,1) , x(3,2) , x(4,3) },
+                                                                                We support Conjecture III.1 by the following. We define the
+          {x(3,n−3) , x(2,n−2) , x(1,n−1) },                                 table (4, N, ∗) as follows. The table is [1..4] × [1..∞), and we
+          {x(2,n−3) , x(3,n−2) , x(4,n−1) }                            (7)   add the 7 extra edges (including (1)) in the only end.
+          {x(2,1) , x(1.2) }, {x(n−2,1) , x(n−1,2) }                   (8)   Conjecture III.2. There is a breaker win strategy for the
+  For the visualization see Fig. 2.                                          (4, N, ∗)–game.
+
+Theorem III.3. Let us partition our infinite hypergraph (V, E)                  This conjecture is based on the following experience for pla-
+into (4, n) blocks, and define the above hyperedges on the                   nar game boards (In general, it should be true for hypergraphs
+blocks. Then for every hyperedge e ∈ E there exist a block                   with subexponential growth). If Maker can win, then he can
+(Vi,j , Ei,j ), which contains a hyperedge f ∈ Ei,j , which is               win in a small number of moves and with a very limited-size
+the subset of e.                                                             proof tree. Also, if we see that breaker can choose between
+                                                                             too many options which do not lead to a limited-size win for
+Proof. For any 7-line l ∈ E one of the following holds:                      maker, that the state is a breaker win. All these are even more
+C.1 All v ∈ l are contained in a single block.                               true if the game board has a small area in which the maker has
+C.2 l crosses at least 2 blocks, and it contains 4 vertices in               better opportunities. Like in (4, N, 7tr ). Here, we experienced
+    one of them.                                                             that maker has a strong attack in the first few columns, but if
+C.3 l crosses 3 blocks, and has at most 3 nodes in each block.               the breaker finds the proper defense in the first few moves, then
+    That’s only possible in the corners.                                     every possible attack ends up in a state where maker seems
+to have much worse attacking power compared to the starting                  B. Eliminating branches from the search space
+state, and from which every reasonable greedy breaker strategy                 We identify situations where we can safely restrict the valid
+seems to be enough for preventing maker from winning. We                     moves. Proving that these restrictions do not affect the game
+were able to formally prove that there is no maker win if                    theoretic value of the board is left to the reader.
+maker can use the first 13 coloums. When we considered tiny                     • Forced move: if a board contains a 1-line or the crossing
+modifications of the board, if maker could win, then he was                       of two 2-lines (Theorem IV.1), we are allowed to disre-
+able to win using only the first 6 coloumns.                                      gard all other moves.
+                                                                                • Dead square elim: if an empty square is not contained in
+      IV. P ROOF N UMBER S EARCH FOR S OLVING THE                                 any lines, then we can eliminate that square, since neither
+                     (4, n, 7tr )– GAME                                           player benefits from moving there.
+                                                                                • Dominated square: Suppose square s is contained in
+   As we have seen in Section III, any breaker win strategy
+for the (4, n, 7tr )–game for some n can be extended to a                         a single line l. If there is another square s0 that is only
+breaker win strategy in the (∞, ∞, 7)–game. The board of the                      contained in l, then they form a partial pairing and s, s0 , l
+(4, n, 7tr )–game is finite (with 4 · n moves), and so are the set                can be eliminated. If l is a 2-line, then its other square
+of possible move sequences, hence it may be possible to find                      s0 dominates s and we can always assume that maker
+its game theoretic value using search algorithms. Nevertheless,                   eagerly moves to s0 , forcing breaker to move to s.
+naive and exhaustive search remains infeasible even for small                C. Avoiding repeated searches
+n values: there are roughly (4 · n)! valid games.3
+                                                                                The same set of moves, played in different orders result in
+   In the following, we instrument PNS to solve the (4, n, 7tr )–            identical boards. We can save a lot of computation and mem-
+game. One main strength of PNS is that it makes no game                      ory by maintaining a transposition that maps boards to search
+specific assumptions and can be used for any finite game.                    nodes, as we can use the same search node for identical boards.
+It can be seen as a refinement of Alpha/Beta [5] pruning,                    This turns the search tree into a search DAG. Furthermore, we
+in that in each extension step it takes a global look at the                 also exploit the horizontal symmetry of the game, i.e., collapse
+whole search tree and selects the branch that requires the least             states that are symmetrical. We introduce an even more refined
+number of nodes to prove in order to prove the root node.                    transposition table which exploits the isomorphy of boards
+This can result in the pruning of large parts of the search                  (considered as hypergraphs). We transform each graph into a
+tree. Nevertheless, as we shall see in Section V, the search                 canonical form and store it in the transposition table. We refer
+space remains prohibitively large for plain PNS. Hence, we                   to this extension as Isomorphy.
+introduce several methods that reduce computation. Some of
+our methods are well known or refinements of earlier ideas.                  D. Partitioning the board
+Those that are novel to the best of our knowledge are the                       Consider a hypergraph (V, E) with marks of maker and
+following: 1) isomorphy detection, 2) breaking the board into                breaker at VM , VB ⊂ V , respectively (with VM ∩ VB = ∅).
+components and 3) heuristic P N /DN initialization.                          We define the residual hypergraph       (V 0 , E 0 ) as follows. V 0 =
+                                                                                                 0           0
+                                                                                                    
+                                                                             V \ VM \ VB and E = e ∩ V | e ∈ E, e ∩ VB = ∅ . When
+A. Early recognition of winning states                                       we continue playing in (V, E, VM , VB ), then it is equivalent
+   The search space grows exponentially with the number of                   to starting a new game in (V 0 , E 0 ).
+valid steps, hence it is crucial to realise once the game has been              Theorem III.1 implies that if the residual graph is not
+decided and no further search is necessary. Theorem II.1 yields              connected, then we only need to find the game-theoretic values
+a sufficient condition for terminating the game, which we refer              of the components. We can use a similar tool if the hypergraph
+to as Breaker win stop. There is a more trivial Maker win                    is not 2-connected.
+stop condition: the crossing of two 2-lines.                                 Theorem IV.2. Let H = (V, E) a (possibly infinite) hyper-
+                                                                             graph with subhypergraphs (V1 , E1 ) and (V2 , E2 ) satisfying
+Theorem IV.1. Supposing an optimal breaker, maker can win
+                                                                             V1 ∪ V2 = V , V1 ∩ V2 = {v} and E = E1 ∪ E2 . If maker
+if and only if he moves to the crossing of two 2-lines.
+                                                                             starts the game, then he can win in (V, E) if and only if one
+Proof. The if case is trivial since moving into the crossing                 of the following holds.
+of two 2-lines yields two 1-lines. To prove the only if part,                  1) Maker can win (V1 , E1 ).
+assume for contradiction that maker wins without ever moving                   2) Maker can win (V2 , E2 ).
+into the crossing of two 2-lines. Each time maker moves into a                 3) Maker can win both games (V1 , E1 ) and (V2 , E2 ) with
+2-line, the optimal breaker strategy responds by moving into                      the extra advantage that v is colored with maker’s color
+the resulting 1-line. Since it never happens that more than                       and maker can still make the next move.
+one 1-line is created, breaker can always break all 1-lines, so
+                                                                             Proof. If 1) or 2) holds, then maker wins (V, E) by winning
+maker cannot win. This contradiction proves the theorem.
+                                                                             (V1 , E1 ) or (V2 , E2 ). If 3) holds then maker chooses v and
+  3 The real number of games is somewhat less since as soon as maker wins,   then wins the game (Vi , Ei ) in which breaker does not respond
+we can terminate the game.                                                   in his next move.
+Fig. 2: (Left) Disproof setup: 2 weak attacker moves, and
+one strong defender move (Right) The visualization of the
+hyperedges shorter than 7 that are added to each partition
+defined in Section III.
+
+   If none of the three conditions hold, then by symmetry, we
+can assume that breaker can win (V1 , E1 ) (played normally)
+and breaker wins (V2 , E2 ) even if maker has the extra move              Fig. 3: Stepwise potential in an illustrative game. Maker
+at v. Breaker can follow these strategies as in Theorem III.1.            moves increase, while breaker moves decrease potential. In
+(In (V2 , E2 ), breaker assumes having maker’s mark at v.)                most reasonably ”close” games, the average potential trends
+                                                                          downwards.
+Theorem IV.3. Let H = (V, E) be a (possibly infinite) hyper-
+graph with subhypergraphs (V1 , E1 ) and (V2 , E2 ) satisfying            nodes separately. We search for a heuristic DN function in the
+V1 ∪ V2 = V , V1 ∩ V2 = ∅ and E = E10 ∪ E20 ∪ {e} and                     form of αpot(b) and select α = 1000 based on a grid search
+Ei = Ei0 ∪ {e ∩ Vi }. If maker starts the game, then he can win           on the values {2, 10, 20, 100, 200, 1000, 2000}. Note however,
+in (V, E) if and only if one of the following holds.                      that it makes little sense to compare potential values across OR
+  1) Maker can win (V1 , E10 ).                                           and AND nodes, as OR node values are systematically lower,
+  2) Maker can win (V2 , E20 ).                                           since the last move was by breaker. Hence, for OR nodes we
+  3) Maker can win both games (V1 , E1 ) and (V2 , E2 ).                  consider the potential of the parent (an AND node), which is
+                                                                          inherited by the child with the smallest potential. All other
+Proof. If one of them holds, then maker can win (V, E) by fol-            children are adjusted with the potential difference relative to
+lowing the winning strategy or strategies as in Theorem III.1.            the smallest child. Given board b with parent p and sibling s
+   If none of them holds, then by symmetry, we can assume                 such that s has the smallest potential among the children of
+that breaker can win both (V1 , E1 ) and (V2 , E20 ), and hereby          p, our heuristic DN value is
+he can win (V, E).
+  A linear time algorithm can be used to detect if the                                   1000pot(b)
+                                                                                     
+                                                                                                                    b is an AND node
+hypergraph is not 2-connected. In such cases, the board can               DN (b) =
+                                                                                         1000pot(p)−pot(s)+pot(b)   b is an OR node
+be reduced to 4 smaller boards, according to Theorems IV.2
+and IV.3 that can be evaluated independently. We refer to this               The applicability of the potential function is less straight-
+optimisation as Components.                                               forward in replacing the P N function. This is because maker
+                                                                          typically wins well before all squares are colored, and it might
+E. Replacing P N /DN values with game specific heuristics                 have many short wins that is not captured in aggregate line
+   PNS maintains P N /DN values for each search node, track-              information. Original P N is good at capturing short wins as
+ing the number of leaves that need to be proven or disproven              such branches will have less leaves, i.e., lower P N values.
+to solve the given node. These values determine the next leaf             Hence, instead of replacing P N values, we are looking to
+to expand. However, by setting leaf P N /DN values to 1, this             adjust them with game specific knowledge. We do this by
+technique disregards the fact that two leaf nodes can be hugely           accumulating search data and fit a model to it.
+different, due mostly to two factors: 1) the winner might be                 We run PNS on 4 × n boards for n ∈ {7, 8, 9, 10} and
+much more apparent in one situation than in another and 2)                collect states whose proof theoretic values have been proven.
+boards with many colored squares are easier to evaluate as                To obtain a balanced training set, we use two setups. The
+they are closer to the end of the game. In the following, we              proof setup starts from the empty board b which is maker win
+explore the benefit of replacing P N /DN values with heuristic            for these n values. The disproof setup starts from a board
+board evaluation functions in the leaf nodes 4 .                          b0 which contains two weak maker moves and one strong
+   We know that once the potential of the board goes below a              breaker move, shown in Figure 2. This initialization changes
+threshold (1 before breaker move), breaker has won the game.              the game theoretic value, i.e., breaker wins. Hence we collect
+Manual inspection of game plays reveals that strong breaker               data both from successful proof and disproof searches. This
+moves are often those that greatly decrease potential. Figure 3           yields 11076040 board positions.
+shows how potential changes in a typical close game. Potential               Figure 4 plots the game theoretic value as a function of the
+values are monotonic decreasing if we consider OR and AND                 board potential and the number of remaining empty squares.
+                                                                          On both plots, there is a well visible separating plane between
+  4 [1], [12], [15] also explore alternative initialization techniques.   maker/breaker win configurations. We estimate the probability
+                                                                    TABLE I: The effect of PNS enhancements on search space
+                                                                    and search time, on board 4 × 7, proof setup
+
+                                                                                       Method         Time (s)     Size
+                                                                                   Baseline PNS         4.49     1921106
+                                                                                    Forced move        0.005        822
+                                                                                 Dead square elim       0.98      332740
+                                                                                 Dominated squares      0.34      116991
+                                                                                  Breaker win stop      1.78      660763
+                                                                               Heuristic P N and DN     1.03      481553
+                                                                                    Components          0.69      167514
+Fig. 4: Game theoretic value heatmap as a function of potential                      Isomorphy         18.47      249348
+(x-axis) and the number of remaining empty cells (y-axis).
+Left: OR nodes (maker moves). Right: AND nodes (breaker
+moves).
+                                                                       We call PNS+ the variant with all techniques except for
+                                                                    isomorphy. To better assess the quality of each technique, we
+of breaker win by fitting a logistic regression curve to this       run PNS+ on larger boards and we check what happens if
+data. Our heuristic PN function is obtained by adding this          the optimisations are removed one by one. The results are
+probability to the leaf P N value.                                  shown in Table II, both in proof and disproof setups. Instead
+                                                                    of raw time and size values, we indicate ratios with respect to
+      logOdds(b) = − 6.2 − 13.4 · nodeT (b)                         PNS+ to emphasize the performance contribution. In general,
+                                                                    leaving out one of the heuristics slows down the proof setup
+                 − 1.52 · emptyS(b) + 25.83 · pot(b)                much more than the disproof setup. Designing good heuristics
+                             1                                      is usually easier for the proof setup, as the disproof setup has
+    probBwin(b) =1 −
+                     1 + e−logOdds(b)                               much weaker stop-conditions.
+          pn(b) =1 + β · probBwin(b)
+                                                                    TABLE II: The penalty associated with removing each heuris-
+where nodeT (b) is 0 for AND nodes and 1 for OR nodes and           tic. Numbers are ratios with respect to PNS with all heuristics.
+emptyS(b) is the number of empty squares. The value of β            Values marked with * reached either time or memory limit.
+is set to 10 based on a small grid search in [1, 1000].
+                                                                                                    n = 11          n = 12
+                                                                                                 Time    Size    Time    Size
+                      V. E XPERIMENTS
+                                                                                                         Proof Setup
+                                                                                   PNS+           1.00   1.00     1.00   1.00
+   We evaluate our techniques introduced in Section IV sep-                    Components         2.69   3.01     1.30   1.61
+arately, as well as jointly on various (4, n, 7tr ) boards. Our              Breaker win stop     0.75   1.00     1.32   1.74
+two evaluation metrics are 1) Size which refers to the number               Dead square elim      2.45   2.96     3.07   4.10
+                                                                            Dominated squares     3.58   3.58    14.25 15.56
+of nodes created during search and 2) Time which is the total                  Forced move       85.67  69.50        *      *
+search time in seconds. We enforce a 1 hour time limit and a              Heuristic P N and DN   27.82  23.92    43.66 41.96
+60GB memory limit on each experiment.                                                                n=8             n=9
+                                                                                                 Time    Size    Time    Size
+   In Table I we evaluate the effect of each technique separately
+                                                                                                        Disproof Setup
+on a small board of size 4 × 7. Our baseline is PNS extended                       PNS+           1.00   1.00     1.00   1.00
+with a symmetry aware transposition table: we include the                      Components         0.93   1.14     0.88   1.05
+transposition table in the baseline because without it PNS                   Breaker win stop     1.01   1.03     0.97   0.99
+                                                                            Dead square elim      1.52   2.30     1.39   2.41
+quickly runs out of memory even on very small boards.                       Dominated squares     1.44   2.00     2.05   2.04
+We observe that all techniques, except for isomorphy bring                     Forced move        2.37   2.38     3.50   3.31
+significant improvement both in terms of time and search                  Heuristic P N and DN    3.23   4.32     1.11   1.92
+space size. The most powerful method is forced move, which
+alone reduces the search space by three orders of magnitude.           We use PNS+ configuration and explore what 4 × n board
+Note that the component checking algorithm requires that            configurations we can solve with it. Within our time and
+dead squares are eliminated, hence the line corresponding to        memory limit, PNS+ proves that maker wins for n ≤ 14. The
+components contains dead square elim as well.                       left part of Figure 5 shows that the search space and required
+   Checking for isomorphy reduces the search space by around        time grows exponentially, in line with our expectations. A
+one order of magnitude, however, it brings extra computation        similar trend can be observed in the disproof setup, i.e., when
+that makes the overall search slower. We find that the greater      breaker wins (right side of Figure 5), potentially with a bit
+the boards, the less frequently we find isomorphic states, hence    slower increasing curve.
+we decided to remove isomorphy from later experiments to               We find that the general pattern for maker win is to start
+avoid the added time penalty. Identifying situations where it       from the left and right sides where the extra short lines pose
+is still worth checking for isomorphy deserves further analysis     serious threats. As breaker contains these threats, maker’s
+which we leave for future work.                                     position gets weaker towards the center, but as the two sides
+                                                                    finite maker-breaker game called (4, n, 7tr )–game, for some
+                                                                    arbitrary n. We explore Proof Number Search for solving
+                                                                    this finite variant and introduce various heuristics to make
+                                                                    Proof Number Search more efficient. Our experimental results
+                                                                    indicate that maker wins for small n values, however, as n
+                                                                    increases, it gets harder for maker. We expect that there is
+                                                                    a turning point, i.e. a n0 value such that breaker wins for
+                                                                    n ≥ n0 . However, our current PNS architecture cannot yet
+                                                                    scale to large enough n values.
+                                                                       There are several promising directions to improve our
+                                                                    results. Some existing search heuristics can be directly encor-
+Fig. 5: Exponentially increasing runtime and search space size      porated into our system, such as pairing strategies, partial pair-
+in proof and disproof setups. The logarithmic curve is steeper      ings and relevance-zones. Another possible direction is to relax
+in proof setup: the gradient of the fitted line is 2.78 vs 2.74.    strategy partitioning of breaker and allow for some cooperation
+                                                                    between different boards. Preliminary experiments suggest that
+meet, it can combine the threats and win there. The larger the
+                                                                    such cooperation makes the game easier for breaker, bringing
+n, the harder this is for maker.
+                                                                    the turning point closer to what is computationally feasible.
+   PNS+ proves maker win for all boards on which it termi-
+nates, hence it remains hypothetical that increasing n tilts the                        ACKNOWLEDGMENT
+game towards breaker. To get an estimate of where the turning         We are grateful to Dániel Lévai for reviewing and optimis-
+point might be, we aim to quantify the difficulty of maker win      ing our PNS codebase. We also thank Levente Kocsis for his
+for different n values.                                             valuable suggestions related to Proof Number Search.
+   Let us consider the set of all descendants of the root node
+that are all AND nodes, such that neither of their ancestors                                     R EFERENCES
+are AND nodes. This includes the children of the root, as well       [1] Louis Victor Allis. Searching for solutions in games and artificial
+                                                                         intelligence, 1994.
+as all children of nodes that flipped from AND to OR due to          [2] L.Victor Allis, Maarten van der Meulen, and H.Jaap van den Herik.
+board simplification (via forced moves). We call this set the            Proof-number search. Artificial Intelligence, 66(1):91–124, 1994.
+support of the root, as the value of the root depends on this set    [3] József Beck. On positional games. Journal of Combinatorial Theory,
+                                                                         Series A, 30(2):117–133, 1981.
+in that the root is a maker win exactly if one element of the        [4] Elwyn R Berlekamp. Winning ways for your mathematical plays / Vol.1,
+support is a maker win. In Table III we show what fraction of            Games in general. Academic, London, 1983.
+the root support is breaker win, as n increases. We observe that     [5] Alan Bundy and Lincoln Wallen. Alpha/Beta Pruning, pages 4–4.
+                                                                         Springer Berlin Heidelberg, Berlin, Heidelberg, 1984.
+this fraction is increasing, which supports the conjecture that      [6] C.-Y. Chen. The Research of New Rules for Gomoku and the Results
+for some n all nodes in the root support will turn to breaker            of Solving Gomoku with 5x5, 6x6, 7x7 Board Size. Master’s thesis,
+win, making the whole game breaker win.                                  National Taiwan Normal University, Taiwan, 2013.
+                                                                     [7] A. W. Hales and R.I. Jewett. Regularity and Positional Games, pages
+   For this last experiment, we impose a 10GB memory limit,              320–327. Birkhäuser Boston, Boston, MA, 1987.
+as a result of which PNS+ fails on the 4 × 12 board for              [8] Philip Henderson, Broderick Arneson, and Ryan B. Hayward. Solving
+158 starting positions. For these, we repeat the experiment              8x8 hex. In Craig Boutilier, editor, IJCAI 2009, pages 505–510, 2009.
+                                                                     [9] Wei-Yuan Hsu, Chu-Ling Ko, Jr-Chang Chen, Ting-Han Wei, Chu-
+with 125GB, but still get 14 failures. This is why Table III             Hsuan Hsueh, and I-Chen Wu. On solving the 7,7,5-game and the
+shows intervals for this board size. Note, however, that maker           8,8,5-game. Theoretical Computer Science, 815:79–94, 2020.
+win positions are typically much faster to prove, so the failed     [10] David Allen McAllester. Conspiracy numbers for min-max search.
+                                                                         Artificial Intelligence, 35(3):287–310, 1988.
+positions are likely breaker win. Hence we conjecture that the      [11] T. Zetters Richard K. Guy, J. Selfridge. Solutions of problems dedicated
+values are closer to the higher end of the interval.                     to emory p. starke. The Am. Math. Mon., 87(7):575–576, 1980.
+                                                                    [12] Jahn-Takeshi Saito, Guillaume Chaslot, Jos W. H. M. Uiterwijk, and
+TABLE III: The balance between maker win and breaker win                 H. Jaap van den Herik. Monte-carlo proof-number search for computer
+                                                                         go. In H. Jaap van den Herik, Paolo Ciancarini, and H. H. L.
+nodes in the support set of the root for different n                     M. (Jeroen) Donkers, editors, Computers and Games, pages 50–61,
+                                                                         Berlin, Heidelberg, 2007. Springer Berlin Heidelberg.
+      Board    Support size   Breaker win     Breaker win %         [13] M. Schijf, L. Victor Allis, and J.W.H.M. Uiterwijk. Proof-number search
+       4x7         308            114              37%                   and transpositions. J. Int. Comput. Games Assoc., 17(2):63–74, 1994.
+       4x8         314            150              48%              [14] J.W.H.M. Uiterwijk and H.J. van den Herik. The advantage of the
+       4x9         371            156              42%                   initiative. Information Sciences, 122(1):43–58, 2000.
+      4x10         415            200              48%              [15] H. Jaap van den Herik and Mark H. M. Winands. Proof-number search
+      4x11         475            248              52%                   and its variants. In Hamid R. Tizhoosh and Mario Ventresca, editors,
+      4x12         515        290(+14 fail)       56-59%                 Oppositional Concepts in Computational Intelligence, volume 155 of
+                                                                         Studies in Computational Intelligence, pages 91–118. Springer, 2008.
+                                                                    [16] I. Wu and P. Lin. Relevance-zone-oriented proof search for connect6.
+           VI. C ONCLUSION AND F UTURE W ORK                             IEEE Transactions on Comp. Int. and AI in Games, 2(3):191–207, 2010.
+                                                                    [17] I-Chen Wu and Dei-Yen Huang. A new family of k-in-a-row games.
+   Our research aims to prove the longstanding conjecture that           In H. Jaap van den Herik, Shun-Chin Hsu, Tsan-sheng Hsu, and H. H.
+the 7-in-a-row game is a draw and our paper presents progress            L. M. (Jeroen) Donkers, editors, Advances in Computer Games, pages
+towards this proof. We reduce the original game into a small,            180–194, Berlin, Heidelberg, 2006. Springer Berlin Heidelberg.
+

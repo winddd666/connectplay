@@ -1,0 +1,9 @@
+{
+  "manifest": "/mnt/tb4-archive/xzq-connectplay-20260905/manifests/20260905T224604.json",
+  "files": 3906,
+  "logical_bytes": 990571824,
+  "whole_disk_free_gib": 133.77909088134766,
+  "partition_free_gib": 22.256549835205078,
+  "source_list": "certificates/defense-goal-readiness-20260905/archive-source-list-v6.json",
+  "originals_retained": true
+}

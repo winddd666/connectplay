@@ -1,0 +1,8 @@
+{
+  "src/connectplay/rational_weighted_capacity.py": "354d8a5efe93eaf8dee3d203399e0b1f2464312a6ad6480201a3ac2ff50beae5",
+  "tools/search_rational_weighted_capacity.py": "c33c6bc8de6bf5e4d6c4c4fc69d12d08370f5c015db02a5bbb5a0b3170d0cab6",
+  "tools/verify_rational_weighted_capacity.py": "6600b2d4e2884c10ba0636d7925c98678cb1e00f222f28eadeed562c1fc5ee3b",
+  "tools/prepare_rational_weighted_round.py": "7ea89dd0ca9fec9e43d26c2bab757f402203c4e6590fac0b3de6f092e9b9b203",
+  "tools/run_rational_weighted_round.py": "95eac964e3d6afe87710736fdf9367a32a6f389c57b2265db6140ad2c2e70238",
+  "tools/freeze_rational_weighted_round.py": "6d14ecb1f5c43d2bf6ef00b0391f053a27854dc0824f20543864263d9e3e303b"
+}

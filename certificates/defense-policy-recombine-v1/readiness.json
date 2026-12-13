@@ -1,0 +1,85 @@
+{
+  "schema": "connectplay-policy-recombine-readiness-v1",
+  "state": "python_reference_checked_torch_cpu_pending",
+  "tests": {
+    "passed": 4,
+    "skipped": 1,
+    "seconds": 0.63,
+    "skip_reason": "torch is not installed in the local project venv",
+    "ruff": "passed"
+  },
+  "cpu_control": {
+    "policy_count": 11,
+    "cases": [
+      {
+        "file": "case-0000.json",
+        "sha256": "e242ab7e8575c9f491dd22856f45896e2410b1d38f0c2c325c4b7a016d56d542",
+        "name": "horizontal-phase0",
+        "period": [
+          1,
+          1
+        ],
+        "covered": 176,
+        "total": 192,
+        "restarts_completed": 32
+      }
+    ],
+    "independent_bundle_verification": true
+  },
+  "pending": [
+    "Run test_torch_cpu_matches_integer_coordinate_reference with real torch on CPU",
+    "Run the same old-library control using --backend torch --device cpu and compare its checked result",
+    "Only after both pass, use an explicitly authorized idle GPU in a short guarded batch",
+    "Expand the source library with 130 static and 15 genuinely cooperative certified policies and try the 48 geometries/superperiods"
+  ],
+  "artifacts": {
+    "cpu-control/case-0000.json": {
+      "sha256": "e242ab7e8575c9f491dd22856f45896e2410b1d38f0c2c325c4b7a016d56d542",
+      "bytes": 23249
+    },
+    "cpu-control/checkpoints/case-0000-000000.json": {
+      "sha256": "7052fcda0b16cf23361a9b68ce6e763c2cb15195dfba7f3696bc55278196fe9a",
+      "bytes": 1064
+    },
+    "cpu-control/checkpoints/case-0000-000001.json": {
+      "sha256": "06d11fad8d3887f1b2ff66b26dfe8500981dd37acb0aa513d7f7d7fa4eb5eb1f",
+      "bytes": 1066
+    },
+    "cpu-control/checkpoints/case-0000-000002.json": {
+      "sha256": "d8e22b2c634fc2ba8d462b641ca91de49d1c7562d2b0bafe5b887a3ef586c489",
+      "bytes": 1067
+    },
+    "cpu-control/checkpoints/case-0000-000003.json": {
+      "sha256": "0f627e2dd0f851c1331e6c19c1c52d7e50da223a3aedde6f056d948c35a546d3",
+      "bytes": 1067
+    },
+    "cpu-control/checkpoints/case-0000-000004.json": {
+      "sha256": "89c7f855418d2d45f5c5435f41ad346fdb5dfff40bf5d4a6fd7582c0389ccd93",
+      "bytes": 1066
+    },
+    "cpu-control/config.json": {
+      "sha256": "084fe0167f79ad47b3412d768c2fe2a7bac1f6ee5a133649bee51d934056f609",
+      "bytes": 2055
+    },
+    "cpu-control/library.json.gz": {
+      "sha256": "763ed1f92d788d957da864aa8dea2cd0a6c3bf5057d4b9516158744acc769dd9",
+      "bytes": 237289
+    },
+    "cpu-control/summary.json": {
+      "sha256": "8b0a4ff6c9148796d08d8637d14bd8dad07c8fa3a0dd30e1bdb5dc58b7120e50",
+      "bytes": 455
+    },
+    "sources/policy_recombine.py": {
+      "sha256": "0c3460151f2c2aa11bc4bf16fc5da21f6f98b9116f44abe182324a13f60e07e5",
+      "bytes": 11707
+    },
+    "sources/search_policy_recombine.py": {
+      "sha256": "f5a7e7c8c4dd393be444cb02f61806eecd9a82288a697ffd7b9b5edc83f9a113",
+      "bytes": 10310
+    },
+    "sources/test_policy_recombine.py": {
+      "sha256": "e6e9c75021660629b3f19a13dce2072000fe9237d99a00178f40428f7f24795d",
+      "bytes": 5095
+    }
+  }
+}

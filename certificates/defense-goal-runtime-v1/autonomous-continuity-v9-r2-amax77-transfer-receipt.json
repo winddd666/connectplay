@@ -1,0 +1,56 @@
+{
+  "boundary": "Receipt proves byte-identical transfer of the three immutable V9-r2 handoff artifacts. It does not copy live research outputs or assert a mathematical result.",
+  "exclusive_create": "remote os.open(O_WRONLY|O_CREAT|O_EXCL, 0644), fsync; no delete and no overwrite",
+  "host_alias": "amax77",
+  "payload": [
+    {
+      "local_path": "certificates/defense-goal-runtime-v1/continuity-prefix-manifest-20260906T1922Z-v9-r2.json",
+      "remote_path": "/home/amax/xzq/continuity-prefix-manifest-20260906T1922Z-v9-r2.json",
+      "sha256": "8414eab47054f0764cd2ac16db2566abfc19353eb0d0c00462540c6c4a30fe78",
+      "size_bytes": 459712
+    },
+    {
+      "local_path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md",
+      "remote_path": "/home/amax/xzq/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md",
+      "sha256": "dcbe85f27cdbbb5183273fb63eda4929ce22384b5ed86d8c66d71f1be1c29c53",
+      "size_bytes": 4365
+    },
+    {
+      "local_path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v9-r2.json",
+      "remote_path": "/home/amax/xzq/autonomous-continuity-deployment-20260906-v9-r2.json",
+      "sha256": "605c96b5715e4614d0d163b2b6acacfed7ded6fb1db8463971211cb84bfbd8b1",
+      "size_bytes": 16439
+    }
+  ],
+  "preflight_destinations_absent": {
+    "/home/amax/xzq/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md": false,
+    "/home/amax/xzq/autonomous-continuity-deployment-20260906-v9-r2.json": false,
+    "/home/amax/xzq/continuity-prefix-manifest-20260906T1922Z-v9-r2.json": false
+  },
+  "readback": {
+    "disk_available_bytes": 282250612736,
+    "files": [
+      {
+        "remote_path": "/home/amax/xzq/continuity-prefix-manifest-20260906T1922Z-v9-r2.json",
+        "sha256": "8414eab47054f0764cd2ac16db2566abfc19353eb0d0c00462540c6c4a30fe78",
+        "size_bytes": 459712
+      },
+      {
+        "remote_path": "/home/amax/xzq/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md",
+        "sha256": "dcbe85f27cdbbb5183273fb63eda4929ce22384b5ed86d8c66d71f1be1c29c53",
+        "size_bytes": 4365
+      },
+      {
+        "remote_path": "/home/amax/xzq/autonomous-continuity-deployment-20260906-v9-r2.json",
+        "sha256": "605c96b5715e4614d0d163b2b6acacfed7ded6fb1db8463971211cb84bfbd8b1",
+        "size_bytes": 16439
+      }
+    ],
+    "memory_available_bytes": 925229764608
+  },
+  "recorded_utc": "2026-09-06T19:23:49.441809Z",
+  "remote_root": "/home/amax/xzq",
+  "schema": "connectplay-defense-continuity-v9-r2-amax77-transfer-receipt-v1",
+  "supersedes_without_modifying": "certificates/defense-goal-runtime-v1/autonomous-continuity-v9-amax77-transfer-receipt.json",
+  "verified": true
+}

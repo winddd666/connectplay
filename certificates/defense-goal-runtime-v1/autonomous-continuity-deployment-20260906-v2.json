@@ -1,0 +1,39 @@
+{
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v2",
+  "supersedes_snapshot_sha256": "b95b02181d7494ddda367df35da5e65bcfd5cbca6ab34f903d785cbc1a2ba4a5",
+  "recorded_utc": "2026-09-06T15:43:30Z",
+  "final_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "unchanged_streams": [
+    "compact-strip-final-horizon",
+    "novel-triple-full-audit",
+    "paired-404-full-cold-audit"
+  ],
+  "replaced_streams": [
+    {
+      "name": "four-triple-incremental-low-rank-r9",
+      "host": "amax77",
+      "controller_pid": 2571783,
+      "controller_ppid": 1,
+      "rank_partition": "4..749 ascending plus the 27 triple cases",
+      "state": "/home/amax/xzq/connectplay-four-batch-incremental-autocontroller-v2-20260906-r9",
+      "deployment_sha256": "a1638feb74a392a9ebd5cfa5053a6f5b377bf69d614344cb55b651eab3bbee79",
+      "replacement_record_sha256": "4f46b251c892725528329b8115e51f4cf409825e734b7e3785f8b3b423fd08fd"
+    },
+    {
+      "name": "four-incremental-upper-mid-rank-r10",
+      "host": "amax77",
+      "controller_pid": 2571784,
+      "controller_ppid": 1,
+      "rank_partition": "750..891 ascending",
+      "state": "/home/amax/xzq/connectplay-four-batch-incremental-autocontroller-v2-20260906-r10",
+      "deployment_sha256": "78a9ba2f5e225ba2c184b81f34868e6ebb3b1ed7773b077deaa2c6f2c25e024e",
+      "replacement_record_sha256": "74fabe72628f2be6121db2bb9db1291914b3a4dae4330eff0dd463b61299cb15"
+    }
+  ],
+  "partition_acceptance_sha256": "4ced7f58c4cf2f704c924c036e0b7f4fd65fac8276be4a6fc23288ff71a64a33",
+  "solver_soft_stop_utc": "2026-09-06T22:03:00Z",
+  "controller_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "partition_union": "all 773 four cases after including already completed ranks 892..899",
+  "partition_intersection": 0,
+  "no_delete_operations": true
+}

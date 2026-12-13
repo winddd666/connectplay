@@ -1,0 +1,10 @@
+{
+  "manifest": "/mnt/tb4-archive/xzq-connectplay-20260905/manifests/20260906T005647.json",
+  "manifest_sha256": "ce7c04f6d89c8c7ff43864f599d79d3c5147dc2c9d66da3be64efbaec197fce8",
+  "files": 1501,
+  "logical_bytes": 357267282,
+  "whole_disk_free_gib": 133.3733367919922,
+  "partition_free_gib": 21.85079574584961,
+  "originals_retained": true,
+  "completed": true
+}

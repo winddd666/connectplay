@@ -1,0 +1,109 @@
+{
+  "files": {
+    "certificates/defense-policy-capacity-v1/capacity-target-universes.json": {
+      "bytes": 10997075,
+      "sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245"
+    },
+    "certificates/defense-policy-capacity-v1/handoff-integrity.json": {
+      "bytes": 308,
+      "sha256": "49a8b5fc08fa70d62574f1537c3aecfd73e903f93438743e1ed2b1d2be0777c5"
+    },
+    "certificates/defense-policy-capacity-v1/independent-intersection-verification.json": {
+      "bytes": 10157,
+      "sha256": "717362c0bce7f9a1b76d0b8caf415bfbede3ebe79f1d87c5767751d6080c9c51"
+    },
+    "certificates/defense-policy-capacity-v1/independent-verification.json": {
+      "bytes": 10029,
+      "sha256": "312d248aba23a30045f9f756d0795de9a2d75444270daa505475290054d47fde"
+    },
+    "certificates/defense-policy-capacity-v1/launch.json": {
+      "bytes": 185,
+      "sha256": "712fadd3958299bad370a62bf77c97007f7469790a32750e838b68d027c6c9d6"
+    },
+    "certificates/defense-policy-capacity-v1/local-model-semantics-review.json": {
+      "bytes": 3649,
+      "sha256": "2c6995f35db48ebe819ca8af1b0d9c5ce043df5d13f23714c180bbe7085c5ac6"
+    },
+    "certificates/defense-policy-capacity-v1/manifest.json": {
+      "bytes": 13170,
+      "sha256": "44b1ff7f5038e59b63fac83a93810bc696f27cdae2b06fdea934562501735f9c"
+    },
+    "certificates/defense-policy-capacity-v1/post-run-source-verification.json": {
+      "bytes": 13143,
+      "sha256": "a16f29b8ccc84d98be3445261d3e108067e294bc0faee32346c29c5f8b5f17e2"
+    },
+    "certificates/defense-policy-capacity-v1/replayed-old-attacks.json": {
+      "bytes": 303567,
+      "sha256": "21f4d182ff909ec170f334dd2f97e4be77abca7a7e3f1a49a866d7448900d67d"
+    },
+    "certificates/defense-policy-capacity-v1/safe-initial/old-policy-012.json": {
+      "bytes": 570103,
+      "sha256": "2482df424e263ceb91597534afd7df4fcde0d396c7804c32ef0286169b46eaa7"
+    },
+    "certificates/defense-policy-capacity-v1/safe-initial/old-policy-042.json": {
+      "bytes": 569342,
+      "sha256": "8d13a8ca5a429b79e9d6e49208023fbe425a4e92a1a9cb5c2c1069d16c3cddfb"
+    },
+    "certificates/defense-policy-capacity-v1/scalar-universe-equivalence.json": {
+      "bytes": 3565,
+      "sha256": "5af2c577521329e3fc70531233cc94ff543cbfeab536403ff2a62ea72b688e45"
+    },
+    "certificates/defense-target-export-v1/independent-metadata-verification.json": {
+      "bytes": 886,
+      "sha256": "4c48c96ef49cbb3b4bde149ec1c12edbc80f4c1c6003a3904e32739dc73ee675"
+    },
+    "certificates/defense-target-export-v1/library-release-map.json": {
+      "bytes": 219638,
+      "sha256": "302dfb8df987d39b13f046874d17a92013527ab1c422feb9c650161d2636c016"
+    },
+    "certificates/defense-target-export-v1/post-run-source-verification.json": {
+      "bytes": 5207,
+      "sha256": "b800aff89eb2306df1d038f6ba3c816be45a8641752e9b029923ebe99b7db300"
+    },
+    "certificates/defense-target-export-v1/unsafe-source-fingerprints.json": {
+      "bytes": 5841926,
+      "sha256": "1d40387c6338cc098b69681636a85a85e29b2745aa2dca46ba21173d0efc97d4"
+    },
+    "docs/DEFENSE_POLICY_CAPACITY_V1.md": {
+      "bytes": 7583,
+      "sha256": "0b30d798c47368f24fe19305fa4061f52db35fd63f5e739d36ce48cae469b866"
+    },
+    "docs/DEFENSE_TARGET_EXPORT_V1.md": {
+      "bytes": 8506,
+      "sha256": "1ad8862064dd88684fca78c9800bc29200430b093f1862b2dabf756926646a76"
+    },
+    "src/connectplay/policy_capacity.py": {
+      "bytes": 6597,
+      "sha256": "a7562fb3295cc0922bd0ddd434d01b2aba08b31d13ed2bafeba09eb93b8811c3"
+    },
+    "tests/test_policy_capacity.py": {
+      "bytes": 1750,
+      "sha256": "9ee23c3c17f454eb3bfb87cc4110032ee2c564427037da282a62fcba99f8018b"
+    },
+    "tools/audit_local_capacity_semantics.py": {
+      "bytes": 8678,
+      "sha256": "8a5de18f0b32bd8fd4b2920e534181e586d03fca1256236170046235088f2006"
+    },
+    "tools/build_policy_capacity_audit.py": {
+      "bytes": 5705,
+      "sha256": "830483fa8b0db18841ae0526103dd624d49a148d8fe07641a1e44d55809efa73"
+    },
+    "tools/check_policy_capacity_audit.py": {
+      "bytes": 8727,
+      "sha256": "dd31323e134cfda52f3e200cf9c664725b36d2d3c004b9277601563cbece5e32"
+    },
+    "tools/check_target_export_metadata.py": {
+      "bytes": 5910,
+      "sha256": "f64c3f791348aa723d3220f216085133c938144735b90da7a190671f3b82594a"
+    },
+    "tools/export_capacity_universes.py": {
+      "bytes": 6281,
+      "sha256": "ce5edb66e3479ffc1643fbb68d4fbbf58fd6b8a8953123ad8ce80e9b3323332e"
+    },
+    "tools/run_policy_capacity_audit.py": {
+      "bytes": 6801,
+      "sha256": "9b388e20bfa25f70cd3dcaf72e35c8321b2152568337e0db4d5872de54918564"
+    }
+  },
+  "note": "Local verification code, mathematical catalogs, proof handoff and report bindings; remote complete artifacts have their own per-file download manifest"
+}

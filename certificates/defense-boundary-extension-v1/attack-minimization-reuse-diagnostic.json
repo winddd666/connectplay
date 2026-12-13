@@ -1,0 +1,16 @@
+[
+  {
+    "case": "case-00",
+    "original_attacks": 1000,
+    "sample_cores": 6,
+    "exact_blocked": 113,
+    "subset_entailment_blocked": 131
+  },
+  {
+    "case": "case-05",
+    "original_attacks": 996,
+    "sample_cores": 6,
+    "exact_blocked": 13,
+    "subset_entailment_blocked": 13
+  }
+]

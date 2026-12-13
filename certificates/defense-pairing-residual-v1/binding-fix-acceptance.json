@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "command": ".venv/bin/python -m pytest -q tests/test_pairing_compression_binding.py --basetemp=certificates/defense-pairing-residual-v1/pytest-binding-fix-20260906",
+  "reported_stdout": "2 passed in 0.08s",
+  "coverage": [
+    "same source report byte snapshot persisted",
+    "report byte version changed after conversion must fail final binding"
+  ],
+  "source_sha256": {
+    "tools/compress_residual_pairing.py": "ae70a5c1fb91674a476567a9d71cd40f42aebf2bfcb53a9a5253f7894c5d934e",
+    "tests/test_pairing_compression_binding.py": "5594e3a1c17b3734a58fb0534caa0b7291cf04543a2f05bd01368e84e5d71d6e"
+  },
+  "post_test_changes": "test function signature line wrapping only"
+}

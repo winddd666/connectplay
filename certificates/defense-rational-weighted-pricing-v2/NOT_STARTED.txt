@@ -1,0 +1,1 @@
+2026-09-05 23:23 UTC: no remote directory created and no rational server task started. Parent paused this 11017 g1 bound after a newly discovered safe label transport exceeded its kind1 maximum. All preparation is retained as exact historical input; await updated bound bytes for a new independent preparation. freeze-control is local only.

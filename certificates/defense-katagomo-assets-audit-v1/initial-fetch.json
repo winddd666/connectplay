@@ -1,0 +1,700 @@
+[
+  {
+    "name": "new-releases-page1.json",
+    "url": "https://api.github.com/repos/hzyhhzy/KataGomo/releases?per_page=100&page=1",
+    "bytes": 158200,
+    "sha256": "86478ae28ec05167cd90647c993f30ab3e744c6b3b86111fcc3113c6c1bc2d03",
+    "link": null,
+    "result": [
+      {
+        "tag": "3d_gomoku_20260620",
+        "name": "KataGo for 3D Gomoku-like games with Lizzie3D Interface",
+        "published_at": "2026-06-19T20:05:32Z",
+        "assets": [
+          {
+            "name": "KataGomoku3d_20260620.zip",
+            "size": 99449856
+          }
+        ]
+      },
+      {
+        "tag": "3d_go_20260620",
+        "name": "KataGo for 3D Go with Lizzie3d interface",
+        "published_at": "2026-06-19T19:36:09Z",
+        "assets": [
+          {
+            "name": "KataGo_Go3d_20260620.zip",
+            "size": 100179469
+          }
+        ]
+      },
+      {
+        "tag": "Ataxx_20260501",
+        "name": "KataGo for Ataxx (KataAtaxx)",
+        "published_at": "2026-04-30T18:51:35Z",
+        "assets": [
+          {
+            "name": "How.to.use.Lizzie.for.Ataxx.mp4",
+            "size": 49225301
+          },
+          {
+            "name": "KataAtaxx_20260501_nvidia.7z",
+            "size": 1220651427
+          },
+          {
+            "name": "KataAtaxx_20260501_other_or_cpu.7z",
+            "size": 331933432
+          },
+          {
+            "name": "Readme.txt",
+            "size": 2608
+          }
+        ]
+      },
+      {
+        "tag": "ConnectSix_Opening_20251204",
+        "name": "KataGomo Connect6 19x19 Opening Library: Black 92% winrate within move limit 109",
+        "published_at": "2025-12-03T19:19:57Z",
+        "assets": [
+          {
+            "name": "Connect6_19x19_maxmoves109_openings.7z",
+            "size": 255245097
+          },
+          {
+            "name": "Connect6_19x19_maxmoves109_openings_JSON.7z",
+            "size": 95107132
+          },
+          {
+            "name": "ReadMe_CN.pdf",
+            "size": 437423
+          }
+        ]
+      },
+      {
+        "tag": "ConnectSix_20260406",
+        "name": "KataGo Connect6 (Connect Six, \u516d\u5b50\u68cb, \u8fde\u516d\u68cb) 20260406",
+        "published_at": "2026-04-05T21:28:21Z",
+        "assets": [
+          {
+            "name": "Connect6_19x19_maxmoves109_openings.7z",
+            "size": 255297456
+          },
+          {
+            "name": "Connect6_25x25_maxmoves89_openings.7z",
+            "size": 235150524
+          },
+          {
+            "name": "Connect6_book_readme_Chinese.pdf",
+            "size": 437200
+          },
+          {
+            "name": "Connect6_book_readme_English.pdf",
+            "size": 377911
+          },
+          {
+            "name": "connectsix19x_b18_20250801.bin.gz",
+            "size": 98124191
+          },
+          {
+            "name": "connectsix25x_b18_20250924.bin.gz",
+            "size": 98120509
+          },
+          {
+            "name": "KatagomoConnect6_20260406.7z",
+            "size": 1657980276
+          },
+          {
+            "name": "KatagomoConnect6_20260406_OpenCL.7z",
+            "size": 306007908
+          },
+          {
+            "name": "KataGomo_Introduction_Chinese.pdf",
+            "size": 1863050
+          },
+          {
+            "name": "KataGomo_Introduction_English.pdf",
+            "size": 1620508
+          }
+        ]
+      },
+      {
+        "tag": "Pente_20250726",
+        "name": "KataPente (KataGo for Pente) 20250726",
+        "published_at": "2025-07-25T17:58:45Z",
+        "assets": [
+          {
+            "name": "KataGomo-Pente.Introduction.pdf",
+            "size": 1678702
+          },
+          {
+            "name": "KataPente_20250726.7z",
+            "size": 214611508
+          },
+          {
+            "name": "pente_b10c256nbt_muon.bin.gz",
+            "size": 24188460
+          }
+        ]
+      },
+      {
+        "tag": "Breakthrough_20250616",
+        "name": "Kata-Breakthrough 20250616",
+        "published_at": "2025-06-15T19:20:53Z",
+        "assets": [
+          {
+            "name": "breakthrough10x.bin.gz",
+            "size": 97827303
+          },
+          {
+            "name": "breakthrough8x.bin.gz",
+            "size": 97797820
+          },
+          {
+            "name": "Kata-Breakthrough_20250616.7z",
+            "size": 284187895
+          },
+          {
+            "name": "ReadMe.pdf",
+            "size": 563199
+          }
+        ]
+      },
+      {
+        "tag": "UltimateTictactoe_20250616",
+        "name": "KataGo Ultimate-Tic-tac-toe 20250616",
+        "published_at": "2025-06-15T20:09:24Z",
+        "assets": [
+          {
+            "name": "KataGo_UltimateTictactoe.uttt._20250616.7z",
+            "size": 143271066
+          },
+          {
+            "name": "ReadMe.pdf",
+            "size": 1027793
+          },
+          {
+            "name": "uttt_20250523.bin.gz",
+            "size": 54485641
+          }
+        ]
+      },
+      {
+        "tag": "UltimateTictactoe_20241101",
+        "name": "KataGo AI for Ultimate Tic-tac-toe 20241101",
+        "published_at": "2025-05-12T19:58:53Z",
+        "assets": [
+          {
+            "name": "KataGo_UltimateTictactoe_20241101.7z",
+            "size": 150322977
+          },
+          {
+            "name": "uttt_20241031.bin.gz",
+            "size": 54426870
+          }
+        ]
+      },
+      {
+        "tag": "ScoreFour_20250510",
+        "name": "KataGo for Score Four (and five, six, eight) 20250510",
+        "published_at": "2025-05-10T12:32:16Z",
+        "assets": [
+          {
+            "name": "Kata_ScoreFour_20250510.7z",
+            "size": 292821541
+          },
+          {
+            "name": "ReadMe.pdf",
+            "size": 1087941
+          },
+          {
+            "name": "score_eight.bin.gz",
+            "size": 23976203
+          },
+          {
+            "name": "score_five.bin.gz",
+            "size": 23970535
+          },
+          {
+            "name": "score_four.bin.gz",
+            "size": 24009781
+          },
+          {
+            "name": "score_six.bin.gz",
+            "size": 23970438
+          }
+        ]
+      },
+      {
+        "tag": "CaptureGo_20250509",
+        "name": "KataGo Capture-Go 20250509",
+        "published_at": "2025-05-08T19:58:28Z",
+        "assets": [
+          {
+            "name": "capturego_19x_b18.bin.gz",
+            "size": 97605417
+          },
+          {
+            "name": "capturego_19x_b28.bin.gz",
+            "size": 270443909
+          },
+          {
+            "name": "Kata_CaptureGo_20250509.7z",
+            "size": 192186741
+          }
+        ]
+      },
+      {
+        "tag": "ConnectSix_20250505",
+        "name": "KataGo Connect6 (Connect Six) 20250505",
+        "published_at": "2025-05-05T19:46:36Z",
+        "assets": [
+          {
+            "name": "Connect6_19x19.MoveLimit113.Openings.7z",
+            "size": 43988201
+          },
+          {
+            "name": "connectsix19x_b18trans.bin.gz",
+            "size": 97876882
+          },
+          {
+            "name": "connectsix25x_b18trans.bin.gz",
+            "size": 97762762
+          },
+          {
+            "name": "KataGomo.Introduction.Chinese.pdf",
+            "size": 2012139
+          },
+          {
+            "name": "KataGomo.Introduction.English.pdf",
+            "size": 1596931
+          },
+          {
+            "name": "KatagomoConnect6_20250505.7z",
+            "size": 1849628420
+          },
+          {
+            "name": "KatagomoConnect6_20250505_OpenCL-only.7z",
+            "size": 352466947
+          }
+        ]
+      },
+      {
+        "tag": "gomocup2025",
+        "name": "KataGomo Gomocup version",
+        "published_at": "2025-06-06T20:37:41Z",
+        "assets": [
+          {
+            "name": "b10_caro15x.bin.gz",
+            "size": 6190029
+          },
+          {
+            "name": "b10_freestyle15x.bin.gz",
+            "size": 6185764
+          },
+          {
+            "name": "b10_freestyle20x.bin.gz",
+            "size": 6184457
+          },
+          {
+            "name": "b10_renju15x.bin.gz",
+            "size": 6185487
+          },
+          {
+            "name": "b10_standard15x.bin.gz",
+            "size": 6187374
+          },
+          {
+            "name": "pbrain-katagomo_c15.zip",
+            "size": 12439991
+          },
+          {
+            "name": "pbrain-katagomo_f15.zip",
+            "size": 12552315
+          },
+          {
+            "name": "pbrain-katagomo_f20.zip",
+            "size": 12551542
+          },
+          {
+            "name": "pbrain-katagomo_r15.zip",
+            "size": 12551882
+          },
+          {
+            "name": "pbrain-katagomo_s15.zip",
+            "size": 12553885
+          }
+        ]
+      },
+      {
+        "tag": "Zhenqi20250218",
+        "name": "KataGo Zhenqi 20250218",
+        "published_at": "2025-02-18T16:29:53Z",
+        "assets": [
+          {
+            "name": "KataZhenqi20250218.zip",
+            "size": 256373847
+          }
+        ]
+      },
+      {
+        "tag": "AnimalChess20250216",
+        "name": "KataGo \u6597\u517d\u68cb\uff08Animal Chess, DouShouQi\uff09+ Dandelion \u754c\u9762",
+        "published_at": "2025-02-16T12:52:29Z",
+        "assets": [
+          {
+            "name": "Dandelion_KataGo_Animalchess_2.1Pro.zip",
+            "size": 58694423
+          }
+        ]
+      },
+      {
+        "tag": "Nogo20250219",
+        "name": "KataGo-Nogo 20250219",
+        "published_at": "2025-02-18T16:09:31Z",
+        "assets": [
+          {
+            "name": "Kata-Nogo_20250218.7z",
+            "size": 362828334
+          }
+        ]
+      },
+      {
+        "tag": "AnimalChess20250225",
+        "name": "KataGo Animal chess (Dandelion) v2.4",
+        "published_at": "2025-05-05T11:04:01Z",
+        "assets": []
+      },
+      {
+        "tag": "None",
+        "name": "All old packages before 20250101:  See the old repo",
+        "published_at": "2025-01-16T07:07:53Z",
+        "assets": []
+      },
+      {
+        "tag": "Gomoku_20250206",
+        "name": "KataGomo 20250206: Stronger Renju/Freestyle/Standard/Caro model and Zhizi cloud",
+        "published_at": "2025-02-05T17:40:10Z",
+        "assets": [
+          {
+            "name": "KataGomo.Introduction.Chinese.pdf",
+            "size": 2986132
+          },
+          {
+            "name": "KataGomo.Introduction.English.pdf",
+            "size": 2875450
+          },
+          {
+            "name": "KataGomo20250206.CompatRTX50.7z",
+            "size": 1867363279
+          },
+          {
+            "name": "ZhiziGomoku.windows.2023.old.version.zip",
+            "size": 359395742
+          },
+          {
+            "name": "zhizi_renju28b_s1600.bin.gz",
+            "size": 269873929
+          }
+        ]
+      },
+      {
+        "tag": "Hex_20250131",
+        "name": "KataHex 20250131: Stronger b28c512nbt model",
+        "published_at": "2025-01-30T17:50:30Z",
+        "assets": [
+          {
+            "name": "checkpoint_b28c512nbt.ckpt",
+            "size": 877387268
+          },
+          {
+            "name": "hex3_27x_b28.bin.gz",
+            "size": 270308785
+          },
+          {
+            "name": "hex3_mm19x_b28.bin.gz",
+            "size": 270311547
+          },
+          {
+            "name": "KataHex_20250131.7z",
+            "size": 1886434977
+          }
+        ]
+      },
+      {
+        "tag": "Ataxx_20250131",
+        "name": "KataAtaxx (Katago Ataxx) 20250131: Stronger model, TensorRT engine",
+        "published_at": "2025-01-31T11:49:22Z",
+        "assets": [
+          {
+            "name": "KataAtaxx_20250131.7z",
+            "size": 934369435
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "old-releases-page1.json",
+    "url": "https://api.github.com/repos/hzyhhzy/KataGomo_fork/releases?per_page=100&page=1",
+    "bytes": 82339,
+    "sha256": "d7a50a0884a0c97b705bfc8f1233d6323c9d464f04d5b2925450edd5b7fdef60",
+    "link": null,
+    "result": [
+      {
+        "tag": "Nogo20250219",
+        "name": "Kata-Nogo 20250219",
+        "published_at": "2025-02-18T16:21:00Z",
+        "assets": []
+      },
+      {
+        "tag": "CaptureGo_20250509",
+        "name": "CaptureGo 20250509",
+        "published_at": "2025-05-08T20:00:59Z",
+        "assets": []
+      },
+      {
+        "tag": "AnimalChess20250216",
+        "name": "KataGo \u6597\u517d\u68cb\uff08Animal Chess, DouShouQi\uff09+ Dandelion \u754c\u9762",
+        "published_at": "2025-02-16T12:58:34Z",
+        "assets": []
+      },
+      {
+        "tag": "Gomoku_20250206",
+        "name": "KataGomo 20250206: Stronger Renju/Freestyle/Standard/Caro model and Zhizi cloud",
+        "published_at": "2025-02-05T17:42:37Z",
+        "assets": []
+      },
+      {
+        "tag": "ConnectSix_20250505",
+        "name": "KataGo Connect6 (Connect Six) 20250505",
+        "published_at": "2025-05-05T19:55:56Z",
+        "assets": []
+      },
+      {
+        "tag": "ScoreFour_20250510",
+        "name": "KataGo for Score Four (and five, six, eight) 20250510",
+        "published_at": "2025-05-10T12:37:56Z",
+        "assets": []
+      },
+      {
+        "tag": "Hex_20250131",
+        "name": "KataHex 20250131",
+        "published_at": "2025-01-30T17:55:55Z",
+        "assets": []
+      },
+      {
+        "tag": "UltimateTictactoe_20241019",
+        "name": "KataGo AI for Ultimate Tic-tac-toe",
+        "published_at": "2024-10-18T21:55:54Z",
+        "assets": [
+          {
+            "name": "KataGo_UltimateTictactoe.uttt._20241019.zip",
+            "size": 167402196
+          }
+        ]
+      },
+      {
+        "tag": "LifeGo_20241025",
+        "name": "KataGo for Life-and-Death Go",
+        "published_at": "2024-10-24T23:27:16Z",
+        "assets": [
+          {
+            "name": "Kata_LifeDeathGo_20241025.zip",
+            "size": 389924943
+          },
+          {
+            "name": "lifego19x_opencl.exe",
+            "size": 2884096
+          },
+          {
+            "name": "lifego19x_tensorrt.exe",
+            "size": 2526208
+          },
+          {
+            "name": "lifego_b18.bin.gz",
+            "size": 97617992
+          },
+          {
+            "name": "lifego_b28.bin.gz",
+            "size": 270489531
+          },
+          {
+            "name": "Openings.zip",
+            "size": 132116
+          },
+          {
+            "name": "ReadMe.pdf",
+            "size": 896324
+          }
+        ]
+      },
+      {
+        "tag": "ConnectFour_20241019",
+        "name": "KataGo AI for ConnectFour (Four in a row) ",
+        "published_at": "2024-10-18T19:43:11Z",
+        "assets": [
+          {
+            "name": "KataConnect4_20241019.zip",
+            "size": 130191392
+          }
+        ]
+      },
+      {
+        "tag": "Hex_20240908",
+        "name": "KataHex 20240908: Move number limit mode",
+        "published_at": "2024-09-08T18:04:38Z",
+        "assets": [
+          {
+            "name": "KataHex_LizzieYZY_20240908.7z",
+            "size": 1515213810
+          },
+          {
+            "name": "KataHex_LizzieYZY_20240908_opencl.zip",
+            "size": 250996331
+          },
+          {
+            "name": "raw_data_and_scripts_of_optimal_game_length_analysis.zip",
+            "size": 6473
+          }
+        ]
+      },
+      {
+        "tag": "Hex_20240812",
+        "name": "KataHex 20240812",
+        "published_at": "2024-08-12T21:50:27Z",
+        "assets": [
+          {
+            "name": "KataHex_LizzieYZY_20240812.OpenCL_only.7z",
+            "size": 225430200
+          },
+          {
+            "name": "KataHex_LizzieYZY_20240812.TensorRT+Cuda+OpenCL.7z",
+            "size": 1377751878
+          }
+        ]
+      },
+      {
+        "tag": "Caro_20240804",
+        "name": "Katagomo-Caro 20240804",
+        "published_at": "2024-08-03T20:01:52Z",
+        "assets": [
+          {
+            "name": "Katagomo_Caro_LizziePackage_20240804.7z",
+            "size": 883887802
+          }
+        ]
+      },
+      {
+        "tag": "20240406",
+        "name": "Packages for Gomoku and various games",
+        "published_at": "2024-04-06T07:51:59Z",
+        "assets": [
+          {
+            "name": "Kata_Ataxx_20230404.7z",
+            "size": 411542791
+          },
+          {
+            "name": "Kata_Connect6_20220517.zip",
+            "size": 188585447
+          },
+          {
+            "name": "Kata_ConnectFour_20210511.7z",
+            "size": 132701758
+          },
+          {
+            "name": "Kata_Gomoku_20240324.7z",
+            "size": 854767258
+          },
+          {
+            "name": "Kata_Hex_20240406.7z",
+            "size": 490056892
+          },
+          {
+            "name": "Kata_MoveStoneGames_20220526.zip",
+            "size": 662550439
+          },
+          {
+            "name": "Kata_TiaoQi_20220313.zip",
+            "size": 382981945
+          }
+        ]
+      },
+      {
+        "tag": "20210520",
+        "name": "New packages",
+        "published_at": "2021-05-20T05:13:21Z",
+        "assets": [
+          {
+            "name": "cpu_additional_package.7z",
+            "size": 1649633
+          },
+          {
+            "name": "cuda_additional_package.7z",
+            "size": 451933701
+          },
+          {
+            "name": "Katagomo_Lizzieyzy_Package_20210520.7z",
+            "size": 406097669
+          }
+        ]
+      },
+      {
+        "tag": "20210511",
+        "name": "Connect Four(\u91cd\u529b\u56db\u5b50\u68cb)",
+        "published_at": "2021-05-11T05:48:41Z",
+        "assets": [
+          {
+            "name": "ConnectFour.7z",
+            "size": 132701758
+          }
+        ]
+      },
+      {
+        "tag": "20200725",
+        "name": "New package with stronger networks",
+        "published_at": "2020-07-26T18:20:38Z",
+        "assets": [
+          {
+            "name": "Katagomo_Lizzie_Package_20200725.7z",
+            "size": 773765467
+          }
+        ]
+      },
+      {
+        "tag": "reversi_1.0",
+        "name": "Reversi code with a network",
+        "published_at": "2020-02-05T04:09:57Z",
+        "assets": [
+          {
+            "name": "b10c128-s163794432-d27050529.gz",
+            "size": 14439378
+          },
+          {
+            "name": "kataReversi_cuda.exe",
+            "size": 1935360
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "new-branch.json",
+    "url": "https://api.github.com/repos/hzyhhzy/KataGomo/branches/ProveSevenInARow",
+    "bytes": 3608,
+    "sha256": "ed3932d52eb72e9eff2193b7f6b56e86d63d4bce6403dd44b4729b6c38be66e1",
+    "link": null,
+    "result": {
+      "commit": "e8b3ab960f649302db1798eda30f737dfba7a328"
+    }
+  },
+  {
+    "name": "old-branch.json",
+    "url": "https://api.github.com/repos/hzyhhzy/KataGomo_fork/branches/ProveSevenInARow",
+    "bytes": 3658,
+    "sha256": "13034df3344b3daaf95789ef97c69de2ee17e4d1164bb2701a60811198354844",
+    "link": null,
+    "result": {
+      "commit": "e8b3ab960f649302db1798eda30f737dfba7a328"
+    }
+  }
+]

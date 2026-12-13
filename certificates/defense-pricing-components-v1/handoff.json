@@ -1,0 +1,466 @@
+{
+  "created_utc": "2026-09-06T00:41:50.010855+00:00",
+  "source_manifest_sha256": "a3676d8cd0ef584f5eca974da707fa0a5353c8275f4e2907dffd016ff91a1fb4",
+  "files": {
+    "certificates/defense-pricing-components-v1/control-v2.xml": {
+      "sha256": "94fe568ca1ecb8fcb1f42911d2afe1e7d2576491eb67bf7a2a116f20db163c23",
+      "bytes": 970
+    },
+    "certificates/defense-pricing-components-v1/control.xml": {
+      "sha256": "47b90515d7fea4d77107c569c3c0fdc2a4b5bbeb8142e8a032a5b5a43863d5f6",
+      "bytes": 2409
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-00/analysis.json": {
+      "sha256": "c9508b3dfd0afbd4aeb47768fa871680c6b714e5c43f622fa100340e8eb16deb",
+      "bytes": 6458
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-00/certificate.json.gz": {
+      "sha256": "217e4778a197ec4f8e58b94cc81fccfa5553723de92d40584afc1efc893c7dc5",
+      "bytes": 1862
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-00/native.input": {
+      "sha256": "b8c6b91bbc7b8dcf43c88b38e2fc283b0cbbe905af3bd844c234c79692e89cdd",
+      "bytes": 42
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-00/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-00/native.stdout": {
+      "sha256": "9c05ffd79da70a3f695e5472ba7c2792193adab5469e38f7875d4f7bb7bf1487",
+      "bytes": 5592
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-01/analysis.json": {
+      "sha256": "8f73a032a4a1b930f70aef127e1121e5cf74fd6a914080f1c7cbd26f67da0791",
+      "bytes": 267
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-01/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-01/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-01/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-01/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-02/analysis.json": {
+      "sha256": "ef00d1a8cbe9ab64ce7ba169a79e4d27e612b5610b4594b344cae48ec0935bea",
+      "bytes": 266
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-02/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-02/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-02/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-02/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-03/analysis.json": {
+      "sha256": "22075f4603fb961d9fda26e1ba359da8161375666198a0a76c127fc54e8b56b8",
+      "bytes": 268
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-03/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-03/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-03/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-03/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-04/analysis.json": {
+      "sha256": "f9f1bcd23e1b0357d588de524e210f813645d2a825cfb42ab6cc559c1be7c790",
+      "bytes": 269
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-04/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-04/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-04/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-04/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-05/analysis.json": {
+      "sha256": "62fd7bbd52c5df1ee038f8632f4f15b10cbeaef8db203afac8a23a6336b0e400",
+      "bytes": 269
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-05/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-05/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-05/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-05/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-06/analysis.json": {
+      "sha256": "2a3e231449ccd987ad1f7b0d7399f5fc0131662372380929e0580d524d46aaf7",
+      "bytes": 258
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-06/certificate.json.gz": {
+      "sha256": "caf93d9e9e92268099064c659d476d5d49a6723bf03e68f91f792dea90ddc804",
+      "bytes": 138
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-06/native.input": {
+      "sha256": "4ab12936742128b01adf2a5727c36e6dbdb2cfbe9bd58fe6c657431e1e80600e",
+      "bytes": 14
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-06/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g0k0/component-06/native.stdout": {
+      "sha256": "5244e8726a5735f65bad6049b24aa299dc419127b1d9ebc38fa742b736a94ab1",
+      "bytes": 189
+    },
+    "certificates/defense-pricing-components-v1/g0k0/policy.json.gz": {
+      "sha256": "6b4b60ea24deeb07fb43e039b24855092aa613ca943b989685d9d0e3bc3367a0",
+      "bytes": 2851
+    },
+    "certificates/defense-pricing-components-v1/g0k0/separate-cold-verification.json": {
+      "sha256": "f4837aa49a43da64e61428ae525cb4d04fcbd7647655a2cb9ff358a6d9e5fd56",
+      "bytes": 764
+    },
+    "certificates/defense-pricing-components-v1/g0k0/verification.json": {
+      "sha256": "06bc7b1802fefafd18a90494b679401ca79f608f3f83681ec1090fabad6069e4",
+      "bytes": 12224
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-00/analysis.json": {
+      "sha256": "282255fb4c6aee7e7898b19f9d9dd34df3cf85db72dd2fef965ecac2c771470d",
+      "bytes": 10608
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-00/certificate.json.gz": {
+      "sha256": "e6e4a6b852d6811743a101112efd0b660abb80f2f8808c37abc6a5427096b976",
+      "bytes": 2433
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-00/native.input": {
+      "sha256": "cd774c40f971bc408a674eb019fd631ef824b63cd61cc6f83b14f69768f3851a",
+      "bytes": 44
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-00/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-00/native.stdout": {
+      "sha256": "c8074efbe2e0fa91134498559b4c105afcf048e754b9d2c98fec0669948cdf7d",
+      "bytes": 7451
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-01/analysis.json": {
+      "sha256": "706a9e3357e1e447b068f21c8413b56efdc33c462d8d39dd5717441bcb037e32",
+      "bytes": 267
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-01/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-01/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-01/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-01/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-02/analysis.json": {
+      "sha256": "feebef92c3877a17615b9fcf1e2177220651862233cb60b34440927246976b55",
+      "bytes": 270
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-02/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-02/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-02/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-02/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-03/analysis.json": {
+      "sha256": "332157c72324af69528cfe71dcc6cc569347aa1134503933a63b4fe0e6b512c1",
+      "bytes": 269
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-03/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-03/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-03/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-03/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-04/analysis.json": {
+      "sha256": "f7b7da3adeeb8b6b7161ad8e501d885d9f708c62c5e118ccf58e0e9e9353789f",
+      "bytes": 269
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-04/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-04/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-04/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-04/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-05/analysis.json": {
+      "sha256": "3d40319fc8d3e53a15bd47a3891734d0697d03775d068b1d6f0cab81d47997f8",
+      "bytes": 268
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-05/certificate.json.gz": {
+      "sha256": "e6b6b38526a67f4a168feee69d72cb59338bef8447d5bec813c334f70a2be858",
+      "bytes": 164
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-05/native.input": {
+      "sha256": "b2e31ad8d802f44a748c4efbb403c5e47101925364c4df8c2dafedbe90d1f026",
+      "bytes": 16
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-05/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/g1k1/component-05/native.stdout": {
+      "sha256": "caf092f9ddb3ca7cccb74bca9c7d7599c08ed34b0168a9a3c882c45112d3f641",
+      "bytes": 198
+    },
+    "certificates/defense-pricing-components-v1/g1k1/policy.json.gz": {
+      "sha256": "0e919fd3ad5eb889442d31fe3290e30093ae7b56d24d50f174ac0e4ed49b4b44",
+      "bytes": 3506
+    },
+    "certificates/defense-pricing-components-v1/g1k1/separate-cold-verification.json": {
+      "sha256": "3ac3045ebdc18b0bb821d743f20e4dd4a02d2fd4725bb5944e2da1a4c5b68aef",
+      "bytes": 764
+    },
+    "certificates/defense-pricing-components-v1/g1k1/verification.json": {
+      "sha256": "ed90c03548c55a540103b31f0b8651b93f9d916d7af517b915fbe1270d4eb46a",
+      "bytes": 17204
+    },
+    "certificates/defense-pricing-components-v1/source/docs/DEFENSE_PRICING_COMPONENTS_V1.md": {
+      "sha256": "04ad3879ac9ab7412722337d0bbb79305951daf248177ebda8976b1e1eebfdbb",
+      "bytes": 6415
+    },
+    "certificates/defense-pricing-components-v1/source/native/local_game_residual": {
+      "sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69",
+      "bytes": 2567624
+    },
+    "certificates/defense-pricing-components-v1/source/src/connectplay/block_grouped.py": {
+      "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+      "bytes": 9173
+    },
+    "certificates/defense-pricing-components-v1/source/src/connectplay/block_proof_cache.py": {
+      "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+      "bytes": 5006
+    },
+    "certificates/defense-pricing-components-v1/source/src/connectplay/block_residual.py": {
+      "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+      "bytes": 6895
+    },
+    "certificates/defense-pricing-components-v1/source/src/connectplay/fixed_matching_obstruction.py": {
+      "sha256": "ed94b0337f837abc8e7bdce5881b7e0401b19ca7c7c5dfb2c9697a215163eb6b",
+      "bytes": 11416
+    },
+    "certificates/defense-pricing-components-v1/source/src/connectplay/label_transport.py": {
+      "sha256": "0b5ad1b22b73858a111b7fc44fcd29e8a416ee64826d154bd3117d682bfccd91",
+      "bytes": 9700
+    },
+    "certificates/defense-pricing-components-v1/source/tests/test_fixed_matching_obstruction.py": {
+      "sha256": "d1d891843b2ed1f522225beca7dcc30e43efdfb84e47d8260e29a1196ae8b385",
+      "bytes": 5098
+    },
+    "certificates/defense-pricing-components-v1/source/tools/extract_pricing_components.py": {
+      "sha256": "f6023201ec767594f6e9eefca843e781ef6e421b2a0063569ea76dc445a788fd",
+      "bytes": 11820
+    },
+    "certificates/defense-pricing-components-v1/source/tools/local_game.cpp": {
+      "sha256": "ddd15f22fdc21d884d033821e76597bdc553100fed31fda4e395f438ef3d3246",
+      "bytes": 6218
+    },
+    "certificates/defense-pricing-components-v1/source/tools/local_game_residual.cpp": {
+      "sha256": "96e15af4fe8229a8deb126fab39913d5deea8c8a74e27982b211f76c4069bae8",
+      "bytes": 14279
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-00/analysis.json": {
+      "sha256": "988635c05495a20ac6772a3aa2f9ce1af2df41cd4a04e83b43b39501d2c1dcd5",
+      "bytes": 9476
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-00/certificate.json.gz": {
+      "sha256": "e23d60d814a521e5d5e63dfd5f1eae74fd2794c8121f2bbc185ca0ae7eb9ce37",
+      "bytes": 3474
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-00/native.input": {
+      "sha256": "e1826405bc2f18e2e8bb8365062f75fe41cadd8bd63b9904e2477b8690a96910",
+      "bytes": 58
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-00/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-00/native.stdout": {
+      "sha256": "5f92d22a67a0269eaa93341fce4aa79eacff17e70b77ffd007bb7f8a51e1ab00",
+      "bytes": 10043
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-01/analysis.json": {
+      "sha256": "2471f2c145cc749609da9773298b16eb1631cffa26dd88a660c5fe8acabdca55",
+      "bytes": 9590
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-01/certificate.json.gz": {
+      "sha256": "d29753cedace252f4340421dd4d30e2588024b96f6f539c5909f92b32334a50e",
+      "bytes": 2543
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-01/native.input": {
+      "sha256": "6ffe1a431ef33b5dae638b62e3a9276da214e8286c0d2105fc0116a3b58ba8b7",
+      "bytes": 51
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-01/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/source-93/component-01/native.stdout": {
+      "sha256": "585593704cb54e05ad5bafe6c6455056621d7089eccb162b230cf45e1c5a8471",
+      "bytes": 7230
+    },
+    "certificates/defense-pricing-components-v1/source-93/policy.json.gz": {
+      "sha256": "279d12a60bba488f9724b85f770b14b6b5a0c992c442bc6e5d5639663ecf3933",
+      "bytes": 7100
+    },
+    "certificates/defense-pricing-components-v1/source-93/separate-cold-verification.json": {
+      "sha256": "0181a911699e05250b8a4b59b64dae38dfe2cffdedf0d646d13cb31a47515659",
+      "bytes": 763
+    },
+    "certificates/defense-pricing-components-v1/source-93/verification.json": {
+      "sha256": "4350180b05f94593e99311f77692285a56ff399a7669d9eb324571006cbd1873",
+      "bytes": 25672
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-00/analysis.json": {
+      "sha256": "1be6c32383496a0729b81a76c0f3ac39854d8296c9e2d4880d5242260eec0349",
+      "bytes": 9476
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-00/certificate.json.gz": {
+      "sha256": "e23d60d814a521e5d5e63dfd5f1eae74fd2794c8121f2bbc185ca0ae7eb9ce37",
+      "bytes": 3474
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-00/native.input": {
+      "sha256": "e1826405bc2f18e2e8bb8365062f75fe41cadd8bd63b9904e2477b8690a96910",
+      "bytes": 58
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-00/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-00/native.stdout": {
+      "sha256": "5f92d22a67a0269eaa93341fce4aa79eacff17e70b77ffd007bb7f8a51e1ab00",
+      "bytes": 10043
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-01/analysis.json": {
+      "sha256": "813dd5ab557ad7f957f5449a78b4b7a4ffb583807ed7949137d60da41539bf4b",
+      "bytes": 9487
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-01/certificate.json.gz": {
+      "sha256": "e23d60d814a521e5d5e63dfd5f1eae74fd2794c8121f2bbc185ca0ae7eb9ce37",
+      "bytes": 3474
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-01/native.input": {
+      "sha256": "e1826405bc2f18e2e8bb8365062f75fe41cadd8bd63b9904e2477b8690a96910",
+      "bytes": 58
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-01/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-pricing-components-v1/source-96/component-01/native.stdout": {
+      "sha256": "5f92d22a67a0269eaa93341fce4aa79eacff17e70b77ffd007bb7f8a51e1ab00",
+      "bytes": 10043
+    },
+    "certificates/defense-pricing-components-v1/source-96/policy.json.gz": {
+      "sha256": "17df9b88af8f7bc365e39771d1ddfa07cf2055cb3abb44b3f5dcda2718402b17",
+      "bytes": 8183
+    },
+    "certificates/defense-pricing-components-v1/source-96/separate-cold-verification.json": {
+      "sha256": "cb9d67b911760451a98b07c69adc069256a32d93ee15cbe7042cd921386ffc03",
+      "bytes": 764
+    },
+    "certificates/defense-pricing-components-v1/source-96/verification.json": {
+      "sha256": "ce7668272051b998b10dc661845e292b6105c30136aa6ae26d0f23268a3ea2ab",
+      "bytes": 25543
+    },
+    "certificates/defense-pricing-components-v1/source-component-anatomy.json": {
+      "sha256": "435ebacb23362c5e89e6d0f300ebb0b8c21c038e125a9e02ea9fdf9fdb2973d3",
+      "bytes": 2326
+    },
+    "certificates/defense-pricing-components-v1/source-manifest.json": {
+      "sha256": "a3676d8cd0ef584f5eca974da707fa0a5353c8275f4e2907dffd016ff91a1fb4",
+      "bytes": 2092
+    },
+    "certificates/defense-pricing-components-v1/source96-single-core-capacity-cold.json": {
+      "sha256": "cb1258aa67373c5b2addc15a6ab2b34ae1c3647dc81a2450262a2acb0348968c",
+      "bytes": 6067
+    },
+    "certificates/defense-pricing-components-v1/source96-single-core-capacity.json": {
+      "sha256": "88840e38d37d457203297902f2d36943ef9c0a3cbe3f394351d4cae8e0353a2a",
+      "bytes": 8722
+    }
+  },
+  "all_extraction_processes_complete": true,
+  "old_source_proofs_replaced": false,
+  "maximum_case_seconds": 60,
+  "maximum_concurrent_processes": 2
+}

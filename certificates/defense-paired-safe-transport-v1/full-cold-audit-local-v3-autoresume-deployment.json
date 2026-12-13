@@ -1,0 +1,42 @@
+{
+  "schema": "connectplay-paired-retry-full-cold-autoresume-deployment-v1",
+  "status": "armed_waiting_for_initial_runner",
+  "host": "local",
+  "project_root": "/home/xzq/projects/connectplay",
+  "proofs": "certificates/defense-paired-safe-transport-v1/remote-mining-r3/artifacts-r3/proofs-v1",
+  "proof_manifest_sha256": "935710b3eb810ec4a4beca6c9aed6fedb21af17e242793783eaf3104560b3b63",
+  "types_file_sha256": "7e7f931b7d8235e1f0628a76fecf5988aa8e41499ecb5e09a7592e3f9b23f350",
+  "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+  "initial_runner_pid": 1007440,
+  "initial_timeout_pid": 1007438,
+  "autoresume_pid": 1016221,
+  "autoresume_parent_pid": 642,
+  "autoresume_session_id": 1016221,
+  "logical_cpu_affinity": [
+    6
+  ],
+  "workers": 1,
+  "nice": 19,
+  "address_space_limit_bytes": 8589934592,
+  "worker_isolation": "spawned worker recycled after every task",
+  "initial_envelope": {
+    "timeout_seconds": 3600,
+    "term_then_kill_seconds": 30
+  },
+  "autoresume_envelope": {
+    "soft_deadline": "2026-09-07T06:07:00+08:00",
+    "hard_deadline": "2026-09-07T06:08:00+08:00",
+    "term_then_kill_seconds": 60
+  },
+  "checkpoint_policy": "Every raw minimization and every retained forcing/source/hit replay is written to a new immutable gzip checkpoint and rebound on resume.",
+  "checkpoint_root": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints",
+  "final_result": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/audit.json",
+  "initial_log": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3.log",
+  "resume_log": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3-resume.log",
+  "launcher_log": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3-autoresume-launcher.log",
+  "launcher": "certificates/defense-paired-safe-transport-v1/run_full_cold_audit_local_v3_until_0608.sh",
+  "launcher_sha256": "db04d3c5eda712cefdaa8f49277b7ece55a11dfd44ea3adeb1d2c76efaf11e5b",
+  "checkpointed_auditor_sha256": "0660535a784bee7d8414fe84ab7f92625faa5832763675c03ff1a0dfaf11120c",
+  "base_cold_auditor_sha256": "11db01f9a024d32f00f13944204ba73d047c38380aa1c0392ba3d2d92049d2bd",
+  "amax77_load_added": false
+}

@@ -1,0 +1,3285 @@
+{
+  "verified": true,
+  "complete_original_matrix": true,
+  "case_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191
+  ],
+  "matrix_sha256": "475502228aa39bda0be88f76f8c5a34bd10bc7bf50ac776dc42707e648e4e008",
+  "proof_reports": {
+    "prefix30": {
+      "path": "certificates/defense-policy-cuda-partial30-verify-v1/downloaded/independent-verification.json",
+      "sha256": "5a4cebbdc0768380613fc25a275934ca502e262cb14ed2c41a454b0491c522fe"
+    },
+    "resume162": {
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/campaign-result.json",
+      "sha256": "0618d7f037689e3a3337ff13f34a5cfa828522aab07c3ef6c9928ba826dc7e2d"
+    }
+  },
+  "all_at_11_over_12": true,
+  "optimality_claim": false,
+  "cases": [
+    {
+      "original_case_id": 0,
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0000.json",
+      "sha256": "05919a6abfcf401f30b20e0322e13c26daed769ac2bb5446665d4ca71d23d7f9",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 1,
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0001.json",
+      "sha256": "de05ebb071c9f88445136cc056e26c59c2afab35cab2f54e8e8fc396f228c931",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 2,
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0002.json",
+      "sha256": "8d8f4b81cce7f75fc798b0db1ebf88901afaef083a4806a15fe4b81e4ff4e027",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 3,
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0003.json",
+      "sha256": "d043e888b26dc8253f986f2fa069d86105f66dc0b424c0c7a37b320678ca6f4a",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 4,
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0004.json",
+      "sha256": "da830d0a828033ae69116cceb2d9d9c2302ce2f04d57c2731120d4a0c0a63a83",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 5,
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0005.json",
+      "sha256": "49d0528cd2a4fe8bd148b4f36e9db5ee9cad5c1573b4e7249ffe74ce7b5eebec",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 6,
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0006.json",
+      "sha256": "df65eb1cc53f38b88bf355f0ee611dc10329afcc54e54fc4794a55f13bdebf95",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 7,
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0007.json",
+      "sha256": "6eb73cd5107ca3d36fa16ff4bbd8d8fe43ca92dee35f789541739c8c2c4e2a8d",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 8,
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "30de8f4cdff7ee4f0ea882c003493763c43e79b3d9dc9a84e09992d8e4959378",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0008.json",
+      "sha256": "e0d0a98affbd0969b67a296b823ae38deeb2944849b2bed301852914f026cca3",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 9,
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "30de8f4cdff7ee4f0ea882c003493763c43e79b3d9dc9a84e09992d8e4959378",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0009.json",
+      "sha256": "c385b8f69c5b45f3b87aabf9829f79af43ff726f28e96cf136e05029d020bafc",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 10,
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "30de8f4cdff7ee4f0ea882c003493763c43e79b3d9dc9a84e09992d8e4959378",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0010.json",
+      "sha256": "d061d71dd53b6331031d469a316d0d420ab5c0cab80f88833659d6e6c35fe164",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 11,
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "30de8f4cdff7ee4f0ea882c003493763c43e79b3d9dc9a84e09992d8e4959378",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0011.json",
+      "sha256": "51076045f6b0d50d67e857dd2e0857f5873e8eed9361bc37f135c56a3633e42f",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 12,
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "b868e687ae14ed4e59745a1193590c647cfe70b9f3986212d4b5a63173f7186d",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0012.json",
+      "sha256": "a25ddbef00e5c908586bc680725e539843c3053b3ab0219cb7949a6df221a5c8",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 13,
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "b868e687ae14ed4e59745a1193590c647cfe70b9f3986212d4b5a63173f7186d",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0013.json",
+      "sha256": "2ee0992bcdf5dd59f1d0797d1bf1d7ae4daa02af48190439ec8a18a0bff52644",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 14,
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "b868e687ae14ed4e59745a1193590c647cfe70b9f3986212d4b5a63173f7186d",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0014.json",
+      "sha256": "8175400059671a3d6da0df442f483f7df797f7a8a555066a8b7018e747c81e76",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 15,
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "b868e687ae14ed4e59745a1193590c647cfe70b9f3986212d4b5a63173f7186d",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0015.json",
+      "sha256": "00dd5a05da058b9e8ae2ca9af663329f535c219e53739bbe4136a48fc38a50dc",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 16,
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "d621bdce162bcab57a3792cc637f28db47ec90626ca667bee044a227249ebc51",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0016.json",
+      "sha256": "5467e5485684e4965ac48d3e3a0bf94c3d37706574c8613d872e552964c5c04e",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 17,
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "d621bdce162bcab57a3792cc637f28db47ec90626ca667bee044a227249ebc51",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0017.json",
+      "sha256": "336298d4f0c1279299b717a05e78746c75058b72bebe3114bbc49ee0dd250fdc",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 18,
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "d621bdce162bcab57a3792cc637f28db47ec90626ca667bee044a227249ebc51",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0018.json",
+      "sha256": "df44418c842ecc1ac2f07ba3d0261828d43a7f3c39610d07c65cb0be751a15e7",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 19,
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "d621bdce162bcab57a3792cc637f28db47ec90626ca667bee044a227249ebc51",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0019.json",
+      "sha256": "8274a623418bf3df5285a40d6af4b8d6e70858f3005d6f35ee983cd6c0dd0e3f",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 20,
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "933f62d0ce5e075d1153f5ffa44cbfb9b9025cfc0c2d897e243a6c0b887a3bef",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0020.json",
+      "sha256": "db94f083f270a79cf4f2cde400504bed9aa9e036dbe74ee6976e4f19f270a16f",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 21,
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "933f62d0ce5e075d1153f5ffa44cbfb9b9025cfc0c2d897e243a6c0b887a3bef",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0021.json",
+      "sha256": "06ad69ff15883f00d53ec07d5ddde1a917d660450baa96a8c2cf9db91a616bc4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 22,
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "933f62d0ce5e075d1153f5ffa44cbfb9b9025cfc0c2d897e243a6c0b887a3bef",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0022.json",
+      "sha256": "5fd907823f87726ea324af515284e99d855f8fc0ef89202e906f2138ef6019e4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 23,
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "933f62d0ce5e075d1153f5ffa44cbfb9b9025cfc0c2d897e243a6c0b887a3bef",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0023.json",
+      "sha256": "4edf519e12907cbf0b87e8d93a6265d310d945a6b298abc9fac48ea608f0ae82",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 24,
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "ad36ec7e644390a16a3882fe8d0816718849ea6887ab22fd88bfa16947d91839",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0024.json",
+      "sha256": "5fcabb654cfe196bc867c0650339a9589fe9b88124fb5a84cf9597e7f5546b35",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 25,
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "ad36ec7e644390a16a3882fe8d0816718849ea6887ab22fd88bfa16947d91839",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0025.json",
+      "sha256": "66125c0c5af56587bb7926d462a91d489300ab6ecf80b5bd7081f7aefbee239e",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 26,
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "ad36ec7e644390a16a3882fe8d0816718849ea6887ab22fd88bfa16947d91839",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0026.json",
+      "sha256": "1a54166911c7ad267e069aef999ef734148a16703d1a1f5358fb5ea449fddff4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 27,
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "ad36ec7e644390a16a3882fe8d0816718849ea6887ab22fd88bfa16947d91839",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0027.json",
+      "sha256": "1137fd0543b7058424ca5ddcdfe0df7a13cf111d6208c55b70dad2e614ff775d",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 28,
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "675167e32ae8d6d93fc0964e982d3c0bb679480698ae1eb5bb25fc3ec35e972b",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0028.json",
+      "sha256": "9784843db5cbaebc3faf1c9e097acf1816aefc55f70eba1157d10f202fd50740",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 29,
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "675167e32ae8d6d93fc0964e982d3c0bb679480698ae1eb5bb25fc3ec35e972b",
+      "path": "certificates/defense-policy-cuda-campaign-amax77-v1/downloaded/results/case-0029.json",
+      "sha256": "c4dfaa8fc89c684536aef13fab370f1892abd29dde574bd533f4ab6812f19cce",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "prefix30",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 30,
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "675167e32ae8d6d93fc0964e982d3c0bb679480698ae1eb5bb25fc3ec35e972b",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-00/case-0000.json",
+      "sha256": "b407b96fe05c76a5a034f81a1e49354afffbda6fc2e33b212293309bef45c939",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 31,
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "675167e32ae8d6d93fc0964e982d3c0bb679480698ae1eb5bb25fc3ec35e972b",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-00/case-0001.json",
+      "sha256": "b83fadf9164fca87affa135f7c920a9d515df8d38e5b136238e9e8a70b962ca7",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 32,
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "18ee62edb33bff297d0adce33c52b39e138f4b8d8d8111e8d341e7500a1772f8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0000.json",
+      "sha256": "06a3a6a6bcd3f1b65a2d502e0a608891b030e161543af32c6525d875b0b9310f",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 33,
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "18ee62edb33bff297d0adce33c52b39e138f4b8d8d8111e8d341e7500a1772f8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0001.json",
+      "sha256": "ceb7ae82c62fa60c003d646346a18afbb364a2c040327798212828c50c9221d1",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 34,
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "18ee62edb33bff297d0adce33c52b39e138f4b8d8d8111e8d341e7500a1772f8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0002.json",
+      "sha256": "02955c422738bd6035b6d20e981851e97e8fe5863cf2130f3f115ae2705aeb03",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 35,
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "18ee62edb33bff297d0adce33c52b39e138f4b8d8d8111e8d341e7500a1772f8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0003.json",
+      "sha256": "4ecadf3068af90265a73231124275fa4c98345c5cb3928a126425e96623496e6",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 36,
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "a6ff1bb473871e01870b31f1a6c6e05c50528ee8c670d9c042a1dc9bd43168d9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0004.json",
+      "sha256": "66f1f34f45775a68a876ea1b6029dcde84bef70f1ab86b70a8e4006c757a4bd9",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 37,
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "a6ff1bb473871e01870b31f1a6c6e05c50528ee8c670d9c042a1dc9bd43168d9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0005.json",
+      "sha256": "4f0a8429bee15d858757786c0374319a4e1d68a9f6a4a6b0cbcc85d39df4404b",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 38,
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "a6ff1bb473871e01870b31f1a6c6e05c50528ee8c670d9c042a1dc9bd43168d9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0006.json",
+      "sha256": "61f3dd4cb7d15dfc0554a79e1d43d31f707c134ae1eadd9f800695f836d0dd45",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 39,
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "a6ff1bb473871e01870b31f1a6c6e05c50528ee8c670d9c042a1dc9bd43168d9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0007.json",
+      "sha256": "4a1d855efa722ff31df0bb0d56e355cb9aa4eda76c9721cb69d2b4099035568f",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 40,
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "713c9b2b457a300228c378b3121824b04a39fb2ffec1b48b2473d132b046d74e",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0008.json",
+      "sha256": "c725457df7d8963365897f685b308c385d9ef017870a9d8a7c37421d6096bc5b",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 41,
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "713c9b2b457a300228c378b3121824b04a39fb2ffec1b48b2473d132b046d74e",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0009.json",
+      "sha256": "85122a0c46056b3eb4cb165a53d2e49de89e5426e2f14a440892b90cf6c12971",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 42,
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "713c9b2b457a300228c378b3121824b04a39fb2ffec1b48b2473d132b046d74e",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0010.json",
+      "sha256": "466af9a2644c3255761b94f589cb09b1f6a87003fa5de08501850c5f21410119",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 43,
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "713c9b2b457a300228c378b3121824b04a39fb2ffec1b48b2473d132b046d74e",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0011.json",
+      "sha256": "cdf5148c1d29e4b23b7409aaf003711eecf4fb0036a74e88212620303348edc2",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 44,
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "67ad3d38e9811cf4650a31850297a701332b13161b1d7ff95926e86168332bfc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0012.json",
+      "sha256": "23b496056a727e7245ac0c32620b823fd82ade85cccaeb67a63f26750ef7cd45",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 45,
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "67ad3d38e9811cf4650a31850297a701332b13161b1d7ff95926e86168332bfc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0013.json",
+      "sha256": "52bc959b5f52c95c3da0aac0465d4b893a3fdf5d4130ad8858ce98497f62b344",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 46,
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "67ad3d38e9811cf4650a31850297a701332b13161b1d7ff95926e86168332bfc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0014.json",
+      "sha256": "6b9591f489a14e0cfc86c3054aa196ee4024b3c4b32cda60e0b04efd64586a5d",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 47,
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "67ad3d38e9811cf4650a31850297a701332b13161b1d7ff95926e86168332bfc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0015.json",
+      "sha256": "91b0452810a5d1dcc3f200511ba7d1cedb6a96093c6f719cd46833d2285bb564",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 48,
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "155d164b4d1d8b9ee087c4e49b4e2debefed234dc612a659a4c809deabd742a6",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0016.json",
+      "sha256": "410bcd933870aa30bc3aaa0eaf2907d21604e5c013653e1f58b547fd9e0a0e77",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 49,
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "155d164b4d1d8b9ee087c4e49b4e2debefed234dc612a659a4c809deabd742a6",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0017.json",
+      "sha256": "23bee8a0ca76aa9325f5a95f19d340107745d6675767079d5bf1d52c04b7e028",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 50,
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "155d164b4d1d8b9ee087c4e49b4e2debefed234dc612a659a4c809deabd742a6",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0018.json",
+      "sha256": "f2a1291ba8615545a3834bde0758d1bc7ef049ba7301c65bdc28278eff3b25fe",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 51,
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "155d164b4d1d8b9ee087c4e49b4e2debefed234dc612a659a4c809deabd742a6",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0019.json",
+      "sha256": "3076dd6c9dbb3eb1f514dd78bdf7cfdd2aff351c9d7019b465807e785a637c42",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 52,
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "5bdf4bf51957aa0ea7413b089c9aab970c9e614e78d1c988c572100180a55b49",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0020.json",
+      "sha256": "6c4b810679848cbcbcd7bebe0c507f7ac3ffbeed1c1bf290de754da4988af032",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 53,
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "5bdf4bf51957aa0ea7413b089c9aab970c9e614e78d1c988c572100180a55b49",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0021.json",
+      "sha256": "c0f2252e98a055de8c69735c811366df5768f05c178e4cfa8af1911f3b9b79ed",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 54,
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "5bdf4bf51957aa0ea7413b089c9aab970c9e614e78d1c988c572100180a55b49",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0022.json",
+      "sha256": "501237c03c8da2f1900fcfa3aaf7a37d357d433a197731d6db8398a1f200ae16",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 55,
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "5bdf4bf51957aa0ea7413b089c9aab970c9e614e78d1c988c572100180a55b49",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0023.json",
+      "sha256": "45b0663d637e2248524284332b0277a23a9a4cad455489817389ca79dd9103f4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 56,
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "39b2ecf0112a2b137fb1e3444bc63bffeb34460a4e3e574453783a1234e67844",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0024.json",
+      "sha256": "519957b0fed096a95ea2c8c0f387f0d077b50453212e5bb26692f79dd83a9674",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 57,
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "39b2ecf0112a2b137fb1e3444bc63bffeb34460a4e3e574453783a1234e67844",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0025.json",
+      "sha256": "a838e72b2e760949cdf6e1f756ce5bf20345ffeb51ecff779aa83af16c6dff37",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 58,
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "39b2ecf0112a2b137fb1e3444bc63bffeb34460a4e3e574453783a1234e67844",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0026.json",
+      "sha256": "b3df1ed68b5c361acec3c1cc04f4ca34fe011ebd75aed90e05f0ffd0828f2f87",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 59,
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "39b2ecf0112a2b137fb1e3444bc63bffeb34460a4e3e574453783a1234e67844",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0027.json",
+      "sha256": "3a48e1405f09636f2f11682f5814f944c01e9912247d79fb1ba6519c63082bc1",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 60,
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "93124d02f53b7d8d9c73bf00130b28c9c0b95d536592bad647a3b22baf5bd5c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0028.json",
+      "sha256": "192f066c348e1be4c16247f176fe0b0d59aca768f5d347743d9c29442ca80840",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 61,
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "93124d02f53b7d8d9c73bf00130b28c9c0b95d536592bad647a3b22baf5bd5c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0029.json",
+      "sha256": "cec07e67635b7c307bc3e8bb17d08f7eb992611761f7bf15664322088f9a0336",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 62,
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "93124d02f53b7d8d9c73bf00130b28c9c0b95d536592bad647a3b22baf5bd5c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0030.json",
+      "sha256": "4b734f7323f6f857d2b6ef913dd30862e49bd31b6c160ca697740003322e0793",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 63,
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "93124d02f53b7d8d9c73bf00130b28c9c0b95d536592bad647a3b22baf5bd5c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0031.json",
+      "sha256": "f2bea77cfc42aa43c94892dea4b4044e88fd8413ac381233cb27f9034089561c",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 64,
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "b192b5ad4c405693765583e85e8ad82ed49202b5922677ee484944ad04796cd9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0032.json",
+      "sha256": "c081ed1825971fed76cecb08fac54d2218c1d37af3a71ebddc02fd6f953b5ec9",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 65,
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "b192b5ad4c405693765583e85e8ad82ed49202b5922677ee484944ad04796cd9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0033.json",
+      "sha256": "20294726ac482fe53b44bdc283fb1945e9535aeb39e35281812430aedc7f913f",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 66,
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "b192b5ad4c405693765583e85e8ad82ed49202b5922677ee484944ad04796cd9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0034.json",
+      "sha256": "138635b471fcfb05e0da83fad7b1adcf4e2aa9c5af8001fcc1294dd99dfd6ade",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 67,
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "b192b5ad4c405693765583e85e8ad82ed49202b5922677ee484944ad04796cd9",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0035.json",
+      "sha256": "b1f8ac1312b507557dff89d4d19464c1d746c64815ea76d0631e9c38f7675a4d",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 68,
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "803ea45d0aa90f173bd0bdebac6ac710a35d8740314fc1a13cebcbf57cbea8cd",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0036.json",
+      "sha256": "2d6820e4f545ae4ddab06c92554eab093248df728efef43bc1f73d55a9701a1a",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 69,
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "803ea45d0aa90f173bd0bdebac6ac710a35d8740314fc1a13cebcbf57cbea8cd",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0037.json",
+      "sha256": "4128f4412eb76273bf6380eb591ba76faf6efdabeb75ad5a91de2215dce88833",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 70,
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "803ea45d0aa90f173bd0bdebac6ac710a35d8740314fc1a13cebcbf57cbea8cd",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0038.json",
+      "sha256": "5bddfb5b36a073a42fd7a557046969ceec69cc809ee5aea90f8a21a77378f6c3",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 71,
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "803ea45d0aa90f173bd0bdebac6ac710a35d8740314fc1a13cebcbf57cbea8cd",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0039.json",
+      "sha256": "17ba03490287cfcc38365ed28fc3e72e37377503037d63ac7e817ffd0da85e70",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 72,
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "2e8fdc3ebec1115845129ae2d9f18a50a3134b308c5ada2656a89237e12b9f17",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0040.json",
+      "sha256": "3fbd3c350a8b29edac60a1016c26182f6269ce579ef177d2df4a7dde6f01f1df",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 73,
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "2e8fdc3ebec1115845129ae2d9f18a50a3134b308c5ada2656a89237e12b9f17",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0041.json",
+      "sha256": "40ea93228b406dc1aa58fa622456ebcd15a76cdd704347502a6096bf0f7c0eff",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 74,
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "2e8fdc3ebec1115845129ae2d9f18a50a3134b308c5ada2656a89237e12b9f17",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0042.json",
+      "sha256": "64c00341bc7112803b748d2bef478830a18aa039d9391f0787f9e2e4f49877fe",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 75,
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "2e8fdc3ebec1115845129ae2d9f18a50a3134b308c5ada2656a89237e12b9f17",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0043.json",
+      "sha256": "f3488a41582db9c6ddeb7984cb85b55d5e908b3b2c4ccc84d0ab884871d9f72a",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 76,
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "b264d64bf0ddb2562613d909369edb2138682038ba0dab87f2c4ba5cd495ff1f",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0044.json",
+      "sha256": "5a1213879b1df883647f537d36a730a8da398670f99688048d6b8423275d98f7",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 77,
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "b264d64bf0ddb2562613d909369edb2138682038ba0dab87f2c4ba5cd495ff1f",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0045.json",
+      "sha256": "7b87d3c1d12c3db99216ec1931fcf5ac898344250d60b87d7706e252ef9d4601",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 78,
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "b264d64bf0ddb2562613d909369edb2138682038ba0dab87f2c4ba5cd495ff1f",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0046.json",
+      "sha256": "6ba8c949cf9f1600fa85acfc3e3b579f7a53b88024d8bdc32ff7597a338b1564",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 79,
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "b264d64bf0ddb2562613d909369edb2138682038ba0dab87f2c4ba5cd495ff1f",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0047.json",
+      "sha256": "449b9fc225c16d3bb8fe32f6fcb74d74ec9b22b56d562507b5b5b691e1e5a8ea",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 80,
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "c4ce7ea1acc4f6e082f4aca229583a9ddd137f6623e648d27a251d5600a2a466",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0048.json",
+      "sha256": "4e6a0e3d56c9e5544ef79dc96aa0bfd8c8d2dbeb21f72e859eebd8d0cc1e2cb0",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 81,
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "c4ce7ea1acc4f6e082f4aca229583a9ddd137f6623e648d27a251d5600a2a466",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0049.json",
+      "sha256": "a77c11c69a19dcb323c25e7cd8886f2acfe1bdaba031d4f87441b5fe22cb57b5",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 82,
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "c4ce7ea1acc4f6e082f4aca229583a9ddd137f6623e648d27a251d5600a2a466",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0050.json",
+      "sha256": "0330426aa0caed03b224f4a0389eaa9bd36e0eb8f0bde140926be613026bb626",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 83,
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "c4ce7ea1acc4f6e082f4aca229583a9ddd137f6623e648d27a251d5600a2a466",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0051.json",
+      "sha256": "363ca2a3b29391965f4576b98e94001bb9544538e3047565977190e86b104331",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 84,
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "56dab78a9a5d41763b0ff7d7acf3a2801cad555944479ffc69dac8b2616be7d7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0052.json",
+      "sha256": "e2f0c96cca01e5b45b76ae02f2e142e271a745ee8482b7c23f5a588a367e380a",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 85,
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "56dab78a9a5d41763b0ff7d7acf3a2801cad555944479ffc69dac8b2616be7d7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0053.json",
+      "sha256": "ff972455ef5d6989650c25249b321ca2d2a2c30048944930196eea6f510316de",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 86,
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "56dab78a9a5d41763b0ff7d7acf3a2801cad555944479ffc69dac8b2616be7d7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0054.json",
+      "sha256": "7072562b1ff5010ad205dd46511b0521a09d5f4f9ec845ccdf78f68abbe46b6d",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 87,
+      "geometry_index": 21,
+      "name": "matching-4x4-0-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "56dab78a9a5d41763b0ff7d7acf3a2801cad555944479ffc69dac8b2616be7d7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0055.json",
+      "sha256": "46fcf277838422056c8feec2e8cdcba80ac25b0c6994ac007350da1d34348015",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 88,
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "1e65e5fd1aaf581d58610050c35f2427f4f7fffd5a042bb099f5b1b10cf83d51",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0056.json",
+      "sha256": "ba6e5fa9da38a1a1bff93ccb23436e395c49b6f694f5c397c07cb3fc92a34687",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 89,
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "1e65e5fd1aaf581d58610050c35f2427f4f7fffd5a042bb099f5b1b10cf83d51",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0057.json",
+      "sha256": "d1e9a18f9f760f1be03122987411954af38314b57cc7d8283eccd4852c5eaf0b",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 90,
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "1e65e5fd1aaf581d58610050c35f2427f4f7fffd5a042bb099f5b1b10cf83d51",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0058.json",
+      "sha256": "f6e818321dc11ee61c72c4ec09ba66fdb43723fb053e7eec09cb2ef1c6c7f5f5",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 91,
+      "geometry_index": 22,
+      "name": "matching-4x4-1-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "1e65e5fd1aaf581d58610050c35f2427f4f7fffd5a042bb099f5b1b10cf83d51",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0059.json",
+      "sha256": "c5aebbc2cc328b518a250c6c903f8190fa8da4d6be039e062cbbf5144af1f708",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 92,
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "19469331c392ac22a6a46a52ae0c57294276e2b9cbee3f261c1f1669eabe7b8d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0060.json",
+      "sha256": "c1627bc359d4b381bbc6093d0dba13b298f26d9eb1445519d6758b4affdc7262",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 93,
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "19469331c392ac22a6a46a52ae0c57294276e2b9cbee3f261c1f1669eabe7b8d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0061.json",
+      "sha256": "cfbb96bf591f2e53a58ed721f3fd90ff27d187a54e4f1ba16678d1ce3b8e1136",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 94,
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "19469331c392ac22a6a46a52ae0c57294276e2b9cbee3f261c1f1669eabe7b8d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0062.json",
+      "sha256": "ab7216f64c3170e41bf399532f0f2b68924f59c34a5879297421721ae31defca",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 95,
+      "geometry_index": 23,
+      "name": "matching-4x4-2-phase1",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "19469331c392ac22a6a46a52ae0c57294276e2b9cbee3f261c1f1669eabe7b8d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0063.json",
+      "sha256": "ce9482c8e818f002f8584aa92a405e2b7a3fd0738ee0565abb15679b9f632bfe",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 96,
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "24b5868e6fca318e511d9d5b649032d7b21b61d498d9eed5da7461fb79272777",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0064.json",
+      "sha256": "bdc0ab5648ebf46dd128474f1d6fded73db05b447cb3fd07f0d8c43d6e2bdc56",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 97,
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "24b5868e6fca318e511d9d5b649032d7b21b61d498d9eed5da7461fb79272777",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0065.json",
+      "sha256": "48f445dfc87c70e6c23168815474c72ebacf351fcf55f255ba8b2a9e1c9a0c10",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 98,
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "24b5868e6fca318e511d9d5b649032d7b21b61d498d9eed5da7461fb79272777",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0066.json",
+      "sha256": "2487ebb41b50ba46db4c43af68016ef548bab0ed029b82826dfd53622087a4d6",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 99,
+      "geometry_index": 24,
+      "name": "horizontal-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "24b5868e6fca318e511d9d5b649032d7b21b61d498d9eed5da7461fb79272777",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0067.json",
+      "sha256": "b0242c0d86462dfb0b61f61edd5dd4b9252a1f26c43a22f9ff6a1ceb08dce195",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 100,
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "7a7d849575f7dd84beec592bfd57ab87b84b0ff570ab4bc7efa8f6f1db1a4d8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0068.json",
+      "sha256": "e0a989ea74c5d691bafb465aa34e0a7a2b16bc205c7ad3f4fbdac74f92d2eaad",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 101,
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "7a7d849575f7dd84beec592bfd57ab87b84b0ff570ab4bc7efa8f6f1db1a4d8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0069.json",
+      "sha256": "ef53116a840ac2e2918283de99a9be3f9f1077df5dc9067b99e84cd24a169eb1",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 102,
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "7a7d849575f7dd84beec592bfd57ab87b84b0ff570ab4bc7efa8f6f1db1a4d8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0070.json",
+      "sha256": "ffe7f263fba682ac821f425685bcc0907a17cf5f076640e4dc15ab6ce4a5d8eb",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 103,
+      "geometry_index": 25,
+      "name": "horizontal-staggered-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "7a7d849575f7dd84beec592bfd57ab87b84b0ff570ab4bc7efa8f6f1db1a4d8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0071.json",
+      "sha256": "10bba5b976aa3e0b4d9f3669a13e4376fc8ef756dd636073ed8b2e688c5d79eb",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 104,
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "c5af9e2050cfb3bc35a205174ba364b51d6a1fc647e6888e7cce6684f61c8034",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0072.json",
+      "sha256": "a3a828040fe734af1a9c47cf7f9d77f733253875576cf91bd0617a3bbc31b6a6",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 105,
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "c5af9e2050cfb3bc35a205174ba364b51d6a1fc647e6888e7cce6684f61c8034",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0073.json",
+      "sha256": "49ad234ea73e72477b87de8f84f97abd659956ccd717386e6bac2167d2736cb7",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 106,
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "c5af9e2050cfb3bc35a205174ba364b51d6a1fc647e6888e7cce6684f61c8034",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0074.json",
+      "sha256": "e47ed2a2fd8ade98770a4b637de5502bc3d448e7c0ff5740c8bfd4b5b1e2e7db",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 107,
+      "geometry_index": 26,
+      "name": "vertical-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "c5af9e2050cfb3bc35a205174ba364b51d6a1fc647e6888e7cce6684f61c8034",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0075.json",
+      "sha256": "d20f7d359996ce91bace2b7b4a2b6217862931ad45363cca9645b927e3e3d26a",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 108,
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "d80c8d33969c8dffe2ef1dfd1257e52d323d2f003e080bd9563c2227a8f53135",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0076.json",
+      "sha256": "c5671d9437e8d676a830d5a8dfdccd29b9801631a945734cba5906be25e152db",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 109,
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "d80c8d33969c8dffe2ef1dfd1257e52d323d2f003e080bd9563c2227a8f53135",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0077.json",
+      "sha256": "7dc91feeb9a2b158f228277bc6eab80b7d1619bb61ae35dd31cf6eba1a6d1d97",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 110,
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "d80c8d33969c8dffe2ef1dfd1257e52d323d2f003e080bd9563c2227a8f53135",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0078.json",
+      "sha256": "4ad02f3a47b4e33a501c6e4f1340b486e4f89336e35582e45107b50f9ae69f65",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 111,
+      "geometry_index": 27,
+      "name": "mixed-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "d80c8d33969c8dffe2ef1dfd1257e52d323d2f003e080bd9563c2227a8f53135",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0079.json",
+      "sha256": "f1d512275c9a179f0004070fc04695e3a2c1ed88a14b005e4eb62e473be7d237",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 112,
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "eb8403c73e8ae694b2d6376584187901b456d4163eabc8713894c78b1db9e2c7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0080.json",
+      "sha256": "157a99b3822ddb66b531ca605cef4a0dab7756f9e6963a8d15f3076c4f89c4f4",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 113,
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "eb8403c73e8ae694b2d6376584187901b456d4163eabc8713894c78b1db9e2c7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0081.json",
+      "sha256": "d6c2e3b42a497bd484fc663eecc04d7662f10903388966fe674b9895695c473b",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 114,
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "eb8403c73e8ae694b2d6376584187901b456d4163eabc8713894c78b1db9e2c7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0082.json",
+      "sha256": "eaf44ae36a93f8109105a1be8fa73ef3a5b5f960dff5837ba7ea495e02416ad1",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 115,
+      "geometry_index": 28,
+      "name": "matching-4x2-0-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "eb8403c73e8ae694b2d6376584187901b456d4163eabc8713894c78b1db9e2c7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0083.json",
+      "sha256": "e8a5f013eb01d4722db34998daba157cbe4edba74e430568e9bc14ea95e73b35",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 116,
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "5de4353129087f4546b3acd18cbaf63bdefe2321c357df8a3002e97e20a3a8ea",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0084.json",
+      "sha256": "9635cbcafa40adbe83bdd9f1472dc26faf25cbc1aa58eea5cb154e82757bb949",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 117,
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "5de4353129087f4546b3acd18cbaf63bdefe2321c357df8a3002e97e20a3a8ea",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0085.json",
+      "sha256": "e09e5e3326585d699d77daa021f44e4bc4f3a42a42e6f754d6b5852a89fffd62",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 118,
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "5de4353129087f4546b3acd18cbaf63bdefe2321c357df8a3002e97e20a3a8ea",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0086.json",
+      "sha256": "253f56c715cdb0f68f99d74768cba1a5b3db65cd9dbd343140bad81688c56ba1",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 119,
+      "geometry_index": 29,
+      "name": "matching-4x2-1-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "5de4353129087f4546b3acd18cbaf63bdefe2321c357df8a3002e97e20a3a8ea",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0087.json",
+      "sha256": "c347cc7a2b3f593c9095c90244565fe8b7adfe229ad3ad0c33af60292e7eec50",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 120,
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "c4c21623e51cfe6384da04fadb12c70345c2b6931dc5b01df1c303c2dc39abdc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0088.json",
+      "sha256": "21f33de984ab6b307d5228b746883d4b59287fabf15218903e4610c8c1604962",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 121,
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "c4c21623e51cfe6384da04fadb12c70345c2b6931dc5b01df1c303c2dc39abdc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0089.json",
+      "sha256": "5ea54a2dc45c84d82b8eaa5114bba775d454f134b1a3afcd28ea298cdec98384",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 122,
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "c4c21623e51cfe6384da04fadb12c70345c2b6931dc5b01df1c303c2dc39abdc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0090.json",
+      "sha256": "de2e30f7b55217e1647c81ffd8cb62ad46145e2982e8b75f07ee94308b742c16",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 123,
+      "geometry_index": 30,
+      "name": "matching-4x2-2-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "c4c21623e51cfe6384da04fadb12c70345c2b6931dc5b01df1c303c2dc39abdc",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0091.json",
+      "sha256": "2c5db6b3f9b13bd51709c5be18d5005bde89dde5b9d9f58f28d093a37efeec84",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 124,
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "5a98071c3d272254ac89935a5b4fce05c72822525a47a6933622a58008cd4497",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0092.json",
+      "sha256": "e5dcaa214bde214e68508c194c9edb9fee88916580c5d8bf8003c0d902d43386",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 125,
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "5a98071c3d272254ac89935a5b4fce05c72822525a47a6933622a58008cd4497",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0093.json",
+      "sha256": "e1817feafd2a98c71a6b58eb2c196be2e62c915708ab165087bef778774377a4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 126,
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "5a98071c3d272254ac89935a5b4fce05c72822525a47a6933622a58008cd4497",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0094.json",
+      "sha256": "d6f9ef9aeb77c5a09b78ba5c4c37452d6cee532202de6e226d0284207a3e3efa",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 127,
+      "geometry_index": 31,
+      "name": "matching-4x2-3-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "5a98071c3d272254ac89935a5b4fce05c72822525a47a6933622a58008cd4497",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0095.json",
+      "sha256": "e4da11167d0e533daee53558912241d68b3755d2717f7c69a2f2da47296c21e0",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 128,
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "14bf3eeb5d5e9dbd9cc3e89395b7cb0f2be63f173914226506a6d48336d3e76a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0096.json",
+      "sha256": "bed37f468530c0a0a63ff9c5d06f2082345c055b057376a8853b5a0f14bec9bb",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 129,
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "14bf3eeb5d5e9dbd9cc3e89395b7cb0f2be63f173914226506a6d48336d3e76a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0097.json",
+      "sha256": "e0abfe7baae64372a9c37786c61f679beb206eec2623793c0fd6c9dcb60285cd",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 130,
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "14bf3eeb5d5e9dbd9cc3e89395b7cb0f2be63f173914226506a6d48336d3e76a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0098.json",
+      "sha256": "5d9b423bce4cec7324fe8d2443d40d072218cd7e7c037fcfc3b3a95888717a12",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 131,
+      "geometry_index": 32,
+      "name": "matching-4x2-4-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "14bf3eeb5d5e9dbd9cc3e89395b7cb0f2be63f173914226506a6d48336d3e76a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0099.json",
+      "sha256": "44bd20debc49f025f3e80cf26173f1dbdf6756290d97472c59331e82e053c6db",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 132,
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "2bf9a1b7117c8127a5c4114cad2f63f9c5151994bc96a7075659d538ec512308",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0100.json",
+      "sha256": "cfab1057bf3b55d381e4f6c727208cd8648c6ec37172db002234ca46ba8a2614",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 133,
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "2bf9a1b7117c8127a5c4114cad2f63f9c5151994bc96a7075659d538ec512308",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0101.json",
+      "sha256": "45060becc2d3ff28d743c851d3d5e98082889d07147e11b2667aa48cc3d845f8",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 134,
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "2bf9a1b7117c8127a5c4114cad2f63f9c5151994bc96a7075659d538ec512308",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0102.json",
+      "sha256": "3598d3e84599774fed6de323ddb44dd274959931a3efe08747f6f1c6f4eee59c",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 135,
+      "geometry_index": 33,
+      "name": "matching-4x4-0-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "2bf9a1b7117c8127a5c4114cad2f63f9c5151994bc96a7075659d538ec512308",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0103.json",
+      "sha256": "26da1f539a040bb480be9c63efbe30cf76df459dedded27c36720566638dd31f",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 136,
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "bcc4b8b8a56e9be48e0e6503e01f8a9a55773ce2cd2b277948f0d4f9889dfb8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0104.json",
+      "sha256": "4efc152d098355f0be8936cc8f58a83f1d3f7d9108b1abaa72b5d6e6039e9f0d",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 137,
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "bcc4b8b8a56e9be48e0e6503e01f8a9a55773ce2cd2b277948f0d4f9889dfb8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0105.json",
+      "sha256": "48dfe8732837451af83c15f21d1c37f2fcc7ae505d127c5c743a291f65c22c33",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 138,
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "bcc4b8b8a56e9be48e0e6503e01f8a9a55773ce2cd2b277948f0d4f9889dfb8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0106.json",
+      "sha256": "59a4fc13aabea495df39433954faedb1b88f0f533dbff2f89548ae668a244012",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 139,
+      "geometry_index": 34,
+      "name": "matching-4x4-1-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "bcc4b8b8a56e9be48e0e6503e01f8a9a55773ce2cd2b277948f0d4f9889dfb8c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0107.json",
+      "sha256": "0297527fa54d237e4a77d34b0b2f58adb711c5facae4954d57f5947ed22d5bea",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 140,
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "978fab66019bcd7e1c38baa997795fcefb3ae0e235d30231d1e095c210ef003d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0108.json",
+      "sha256": "dd9b46fd626434f6a0c36d05f82e10b704b84e227d22a2c3bee5ca175801cf39",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 141,
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "978fab66019bcd7e1c38baa997795fcefb3ae0e235d30231d1e095c210ef003d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0109.json",
+      "sha256": "fabca027bbc4485b8188dd3a346c61a9ce5abea3831b8c985c3aebd7523036e0",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 142,
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "978fab66019bcd7e1c38baa997795fcefb3ae0e235d30231d1e095c210ef003d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0110.json",
+      "sha256": "3d329cb34a15f7b4fdd769fa8f6b0a5167d99975d033bc6817e02488f2a5a11d",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 143,
+      "geometry_index": 35,
+      "name": "matching-4x4-2-phase2",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "978fab66019bcd7e1c38baa997795fcefb3ae0e235d30231d1e095c210ef003d",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0111.json",
+      "sha256": "1ba36c54b805949bcbdbca1c974f5ec001a16a5ae5feb544c60e0a1753ec9321",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 144,
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "b474d9120d695c69dcf1b6993d33500eb528bf9f9d5b1f3201d2491e67ecd249",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0112.json",
+      "sha256": "8d303cd3370317ae0c40c8a5e1a1d97d11e243bc0b420f4302793c8afe1e28f1",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 145,
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "b474d9120d695c69dcf1b6993d33500eb528bf9f9d5b1f3201d2491e67ecd249",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0113.json",
+      "sha256": "e636017f72012c0f61dff14bcd143921f7c21248bf8b40c4076f22946b3052d0",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 146,
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "b474d9120d695c69dcf1b6993d33500eb528bf9f9d5b1f3201d2491e67ecd249",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0114.json",
+      "sha256": "23e3aca0d614da0a7dbe456f5bf6ae280e8819ea4acf01aa8c8fdaceafe095b5",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 147,
+      "geometry_index": 36,
+      "name": "horizontal-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "b474d9120d695c69dcf1b6993d33500eb528bf9f9d5b1f3201d2491e67ecd249",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0115.json",
+      "sha256": "6be6f0653e81347250592b116fa0370875b674589ab6e8d5bcaff97a5ce4f784",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 148,
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "71499b87b1735a02bdc02fb571b4d5aeb71509fd80e2884d75b98ac3c3d454f7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0116.json",
+      "sha256": "3fe3f8d1527de20e20a2efbfbb21c6bb02ee26d55c415c95c9e0fe57e619c2d7",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 149,
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "71499b87b1735a02bdc02fb571b4d5aeb71509fd80e2884d75b98ac3c3d454f7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0117.json",
+      "sha256": "74511791a6604bb458befb842518341530531285dd1713fd5a58ba4dc5dfe2f8",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 150,
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "71499b87b1735a02bdc02fb571b4d5aeb71509fd80e2884d75b98ac3c3d454f7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0118.json",
+      "sha256": "4d2fd00f2567f84fdfdc523383f89822bf324d6c7e99f1cc19ed76606b4c1a8a",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 151,
+      "geometry_index": 37,
+      "name": "horizontal-staggered-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "71499b87b1735a02bdc02fb571b4d5aeb71509fd80e2884d75b98ac3c3d454f7",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0119.json",
+      "sha256": "c8c8d16b0b888e79633c4845171ebe60e7763a08d4759b32af8c4b8e4d3a19e1",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 152,
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "35ebcba1125a581927db3b60d78afecd98583e717e039be2b9a95e63609d2bbb",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0120.json",
+      "sha256": "80ef232c07e2f10d4b18b68d245a970afba27c1244f86f212d41180c29c13cd4",
+      "covered": 176,
+      "total": 192,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 153,
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "35ebcba1125a581927db3b60d78afecd98583e717e039be2b9a95e63609d2bbb",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0121.json",
+      "sha256": "ace1b45e24e06bceb800dc0b9e557b0fdbb96d1d8b18d4e120edddb683b74ae7",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 154,
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "35ebcba1125a581927db3b60d78afecd98583e717e039be2b9a95e63609d2bbb",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0122.json",
+      "sha256": "5df88994defe62f6e033e979a725ab714acad1ebc082be9267083f44a11c5e13",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 155,
+      "geometry_index": 38,
+      "name": "vertical-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "35ebcba1125a581927db3b60d78afecd98583e717e039be2b9a95e63609d2bbb",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0123.json",
+      "sha256": "8d8b93af182a9487449fdbf3ad19da1cf6f0b719563fdd264afa5d077044d0e3",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 156,
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "9e102ddbf08b0bd0c268c4bfc68b92d797bcfe631a8f1126a1c4ffbbfe3a5523",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0124.json",
+      "sha256": "80c255a201ac59689e24070a90a86674ebb398267b94d46f06b49fa317c0f918",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 157,
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "9e102ddbf08b0bd0c268c4bfc68b92d797bcfe631a8f1126a1c4ffbbfe3a5523",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0125.json",
+      "sha256": "cb951d3271bde15eeaad54795c83cb3a86e4aaa10af05824ab522547e96aae52",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 158,
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "9e102ddbf08b0bd0c268c4bfc68b92d797bcfe631a8f1126a1c4ffbbfe3a5523",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0126.json",
+      "sha256": "e326d2837e6efe6bea4375251fe2edbf163e17b52c92899d1b4f373694f53418",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 159,
+      "geometry_index": 39,
+      "name": "mixed-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "9e102ddbf08b0bd0c268c4bfc68b92d797bcfe631a8f1126a1c4ffbbfe3a5523",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0127.json",
+      "sha256": "d2cbffa87ec73a9012f2c1a70ddaa571ccedf6c968c495a822b1abd15f2138b3",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 160,
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "1e4eece54eebde19e471898b56da977107b3eccdc0a8a85083a607a8a8eaac29",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0128.json",
+      "sha256": "5c70c140330ecfaba6af85be56d0fc98108976e8ee62221791554febf3e0b232",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 161,
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "1e4eece54eebde19e471898b56da977107b3eccdc0a8a85083a607a8a8eaac29",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0129.json",
+      "sha256": "227051b9b1b4e4a387021acffd0b0d96802f48b9422f520daddf5e6e7cea2b03",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 162,
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "1e4eece54eebde19e471898b56da977107b3eccdc0a8a85083a607a8a8eaac29",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0130.json",
+      "sha256": "7a5494d5fe83174508f22cbc31651335fec47a58ae4ca9405066d649999ee402",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 163,
+      "geometry_index": 40,
+      "name": "matching-4x2-0-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "1e4eece54eebde19e471898b56da977107b3eccdc0a8a85083a607a8a8eaac29",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0131.json",
+      "sha256": "13fe86d563cdf7c4279e8b433700633a3d9c65f9e718c3c20b49fcd154d99f40",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 164,
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "d89d550f39906674789b14a15a6967b12d5019be0f3963be2e9a6057e59fc7ff",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0132.json",
+      "sha256": "b08b210448087ae3862edf55b7a17d0d370d505fe7e41ba33b31921939edce19",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 165,
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "d89d550f39906674789b14a15a6967b12d5019be0f3963be2e9a6057e59fc7ff",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0133.json",
+      "sha256": "df39397fa9f36f24b3a9c868f2a03e57fb133553c4e8570143427f6cde5b8215",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 166,
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "d89d550f39906674789b14a15a6967b12d5019be0f3963be2e9a6057e59fc7ff",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0134.json",
+      "sha256": "f483f42f9f5c7ab84ecf50d095bf8574ba27101ab8440bcbcf9299c98129fd28",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 167,
+      "geometry_index": 41,
+      "name": "matching-4x2-1-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "d89d550f39906674789b14a15a6967b12d5019be0f3963be2e9a6057e59fc7ff",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0135.json",
+      "sha256": "8018036ec18a19b118e6244ebb8b800aedb87ad3955b3fcf3770dbc6fba64ad4",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 168,
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "2dcc4efa947041661ab605efbaac6317b8dbf064e8e54cd868cac372be4f716a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0136.json",
+      "sha256": "37da1281fc38142cfc7d9af978c497e9600a21845b1f83b7e33d5ec5258b7745",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 169,
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "2dcc4efa947041661ab605efbaac6317b8dbf064e8e54cd868cac372be4f716a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0137.json",
+      "sha256": "81584dd9590c135ca74ed74428bfe83c2de759afb66ed01c897f134e9409c129",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 170,
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "2dcc4efa947041661ab605efbaac6317b8dbf064e8e54cd868cac372be4f716a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0138.json",
+      "sha256": "de071ca91ee35703bef09b741e73693f4f636755b33898bef332bf29e9e2561a",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 171,
+      "geometry_index": 42,
+      "name": "matching-4x2-2-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "2dcc4efa947041661ab605efbaac6317b8dbf064e8e54cd868cac372be4f716a",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0139.json",
+      "sha256": "229cb8f46ae8f7dd14566c2cf72505fc6b811779ddd98c2e26d705f0cec6aeed",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 172,
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "6b882a8c305341bfc42792445ca45cfdb2f7d1210b096394f644bc2163d7e0d4",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0140.json",
+      "sha256": "af5b8e7a511aa6e52bcbdbd20185ada4d0a9b4176216785a7dfe5f686e671ce1",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 173,
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "6b882a8c305341bfc42792445ca45cfdb2f7d1210b096394f644bc2163d7e0d4",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0141.json",
+      "sha256": "0694363f139237aa7674d07b35f38772de9a07c52c41409f10a717dda26b6bc4",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 174,
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "6b882a8c305341bfc42792445ca45cfdb2f7d1210b096394f644bc2163d7e0d4",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0142.json",
+      "sha256": "522259daf1c0abb246f3aba23386628527a81b324288ad731e92ab7db8e76a6f",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 175,
+      "geometry_index": 43,
+      "name": "matching-4x2-3-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "6b882a8c305341bfc42792445ca45cfdb2f7d1210b096394f644bc2163d7e0d4",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0143.json",
+      "sha256": "d5ac36c9303731fa820e637f7936a39c30ada2f3a069b194bdd31b36bae8b75a",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 176,
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "594f7d2bbcde8fab5e1936ccfcbd354bac9e8315ea13fe48ceda79f5a69f10c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0144.json",
+      "sha256": "7fa2197a651d2f248ad74d1441378a80ed6d61bf4a239430d72f5a1a79f0f7af",
+      "covered": 352,
+      "total": 384,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 177,
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "594f7d2bbcde8fab5e1936ccfcbd354bac9e8315ea13fe48ceda79f5a69f10c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0145.json",
+      "sha256": "4161be9cbef13d844237b9c9b4f4a85be1fc219d5fcc8243ac4e816e293e3115",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 178,
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "594f7d2bbcde8fab5e1936ccfcbd354bac9e8315ea13fe48ceda79f5a69f10c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0146.json",
+      "sha256": "beb7784dde75b9b189d2551a2d16a118bf5b0ae2cd2c26c4319d45dd7b256cb5",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 179,
+      "geometry_index": 44,
+      "name": "matching-4x2-4-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "594f7d2bbcde8fab5e1936ccfcbd354bac9e8315ea13fe48ceda79f5a69f10c8",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0147.json",
+      "sha256": "bb243d8d74e6fd843f42f018739def76ecba3e9d767fe175b877c33012a3af17",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 180,
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "fd83be1c35fedadeeb61fc7dfe587480f74210b83cc5a04af5d316c350188ac1",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0148.json",
+      "sha256": "427e89e46e4369e0f5fb37e7669db1797dd6b36838bbc144d008f41ae8aa2f5b",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 181,
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "fd83be1c35fedadeeb61fc7dfe587480f74210b83cc5a04af5d316c350188ac1",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0149.json",
+      "sha256": "21585bf267d20af977d7a2274b4da3bec379457abb002d5c0c6e219006eff6fd",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 182,
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "fd83be1c35fedadeeb61fc7dfe587480f74210b83cc5a04af5d316c350188ac1",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0150.json",
+      "sha256": "02bfa2e5a5fc8576e6ecd8dce175732b58c3bc41786ea66c1abd7b6c4dbd2774",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 183,
+      "geometry_index": 45,
+      "name": "matching-4x4-0-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "fd83be1c35fedadeeb61fc7dfe587480f74210b83cc5a04af5d316c350188ac1",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0151.json",
+      "sha256": "ab9b9dbcd1362dd57c7e100893a5f57ba4b0d5de77d414cfb53abc2548bfbfde",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 184,
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "6e54d64648370c643f0cd21a3a857335f688537438f006b0ebca6180df1c354c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0152.json",
+      "sha256": "0b8f8c0a1d955242f2d83ad1d9bb33627a72bc2e23590d9df472166a6cceaa83",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 185,
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "6e54d64648370c643f0cd21a3a857335f688537438f006b0ebca6180df1c354c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0153.json",
+      "sha256": "abb25ba7a94111612ba7d9011e333eae2fd77799c160607ad942441190e4772e",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 186,
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "6e54d64648370c643f0cd21a3a857335f688537438f006b0ebca6180df1c354c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0154.json",
+      "sha256": "1dc22505f24a88f83ec0633bc582126a65b343579f29b06e0b528419bfe322fc",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 187,
+      "geometry_index": 46,
+      "name": "matching-4x4-1-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "6e54d64648370c643f0cd21a3a857335f688537438f006b0ebca6180df1c354c",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0155.json",
+      "sha256": "ec0c00dc3aa4aa75419f4d00e93cb9ddfc885439d55df0f0d99aa35c728c37a4",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 188,
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "period": [
+        1,
+        1
+      ],
+      "parent_sha256": "817bd7357f185817e6efec6114008f5d49d32780294966cd930e93f6d39d5bab",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0156.json",
+      "sha256": "7f6fe76fb4324ae5b8ed0dc1df8db29ef42f868da55896483ea966bd1b7c7fb0",
+      "covered": 704,
+      "total": 768,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 189,
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "period": [
+        2,
+        1
+      ],
+      "parent_sha256": "817bd7357f185817e6efec6114008f5d49d32780294966cd930e93f6d39d5bab",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0157.json",
+      "sha256": "83bbbc24315742dd455f27659eb1e5c546bb8bd14c7fed7695654c60f3a44257",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 190,
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "period": [
+        1,
+        2
+      ],
+      "parent_sha256": "817bd7357f185817e6efec6114008f5d49d32780294966cd930e93f6d39d5bab",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0158.json",
+      "sha256": "48435219453a5c545e809ae94f64972062d9a3decc416a4d154e49203699d98f",
+      "covered": 1408,
+      "total": 1536,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    },
+    {
+      "original_case_id": 191,
+      "geometry_index": 47,
+      "name": "matching-4x4-2-phase3",
+      "period": [
+        2,
+        2
+      ],
+      "parent_sha256": "817bd7357f185817e6efec6114008f5d49d32780294966cd930e93f6d39d5bab",
+      "path": "certificates/defense-policy-cuda-resume-amax77-v1/downloaded/results-part-01/case-0159.json",
+      "sha256": "8c1f2b3f5e6b22841641f49fde52be83dc8d7f8512baa477a990c9e79fc5d1cc",
+      "covered": 2816,
+      "total": 3072,
+      "independent_replay_report": "resume162",
+      "physical_parent_reconstructed": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "{\"root\": \"/home/amax/xzq/connectplay-capacity89-periodic-bound-v1-20260906\", \"supervisor_pid\": 121587, \"start_ticks\": 133751249, \"session\": 121587, \"archive_sha256\": \"737d172a3022ffad68820a8694dfb06df9c5375b3ac26f3244a40474d11e861d\", \"source_files_verified\": 83, \"candidate_cpus\": [56, 57, 58, 59]}\n",
+  "stderr": "** WARNING: connection is not using a post-quantum key exchange algorithm.\r\n** This session may be vulnerable to \"store now, decrypt later\" attacks.\r\n** The server may need to be upgraded. See https://openssh.com/pq.html\r\n"
+}

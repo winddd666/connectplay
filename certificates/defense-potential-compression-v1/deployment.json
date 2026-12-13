@@ -1,0 +1,103 @@
+{
+  "created": {
+    "root": "/home/amax/xzq/connectplay-potential-compression-v1-20260906",
+    "old_boundary_exit": {
+      "reason": "completed",
+      "exit_code": 0,
+      "seconds": 3476.694990921067,
+      "successful": true,
+      "session": 4110287,
+      "remaining_members": 0
+    },
+    "memory_available": 1056489832448,
+    "disk_available": 306516799488,
+    "created_unix": 1788637362.1420088
+  },
+  "root": "/home/amax/xzq/connectplay-potential-compression-v1-20260906",
+  "launcher_pid": 36982,
+  "archive_sha256": "a6fc0f132381666fa426853c23191b74dde7cf42e1ed53c3fb27d72c37066b9a",
+  "source_manifest_sha256": "bf8744dfa9c82708afe5324efd1352d3881bcb68f63e2df56c2d804aaa73e390",
+  "files_verified": 70,
+  "candidate_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cpu_busy_before_launch": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.4509803921568627,
+    "5": 0.54,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0
+  },
+  "launch_unix": 1788637365.054884,
+  "launch_config_sha256": "46c86873d6665cacd981c425692ee39128ee4e489811dfe773e1c7ad6dc8e174",
+  "matrix_sha256": "06c6638cf0f65a49a81b1b3d6f0cdf619970a3a55a17e263b55c8ad7cb9e9dd8",
+  "potential_source_sha256": "e9a7ad081a55e64a363473a0c66b10cd9419344ce91a34057d89c8311176708f",
+  "pairing_source_sha256": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+  "pairing_cli_sha256": "ae70a5c1fb91674a476567a9d71cd40f42aebf2bfcb53a9a5253f7894c5d934e",
+  "preflight.json": {
+    "utc": "2026-09-05T19:42:45.350258+00:00",
+    "memory_available": 1056461090816,
+    "disk_available": 306505125888,
+    "gpu": null,
+    "cpu_affinity": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+    ],
+    "cpu_busy_fraction": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0
+    },
+    "stop_at": 1788640955.350241,
+    "deadline": 1788640965.350241
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-potential-compression-v1-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-potential-compression-v1-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "potential-pairing-conversion-and-boundary-cold-replay-v1",
+        "identity": {
+          "pid": 36983,
+          "start_ticks": 133500182,
+          "session": 36983,
+          "pgrp": 36983,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-potential-compression-v1-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T20:42:35.350241+00:00",
+    "deadline_utc": "2026-09-05T20:42:45.350241+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "launcher_poll": null
+}

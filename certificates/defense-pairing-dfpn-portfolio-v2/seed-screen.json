@@ -1,0 +1,299 @@
+{
+  "schema": "connectplay-pairing-dfpn-portfolio-seed-screen-v1",
+  "scope": "ordering screen only; final selected controls separately preserve and replay certificates",
+  "max_states": 10000000,
+  "corner": "upper",
+  "cases": [
+    {
+      "pairing_nodes": 32,
+      "order_seed": 0,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 675560,
+      "dfpn_calls": 97696
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 0,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 999940,
+      "dfpn_calls": 110439
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 1,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 570344,
+      "dfpn_calls": 79699
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 1,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 949922,
+      "dfpn_calls": 101178
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 2,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 560227,
+      "dfpn_calls": 78863
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 2,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1016911,
+      "dfpn_calls": 107905
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 3,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 668997,
+      "dfpn_calls": 96674
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 3,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 930912,
+      "dfpn_calls": 99660
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 4,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 603861,
+      "dfpn_calls": 85819
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 4,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 925951,
+      "dfpn_calls": 99846
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 5,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 581918,
+      "dfpn_calls": 81846
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 5,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 982815,
+      "dfpn_calls": 106177
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 6,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 624403,
+      "dfpn_calls": 88514
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 6,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1039795,
+      "dfpn_calls": 112430
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 7,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 579602,
+      "dfpn_calls": 81117
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 7,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 987109,
+      "dfpn_calls": 106537
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 8,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 537690,
+      "dfpn_calls": 73891
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 8,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 888934,
+      "dfpn_calls": 93788
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 9,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 578047,
+      "dfpn_calls": 80734
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 9,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 989384,
+      "dfpn_calls": 106663
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 10,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 569274,
+      "dfpn_calls": 79858
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 10,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 966697,
+      "dfpn_calls": 104498
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 11,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 642374,
+      "dfpn_calls": 91654
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 11,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1010226,
+      "dfpn_calls": 110519
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 12,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 582636,
+      "dfpn_calls": 81417
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 12,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1115889,
+      "dfpn_calls": 126621
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 13,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 595466,
+      "dfpn_calls": 83127
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 13,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1027693,
+      "dfpn_calls": 114236
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 14,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 664336,
+      "dfpn_calls": 96209
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 14,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1054526,
+      "dfpn_calls": 116355
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 15,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 580619,
+      "dfpn_calls": 81299
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 15,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 1012899,
+      "dfpn_calls": 110097
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 0,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 525549,
+      "dfpn_calls": 85116
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 0,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 5551882,
+      "dfpn_calls": 972659
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 8,
+      "width": 8,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 486969,
+      "dfpn_calls": 77041
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 8,
+      "width": 9,
+      "status": "unsafe",
+      "visited_without_certificate_collection": 3517555,
+      "dfpn_calls": 512641
+    }
+  ],
+  "selected_order_seed": 8,
+  "binary_sha256": "b6fe59509c2bb1412d2bbb17fa1a72c5e786ca62eb2ab98928284855cd7888db",
+  "source_sha256": "23ef71cbf8502ee3dd8bf01318a1887419e981b129e56a9bad3c9ce89a18bd5b"
+}

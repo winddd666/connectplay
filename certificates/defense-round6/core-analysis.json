@@ -1,0 +1,1095 @@
+{
+  "counts": {
+    "templates": 231,
+    "cores": 5389,
+    "centered_matches": 0,
+    "forcing_matches": 158,
+    "forcing_without_centered": 158
+  },
+  "edge_counts": {
+    "12": 584,
+    "10": 759,
+    "13": 479,
+    "14": 257,
+    "9": 664,
+    "8": 588,
+    "7": 473,
+    "5": 189,
+    "11": 727,
+    "6": 330,
+    "4": 101,
+    "15": 149,
+    "18": 3,
+    "3": 17,
+    "16": 51,
+    "17": 18
+  },
+  "sources": {
+    "certificates/defense-round5/deep-00/results.jsonl.gz": "a0c7b2332679d8ed0f3ceb366a2dd2627ffc4a402959a38973261ccb2669cbef",
+    "certificates/defense-round5/deep-01/results.jsonl.gz": "461fe9c864aac02e28fab8909102a08c0543ff607e91b7861e53004eaac171ea",
+    "certificates/defense-round5/deep-02/results.jsonl.gz": "6fffe12fffc84f8358099944a723e3c119fa3804c2859c28ebc606ebf97772ae",
+    "certificates/defense-round5/deep-03/results.jsonl.gz": "915d156d624ecf26557966340bf9a4849dbcf2253b3edb6060030177e02fe9ce",
+    "certificates/defense-round5/deep-04/results.jsonl.gz": "048499b5e83b1462c062875979f7671458c3b62b5dec6c4e817d6e8e84b9fac4",
+    "certificates/defense-round5/deep-05/results.jsonl.gz": "dade108b0979d65c75f8d1a2159645ea646c62b3174918a204eefcae839fab39",
+    "certificates/defense-round5/deep-06/results.jsonl.gz": "5e5e93ab59d72f046a49ce10bc0f3f90d22e0c2e072eeba5b8378717a0d33dd6",
+    "certificates/defense-round5/deep-07/results.jsonl.gz": "324508b6b35a5329622bdeee6e8fda59411ff4d47302d88e6f45444595ce0e50",
+    "certificates/defense-round5/deep-08/results.jsonl.gz": "4e86e5522cb123e76a28e7dd916c2d0b8dd550a0d6e096345429ad967ded80b4",
+    "certificates/defense-round5/deep-09/results.jsonl.gz": "f7a3b17fc5d57fd407f7bb98d8b10825edc58eee6e1238970ca33f9b75bd7c1f",
+    "certificates/defense-round5/deep-10/results.jsonl.gz": "42246904bcf4abd89f7deb5bac6e98725a7ca5e95cc73291e10343a62afb8c5b",
+    "certificates/defense-round5/deep-11/results.jsonl.gz": "f705e876a3fe37edf18d0029a86d0c60ff300678cc3f88c4acd2812b60b2da5e",
+    "certificates/defense-round5/deep-12/results.jsonl.gz": "fda92276524e0817044adee8a6b0350f24c47355af671f850bb8b62116eb0e18",
+    "certificates/defense-round5/deep-13/results.jsonl.gz": "83300924c410835687c1db523042eb49a9d53b6404edb931379dae49aa931f63",
+    "certificates/defense-round5/deep-14/results.jsonl.gz": "71bcf13a9db3c0ec67545b9f22b33ffc5c52ad211e6a5d8d07f88f14d54732ce",
+    "certificates/defense-round5/deep-15/results.jsonl.gz": "eddef6c9d3fc55ab0014d960a9ba2691aa83bec2d0cebceb8879ab45b43d1ace"
+  },
+  "small_isomorphism_classes": [
+    {
+      "count": 59,
+      "edges": [
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          11,
+          13,
+          16
+        ],
+        [
+          11,
+          14,
+          18
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 36,
+      "edges": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13,
+          16
+        ],
+        [
+          10,
+          13,
+          17
+        ],
+        [
+          9,
+          13,
+          18
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 27,
+      "edges": [
+        [
+          10,
+          13
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          7,
+          10,
+          14
+        ],
+        [
+          11,
+          14,
+          16
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 17,
+      "edges": [
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          12,
+          16
+        ],
+        [
+          11,
+          13,
+          16
+        ],
+        [
+          9,
+          13,
+          18
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 17,
+      "edges": [
+        [
+          8,
+          14
+        ],
+        [
+          0,
+          8,
+          13
+        ],
+        [
+          8,
+          13,
+          18
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 16,
+      "edges": [
+        [
+          11,
+          15
+        ],
+        [
+          2,
+          7,
+          11
+        ],
+        [
+          7,
+          9,
+          12
+        ],
+        [
+          9,
+          13,
+          16
+        ],
+        [
+          11,
+          14,
+          16
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 15,
+      "edges": [
+        [
+          5,
+          8
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 15,
+      "edges": [
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          12,
+          16
+        ],
+        [
+          10,
+          13,
+          16
+        ],
+        [
+          0,
+          4,
+          8,
+          13
+        ],
+        [
+          4,
+          8,
+          13,
+          18
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 14,
+      "edges": [
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          3,
+          6,
+          9,
+          13
+        ],
+        [
+          6,
+          9,
+          13,
+          16
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 12,
+      "edges": [
+        [
+          0,
+          4,
+          10
+        ],
+        [
+          6,
+          10,
+          13
+        ],
+        [
+          4,
+          10,
+          15
+        ],
+        [
+          10,
+          13,
+          16
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 11,
+      "edges": [
+        [
+          9,
+          12
+        ],
+        [
+          4,
+          8,
+          13
+        ],
+        [
+          9,
+          13,
+          16
+        ],
+        [
+          8,
+          13,
+          17
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 8,
+      "edges": [
+        [
+          2,
+          6
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          6,
+          10,
+          12
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 8,
+      "edges": [
+        [
+          1,
+          5,
+          10
+        ],
+        [
+          7,
+          10,
+          12
+        ],
+        [
+          5,
+          10,
+          14
+        ],
+        [
+          8,
+          12,
+          18
+        ],
+        [
+          10,
+          13,
+          18
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 6,
+      "edges": [
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          14,
+          17
+        ],
+        [
+          1,
+          6,
+          10,
+          14
+        ],
+        [
+          6,
+          10,
+          14,
+          18
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 6,
+      "edges": [
+        [
+          6,
+          11
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          11,
+          15,
+          17
+        ],
+        [
+          7,
+          11,
+          19
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 5,
+      "edges": [
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          5,
+          15
+        ],
+        [
+          5,
+          10,
+          17
+        ],
+        [
+          15,
+          16,
+          17
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 5,
+      "edges": [
+        [
+          9,
+          15
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          5,
+          9,
+          13,
+          17
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 4,
+      "edges": [
+        [
+          11,
+          15
+        ],
+        [
+          4,
+          8,
+          13
+        ],
+        [
+          9,
+          13,
+          16
+        ],
+        [
+          11,
+          14,
+          16
+        ],
+        [
+          8,
+          13,
+          17
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 3,
+      "edges": [
+        [
+          2,
+          6
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          5,
+          15
+        ],
+        [
+          15,
+          16,
+          17
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 3,
+      "edges": [
+        [
+          9,
+          15
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 2,
+      "edges": [
+        [
+          10,
+          13
+        ],
+        [
+          3,
+          7,
+          11
+        ],
+        [
+          7,
+          9,
+          12
+        ],
+        [
+          9,
+          13,
+          16
+        ],
+        [
+          3,
+          6,
+          9,
+          13
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 2,
+      "edges": [
+        [
+          12,
+          16
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          8,
+          13,
+          16
+        ],
+        [
+          10,
+          14,
+          16
+        ],
+        [
+          8,
+          14,
+          18
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 2,
+      "edges": [
+        [
+          10,
+          12
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          11,
+          13,
+          17
+        ],
+        [
+          9,
+          13,
+          19
+        ],
+        [
+          11,
+          14,
+          19
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 2,
+      "edges": [
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          7,
+          9,
+          12
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 2,
+      "edges": [
+        [
+          13,
+          16
+        ],
+        [
+          2,
+          6,
+          10
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          9,
+          12,
+          15
+        ],
+        [
+          9,
+          13,
+          17
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          6,
+          9,
+          12
+        ],
+        [
+          9,
+          13,
+          17
+        ],
+        [
+          11,
+          14,
+          17
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          7,
+          11
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          6,
+          9,
+          12
+        ],
+        [
+          7,
+          10,
+          13
+        ],
+        [
+          8,
+          13,
+          17
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          13,
+          19
+        ],
+        [
+          2,
+          5,
+          9
+        ],
+        [
+          4,
+          9,
+          15
+        ],
+        [
+          11,
+          15,
+          19
+        ],
+        [
+          5,
+          9,
+          14,
+          19
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          12,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          3,
+          7,
+          10
+        ],
+        [
+          7,
+          9,
+          12
+        ],
+        [
+          7,
+          10,
+          14,
+          17
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          10,
+          16
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          0,
+          10,
+          15
+        ],
+        [
+          0,
+          5,
+          12,
+          18
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          10,
+          12
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          5,
+          10
+        ],
+        [
+          10,
+          13,
+          16
+        ],
+        [
+          3,
+          6,
+          10,
+          13
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          12,
+          17
+        ],
+        [
+          7,
+          9,
+          12
+        ],
+        [
+          9,
+          13,
+          17
+        ],
+        [
+          11,
+          14,
+          17
+        ],
+        [
+          9,
+          14,
+          19
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          10,
+          13
+        ],
+        [
+          7,
+          11,
+          14
+        ],
+        [
+          11,
+          14,
+          16
+        ],
+        [
+          2,
+          5,
+          10,
+          14
+        ],
+        [
+          5,
+          10,
+          14,
+          17
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          11,
+          19
+        ],
+        [
+          2,
+          6,
+          11
+        ],
+        [
+          11,
+          15,
+          17
+        ],
+        [
+          3,
+          6,
+          10,
+          15
+        ],
+        [
+          6,
+          10,
+          15,
+          18
+        ]
+      ],
+      "forcing": false,
+      "centered": false
+    },
+    {
+      "count": 1,
+      "edges": [
+        [
+          2,
+          7
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "forcing": true,
+      "centered": false
+    }
+  ],
+  "seed_templates": 202,
+  "seed_cores": 4941
+}

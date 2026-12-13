@@ -1,0 +1,993 @@
+{
+  "schema": "connectplay-terminal-label-pricing-handoff-v1",
+  "created_utc": "2026-09-06T00:14:45.109611+00:00",
+  "six_extra_path": "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/extra6.json.gz",
+  "six_extra_sha256": "5a0d23e04cb394f411ed10c058ff982fe0825d5e478106dd46c5f432d72ebea9",
+  "extra_order": [
+    "transport-a",
+    "transport-b",
+    "g0k0",
+    "g0k1",
+    "g1k0",
+    "g1k1"
+  ],
+  "geometries": [
+    {
+      "geometry": 0,
+      "policy_count": 11026,
+      "wrapper_sha256": "62c7193f38372d3f2a1d2fffdb6da0f2ffe0fc980baa389b01ff48dec61938b0",
+      "upper": [
+        176,
+        1
+      ],
+      "q_scale": 135,
+      "strict_thresholds": [
+        2179,
+        2179
+      ],
+      "cold_sha256": "fa7300e4ac6c77d0f4091aee4d6a61c41bb4f0f28748d16abecbf8b424de2f49"
+    },
+    {
+      "geometry": 1,
+      "policy_count": 11026,
+      "wrapper_sha256": "feab03563e8e90598505d5a08cfc015fe6b94404d82c7f6f51713871dd307c38",
+      "upper": [
+        176,
+        1
+      ],
+      "q_scale": 90,
+      "strict_thresholds": [
+        1453,
+        1453
+      ],
+      "cold_sha256": "cb1c20054660d70c36e483474df9a6154fb2bc205e0b21e39c17d89db5842d3b"
+    }
+  ],
+  "files": {
+    "certificates/defense-arbitrary-label-loop-independent-v1/completed-v1/audit.json": {
+      "sha256": "6a18c1885956e1b91344a2a69eed079410e132761908ad3ae71c907c0f76b5af",
+      "bytes": 26198
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11017/policy.json.gz": {
+      "sha256": "b729f5b7d2041efb7153f6034cc239427a80c64db789969d02ebd229b457008d",
+      "bytes": 547070
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11017/replay-reuse.json": {
+      "sha256": "f9eb29c83737287640f16f19757c8417ab29c6fb4245c729dd12ab1a4246d3bf",
+      "bytes": 213
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11017/verification.json": {
+      "sha256": "396e16ae72eb81828842c01924b57026b40c368465b39b0cfa34c68dc4164eb5",
+      "bytes": 12583
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11018/policy.json.gz": {
+      "sha256": "3ce297b6666ae43471519db04441e95f05e237a0ad5f12d3c04cfd343c87f976",
+      "bytes": 547149
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11018/verification.json": {
+      "sha256": "905df106bf481890dd41040b9dc89344349197b7dc8b271f7db447d31bb00f89",
+      "bytes": 11590
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11019/policy.json.gz": {
+      "sha256": "9b9e07a60a086883a9194788eb43e72fe93773134e557ad6bae1ff8b53ce2ff7",
+      "bytes": 547154
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/column-11019/verification.json": {
+      "sha256": "f000d6401b1b8eb8013a3d90908dbe5d72df65aa0c78463aaee7d225f3520b01",
+      "bytes": 11481
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/prepared-11018/matrix.json": {
+      "sha256": "fab794390f13a6f21e81ea86ebad404cf950dce69d3830501f28cef761e3d92e",
+      "bytes": 15902
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/prepared-11019/matrix.json": {
+      "sha256": "cc384481e3c41c22052ffa27dca3dd44f97f28ad98d4cf131d7ba45a69a48188",
+      "bytes": 15911
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/prepared.json": {
+      "sha256": "c05b803e3b1d68554ed21e27bc0b9f2489e2a858a2cb15a53e85c4bd4e410bbf",
+      "bytes": 542
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/source/src/connectplay/block_grouped.py": {
+      "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+      "bytes": 9173
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/source/src/connectplay/block_proof_cache.py": {
+      "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+      "bytes": 5006
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/source/src/connectplay/swap_transport.py": {
+      "sha256": "367d1d44f738f441ebee0bd03fb31c91eca3d605a8515854adf21754dc89ee5b",
+      "bytes": 8854
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/component-releases-v1/source/tools/export_swap_component.py": {
+      "sha256": "82d8cb3ed4b141adcddd8f06326c74bf6705b339e4fd701e8d182379919fd648",
+      "bytes": 4722
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/failed-before-native.json": {
+      "sha256": "c2ccfe1c09ff967e2c5b4138090d7b0b692ff788f370d6d192613d9583ac3fa5",
+      "bytes": 249
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/geometry-000/bound.json": {
+      "sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "bytes": 15903
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/geometry-000/source-000-kind-0/question.json": {
+      "sha256": "5b75203cb025e11dd83809483fc17e8a97e58deeaba3dcc32ef9cfad66e8f7cd",
+      "bytes": 27638
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/geometry-000/source-000-kind-1/question.json": {
+      "sha256": "b3b92f3c2ffb5366765f05efac876075bfbec9773a3bc513ac48a3cfdf11d4ba",
+      "bytes": 27726
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/geometry-000/source-001-kind-0/question.json": {
+      "sha256": "3d07c4320ad06df7384a8b1d6ed5a07a8b0d6e7abc7ad3b34fbe8a092fa3b743",
+      "bytes": 27652
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/geometry-001/bound.json": {
+      "sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "bytes": 15892
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/input-manifest.json": {
+      "sha256": "c5543e5a2334a75f6984768ca6c093ed218473f447d17ee460a5c0ea729fd4d5",
+      "bytes": 5544
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/source/src/connectplay/label_transport.py": {
+      "sha256": "0b5ad1b22b73858a111b7fc44fcd29e8a416ee64826d154bd3117d682bfccd91",
+      "bytes": 9700
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/source/src/connectplay/swap_transport.py": {
+      "sha256": "367d1d44f738f441ebee0bd03fb31c91eca3d605a8515854adf21754dc89ee5b",
+      "bytes": 8854
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/source/tools/price_label_swaps.cpp": {
+      "sha256": "d09aa645031a5214911d0c4314a65f912bbc66035aee83783673bee2219ef691",
+      "bytes": 8896
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/source/tools/run_final_label_probes.py": {
+      "sha256": "436055f021f1be7c048b4f5eedbf3b98ad6fb3f846ea54444f7cb6d392593976",
+      "bytes": 8166
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v1/source-identities.json": {
+      "sha256": "0ad672d244d355ff89624212f5aebf4af19160b7a790ef940b5aaa502de4def2",
+      "bytes": 13652
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/bound.json": {
+      "sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "bytes": 15903
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/all-emitted-verifications.json": {
+      "sha256": "0cdef5c3fd7fb2aef1b6ecfdc6b6609f8cc22a7ef92e411080ae3f14b80d1a67",
+      "bytes": 40123
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/lifecycle.json": {
+      "sha256": "fe6dca62e86b562f587d4024725b71b0a4b52679dd92474e97b29c442e9c728b",
+      "bytes": 358
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/native.jsonl": {
+      "sha256": "5b19e859bf7376a9c7fb25e1f48de7a7003280d4658e919ec107448a25e5233e",
+      "bytes": 992
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/native.txt": {
+      "sha256": "6e93eaa09b0becc03a32ce2921d4bc95b61d6b9127250238fcd36197ba745368",
+      "bytes": 73456
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/question.json": {
+      "sha256": "5b75203cb025e11dd83809483fc17e8a97e58deeaba3dcc32ef9cfad66e8f7cd",
+      "bytes": 27638
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-0/verification.json": {
+      "sha256": "173ad8e383aacfe5d4e2eb3975cbba0a7ab6f2b248004ddcd5775f39a6eb1511",
+      "bytes": 8289
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/all-emitted-verifications.json": {
+      "sha256": "435bfc98504eae1178a99a0773b6c3a34c5f7c3d63e35818a2b21a3f9ca4ac22",
+      "bytes": 31662
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/lifecycle.json": {
+      "sha256": "b61a405d7b2f30abff24d5a6487c43d311f67a01f202e9ddf86426030fe89082",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/native.jsonl": {
+      "sha256": "61d8b2d99599e9dbdbee4f88aea9599cb4f6865d9df7ffed7248925a3459444d",
+      "bytes": 751
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/native.txt": {
+      "sha256": "f0841b5ec902582aa26c2053c32d033f216c087a0b6d8c90bb2f73239e25e43c",
+      "bytes": 73545
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/question.json": {
+      "sha256": "b3b92f3c2ffb5366765f05efac876075bfbec9773a3bc513ac48a3cfdf11d4ba",
+      "bytes": 27726
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-000-kind-1/verification.json": {
+      "sha256": "ab65e9407002b28337523ec124e414985fb241e20e0e8ed1254c144a8e1619d6",
+      "bytes": 9168
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/all-emitted-verifications.json": {
+      "sha256": "23a7ee417fd97df383fd379d3e7888636080a098ec47a6108dc86f42841d5be1",
+      "bytes": 32280
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/lifecycle.json": {
+      "sha256": "c4dd7c1ba36af210b7c1cc2ab38c3fa08fc5e32554cc045f9a804cc64a7d2973",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/native.jsonl": {
+      "sha256": "148fca3249b8554e432a2b96c818ad6e81decaca4c058ecde9c027b97446b399",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/native.txt": {
+      "sha256": "e5c74946dbd7ddba2657c13c7ab90c8c7eef664d4385e5e87b1b86d408f32893",
+      "bytes": 73279
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/question.json": {
+      "sha256": "3d07c4320ad06df7384a8b1d6ed5a07a8b0d6e7abc7ad3b34fbe8a092fa3b743",
+      "bytes": 27652
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-0/verification.json": {
+      "sha256": "6862cbfaf21f752942ebfb65a25233b0e206c0de00df36e3bf063c90cd1d432f",
+      "bytes": 9346
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/all-emitted-verifications.json": {
+      "sha256": "d96c948e746eb4e62c5b7b86a1552ba0a19c37fb02b3a73fc86292b15a85e0ac",
+      "bytes": 32214
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/lifecycle.json": {
+      "sha256": "9be7f51bc3fc6bc3b46ac090ea733c4cb9c19296d736dabe89cadd7a7f8137ba",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/native.jsonl": {
+      "sha256": "63aae1c2e93eba92f33e7ea54a43768ef3c651910f1276570aeac2f60dcf6c95",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/native.txt": {
+      "sha256": "0c760802976872c47cdc3783da4e070d5986844c55fc8d808b8c3d97a7220e5b",
+      "bytes": 73368
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/question.json": {
+      "sha256": "1e08f62207f761f9e3371fb8e18a3812b752b680473c287d65d592ec325124f0",
+      "bytes": 27740
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-001-kind-1/verification.json": {
+      "sha256": "aa58b423bf4946e94e407289a4c7ac4c121ddc080e9a82ada101350c9fd4baec",
+      "bytes": 9324
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/all-emitted-verifications.json": {
+      "sha256": "87d64018e431f533943b80fce88078d67ca1049f003f256dcf748b2e087ae66f",
+      "bytes": 32514
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/lifecycle.json": {
+      "sha256": "b68245269febb45e6ae6642b6ae337a0cd4fbd11ed76fc40698e01b3f846d4af",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/native.jsonl": {
+      "sha256": "7cda735cfc7267e5d016323bcbf5af4b6cb90f569110b94c133f8cbc8a2eddbd",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/native.txt": {
+      "sha256": "0d6f23b7c08550f575c9c0ea5296032dc6d22d70d068483a13e9d0b0136622b7",
+      "bytes": 73280
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/question.json": {
+      "sha256": "5e5b51c9dcca6e7c0cb91c55d6e3bacfdc3907b43d1d9a86b522e7f1c33d687d",
+      "bytes": 27653
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-0/verification.json": {
+      "sha256": "32df2ea7d9700518c9722ee4578a46fe07052da2924f75119d9363b629d0853a",
+      "bytes": 9412
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/all-emitted-verifications.json": {
+      "sha256": "9b84d2209f87fbd36ecef63dd6f37347b0256e445c351fd08ab34410cd9a1949",
+      "bytes": 32448
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/lifecycle.json": {
+      "sha256": "6d0cb61aa0e77f0023b54bbfa8163f9da80d8ec6e3851183f567215aef3d672a",
+      "bytes": 360
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/native.jsonl": {
+      "sha256": "d6268617287a096eac9ff0ec50074e0f8fe50c8b3d0dd2db9abdca1a5c055a7c",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/native.txt": {
+      "sha256": "11f590043fcd3fd77b8edbc27d522b1e8b22febba7e79bb6cbba846fd5400cf5",
+      "bytes": 73369
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/question.json": {
+      "sha256": "371e65356daca9d3e9374f40e915a8db666f8555a56c904ef71455a2259103c4",
+      "bytes": 27741
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-002-kind-1/verification.json": {
+      "sha256": "ef89efe5d75d41d5a642b1ee5da5bc488be3e09039eb41fe89b3022ea77850df",
+      "bytes": 9390
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/all-emitted-verifications.json": {
+      "sha256": "a021f475c15cd796c9dcab20b0ee19af1ba76ab78504af2f30f970841bf139c4",
+      "bytes": 72474
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/lifecycle.json": {
+      "sha256": "4ee2ede60a70d30859f4d7e9f3477b1196da22533a48b7199d2ea1455a01cdd9",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/native.jsonl": {
+      "sha256": "48accb4d8e2bd564948223877ec2491fb59163c951a76740ea55140ad0ddeaf8",
+      "bytes": 1996
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/native.txt": {
+      "sha256": "39bf3da63f1d1e5ac5921ef6957b1670ecdaed37640b74fd7b5660493c422bc0",
+      "bytes": 73283
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/question.json": {
+      "sha256": "3edba7b9bf3ab7c51293620606f21416cb2c7fdc6b99ef4cba679b031408e6e8",
+      "bytes": 27656
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-0/verification.json": {
+      "sha256": "66d86cf2a13cdc79c55a26778ca477a8032182066d20fdcafe3d863348b8a2e3",
+      "bytes": 7696
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/all-emitted-verifications.json": {
+      "sha256": "bd8e841d8aa00c77a57fa8c184975fb6b3c5cbd809f8dab33e58cd070dc08b52",
+      "bytes": 90033
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/lifecycle.json": {
+      "sha256": "fa489a571ac229537caf96bf0ac84a40b9c1a9a30e66393e644cf3e1107b1d57",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/native.jsonl": {
+      "sha256": "4c9e6a259f1ea751e21ae921306230a2505c2a915f4f50cb32e686a78bd59332",
+      "bytes": 2496
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/native.txt": {
+      "sha256": "7d3d7d94e56ed70f073a40df283301bfc1fa6729e594c4d5c8d0bde986ac0f1e",
+      "bytes": 73372
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/question.json": {
+      "sha256": "79ee0bb27d04bc97386cd2a7ff4e501d2c28c6056c3e286604604974f6d4b6fc",
+      "bytes": 27744
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-000/source-003-kind-1/verification.json": {
+      "sha256": "9897f3f409f6152a7df8e1ba8754c296593296e92e5f2d645ff95ee917d30b0d",
+      "bytes": 7834
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/bound.json": {
+      "sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "bytes": 15892
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/all-emitted-verifications.json": {
+      "sha256": "fdbbe8b8dfca1e95c3f54da81e250112f9ec7819a3b0bb2136cb47ebd337c8ac",
+      "bytes": 31704
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/lifecycle.json": {
+      "sha256": "78fcb8dbadfa485e5a85e2918c39d145ed992ee83459543b318fef26baca4900",
+      "bytes": 361
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/native.jsonl": {
+      "sha256": "42e9689b297d9a2f81be873f2dfeaea7df52c20379d2ee33fc38bcb8ee6c8ab2",
+      "bytes": 751
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/native.txt": {
+      "sha256": "c5e709c2536f6e3e81a128a309009e7b509fd0f316d898ca34940215864961e3",
+      "bytes": 73475
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/question.json": {
+      "sha256": "7a8a9345aaaa715896e6c7a4de6e3621cbc7829a0c7829ebaf601423498c5e60",
+      "bytes": 27670
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-0/verification.json": {
+      "sha256": "b7b7a49f296c39052ba3230b1478fe765983e02df740df611cb3670fbe7e9608",
+      "bytes": 9182
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/all-emitted-verifications.json": {
+      "sha256": "cc0f4d0471d824d6e91233e926557708926311304e79f42d19469997ea9a2b2b",
+      "bytes": 39993
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/lifecycle.json": {
+      "sha256": "92e17ef53cc4dddb2aa85246d4ab13d2b8b733c4f494d194c2fe83b4b1b8202a",
+      "bytes": 358
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/native.jsonl": {
+      "sha256": "22480394b20d13fc9fbd83cd38421f7c40eb56f28f82e95dac94b53727ce7f29",
+      "bytes": 990
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/native.txt": {
+      "sha256": "02a40054503e57d622992a46b692d2df64ea11af754c20fbce41cde48ec4b011",
+      "bytes": 73558
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/question.json": {
+      "sha256": "bd0500c8a5aded5b015ea75468a05f0421009a1b74483b0636408909b5a492d8",
+      "bytes": 27698
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-000-kind-1/verification.json": {
+      "sha256": "13ae28df6bfc93630ab6db5e04beb30ea325cb4f0b728d80d57cbbc10c55bb1f",
+      "bytes": 8264
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/all-emitted-verifications.json": {
+      "sha256": "7b98ee3a40f60824c0ec56f7e90384ca61b3bcace44877837b255271a208c4ea",
+      "bytes": 32286
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/lifecycle.json": {
+      "sha256": "39450612c072e1cdec0a7ab3b9a76eb4ff8c9b2f628d320aa1deadd069c5e7db",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/native.jsonl": {
+      "sha256": "adf822dccf21ac8c107b4db8d72fa59630b004bea39f226d69588aa25b5af347",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/native.txt": {
+      "sha256": "721e9704174569c15027bf4b4bf70fab8de54b11cc42747b656c48b3aaa0c670",
+      "bytes": 73298
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/question.json": {
+      "sha256": "eb1d5316d20ee58c31604e1af997cb7d5785745cf040a8509d53231e6180861b",
+      "bytes": 27684
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-0/verification.json": {
+      "sha256": "775589599e33894be8d67947bf85b9c2a1916c52ba45ff5e5b94b9086ca32924",
+      "bytes": 9348
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/all-emitted-verifications.json": {
+      "sha256": "1b20609028f4b04b98e3aa7b3edbd09888f87894c51c0135d4565e9235ec44e2",
+      "bytes": 32130
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/lifecycle.json": {
+      "sha256": "8a29e6c04a86891159b5740d7743a9a1f8768df9fbd1627267a40f4f540ca7bd",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/native.jsonl": {
+      "sha256": "ecc32ee1130620b4faab44d5517a4b2155f3aed920d904448be0d302c892bccb",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/native.txt": {
+      "sha256": "96ebaf8b01db6e8ed18af88f1f7a80abad83a9f9cb1f9e7a7f0fe5bdf7bdb644",
+      "bytes": 73381
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/question.json": {
+      "sha256": "c3c2965dc50c35e45ed0894f31950a5fbb4e2082b230f931d2d4ba2d2b3c85b0",
+      "bytes": 27712
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-001-kind-1/verification.json": {
+      "sha256": "e2650dd2f282e84f28bd68e77ae981f438457942379d4222d316698c66a1db4c",
+      "bytes": 9296
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/all-emitted-verifications.json": {
+      "sha256": "345b60c80e630b101b3bc65e0885ad1c4566eaca3ac86375f5a949662d4c0aa7",
+      "bytes": 32523
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/lifecycle.json": {
+      "sha256": "7cce5665c6841a7f9e9685637ad65b7f4babbc295da996919d3ea1735fec4ef4",
+      "bytes": 361
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/native.jsonl": {
+      "sha256": "b0247d0919c347392b81c966dbda7cee974211d443e9290c306d68c1aba751fe",
+      "bytes": 753
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/native.txt": {
+      "sha256": "4c93593cc018f35d33fd1adf2336c82c5e27c6b1b8e477fbc1c859e1b7bc013f",
+      "bytes": 73299
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/question.json": {
+      "sha256": "ab5cf604c9cfc4fdf860503f9cd7b03be5c93c06db124e7b52d94410e938d0e4",
+      "bytes": 27685
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-0/verification.json": {
+      "sha256": "8980d4a34d67dd35880a0287e851d767510e24cc1745cce03318fb26e236d0dc",
+      "bytes": 9415
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/all-emitted-verifications.json": {
+      "sha256": "f432fd09eac1d7a9119a4af820cc4c396aeb421d98b9ace4fd2ebf885e762e91",
+      "bytes": 32355
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/lifecycle.json": {
+      "sha256": "c193b6653465a4b78a7dc6b79c7fe7908264bb52080bbf5f6227221fa948f6f4",
+      "bytes": 360
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/native.jsonl": {
+      "sha256": "418b234374b10719d0fd59ad8ac49f7d92bc6bf5fd1f025243138fddff0c2c81",
+      "bytes": 751
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/native.txt": {
+      "sha256": "9c71ae46abb447d1a82a3053c515474f55b6b3a957f9ecdcb2bbe4d828d0791e",
+      "bytes": 73382
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/question.json": {
+      "sha256": "13b419465b15a5e4d18d4237aca8422b4cab1e416d5ac6a47fcfa4ce2d5cdebf",
+      "bytes": 27713
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-002-kind-1/verification.json": {
+      "sha256": "1231b887d14fe843c5ea070d3c8b557a6a02bb297677553a18919932f0142481",
+      "bytes": 9359
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/all-emitted-verifications.json": {
+      "sha256": "2a74fe1ec2517293f4caf57cb9bd5fd50420391262d167bf61cb3ed78f3127e8",
+      "bytes": 70900
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/lifecycle.json": {
+      "sha256": "388e3f5bab90649780e8ac2a5d55b180d135fce2d0be4d60ad3edbaeb1d41379",
+      "bytes": 362
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/native.jsonl": {
+      "sha256": "9324fafe12ce56764aebce435e015f5c35f1ed2da743187023b9018af91f89b6",
+      "bytes": 1993
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/native.txt": {
+      "sha256": "0cdd59f5e4b8ed162ea6e59cb1439f0a0e9172754988523ed13704f8e2087b2d",
+      "bytes": 73302
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/question.json": {
+      "sha256": "6d71c650bd0ab677faf3866289ac55a2a0922917cdd3145763fd6106639e0e95",
+      "bytes": 27688
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-0/verification.json": {
+      "sha256": "ed7240725d8ad5f2fac2ce6f11c2605156baf512612913cdc5bb0ac64da62869",
+      "bytes": 7337
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/all-emitted-verifications.json": {
+      "sha256": "18adf752fec5da155ba12056380911acf33a8df842bb3cad6d4d7c628468649e",
+      "bytes": 61888
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/lifecycle.json": {
+      "sha256": "c5103919991d0aa3216abd8d183cac414ac3979dc77619e05d40ce3ab0e1cdc4",
+      "bytes": 359
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/native.jsonl": {
+      "sha256": "5e3d0846d089fb3b78b443526205d6790df767fea284c875289ac462683de276",
+      "bytes": 1749
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/native.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/native.txt": {
+      "sha256": "2014ddb6c8ee0c79ed8861780a3a8963d5c52557bafd514170440ba1340182e5",
+      "bytes": 73385
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/question.json": {
+      "sha256": "9d2d3285288ca52245da50f916bf4621fae18bccfa717f9585d381646c2fce49",
+      "bytes": 27716
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/geometry-001/source-003-kind-1/verification.json": {
+      "sha256": "f1c0eef3068ae8d0ee634ac3ee732a3350fc46efe9b241620c9d087d9dca0088",
+      "bytes": 7327
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/input-manifest.json": {
+      "sha256": "313b2c9951cd3526922d43620f8c1e0684b43a6172e91ddca1d54eb06b289e62",
+      "bytes": 5544
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/source/src/connectplay/label_transport.py": {
+      "sha256": "0b5ad1b22b73858a111b7fc44fcd29e8a416ee64826d154bd3117d682bfccd91",
+      "bytes": 9700
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/source/src/connectplay/swap_transport.py": {
+      "sha256": "367d1d44f738f441ebee0bd03fb31c91eca3d605a8515854adf21754dc89ee5b",
+      "bytes": 8854
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/source/tools/price_label_swaps.cpp": {
+      "sha256": "d09aa645031a5214911d0c4314a65f912bbc66035aee83783673bee2219ef691",
+      "bytes": 8896
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/source/tools/run_final_label_probes.py": {
+      "sha256": "1198643fc8063e5e8b8024cb8c39b0ceadf8aa01a3025eb634862ab7e87708ae",
+      "bytes": 8157
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/source-identities.json": {
+      "sha256": "0ad672d244d355ff89624212f5aebf4af19160b7a790ef940b5aaa502de4def2",
+      "bytes": 13652
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final-probe-v2/summary.json": {
+      "sha256": "e2a9b6afd3bd617938d350b633c1a18fb6f9f2bdaa4e15db932a4c8ac3ea013c",
+      "bytes": 6854
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/cold-verification.json": {
+      "sha256": "af590857ab49318d5db8630a676372961f3d4d37107d35cc29ba4295cf68650f",
+      "bytes": 1356
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/input-verification.json": {
+      "sha256": "5b6224648394e74ce44fb14a72232af447a53a919feb07970964b2d522e1246b",
+      "bytes": 1048
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/periodic-bound.json": {
+      "sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "bytes": 15903
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/problem.json.gz": {
+      "sha256": "5042821a81f2a0b493f9d46ed86b7a7faa262d108718f2bca69bd913c9e6fda2",
+      "bytes": 316738
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/result.json": {
+      "sha256": "7d88804661ae8f7de99826d5e2ecc601d446069144fc21b558aa654bea2d3736",
+      "bytes": 64050
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/src/connectplay/static_pairing_lp.py": {
+      "sha256": "793579198f5abfea597f01ee2c9f29c0c455a838eb7d7dd0e0574daa55f8828b",
+      "bytes": 8351
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/src/connectplay/static_pairing_lp_grid.py": {
+      "sha256": "221300372eab86360ddd35ffac85aeabd231ae80b832467c3a8fd6f1bae0a8f2",
+      "bytes": 8763
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/src/connectplay/static_pairing_lp_highs.py": {
+      "sha256": "d52cca1fe49ca7e3df637b3938abf9a596dcb6360d561aeeca8a3db9882908f0",
+      "bytes": 7028
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/tools/audit_label_column_generation.py": {
+      "sha256": "f17707b07c282e307c427279c3ae7f541b2063d6738c8303f4b1ff9347bf326c",
+      "bytes": 13501
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/tools/export_static_pairing_bound.py": {
+      "sha256": "e503d61d2e0a137b633c4ff5d9f1821da8b07a05c45526b80b2a7c7223d0354f",
+      "bytes": 5407
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/tools/finalize_label_loop_bound.py": {
+      "sha256": "4e56e8af6b485c8d699714e6a9c584f452ef17f5a50ccf0962735deccbcb4b73",
+      "bytes": 6085
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source/tools/verify_static_pairing_lp.py": {
+      "sha256": "83692f67c4234a8e27d3a6795892df24099264ee320739a3781da70b2d11ff6b",
+      "bytes": 4469
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-000/source-manifest.json": {
+      "sha256": "e6e88fc1567ffd6aa165d3284b85797d57c97d022ac19886793b1ec13f7b1aaf",
+      "bytes": 781
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/cold-verification.json": {
+      "sha256": "af590857ab49318d5db8630a676372961f3d4d37107d35cc29ba4295cf68650f",
+      "bytes": 1356
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/input-verification.json": {
+      "sha256": "bce122debfa0ceac6b27a5d337ee7ca5d09d29db3fcf4ca9cc0f233f95e727c0",
+      "bytes": 1048
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/periodic-bound.json": {
+      "sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "bytes": 15892
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/problem.json.gz": {
+      "sha256": "236c09783b1d9c7dc30029f755ffe06b599cc4c381fb65063e76663a89b08328",
+      "bytes": 316791
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/result.json": {
+      "sha256": "c2325ed1eb3a7baffba105801b58eb748a76c3fcc4ca2a508297aab881c3ec36",
+      "bytes": 64388
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/src/connectplay/static_pairing_lp.py": {
+      "sha256": "793579198f5abfea597f01ee2c9f29c0c455a838eb7d7dd0e0574daa55f8828b",
+      "bytes": 8351
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/src/connectplay/static_pairing_lp_grid.py": {
+      "sha256": "221300372eab86360ddd35ffac85aeabd231ae80b832467c3a8fd6f1bae0a8f2",
+      "bytes": 8763
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/src/connectplay/static_pairing_lp_highs.py": {
+      "sha256": "d52cca1fe49ca7e3df637b3938abf9a596dcb6360d561aeeca8a3db9882908f0",
+      "bytes": 7028
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/tools/audit_label_column_generation.py": {
+      "sha256": "f17707b07c282e307c427279c3ae7f541b2063d6738c8303f4b1ff9347bf326c",
+      "bytes": 13501
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/tools/export_static_pairing_bound.py": {
+      "sha256": "e503d61d2e0a137b633c4ff5d9f1821da8b07a05c45526b80b2a7c7223d0354f",
+      "bytes": 5407
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/tools/finalize_label_loop_bound.py": {
+      "sha256": "4e56e8af6b485c8d699714e6a9c584f452ef17f5a50ccf0962735deccbcb4b73",
+      "bytes": 6085
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source/tools/verify_static_pairing_lp.py": {
+      "sha256": "83692f67c4234a8e27d3a6795892df24099264ee320739a3781da70b2d11ff6b",
+      "bytes": 4469
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/final11020-v1/geometry-001/source-manifest.json": {
+      "sha256": "e6e88fc1567ffd6aa165d3284b85797d57c97d022ac19886793b1ec13f7b1aaf",
+      "bytes": 781
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/actual-a/policy.json.gz": {
+      "sha256": "24f1a9116fd39ce0c8cc624862f012615068af9474cff16caa360ebc44061c7a",
+      "bytes": 836965
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/actual-a/verification.json": {
+      "sha256": "e549bfd63c848144033f3dd3b2ab5fb6868e4fdfe12ec522538f3bea938f828b",
+      "bytes": 15277
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/actual-b/policy.json.gz": {
+      "sha256": "5b52a5632c5836861c134599cefd6525d13887049bfce6cb172c0c35077e3ccd",
+      "bytes": 836969
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/actual-b/verification.json": {
+      "sha256": "2f085ce92adb5aabccc44cb910266168147e2e86a1ea117b39bf4b7bc41c5ada",
+      "bytes": 15337
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/cross-pricing.json": {
+      "sha256": "cc3909539144201a58aebf99ef1548e088103544d74177bad0760a4e2787f2ca",
+      "bytes": 54534
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/prepared-transport-a/matrix.json": {
+      "sha256": "ccc7a93b570b6fd6e2e479b4578acae3e04bbb7f8df19dbbfaf3f46b23258e35",
+      "bytes": 15495
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/prepared-transport-b/matrix.json": {
+      "sha256": "165a1ac02b41fc216dfe353d457b13165c6fae78e9096f900fe0466a81bc1400",
+      "bytes": 15495
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/transport-a/policy.json.gz": {
+      "sha256": "2ae420d5d9c32edf67828993613a90996f926a428bfdf7f92c7b5bfd29a9d999",
+      "bytes": 547153
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/transport-a/verification.json": {
+      "sha256": "c8f2459d36fe5b2941d37d5501bd2c2f87981333b160270c82c8f0c8c83f69cc",
+      "bytes": 11979
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/transport-b/policy.json.gz": {
+      "sha256": "1220512e55e92bfd93de3f19fdb16228188d1da8d2845782ba30ce10d5c04de3",
+      "bytes": 547165
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/new-positive-releases-v1/transport-b/verification.json": {
+      "sha256": "36ef7279fc821d38b856f1fbcc14b72e6669ee4fe69b88682aa8ebcb8d4b4e86",
+      "bytes": 11955
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/root-terminal-11020-check.json": {
+      "sha256": "374ef88d825941efed547f5633bbfe9484a469045db07252de818706d21074b0",
+      "bytes": 1216
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v1/admission-failure.json": {
+      "sha256": "9336283b5197a9dce8615ce87ad20cdced06e40ec071f69c3e1abd8a438d830f",
+      "bytes": 248
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/extra6.json.gz": {
+      "sha256": "5a0d23e04cb394f411ed10c058ff982fe0825d5e478106dd46c5f432d72ebea9",
+      "bytes": 9176
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/all-proposals.json": {
+      "sha256": "b45bd9275d4d77652985c855c92594ed582201858944a5e8a456a6993df0708c",
+      "bytes": 72519
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/cold-verification.json": {
+      "sha256": "1adea2e45f3f174af946ed899f6ade33217b3e5d7d1bb8dede8cea09feab0547",
+      "bytes": 1356
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/input-verification.json": {
+      "sha256": "409000523d6d055a3073777944382e38cc29359369e859cf44282038f08f8a11",
+      "bytes": 930
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/periodic-bound.json": {
+      "sha256": "62c7193f38372d3f2a1d2fffdb6da0f2ffe0fc980baa389b01ff48dec61938b0",
+      "bytes": 15844
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/problem.json.gz": {
+      "sha256": "c4711f436e75a9c952e36ae41b2194d1c764a56ccf80b77c79df73604b451398",
+      "bytes": 324128
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/result.json": {
+      "sha256": "ce303443d2054f1def3672980281bb8f2103ae47a671fdd982659df8f3920fc7",
+      "bytes": 64074
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/separate-cold-verification.json": {
+      "sha256": "fa7300e4ac6c77d0f4091aee4d6a61c41bb4f0f28748d16abecbf8b424de2f49",
+      "bytes": 1900
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/src/connectplay/static_pairing_lp.py": {
+      "sha256": "793579198f5abfea597f01ee2c9f29c0c455a838eb7d7dd0e0574daa55f8828b",
+      "bytes": 8351
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/src/connectplay/static_pairing_lp_grid.py": {
+      "sha256": "221300372eab86360ddd35ffac85aeabd231ae80b832467c3a8fd6f1bae0a8f2",
+      "bytes": 8763
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/src/connectplay/static_pairing_lp_highs.py": {
+      "sha256": "d52cca1fe49ca7e3df637b3938abf9a596dcb6360d561aeeca8a3db9882908f0",
+      "bytes": 7028
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/tools/export_static_pairing_bound.py": {
+      "sha256": "e503d61d2e0a137b633c4ff5d9f1821da8b07a05c45526b80b2a7c7223d0354f",
+      "bytes": 5407
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/tools/solve_extended_pricing_round.py": {
+      "sha256": "fe9fc3f2c304c4eea53180750c381c6ae1eef774ad4d328af16f31f622570040",
+      "bytes": 6902
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source/tools/verify_static_pairing_lp.py": {
+      "sha256": "83692f67c4234a8e27d3a6795892df24099264ee320739a3781da70b2d11ff6b",
+      "bytes": 4469
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-000/source-manifest.json": {
+      "sha256": "d0e6913127f571af4af04edda6cd1bbe9932a0ae42451ac5d1624bcb6cfe41d3",
+      "bytes": 672
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/all-proposals.json": {
+      "sha256": "4dbb28f0c5f3e620f142e98ae501034fee6896dbebb37d129f8fdfd441c5c732",
+      "bytes": 72268
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/cold-verification.json": {
+      "sha256": "1adea2e45f3f174af946ed899f6ade33217b3e5d7d1bb8dede8cea09feab0547",
+      "bytes": 1356
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/input-verification.json": {
+      "sha256": "fc60a94c8233c79cb9bf0c4cd994dd0de8be4001d45dece7200a3a47cfc0cb04",
+      "bytes": 930
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/periodic-bound.json": {
+      "sha256": "feab03563e8e90598505d5a08cfc015fe6b94404d82c7f6f51713871dd307c38",
+      "bytes": 15880
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/problem.json.gz": {
+      "sha256": "aa29fca86cecb1769a9d64a5b59c6922872d9f636b0c9dce3f6e67778a61c307",
+      "bytes": 324220
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/result.json": {
+      "sha256": "b35d2fb93704cf4509b9893840fd610dcbd71ec99750622d20970ddd3e09d222",
+      "bytes": 63839
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/separate-cold-verification.json": {
+      "sha256": "cb1c20054660d70c36e483474df9a6154fb2bc205e0b21e39c17d89db5842d3b",
+      "bytes": 1900
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/src/connectplay/static_pairing_lp.py": {
+      "sha256": "793579198f5abfea597f01ee2c9f29c0c455a838eb7d7dd0e0574daa55f8828b",
+      "bytes": 8351
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/src/connectplay/static_pairing_lp_grid.py": {
+      "sha256": "221300372eab86360ddd35ffac85aeabd231ae80b832467c3a8fd6f1bae0a8f2",
+      "bytes": 8763
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/src/connectplay/static_pairing_lp_highs.py": {
+      "sha256": "d52cca1fe49ca7e3df637b3938abf9a596dcb6360d561aeeca8a3db9882908f0",
+      "bytes": 7028
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/tools/export_static_pairing_bound.py": {
+      "sha256": "e503d61d2e0a137b633c4ff5d9f1821da8b07a05c45526b80b2a7c7223d0354f",
+      "bytes": 5407
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/tools/solve_extended_pricing_round.py": {
+      "sha256": "fe9fc3f2c304c4eea53180750c381c6ae1eef774ad4d328af16f31f622570040",
+      "bytes": 6902
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source/tools/verify_static_pairing_lp.py": {
+      "sha256": "83692f67c4234a8e27d3a6795892df24099264ee320739a3781da70b2d11ff6b",
+      "bytes": 4469
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/geometry-001/source-manifest.json": {
+      "sha256": "d0e6913127f571af4af04edda6cd1bbe9932a0ae42451ac5d1624bcb6cfe41d3",
+      "bytes": 672
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/round11026-v2/prepare_six_pricing_columns.py": {
+      "sha256": "20faa7b3925f3d5c35cf8d40eaa8dd55566f1cb660d7925bc00950ebe3db0ce2",
+      "bytes": 8518
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/cold-verification.json": {
+      "sha256": "f1a4536aafdde5be4e7ecbc6d9d4fe0c8fd7bba7198605fbf0e36aaf16468bd0",
+      "bytes": 1888
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/periodic-bound.json": {
+      "sha256": "8c86512048242e211cf5760f5c59ad52dffffa36de27e4719c7a7f51abda6161",
+      "bytes": 15892
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/problem.json.gz": {
+      "sha256": "e8c7b5393711bce0f3e10592a237de00758fefe6dfecc7c8ecf4ee6d38fd652c",
+      "bytes": 316054
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/result.json": {
+      "sha256": "3c66d023e583bcc4b3814cd23eac7c79b33a97acd0a3134115192e6e0ba88bb0",
+      "bytes": 64338
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/source-manifest.json": {
+      "sha256": "88181c8ff694c792b46932a2361064b13af206ae74daf6f49bb734b2bf234d2c",
+      "bytes": 460
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/src/connectplay/static_pairing_lp.py": {
+      "sha256": "793579198f5abfea597f01ee2c9f29c0c455a838eb7d7dd0e0574daa55f8828b",
+      "bytes": 8351
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/src/connectplay/static_pairing_lp_grid.py": {
+      "sha256": "221300372eab86360ddd35ffac85aeabd231ae80b832467c3a8fd6f1bae0a8f2",
+      "bytes": 8763
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/secondary-control-v1/src/connectplay/static_pairing_lp_highs.py": {
+      "sha256": "d52cca1fe49ca7e3df637b3938abf9a596dcb6360d561aeeca8a3db9882908f0",
+      "bytes": 7028
+    },
+    "certificates/defense-arbitrary-label-loop-independent-v1/terminal-cold-v1/audit.json": {
+      "sha256": "367cd125e483648cda2f1fcebe472bd7db17ff6028d6611ddefd0bd9f2efe9aa",
+      "bytes": 14224
+    },
+    "docs/DEFENSE_ARBITRARY_LABEL_PRICING_V1.md": {
+      "sha256": "15efd62c79e4c9dca487238f4164573076adc7382a9310a8a6747cba69fc0b28",
+      "bytes": 13632
+    },
+    "docs/DEFENSE_STATIC_PAIRING_LP_V1.md": {
+      "sha256": "b9dc715182aea1c20b5e9640513d09d13dae7cb391dfe1b89c4bf7e8d015e740",
+      "bytes": 14130
+    },
+    "tools/audit_label_column_generation.py": {
+      "sha256": "f17707b07c282e307c427279c3ae7f541b2063d6738c8303f4b1ff9347bf326c",
+      "bytes": 13501
+    },
+    "tools/audit_terminal_label_bound.py": {
+      "sha256": "4080c3ef5e5f425a929acebe83c0afca7933ed43e85a8e372dd47eeaed0f1cca",
+      "bytes": 11130
+    },
+    "tools/finalize_label_loop_bound.py": {
+      "sha256": "5832d06c53d1cc994286f1c3635c99d07c488b1eb905cb687de999668df2d936",
+      "bytes": 6622
+    },
+    "tools/run_final_label_probes.py": {
+      "sha256": "1198643fc8063e5e8b8024cb8c39b0ceadf8aa01a3025eb634862ab7e87708ae",
+      "bytes": 8157
+    },
+    "tools/project_transport_actual_intersections.py": {
+      "sha256": "c79f03c612bda630489c6a0dd763d10c61a98b28320924b16cf7f484b081a351",
+      "bytes": 6789
+    },
+    "tools/prepare_six_pricing_columns.py": {
+      "sha256": "20faa7b3925f3d5c35cf8d40eaa8dd55566f1cb660d7925bc00950ebe3db0ce2",
+      "bytes": 8518
+    },
+    "tools/solve_extended_pricing_round.py": {
+      "sha256": "fe9fc3f2c304c4eea53180750c381c6ae1eef774ad4d328af16f31f622570040",
+      "bytes": 6902
+    }
+  },
+  "all_agent_native_and_LP_processes_finished": true,
+  "new_remote_batch_started_by_this_phase": false,
+  "new_local_static_oracle_or_label_search_planned": false,
+  "scope": "Both fixed physical tilings: supplied capabilities and every static disjoint pairing within each block; no all-dynamic/all-label or cross-block exclusion",
+  "full_solution_found": false
+}

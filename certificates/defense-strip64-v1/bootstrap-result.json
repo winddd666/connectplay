@@ -1,0 +1,16 @@
+{
+  "root": "/home/amax/xzq/connectplay-strip64-v1-20260906",
+  "supervisor_pid": 4141781,
+  "source_archive_sha256": "6e8eed6aedb4d4ebcb3696cd56e62fb93887cf431fa2ae7f79ebda4e53fa8077",
+  "source_files_verified": 43,
+  "candidate_cpus": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

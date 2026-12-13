@@ -1,0 +1,24 @@
+{
+  "schema": "connectplay-goal-authorization-amendment-v1",
+  "authorized_host": "amax77",
+  "remote_work_root": "/home/amax/xzq",
+  "authorization_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "authorization_hard_stop_asia_shanghai": "2026-09-07T06:08:00+08:00",
+  "quota_snapshot_user_reported": {
+    "codex_weekly_percent_remaining": 19,
+    "codex_weekly_reset_display": "22:08 UTC",
+    "context_percent_remaining": 45,
+    "spark_weekly_percent_remaining": 100
+  },
+  "quota_stop_percent_remaining": 2,
+  "quota_stop_action": "stop new exploration; reap managed processes; finish cold audits and documentation",
+  "resource_policy": {
+    "idle_devices_only": true,
+    "memavailable_floor_bytes": 137438953472,
+    "nice": 19,
+    "do_not_displace_existing_tasks": true,
+    "no_delete_commands": true,
+    "hourly_frozen_envelopes": true
+  },
+  "boundary": "The quota percentage is user-observed and is not programmatically visible to the agent."
+}

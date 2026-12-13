@@ -1,0 +1,194 @@
+{
+  "schema": "connectplay-policy-recombine-readiness-v2",
+  "state": "python_and_real_torch_cpu_checked_cuda_pending",
+  "supersedes_status": "readiness.json",
+  "remote_root": "/home/amax/xzq/connectplay-policy-readiness-20260905",
+  "launch": {
+    "pid": 1788715,
+    "epoch": 1788622984.5100806,
+    "cwd": "/home/amax/xzq/connectplay-policy-readiness-20260905",
+    "starttime": "1387223375"
+  },
+  "launch_beijing": "2026-09-05T23:43:04.510081+08:00",
+  "exit": {
+    "reason": "completed",
+    "exit_code": 0,
+    "seconds": 9.10758737102151,
+    "final_resources": {
+      "mem_available_bytes": 154532552704,
+      "disk_free_bytes": 25021865984
+    },
+    "successful": true
+  },
+  "acceptance": {
+    "verified": true,
+    "device": "cpu",
+    "differential_cases": 26,
+    "controls": [
+      {
+        "backend": "python",
+        "covered": 176,
+        "total": 192,
+        "restarts_completed": 32,
+        "policy_count": 11,
+        "case_sha256": "c48c4ba8a89b3533f6362923a0a8dc1de235ebe7c50a6e1b05ab548a1ca4399f",
+        "search": {
+          "status": "heuristic",
+          "selection": [
+            10,
+            10
+          ],
+          "covered": 176,
+          "total": 192,
+          "restarts_completed": 32,
+          "batches": 4,
+          "improvements": 0,
+          "coordinate_updates": 52,
+          "sweeps_completed": 8,
+          "seconds": 0.001093519851565361,
+          "environment": {
+            "backend": "python",
+            "device": "cpu"
+          },
+          "optimality_claim": false
+        },
+        "independent_verify": true
+      },
+      {
+        "backend": "torch",
+        "covered": 176,
+        "total": 192,
+        "restarts_completed": 32,
+        "policy_count": 11,
+        "case_sha256": "cb695c2d4fcc65b40ad10d311886979f42a99df59f98a60ac3c50d4229cbcd82",
+        "search": {
+          "status": "heuristic",
+          "selection": [
+            10,
+            10
+          ],
+          "covered": 176,
+          "total": 192,
+          "restarts_completed": 32,
+          "batches": 4,
+          "improvements": 0,
+          "coordinate_updates": 52,
+          "sweeps_completed": 8,
+          "seconds": 1.3020585235208273,
+          "environment": {
+            "backend": "torch",
+            "device": "cpu",
+            "torch_version": "2.10.0+cu128",
+            "cpu_threads": 1
+          },
+          "optimality_claim": false
+        },
+        "independent_verify": true
+      }
+    ],
+    "seconds": 4.760148610919714,
+    "cuda_initialized": false,
+    "optimality_claim": false,
+    "pending": [
+      "real CUDA device execution and performance"
+    ]
+  },
+  "process_exit_check": {
+    "supervisor_active": false,
+    "active_members_in_supervisor_and_driver_sessions": [],
+    "sessions": [
+      1788715,
+      1788716
+    ]
+  },
+  "artifacts": {
+    "torch-cpu-readiness/remote-source-v2.tar.gz": "ad454b0f89986eee351d0fdfac1c1291b034548d9c593bcb5d85993414c9435c",
+    "torch-cpu-readiness/readiness-results.tar.gz": "e353fc166e093ffcc8b5797b2d8eda85071aa2e5dbebb557ad9dcc8485341c9e",
+    "torch-cpu-readiness/downloaded/exit.json": "a5817f8248927f1bde886341730696322b913e04e0b50b79a25b724f45ef21f1",
+    "torch-cpu-readiness/downloaded/launch.json": "bb673caf8b2a4ece436de8e9ff02b7f32871951c02f724f0420e260f651bbdec",
+    "torch-cpu-readiness/downloaded/lifecycle.jsonl": "5e39a81ccafd8508cfb491e73e9469c867a050ae4901f39827a0fcf8546f3973",
+    "torch-cpu-readiness/downloaded/logs/driver.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/logs/driver.stdout": "42c7e22452555e8dd3e76521a42dee2a150009503b1ac14a72f18169d2d531bc",
+    "torch-cpu-readiness/downloaded/logs/python-search.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/logs/python-search.stdout": "cf91f398b15d3d601ce27c7d4d44d4153474fe7f7475c6cd44932b7708e8b8e4",
+    "torch-cpu-readiness/downloaded/logs/python-verify.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/logs/python-verify.stdout": "bd11f79f3da68c902dc841250f45b68e051f1d3d5f18c8eb197a8e09c483267f",
+    "torch-cpu-readiness/downloaded/logs/torch-search.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/logs/torch-search.stdout": "9c7ed847d16e2feea1059c494fe15b421346730e9f4e862b53592b2f9d257d37",
+    "torch-cpu-readiness/downloaded/logs/torch-verify.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/logs/torch-verify.stdout": "f2f8ee7d73b15b5deedc1ed15ad1b7bb59f0c9f5cf1e93a5b3e67d4eb6fa9732",
+    "torch-cpu-readiness/downloaded/python-control/case-0000.json": "c48c4ba8a89b3533f6362923a0a8dc1de235ebe7c50a6e1b05ab548a1ca4399f",
+    "torch-cpu-readiness/downloaded/python-control/checkpoints/case-0000-000000.json": "1df07cd4a28e5bc560c8740226f9606a8c8d85c913eb831478231468e0f079ef",
+    "torch-cpu-readiness/downloaded/python-control/checkpoints/case-0000-000001.json": "fdcd354e3670f95d1cc955442318c09a27daa03f5cfb6566d273971c7b1c2a2f",
+    "torch-cpu-readiness/downloaded/python-control/checkpoints/case-0000-000002.json": "d7d5d0bfef8dc213c3c05db4e02b231fad0dab966808db6edbc71001ae8d8a3a",
+    "torch-cpu-readiness/downloaded/python-control/checkpoints/case-0000-000003.json": "fc6e1863c87fcc3cc33424ea033d541e71453969bf66f0bc93e97036f0cb8030",
+    "torch-cpu-readiness/downloaded/python-control/checkpoints/case-0000-000004.json": "faa8babc1afb70de94f0546118351a3119f7d5492f9b6ec6c7aa892d3d693400",
+    "torch-cpu-readiness/downloaded/python-control/config.json": "13c97d8de90367f90d5b0f9d8b7c49e6fe4627a81ea006a45679c313eec6b422",
+    "torch-cpu-readiness/downloaded/python-control/library.json.gz": "5f799612c29f05eca53aef7fcbba37c082874c790e4b5a63f1766b2b633c01a8",
+    "torch-cpu-readiness/downloaded/python-control/summary.json": "b5135229e51015229d1204eec20c6168ecbcb9c3711422ea35e41e5e6f4d301e",
+    "torch-cpu-readiness/downloaded/results/acceptance.json": "5559a206c025eaac10dc2d690e89f15ab0fb23bbab47f7e813c6b7a7476fa816",
+    "torch-cpu-readiness/downloaded/results/differential.json": "73874482124299f2dc63111efc426cad52e7ae7dc1cd102ab8852dfcec5cb33f",
+    "torch-cpu-readiness/downloaded/results/python-search.json": "19428282303660c9b1c333dab1cce95c6013822b04a6ad36113448bb9d736a80",
+    "torch-cpu-readiness/downloaded/results/python-verify.json": "357907ce58774a992a8777ec690ee640d3d466f5f271d2baf99e07c9c9a93347",
+    "torch-cpu-readiness/downloaded/results/torch-search.json": "ef3ac7d483aafb1cee1d9d10d0525463826862438c2409ff3708a3c449defeba",
+    "torch-cpu-readiness/downloaded/results/torch-verify.json": "44c5779c2cec541b19eab57a9140e76e31a743c408c5892c99020c9849684ee5",
+    "torch-cpu-readiness/downloaded/source-manifest.json": "0c1994b243246b3dceb4e522d2d6ae0474f29dbda61b1e1f624de8d451e6e59f",
+    "torch-cpu-readiness/downloaded/supervisor.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "torch-cpu-readiness/downloaded/supervisor.stdout": "116c811956ee479e849bd4764d54f4dc535818525408c0a358b997f42cef3203",
+    "torch-cpu-readiness/downloaded/torch-control/case-0000.json": "cb695c2d4fcc65b40ad10d311886979f42a99df59f98a60ac3c50d4229cbcd82",
+    "torch-cpu-readiness/downloaded/torch-control/checkpoints/case-0000-000000.json": "4b8025de2117b03c2547a7e4564718d2d7874cb40a4f9d21249d6de813d107c9",
+    "torch-cpu-readiness/downloaded/torch-control/checkpoints/case-0000-000001.json": "f740787e7a416435732e846de4b9217a9d9aab8f212e6dbccd57d459f2c681e3",
+    "torch-cpu-readiness/downloaded/torch-control/checkpoints/case-0000-000002.json": "932e4dd62f30dbd956650f0ae31eb01cc193a11610b36e3cf2c2e9f4c5d453f7",
+    "torch-cpu-readiness/downloaded/torch-control/checkpoints/case-0000-000003.json": "53a7a25050cc84dab4028173877e87588ffd58bf3c72d2e0adf9e12005f2fabe",
+    "torch-cpu-readiness/downloaded/torch-control/checkpoints/case-0000-000004.json": "5a5c01017a0772c6542b0434d1aaa2ee36718c145a63bf0274b827545d7e85b3",
+    "torch-cpu-readiness/downloaded/torch-control/config.json": "9d493eefac2cb197fa24a27e701a32c6c073f6941ff5e0c6bc428fd0c106576d",
+    "torch-cpu-readiness/downloaded/torch-control/library.json.gz": "8a6030e6dc834e72fb3ff53ab14be282814b67150102d334d0928d64fcfdc297",
+    "torch-cpu-readiness/downloaded/torch-control/summary.json": "d5061171b499583bb9041ad280ec4d65534fc5445530fc7341d57ec850ad94a9"
+  },
+  "source_sha256": {
+    "inputs/old-library.json.gz": "cc3fd30e50a15e53ea6c0c6dacc1e071bd02a79ca839e967ef438dc8feb26afd",
+    "inputs/old-parent.json.gz": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+    "readiness_driver.py": "7d627fddaf55fada23d31cdc1ab539ee0d7fd944d206018d778efedfe6b1bfea",
+    "src/connectplay/__init__.py": "72f6d4f7fd63804d3c67ba4d599fc14a02f8d51961639d0ad8b3878b7cb198be",
+    "src/connectplay/analysis.py": "265422b56b0f325af6ee35ab3312858de17a849ebc8c9ce954925f12bb791a4f",
+    "src/connectplay/block_coverage.py": "5ed9a245d179161d9fc8b20c43173b8c6628fe765b3c4d0f1d8f9c8ce1197f6c",
+    "src/connectplay/block_geometry.py": "772db3249c80947f3ea0fa174e5575133675e74cf9dfc66d3e287564ea78a457",
+    "src/connectplay/block_grouped.py": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+    "src/connectplay/block_hybrid.py": "a882774d864a55947a4a4335a9c85fa5f0da7c909d6576635b3548049b931b4a",
+    "src/connectplay/block_native.py": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+    "src/connectplay/block_proof_cache.py": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+    "src/connectplay/block_records.py": "2a0bb1e4b5db6ffcc5b6e80f99c41b2f5ad53d70be570faae156662c544061c3",
+    "src/connectplay/block_recursive.py": "6f6901978545d2bd0db138887a953d5014d6b81af35a3e01971f651d875677e6",
+    "src/connectplay/block_residual.py": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+    "src/connectplay/block_search.py": "f87bb2b5f33eba8b4c0658d8aabdeec0652c80bd76f5d78f0f9d597946a03473",
+    "src/connectplay/block_windows.py": "015259268fd674fc67334bd8f889d457cbc8702f919292faa09887e8a47cd436",
+    "src/connectplay/game.py": "544b561543b998f338d2296dce85bd08bea00ee7774925ca201608785fd4a046",
+    "src/connectplay/joint_defense.py": "84d4dd89924c71813835d758b80043f908f4a2418a0ea76387fdd023a9f77512",
+    "src/connectplay/joint_structure.py": "8211bc66bf0354614b553c92c8ffedf933069d42572fd6488e948dcba225d0d8",
+    "src/connectplay/pairing.py": "432fe1a8ef7fcdcf53ed32ca2684f97c8b5c6c41f7026b910c0b5bfb8df6b471",
+    "src/connectplay/policy_recombine.py": "0c3460151f2c2aa11bc4bf16fc5da21f6f98b9116f44abe182324a13f60e07e5",
+    "src/connectplay/reference.py": "f7ee52a8f145885fc848cc95f138e8b78c316024ec2ac8e4d03b0c14d3bceaf7",
+    "src/connectplay/search.py": "529bb41953097ee8df91ae41e7481e6565d3a97de4f83ea05e2647ea93bdaed7",
+    "src/connectplay/web.py": "056e0c1856adc1d538a3aced908c8ff671113e3c13bbbde8930bf4d81df1afbf",
+    "src/connectplay/zetters.py": "ddc0b6da8c065eba6dfe5e82a7af42909b841dff768ada0fdf1f52d8a74db316",
+    "supervise_readiness.py": "c018adc7c0085b0b77e0bca9ab1e7c7b3c4c731d2d1899a7b35422e028a2c93f",
+    "tests/test_policy_recombine.py": "e6e9c75021660629b3f19a13dce2072000fe9237d99a00178f40428f7f24795d",
+    "tools/search_policy_recombine.py": "f5a7e7c8c4dd393be444cb02f61806eecd9a82288a697ffd7b9b5edc83f9a113"
+  },
+  "pending": [
+    "Check explicit idle GPU 2 and perform a short independently guarded CUDA run",
+    "Merge 130 static and 15 cooperative strategies, verify the larger library and test geometry superperiods"
+  ],
+  "limits": {
+    "max_seconds": 120,
+    "memory_available_floor_gib": 64,
+    "disk_free_floor_gib": 8,
+    "nice": 19,
+    "cpu_affinity": [
+      2
+    ],
+    "cuda_visible_devices": "",
+    "deletions": false,
+    "new_files_outside_remote_root": false
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "connectplay-ecp11-amax-r6-readonly-progress-observation-v1",
+  "observed_utc": "2026-09-06T19:12:58.295792+00:00",
+  "interval_seconds": 20.000918361125514,
+  "address_limit": 206158430208,
+  "rows": [
+    {
+      "pid": 2607557,
+      "rss_before": 11573448704,
+      "rss_after": 12404731904,
+      "rss_growth_bytes_per_second": 41562251.54219474,
+      "vmsize_before": 11782930432,
+      "vmsize_after": 12601643008,
+      "vmsize_growth_bytes_per_second": 40933749.20180058,
+      "cpu_ticks_delta": 1999,
+      "linear_cap_eta_seconds": 4728.537966209211,
+      "linear_cap_projection_utc": "2026-09-06T20:31:46.833758+00:00"
+    },
+    {
+      "pid": 2607558,
+      "rss_before": 11627565056,
+      "rss_after": 12460470272,
+      "rss_growth_bytes_per_second": 41643348.61837463,
+      "vmsize_before": 11836059648,
+      "vmsize_after": 12656664576,
+      "vmsize_growth_bytes_per_second": 41028362.45734379,
+      "cpu_ticks_delta": 2001,
+      "linear_cap_eta_seconds": 4716.292682487126,
+      "linear_cap_projection_utc": "2026-09-06T20:31:34.588474+00:00"
+    },
+    {
+      "pid": 2607559,
+      "rss_before": 11578765312,
+      "rss_after": 12485201920,
+      "rss_growth_bytes_per_second": 45319749.40519641,
+      "vmsize_before": 11787911168,
+      "vmsize_after": 12681101312,
+      "vmsize_growth_bytes_per_second": 44657456.61639396,
+      "cpu_ticks_delta": 2000,
+      "linear_cap_eta_seconds": 4332.475325631814,
+      "linear_cap_projection_utc": "2026-09-06T20:25:10.771118+00:00"
+    },
+    {
+      "pid": 2607560,
+      "rss_before": 11876995072,
+      "rss_after": 12563918848,
+      "rss_growth_bytes_per_second": 34344611.76218434,
+      "vmsize_before": 12081897472,
+      "vmsize_after": 12758548480,
+      "vmsize_growth_bytes_per_second": 33830996.94637835,
+      "cpu_ticks_delta": 2000,
+      "linear_cap_eta_seconds": 5716.647429413211,
+      "linear_cap_projection_utc": "2026-09-06T20:48:14.943221+00:00"
+    }
+  ],
+  "prototype_calibration": {
+    "visited": 5574720,
+    "elapsed_seconds": 182.323,
+    "address_limit": 4294967296,
+    "status": "unknown_memory_limit"
+  },
+  "assessment": "All four lanes were CPU-saturated and grew RSS/VmSize throughout this interval. A linear extrapolation reaches the per-lane address cap before the hard deadline, but this is not a guarantee because allocation and search rates can change and a mathematical terminal may occur first.",
+  "proposed_append_only_evidence": "A separate local systemd user read-only sampler can poll only these four PID/start_ticks and the exact r2 run root every 120 seconds, store content-addressed proc RSS/VmSize/CPU-tick/output-size snapshots, stop at 22:15Z, and seal a manifest. It sends no remote signals and starts no solver lane."
+}

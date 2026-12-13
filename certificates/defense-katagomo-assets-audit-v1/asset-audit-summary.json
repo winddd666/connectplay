@@ -1,0 +1,210 @@
+{
+  "schema": "connectplay-katagomo-public-assets-audit-v1",
+  "utc": "2026-09-05T19:48:35.218884+00:00",
+  "conclusion": "No directly downloadable ProveSevenInARow weights or selfplay data found in the inspected official repositories, releases, branch tree, author README and linked MathOverflow post/comments.",
+  "claim_of_global_nonexistence": false,
+  "official_branch_commit": "e8b3ab960f649302db1798eda30f737dfba7a328",
+  "official_commit_date": "2024-05-29T06:20:39Z",
+  "release_scope": [
+    {
+      "repo": "hzyhhzy/KataGomo",
+      "releases": 21,
+      "assets": 70,
+      "pagination_complete": true
+    },
+    {
+      "repo": "hzyhhzy/KataGomo_fork",
+      "releases": 18,
+      "assets": 29,
+      "pagination_complete": true
+    }
+  ],
+  "tree": {
+    "entries": 368,
+    "files": 329,
+    "truncated": false,
+    "weights_or_dataset_assets_found": [],
+    "matches_previous_local_cache": true
+  },
+  "author_report": {
+    "model": "b10c256nbt",
+    "training_widths": [
+      9,
+      31
+    ],
+    "approximate_breaker_transition": 30,
+    "mathematical_proof": false
+  },
+  "available_script_snapshot": {
+    "widths": [
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13
+    ],
+    "maxVisits": 100,
+    "training_model": "b10c256nbt-fson-rvgl-bnh",
+    "enough_to_reproduce_full_reported_training": false
+  },
+  "upper_rule_comparison": {
+    "widths_checked": [
+      4,
+      16
+    ],
+    "all_13_target_families_equal": true,
+    "method": "Read-only source conjunction extraction and exact target-family comparison",
+    "report": "upper-rule-equivalence.json"
+  },
+  "next_action": "Keep current exact capacity/symbolic-proof work prioritized. No model installation or training task; if matched weights later become available, benchmark ordering only on fixed proved positions and preserve all exact proof checks.",
+  "author_contacted": false,
+  "external_writes": false,
+  "large_release_assets_downloaded": false,
+  "engines_installed": false,
+  "training_started": false,
+  "server_jobs_started": false,
+  "files": [
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/additional-fetch.json",
+      "bytes": 1240,
+      "sha256": "4cba76687e25049155fca5e1da28378080c1d9d5cdbbe637d47d1d85710f47c1"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/current-tree.json",
+      "bytes": 86035,
+      "sha256": "368d791abf861001258534479c83eb8d46166a31608e8069c2232ef512a7d41a"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/initial-fetch.json",
+      "bytes": 18952,
+      "sha256": "49d4994fef28e767768178526cbbbc710e0d3c3723640552e572c459b02b890e"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/master-README.md",
+      "bytes": 13880,
+      "sha256": "5abd1f180a9d882cdfd0de871f93258b5398046023664f82b399a71669545b78"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/master-README_old.md",
+      "bytes": 15629,
+      "sha256": "532c13da0461f1ba35b17344653fa7e620d2440cb4fd634265c5d900ebb4b792"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/new-branch.json",
+      "bytes": 3608,
+      "sha256": "ed3932d52eb72e9eff2193b7f6b56e86d63d4bce6403dd44b4729b6c38be66e1"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/new-releases-page1.json",
+      "bytes": 158200,
+      "sha256": "86478ae28ec05167cd90647c993f30ab3e744c6b3b86111fcc3113c6c1bc2d03"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/.gitattributes",
+      "bytes": 46,
+      "sha256": "072147bcceb8f37cf02862cdfc466fb6293b24bc90174ded15ce569a483e2000"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/.gitignore",
+      "bytes": 1019,
+      "sha256": "de6ee4f17bf176dffba5d5d4bf0a173cbd83235521e4b285f16e8bd2df5e3237"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/README.md",
+      "bytes": 28385,
+      "sha256": "f6e7cc107a077c3558ff1e2cca799a94e3226a842208d116633460a3524af8f4"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/SelfplayTraining.md",
+      "bytes": 13165,
+      "sha256": "51fe5697950f22dd8048266303f29e985be269ffbfcc0ab7ee2ea8193a5fb72f"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/TrainingHistory.md",
+      "bytes": 16009,
+      "sha256": "0cdd8a333b78fe345a44303b7a51a3f57c43e82f30fb604d44f593830b0acc25"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/cpp/game/board.cpp",
+      "bytes": 20053,
+      "sha256": "d6bd657b4e3312273c25b2ac09a8b22d774066ae5fe19afb430e1b73cf66df1a"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/cpp/game/board.h",
+      "bytes": 7484,
+      "sha256": "070f8952d8194b4d20bebff2018c3a62bf9b5c2e277a43d63aac0e81814870af"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/cpp/game/boardhistory.cpp",
+      "bytes": 7065,
+      "sha256": "6b80f25fa8b8bf4835d2fd9f75422c4c204374656892c2885aef4bdfc234e619"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/cpp/neuralnet/nninputs.cpp",
+      "bytes": 19056,
+      "sha256": "9537f7baf6fdbfc27ff992e1612bf65addbbbb2b4aca323575d848618c278d33"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/scripts/run.sh",
+      "bytes": 685,
+      "sha256": "2b38d7f209b225cdde272ba6f4aa07d948f3af31f9a2f175ced9a25e45b1c5b6"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source/scripts/selfplay.cfg",
+      "bytes": 2615,
+      "sha256": "063d3ddf5ef6925afdb6607ec71ea46fb80806451f8f4caefe53c70111923cb0"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/official-source-fetch.json",
+      "bytes": 2935,
+      "sha256": "642ec6e8a21ce86b17295757f612b0258480f21195d6b094828352660091ce99"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/old-branch.json",
+      "bytes": 3658,
+      "sha256": "13034df3344b3daaf95789ef97c69de2ee17e4d1164bb2701a60811198354844"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/old-releases-page1.json",
+      "bytes": 82339,
+      "sha256": "d7a50a0884a0c97b705bfc8f1233d6323c9d464f04d5b2925450edd5b7fdef60"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/question-comments.json",
+      "bytes": 7966,
+      "sha256": "a9194224686caff6caf6a2ba15a08339efac06f288568b1f397c45b94ba95795"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/question-with-body.json",
+      "bytes": 7724,
+      "sha256": "921660dadd96c568222b6406b404dc8dcd04fa1412a495651f8763e00e4a908b"
+    },
+    {
+      "path": "certificates/defense-katagomo-assets-audit-v1/upper-rule-equivalence.json",
+      "bytes": 18945,
+      "sha256": "e23031c520826aea514c26214a8e592a09a49ae873e57cea55d46b06f6c93e14"
+    },
+    {
+      "path": "docs/DEFENSE_KATAGOMO_ASSETS_AUDIT_V1.md",
+      "bytes": 5066,
+      "sha256": "d55027c71333d16ef1a7aae756708990469920aa9ccdf1e2a92b2ebdb39fa866"
+    },
+    {
+      "path": "certificates/defense-strip-literature-v1/katagomo-gamelogic.cpp",
+      "bytes": 8682,
+      "sha256": "035852066f68b98e7232fd35401a420d634f9e7acf2343f9a021a06bec1ebac4"
+    },
+    {
+      "path": "certificates/defense-strip-literature-v1/katagomo-gamelogic.h",
+      "bytes": 1324,
+      "sha256": "8286348a43f0315b459480f089be1f27dec3414b53a62819b2b3174fa02d6bda"
+    },
+    {
+      "path": "src/connectplay/strip_defense.py",
+      "bytes": 4168,
+      "sha256": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2"
+    }
+  ]
+}

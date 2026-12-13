@@ -1,0 +1,5582 @@
+{
+  "board_size": 88,
+  "boundary_assignment": {
+    "half_corner_counts": [
+      1,
+      1
+    ],
+    "internal_boundary": "two unsplit four-cell diagonal crossings",
+    "internal_crossing_lengths": [
+      4,
+      4
+    ],
+    "left_half_outer_corner": "upper_left",
+    "right_half_outer_corner": "upper_right"
+  },
+  "certificate_meaning": {
+    "safe": "a replayed 88-cell defense plus coverage proves a period-22x4 G7 defense",
+    "unknown": "no mathematical conclusion",
+    "unsafe": "a replayed attack excludes this one coupled target family"
+  },
+  "closure_escape": {
+    "internal_endpoint_exact_one": false,
+    "reason": "responses may cross the internal half boundary, and neither endpoint owns either internal 2+2 crossing",
+    "width11_block_independence": false
+  },
+  "coupling": "one exact local-game responder controls both adjacent width-by-four halves",
+  "coverage": {
+    "area": 88,
+    "checked": 352,
+    "complete": true,
+    "covered": 352,
+    "half_corner_counts": [
+      1,
+      1
+    ],
+    "internal_crossing_lengths": [
+      4,
+      4
+    ],
+    "missing": [],
+    "period": [
+      22,
+      4
+    ],
+    "response_cell": [
+      22,
+      4
+    ],
+    "target_count": 106,
+    "target_length_counts": {
+      "2": 2,
+      "3": 8,
+      "4": 72,
+      "7": 24
+    },
+    "width": 11,
+    "witnesses": [
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "target_index": 10
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "target_index": 22
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "target_index": 28
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "target_index": 25
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          1
+        ],
+        "target_index": 14
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          0,
+          1
+        ],
+        "target_index": 22
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          1
+        ],
+        "target_index": 6
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          0,
+          1
+        ],
+        "target_index": 27
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          2
+        ],
+        "target_index": 18
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          0,
+          2
+        ],
+        "target_index": 22
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          0,
+          2
+        ],
+        "target_index": 35
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          0,
+          2
+        ],
+        "target_index": 30
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          3
+        ],
+        "target_index": 31
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          0,
+          3
+        ],
+        "target_index": 22
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          0,
+          3
+        ],
+        "target_index": 32
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          0,
+          3
+        ],
+        "target_index": 23
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          0
+        ],
+        "target_index": 82
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          0
+        ],
+        "target_index": 24
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          0
+        ],
+        "target_index": 32
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          1,
+          0
+        ],
+        "target_index": 27
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "target_index": 88
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "target_index": 24
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "target_index": 41
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          1,
+          1
+        ],
+        "target_index": 30
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          2
+        ],
+        "target_index": 94
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          2
+        ],
+        "target_index": 24
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          2
+        ],
+        "target_index": 38
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          1,
+          2
+        ],
+        "target_index": 34
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          3
+        ],
+        "target_index": 100
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          3
+        ],
+        "target_index": 24
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          1,
+          3
+        ],
+        "target_index": 35
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          1,
+          3
+        ],
+        "target_index": 25
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          0
+        ],
+        "target_index": 83
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          0
+        ],
+        "target_index": 26
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          0
+        ],
+        "target_index": 35
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          2,
+          0
+        ],
+        "target_index": 30
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          1
+        ],
+        "target_index": 89
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          1
+        ],
+        "target_index": 26
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          1
+        ],
+        "target_index": 44
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          2,
+          1
+        ],
+        "target_index": 34
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          2
+        ],
+        "target_index": 95
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          2
+        ],
+        "target_index": 26
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          2
+        ],
+        "target_index": 41
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          2,
+          2
+        ],
+        "target_index": 37
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          3
+        ],
+        "target_index": 101
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          3
+        ],
+        "target_index": 26
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          2,
+          3
+        ],
+        "target_index": 38
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          2,
+          3
+        ],
+        "target_index": 27
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          0
+        ],
+        "target_index": 84
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          0
+        ],
+        "target_index": 29
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          0
+        ],
+        "target_index": 38
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          3,
+          0
+        ],
+        "target_index": 34
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          1
+        ],
+        "target_index": 90
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          1
+        ],
+        "target_index": 29
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          1
+        ],
+        "target_index": 46
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          3,
+          1
+        ],
+        "target_index": 37
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          2
+        ],
+        "target_index": 96
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          2
+        ],
+        "target_index": 29
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          2
+        ],
+        "target_index": 44
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          3,
+          2
+        ],
+        "target_index": 40
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          3
+        ],
+        "target_index": 102
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          3
+        ],
+        "target_index": 29
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          3,
+          3
+        ],
+        "target_index": 41
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          3,
+          3
+        ],
+        "target_index": 30
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          0
+        ],
+        "target_index": 11
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          0
+        ],
+        "target_index": 33
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          0
+        ],
+        "target_index": 41
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          4,
+          0
+        ],
+        "target_index": 37
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          1
+        ],
+        "target_index": 15
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          1
+        ],
+        "target_index": 33
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          1
+        ],
+        "target_index": 49
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          4,
+          1
+        ],
+        "target_index": 40
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          2
+        ],
+        "target_index": 19
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          2
+        ],
+        "target_index": 33
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          2
+        ],
+        "target_index": 46
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          4,
+          2
+        ],
+        "target_index": 43
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          4,
+          3
+        ],
+        "target_index": 51
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          3
+        ],
+        "target_index": 33
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          4,
+          3
+        ],
+        "target_index": 44
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          4,
+          3
+        ],
+        "target_index": 7
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          0
+        ],
+        "target_index": 11
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          0
+        ],
+        "target_index": 36
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          0
+        ],
+        "target_index": 44
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          5,
+          0
+        ],
+        "target_index": 40
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          1
+        ],
+        "target_index": 15
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          1
+        ],
+        "target_index": 36
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          1
+        ],
+        "target_index": 3
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          5,
+          1
+        ],
+        "target_index": 43
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          2
+        ],
+        "target_index": 19
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          2
+        ],
+        "target_index": 36
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          2
+        ],
+        "target_index": 49
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          5,
+          2
+        ],
+        "target_index": 7
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          3
+        ],
+        "target_index": 51
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          3
+        ],
+        "target_index": 36
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          5,
+          3
+        ],
+        "target_index": 46
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          5,
+          3
+        ],
+        "target_index": 37
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          0
+        ],
+        "target_index": 11
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          0
+        ],
+        "target_index": 39
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          0
+        ],
+        "target_index": 46
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          6,
+          0
+        ],
+        "target_index": 43
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          1
+        ],
+        "target_index": 15
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          1
+        ],
+        "target_index": 39
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          1
+        ],
+        "target_index": 54
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          6,
+          1
+        ],
+        "target_index": 7
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          2
+        ],
+        "target_index": 19
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          2
+        ],
+        "target_index": 39
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          2
+        ],
+        "target_index": 3
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          6,
+          2
+        ],
+        "target_index": 48
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          3
+        ],
+        "target_index": 51
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          3
+        ],
+        "target_index": 39
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          6,
+          3
+        ],
+        "target_index": 49
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          6,
+          3
+        ],
+        "target_index": 40
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          0
+        ],
+        "target_index": 11
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          0
+        ],
+        "target_index": 42
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          0
+        ],
+        "target_index": 49
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          7,
+          0
+        ],
+        "target_index": 7
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          1
+        ],
+        "target_index": 15
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          1
+        ],
+        "target_index": 42
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          1
+        ],
+        "target_index": 8
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          7,
+          1
+        ],
+        "target_index": 48
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          2
+        ],
+        "target_index": 19
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          2
+        ],
+        "target_index": 42
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          2
+        ],
+        "target_index": 54
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          7,
+          2
+        ],
+        "target_index": 4
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          3
+        ],
+        "target_index": 51
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          3
+        ],
+        "target_index": 42
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          7,
+          3
+        ],
+        "target_index": 3
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          7,
+          3
+        ],
+        "target_index": 43
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          0
+        ],
+        "target_index": 12
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          0
+        ],
+        "target_index": 45
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          0
+        ],
+        "target_index": 3
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          8,
+          0
+        ],
+        "target_index": 48
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          1
+        ],
+        "target_index": 16
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          1
+        ],
+        "target_index": 45
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          1
+        ],
+        "target_index": 59
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          8,
+          1
+        ],
+        "target_index": 4
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          2
+        ],
+        "target_index": 20
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          2
+        ],
+        "target_index": 45
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          2
+        ],
+        "target_index": 8
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          8,
+          2
+        ],
+        "target_index": 53
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          3
+        ],
+        "target_index": 62
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          3
+        ],
+        "target_index": 45
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          8,
+          3
+        ],
+        "target_index": 54
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          8,
+          3
+        ],
+        "target_index": 7
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          0
+        ],
+        "target_index": 12
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          0
+        ],
+        "target_index": 47
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          0
+        ],
+        "target_index": 54
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          9,
+          0
+        ],
+        "target_index": 4
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          1
+        ],
+        "target_index": 16
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          1
+        ],
+        "target_index": 47
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          1
+        ],
+        "target_index": 63
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          9,
+          1
+        ],
+        "target_index": 53
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          2
+        ],
+        "target_index": 20
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          2
+        ],
+        "target_index": 47
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          2
+        ],
+        "target_index": 59
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          9,
+          2
+        ],
+        "target_index": 56
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          3
+        ],
+        "target_index": 62
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          3
+        ],
+        "target_index": 47
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          9,
+          3
+        ],
+        "target_index": 8
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          9,
+          3
+        ],
+        "target_index": 48
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          0
+        ],
+        "target_index": 12
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          0
+        ],
+        "target_index": 50
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          0
+        ],
+        "target_index": 8
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          10,
+          0
+        ],
+        "target_index": 53
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          1
+        ],
+        "target_index": 16
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          1
+        ],
+        "target_index": 50
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          1
+        ],
+        "target_index": 66
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          10,
+          1
+        ],
+        "target_index": 56
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          2
+        ],
+        "target_index": 20
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          2
+        ],
+        "target_index": 50
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          2
+        ],
+        "target_index": 63
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          10,
+          2
+        ],
+        "target_index": 58
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          3
+        ],
+        "target_index": 62
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          3
+        ],
+        "target_index": 50
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          10,
+          3
+        ],
+        "target_index": 59
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          10,
+          3
+        ],
+        "target_index": 4
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          0
+        ],
+        "target_index": 12
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          0
+        ],
+        "target_index": 52
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          0
+        ],
+        "target_index": 59
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          11,
+          0
+        ],
+        "target_index": 56
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          1
+        ],
+        "target_index": 16
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          11,
+          1
+        ],
+        "target_index": 52
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          1
+        ],
+        "target_index": 8
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          11,
+          1
+        ],
+        "target_index": 58
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          2
+        ],
+        "target_index": 20
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          11,
+          2
+        ],
+        "target_index": 52
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          11,
+          2
+        ],
+        "target_index": 66
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          11,
+          2
+        ],
+        "target_index": 61
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          3
+        ],
+        "target_index": 62
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          11,
+          3
+        ],
+        "target_index": 52
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          11,
+          3
+        ],
+        "target_index": 63
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          11,
+          3
+        ],
+        "target_index": 53
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          0
+        ],
+        "target_index": 85
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          0
+        ],
+        "target_index": 55
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          0
+        ],
+        "target_index": 63
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          12,
+          0
+        ],
+        "target_index": 58
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          1
+        ],
+        "target_index": 91
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          1
+        ],
+        "target_index": 55
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          1
+        ],
+        "target_index": 72
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          12,
+          1
+        ],
+        "target_index": 61
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          2
+        ],
+        "target_index": 97
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          2
+        ],
+        "target_index": 55
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          2
+        ],
+        "target_index": 69
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          12,
+          2
+        ],
+        "target_index": 65
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          3
+        ],
+        "target_index": 103
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          3
+        ],
+        "target_index": 55
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          12,
+          3
+        ],
+        "target_index": 66
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          12,
+          3
+        ],
+        "target_index": 56
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          0
+        ],
+        "target_index": 86
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          0
+        ],
+        "target_index": 57
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          0
+        ],
+        "target_index": 66
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          13,
+          0
+        ],
+        "target_index": 61
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "target_index": 92
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "target_index": 57
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "target_index": 75
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          13,
+          1
+        ],
+        "target_index": 65
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          2
+        ],
+        "target_index": 98
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          2
+        ],
+        "target_index": 57
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          2
+        ],
+        "target_index": 72
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          13,
+          2
+        ],
+        "target_index": 68
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          3
+        ],
+        "target_index": 104
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          3
+        ],
+        "target_index": 57
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          13,
+          3
+        ],
+        "target_index": 69
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          13,
+          3
+        ],
+        "target_index": 58
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          0
+        ],
+        "target_index": 87
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          0
+        ],
+        "target_index": 60
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          0
+        ],
+        "target_index": 69
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          14,
+          0
+        ],
+        "target_index": 65
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          1
+        ],
+        "target_index": 93
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          1
+        ],
+        "target_index": 60
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          1
+        ],
+        "target_index": 77
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          14,
+          1
+        ],
+        "target_index": 68
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          2
+        ],
+        "target_index": 99
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          2
+        ],
+        "target_index": 60
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          2
+        ],
+        "target_index": 75
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          14,
+          2
+        ],
+        "target_index": 71
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          3
+        ],
+        "target_index": 105
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          3
+        ],
+        "target_index": 60
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          14,
+          3
+        ],
+        "target_index": 72
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          14,
+          3
+        ],
+        "target_index": 61
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          0
+        ],
+        "target_index": 13
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          0
+        ],
+        "target_index": 64
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          0
+        ],
+        "target_index": 72
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          15,
+          0
+        ],
+        "target_index": 68
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          1
+        ],
+        "target_index": 17
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          1
+        ],
+        "target_index": 64
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          1
+        ],
+        "target_index": 79
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          15,
+          1
+        ],
+        "target_index": 71
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          2
+        ],
+        "target_index": 21
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          2
+        ],
+        "target_index": 64
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          2
+        ],
+        "target_index": 77
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          15,
+          2
+        ],
+        "target_index": 74
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          15,
+          3
+        ],
+        "target_index": 81
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          3
+        ],
+        "target_index": 64
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          15,
+          3
+        ],
+        "target_index": 75
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          15,
+          3
+        ],
+        "target_index": 9
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          0
+        ],
+        "target_index": 13
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          0
+        ],
+        "target_index": 67
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          0
+        ],
+        "target_index": 75
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          16,
+          0
+        ],
+        "target_index": 71
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          1
+        ],
+        "target_index": 17
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          1
+        ],
+        "target_index": 67
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          1
+        ],
+        "target_index": 5
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          16,
+          1
+        ],
+        "target_index": 74
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          2
+        ],
+        "target_index": 21
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          2
+        ],
+        "target_index": 67
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          2
+        ],
+        "target_index": 79
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          16,
+          2
+        ],
+        "target_index": 9
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          3
+        ],
+        "target_index": 81
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          3
+        ],
+        "target_index": 67
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          16,
+          3
+        ],
+        "target_index": 77
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          16,
+          3
+        ],
+        "target_index": 68
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          0
+        ],
+        "target_index": 13
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          0
+        ],
+        "target_index": 70
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          0
+        ],
+        "target_index": 77
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          17,
+          0
+        ],
+        "target_index": 74
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          1
+        ],
+        "target_index": 17
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          1
+        ],
+        "target_index": 70
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          1
+        ],
+        "target_index": 1
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          17,
+          1
+        ],
+        "target_index": 9
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          2
+        ],
+        "target_index": 21
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          2
+        ],
+        "target_index": 70
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          2
+        ],
+        "target_index": 5
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          17,
+          2
+        ],
+        "target_index": 0
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          3
+        ],
+        "target_index": 81
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          3
+        ],
+        "target_index": 70
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          17,
+          3
+        ],
+        "target_index": 79
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          17,
+          3
+        ],
+        "target_index": 71
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          0
+        ],
+        "target_index": 13
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          0
+        ],
+        "target_index": 73
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          0
+        ],
+        "target_index": 79
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          -1
+        ],
+        "start": [
+          18,
+          0
+        ],
+        "target_index": 9
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          1
+        ],
+        "target_index": 17
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          18,
+          1
+        ],
+        "target_index": 73
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          18,
+          1
+        ],
+        "target_index": 6
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          18,
+          1
+        ],
+        "target_index": 0
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          2
+        ],
+        "target_index": 21
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          18,
+          2
+        ],
+        "target_index": 73
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          18,
+          2
+        ],
+        "target_index": 1
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          18,
+          2
+        ],
+        "target_index": 2
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          3
+        ],
+        "target_index": 81
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          18,
+          3
+        ],
+        "target_index": 73
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          18,
+          3
+        ],
+        "target_index": 5
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          18,
+          3
+        ],
+        "target_index": 74
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          19,
+          0
+        ],
+        "target_index": 10
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          19,
+          0
+        ],
+        "target_index": 76
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          19,
+          0
+        ],
+        "target_index": 5
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          19,
+          0
+        ],
+        "target_index": 0
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          19,
+          1
+        ],
+        "target_index": 14
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          19,
+          1
+        ],
+        "target_index": 76
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          19,
+          1
+        ],
+        "target_index": 28
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          19,
+          1
+        ],
+        "target_index": 2
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          19,
+          2
+        ],
+        "target_index": 18
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          19,
+          2
+        ],
+        "target_index": 76
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          19,
+          2
+        ],
+        "target_index": 6
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          19,
+          2
+        ],
+        "target_index": 23
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          19,
+          3
+        ],
+        "target_index": 31
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          19,
+          3
+        ],
+        "target_index": 76
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          19,
+          3
+        ],
+        "target_index": 1
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          19,
+          3
+        ],
+        "target_index": 9
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          20,
+          0
+        ],
+        "target_index": 10
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          20,
+          0
+        ],
+        "target_index": 78
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          20,
+          0
+        ],
+        "target_index": 1
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          20,
+          0
+        ],
+        "target_index": 2
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          20,
+          1
+        ],
+        "target_index": 14
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          20,
+          1
+        ],
+        "target_index": 78
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          20,
+          1
+        ],
+        "target_index": 32
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          20,
+          1
+        ],
+        "target_index": 23
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          20,
+          2
+        ],
+        "target_index": 18
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          20,
+          2
+        ],
+        "target_index": 78
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          20,
+          2
+        ],
+        "target_index": 28
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          20,
+          2
+        ],
+        "target_index": 25
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          20,
+          3
+        ],
+        "target_index": 31
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          20,
+          3
+        ],
+        "target_index": 78
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          20,
+          3
+        ],
+        "target_index": 6
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          20,
+          3
+        ],
+        "target_index": 0
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          0
+        ],
+        "target_index": 10
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          0
+        ],
+        "start": [
+          21,
+          0
+        ],
+        "target_index": 80
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          0
+        ],
+        "target_index": 6
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          21,
+          0
+        ],
+        "target_index": 23
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          1
+        ],
+        "target_index": 14
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          21,
+          1
+        ],
+        "target_index": 80
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          21,
+          1
+        ],
+        "target_index": 35
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          21,
+          1
+        ],
+        "target_index": 25
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          2
+        ],
+        "target_index": 18
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          21,
+          2
+        ],
+        "target_index": 80
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          21,
+          2
+        ],
+        "target_index": 32
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          -1
+        ],
+        "start": [
+          21,
+          2
+        ],
+        "target_index": 27
+      },
+      {
+        "direction": [
+          1,
+          0
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          3
+        ],
+        "target_index": 31
+      },
+      {
+        "direction": [
+          0,
+          1
+        ],
+        "response_cell": [
+          0,
+          1
+        ],
+        "start": [
+          21,
+          3
+        ],
+        "target_index": 80
+      },
+      {
+        "direction": [
+          1,
+          1
+        ],
+        "response_cell": [
+          1,
+          1
+        ],
+        "start": [
+          21,
+          3
+        ],
+        "target_index": 28
+      },
+      {
+        "direction": [
+          1,
+          -1
+        ],
+        "response_cell": [
+          1,
+          0
+        ],
+        "start": [
+          21,
+          3
+        ],
+        "target_index": 2
+      }
+    ]
+  },
+  "known_attack_note": "each half has one two-cell corner target, while every accepted width-11 closure source has a two-corner local family; this is only a scope check, not a safety result",
+  "known_width11_two_corner_attack_directly_applicable": false,
+  "parts": {
+    "internal_crossings": [
+      37778949877364261130240,
+      302231490932458607608320
+    ],
+    "left": [
+      15,
+      254,
+      508,
+      1016,
+      1920,
+      4194306,
+      62914560,
+      1065353216,
+      2130706432,
+      4261412864,
+      8053063680,
+      17592194433028,
+      263882790666240,
+      4468415255281664,
+      8936830510563328,
+      17873661021126656,
+      18014400656965888,
+      33776997205278720,
+      73786993887028445185,
+      73787011479227072520,
+      147573987774056890370,
+      147574022958454145040,
+      295147940363729108992,
+      295147975548113780740,
+      295148045916908290080,
+      590295880727458217985,
+      590295951096227561480,
+      590296091833816580160,
+      1106804644422573096960,
+      1180591761454916435970,
+      1180591902192455122960,
+      1180592183667633160320,
+      2361183522909832871940,
+      2361183804384910245920,
+      2361184367335266320640,
+      4722367045819665743880,
+      4722367608769820491840,
+      4722368734670532641280,
+      9444734091639331487760,
+      9444735217539640983680,
+      9444737469341065282560,
+      18741891978888904441856,
+      18889468183278662975520,
+      18889470435079281967360,
+      18889474938682130563072,
+      37483783957777808883712,
+      37778936366557325951040,
+      37778940870158563934720,
+      74967567915555617767424,
+      75557872733114651902080,
+      75557881740317127869440,
+      141670994486089356410880
+    ],
+    "right": [
+      30720,
+      520192,
+      1040384,
+      2080768,
+      3932160,
+      128849018880,
+      2181843386368,
+      4363686772736,
+      8727373545472,
+      8796094070784,
+      16492674416640,
+      36028814198841344,
+      540431955284459520,
+      9151314442816847872,
+      18302628885633695744,
+      36605257771267391488,
+      36893492545466138624,
+      69175290276410818560,
+      151115763480634255738880,
+      151115799509457044520960,
+      302231526961268511477760,
+      302231599018914089041920,
+      604462981864917215215616,
+      604463053922537022955520,
+      604463198037828178083840,
+      1208925963729834430433280,
+      1208926107845074045911040,
+      1208926396075656356167680,
+      2266735911777429702574080,
+      2417851927459668860866560,
+      2417852215690148091822080,
+      2417852792151312712335360,
+      4835703854919337721733120,
+      4835704431380296183644160,
+      4835705584302625424670720,
+      9671407709838675443466240,
+      9671408862760592367288320,
+      9671411168605250849341440,
+      19342815419677350886932480,
+      19342817725521184734576640,
+      19342822337210501698682880,
+      38383394772764476296921088,
+      38685630839354701773864960,
+      38685635451042369469153280,
+      38685644674421003393171456,
+      76766789545528952593842176,
+      77371261678709403547729920,
+      77371270902084738938306560,
+      153533579091057905187684352,
+      154742523357418807095459840,
+      154742541804169477876613120,
+      290142196707511001929482240
+    ]
+  },
+  "period": [
+    22,
+    4
+  ],
+  "schema": "connectplay-strip-unsplit-edge-coupled-screen-v1",
+  "search": {
+    "status": "not_requested"
+  },
+  "short_forcing_screen": {
+    "boundary": "a miss excludes only direct containment of these 829 forcing types",
+    "hit": null,
+    "library_types": 829,
+    "seconds": 108.053,
+    "source_screen_sha256": "c211cc7f34ff2d0849e85ab3e0b429e59169fc9945436a1e06fcadf822d2d782",
+    "status": "no_library_containment",
+    "tested_types": 829
+  },
+  "targets": [
+    4194306,
+    8796094070784,
+    17592194433028,
+    18014400656965888,
+    36028814198841344,
+    36893492545466138624,
+    295147940363729108992,
+    18889474938682130563072,
+    604462981864917215215616,
+    38685644674421003393171456,
+    15,
+    1920,
+    30720,
+    3932160,
+    62914560,
+    8053063680,
+    128849018880,
+    16492674416640,
+    263882790666240,
+    33776997205278720,
+    540431955284459520,
+    69175290276410818560,
+    73786993887028445185,
+    73787011479227072520,
+    147573987774056890370,
+    147574022958454145040,
+    295147975548113780740,
+    295148045916908290080,
+    590295880727458217985,
+    590295951096227561480,
+    590296091833816580160,
+    1106804644422573096960,
+    1180591761454916435970,
+    1180591902192455122960,
+    1180592183667633160320,
+    2361183522909832871940,
+    2361183804384910245920,
+    2361184367335266320640,
+    4722367045819665743880,
+    4722367608769820491840,
+    4722368734670532641280,
+    9444734091639331487760,
+    9444735217539640983680,
+    9444737469341065282560,
+    18889468183278662975520,
+    18889470435079281967360,
+    37778936366557325951040,
+    37778940870158563934720,
+    37778949877364261130240,
+    75557872733114651902080,
+    75557881740317127869440,
+    141670994486089356410880,
+    151115763480634255738880,
+    151115799509457044520960,
+    302231490932458607608320,
+    302231526961268511477760,
+    302231599018914089041920,
+    604463053922537022955520,
+    604463198037828178083840,
+    1208925963729834430433280,
+    1208926107845074045911040,
+    1208926396075656356167680,
+    2266735911777429702574080,
+    2417851927459668860866560,
+    2417852215690148091822080,
+    2417852792151312712335360,
+    4835703854919337721733120,
+    4835704431380296183644160,
+    4835705584302625424670720,
+    9671407709838675443466240,
+    9671408862760592367288320,
+    9671411168605250849341440,
+    19342815419677350886932480,
+    19342817725521184734576640,
+    19342822337210501698682880,
+    38685630839354701773864960,
+    38685635451042369469153280,
+    77371261678709403547729920,
+    77371270902084738938306560,
+    154742523357418807095459840,
+    154742541804169477876613120,
+    290142196707511001929482240,
+    254,
+    508,
+    1016,
+    520192,
+    1040384,
+    2080768,
+    1065353216,
+    2130706432,
+    4261412864,
+    2181843386368,
+    4363686772736,
+    8727373545472,
+    4468415255281664,
+    8936830510563328,
+    17873661021126656,
+    9151314442816847872,
+    18302628885633695744,
+    36605257771267391488,
+    18741891978888904441856,
+    37483783957777808883712,
+    74967567915555617767424,
+    38383394772764476296921088,
+    76766789545528952593842176,
+    153533579091057905187684352
+  ],
+  "width": 11
+}

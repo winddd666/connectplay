@@ -1,0 +1,865 @@
+{
+  "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981",
+  "source_archive_sha256": "55764260b40a09c7592f6de4af6732afb91b4b355bbd17dbfc5726ca666007bd",
+  "source_root": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906",
+  "source_manifest_sha256": "8bbc67b3610e2c2cdb3970a676f2f1d302259eb4d80499a977fa9b5dc26917dd",
+  "export_source_sha256": "7460b2d2c000d6fd30dd7af52ce4dfd3c801184639020ee9f3ae893f6fac8a1e",
+  "new_replay_status": "running; individual report must exist and verified=true before using as completed export evidence",
+  "items": [
+    {
+      "answer": {
+        "seed": 37,
+        "candidate_id": "s037-c00007",
+        "status": "safe",
+        "path": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906/results/seed-037/answers/s037-c00007.json.gz",
+        "bytes": 4096624,
+        "sha256": "cd852871f0eb57430e3903bbb3f3370e9d6f71a85b040a9f875f11d85e0c0e6f",
+        "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+      },
+      "seed_proof_source": {
+        "double_gap_index": 37,
+        "path": "certificates/defense-joint-v2/structure/cooperative-residual-proofs/question-00.json.gz",
+        "sha256": "e2d11adc5a8d99ee0b491deaa9ad9bdc3c9484d355b5f6524bd11cef779331a5",
+        "checked_states": 405828,
+        "choices": 346853
+      },
+      "source_geometries": {
+        "case-02": {
+          "path": "certificates/defense-joint-v1/remote/results/case-02/result.json.gz",
+          "sha256": "e258f7ea0bc20be0a8f5ac31856b75aee01bcbb81aa9cee6ca14cc019fe12315"
+        }
+      },
+      "seed_targets": [
+        73728,
+        4718592,
+        273,
+        546,
+        1092,
+        2184,
+        4368,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15,
+        240,
+        3840,
+        61440,
+        278848,
+        983040,
+        15728640
+      ],
+      "fixed_gap_targets": [
+        4368,
+        278848
+      ],
+      "candidate": {
+        "requested": [
+          73728,
+          4718592,
+          273,
+          546,
+          1092,
+          2184,
+          4368,
+          1118208,
+          2236416,
+          4472832,
+          8945664,
+          15,
+          240,
+          3840,
+          61440,
+          278848,
+          983040,
+          15728640,
+          1196050
+        ],
+        "modifications": [
+          {
+            "removed": null,
+            "added": [
+              1196050
+            ],
+            "phase": 1
+          }
+        ],
+        "phase": 1,
+        "predictions": [
+          {
+            "signature": "0xf7ffbff7ffbff7ffbfd5dd9df7ffbff7ffbff5dddfffffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          },
+          {
+            "signature": "0xf7ffbff7ffbff5dddfffffbff7ffbff7ffbff7ffbfd5dd9d",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          }
+        ],
+        "id": "s037-c00007"
+      },
+      "occurrences": [
+        {
+          "case": "case-02",
+          "kind": 0,
+          "added": [
+            4368,
+            278848
+          ],
+          "removed": [
+            18,
+            1152
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbff7ffbfd5dd9df7ffbff7ffbfd5ddddffffbf",
+          "seed_loss_signature": "0x222222000000000000222222000000",
+          "seed_gain_signature": "0x40080000",
+          "lost_line_ids": [
+            25,
+            29,
+            33,
+            37,
+            41,
+            45,
+            97,
+            101,
+            105,
+            109,
+            113,
+            117
+          ],
+          "gained_line_ids": [
+            19,
+            30
+          ]
+        },
+        {
+          "case": "case-02",
+          "kind": 1,
+          "added": [
+            4368,
+            278848
+          ],
+          "removed": [
+            18,
+            1152
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbfd5ddddffffbff7ffbff7ffbff7ffbfd5dd9d",
+          "seed_loss_signature": "0x222222000000000000000000000000222222",
+          "seed_gain_signature": "0x40080000000000000000000000000000",
+          "lost_line_ids": [
+            1,
+            5,
+            9,
+            13,
+            17,
+            21,
+            121,
+            125,
+            129,
+            133,
+            137,
+            141
+          ],
+          "gained_line_ids": [
+            115,
+            126
+          ]
+        }
+      ],
+      "replay_remote": "/home/amax/xzq/connectplay-target-export-v1-20260906/replays/s037-c00007.json"
+    },
+    {
+      "answer": {
+        "seed": 486,
+        "candidate_id": "s486-c00014",
+        "status": "safe",
+        "path": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906/results/seed-486/answers/s486-c00014.json.gz",
+        "bytes": 5097712,
+        "sha256": "48847593472d0c526b0e541502c6f94a4a4fa759417268e214d831f5aac9158c",
+        "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+      },
+      "seed_proof_source": {
+        "double_gap_index": 486,
+        "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-000.json.gz",
+        "sha256": "8fe073a6d2fca6df91d356e082fb12cef1023b2bc2451f2be1a701c032183a0a",
+        "checked_states": 384115,
+        "choices": 330041
+      },
+      "source_geometries": {
+        "case-08": {
+          "path": "certificates/defense-joint-v1/remote/results/case-08/result.json.gz",
+          "sha256": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d"
+        }
+      },
+      "seed_targets": [
+        72,
+        4718592,
+        273,
+        546,
+        1092,
+        2184,
+        71680,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15,
+        240,
+        3840,
+        61440,
+        279168,
+        983040,
+        15728640
+      ],
+      "fixed_gap_targets": [
+        71680,
+        279168
+      ],
+      "candidate": {
+        "requested": [
+          72,
+          4718592,
+          273,
+          546,
+          1092,
+          2184,
+          71680,
+          1118208,
+          2236416,
+          4472832,
+          8945664,
+          15,
+          240,
+          3840,
+          61440,
+          279168,
+          983040,
+          15728640,
+          1196324
+        ],
+        "modifications": [
+          {
+            "removed": null,
+            "added": [
+              1196324
+            ],
+            "phase": 1
+          }
+        ],
+        "phase": 1,
+        "predictions": [
+          {
+            "signature": "0xf7ffbff7ffbff7ffbff7ffbfffffbff5dd9fdddd9df7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          },
+          {
+            "signature": "0xffffbff5dd9fdddd9df7ffbff7ffbff7ffbff7ffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          }
+        ],
+        "id": "s486-c00014"
+      },
+      "occurrences": [
+        {
+          "case": "case-08",
+          "kind": 0,
+          "added": [
+            71680,
+            279168
+          ],
+          "removed": [
+            18,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbff7ffbff7ffbfffffbfd5dd9ddddd9df7ffbf",
+          "seed_loss_signature": "0x222222222222000000",
+          "seed_gain_signature": "0x80000000000080000000000",
+          "lost_line_ids": [
+            25,
+            29,
+            33,
+            37,
+            41,
+            45,
+            49,
+            53,
+            57,
+            61,
+            65,
+            69
+          ],
+          "gained_line_ids": [
+            43,
+            91
+          ]
+        },
+        {
+          "case": "case-08",
+          "kind": 1,
+          "added": [
+            71680,
+            279168
+          ],
+          "removed": [
+            18,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xffffbfd5dd9ddddd9df7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000000000000000000000",
+          "seed_gain_signature": "0x80000000000080000000000000000000000000000000000",
+          "lost_line_ids": [
+            121,
+            125,
+            129,
+            133,
+            137,
+            141,
+            145,
+            149,
+            153,
+            157,
+            161,
+            165
+          ],
+          "gained_line_ids": [
+            139,
+            187
+          ]
+        }
+      ],
+      "replay_remote": "/home/amax/xzq/connectplay-target-export-v1-20260906/replays/s486-c00014.json"
+    },
+    {
+      "answer": {
+        "seed": 488,
+        "candidate_id": "s488-c00015",
+        "status": "safe",
+        "path": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906/results/seed-488/answers/s488-c00015.json.gz",
+        "bytes": 5511432,
+        "sha256": "0e1b685ecf1968d3b8cf81250f8671ae8039d7710c3b7bdc0db545e7d3dcfa44",
+        "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+      },
+      "seed_proof_source": {
+        "double_gap_index": 488,
+        "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-001.json.gz",
+        "sha256": "f0452eb25065da357d51dba791d39bb0ba3336c813fdebfa363278d373c3ebb2",
+        "checked_states": 357400,
+        "choices": 307459
+      },
+      "source_geometries": {
+        "case-08": {
+          "path": "certificates/defense-joint-v1/remote/results/case-08/result.json.gz",
+          "sha256": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d"
+        }
+      },
+      "seed_targets": [
+        18,
+        4718592,
+        273,
+        546,
+        1092,
+        2184,
+        71680,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15,
+        240,
+        3840,
+        61440,
+        279168,
+        983040,
+        15728640
+      ],
+      "fixed_gap_targets": [
+        71680,
+        279168
+      ],
+      "candidate": {
+        "requested": [
+          18,
+          4718592,
+          273,
+          546,
+          1092,
+          2184,
+          71680,
+          1118208,
+          2236416,
+          4472832,
+          8945664,
+          15,
+          240,
+          3840,
+          61440,
+          279168,
+          983040,
+          15728640,
+          1196324
+        ],
+        "modifications": [
+          {
+            "removed": null,
+            "added": [
+              1196324
+            ],
+            "phase": 1
+          }
+        ],
+        "phase": 1,
+        "predictions": [
+          {
+            "signature": "0xf7ffbff7ffbff7ffbff7ffbfdddd9df5dd9fffffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          },
+          {
+            "signature": "0xdddd9df5dd9fffffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          }
+        ],
+        "id": "s488-c00015"
+      },
+      "occurrences": [
+        {
+          "case": "case-08",
+          "kind": 0,
+          "added": [
+            71680,
+            279168
+          ],
+          "removed": [
+            72,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbff7ffbff7ffbfdddd9dd5dd9dffffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000",
+          "seed_gain_signature": "0x80000000000080000000000",
+          "lost_line_ids": [
+            49,
+            53,
+            57,
+            61,
+            65,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            93
+          ],
+          "gained_line_ids": [
+            43,
+            91
+          ]
+        },
+        {
+          "case": "case-08",
+          "kind": 1,
+          "added": [
+            71680,
+            279168
+          ],
+          "removed": [
+            72,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xdddd9dd5dd9dffffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000000000000000000000000000",
+          "seed_gain_signature": "0x80000000000080000000000000000000000000000000000",
+          "lost_line_ids": [
+            145,
+            149,
+            153,
+            157,
+            161,
+            165,
+            169,
+            173,
+            177,
+            181,
+            185,
+            189
+          ],
+          "gained_line_ids": [
+            139,
+            187
+          ]
+        }
+      ],
+      "replay_remote": "/home/amax/xzq/connectplay-target-export-v1-20260906/replays/s488-c00015.json"
+    },
+    {
+      "answer": {
+        "seed": 518,
+        "candidate_id": "s518-c00014",
+        "status": "safe",
+        "path": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906/results/seed-518/answers/s518-c00014.json.gz",
+        "bytes": 4761379,
+        "sha256": "1d3114645cefafab6b4761c12d599d257bcc1c2fab3cfa685f6835ac349be283",
+        "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+      },
+      "seed_proof_source": {
+        "double_gap_index": 518,
+        "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-002.json.gz",
+        "sha256": "895599fbfb3c677b3f9b6bf0f4737b4a5d74b803bc7d26ae41431c23705201d2",
+        "checked_states": 355528,
+        "choices": 305766
+      },
+      "source_geometries": {
+        "case-08": {
+          "path": "certificates/defense-joint-v1/remote/results/case-08/result.json.gz",
+          "sha256": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d"
+        }
+      },
+      "seed_targets": [
+        72,
+        4718592,
+        273,
+        546,
+        1092,
+        2184,
+        140288,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15,
+        240,
+        3840,
+        61440,
+        279168,
+        983040,
+        15728640
+      ],
+      "fixed_gap_targets": [
+        140288,
+        279168
+      ],
+      "candidate": {
+        "requested": [
+          72,
+          4718592,
+          273,
+          546,
+          1092,
+          2184,
+          140288,
+          1118208,
+          2236416,
+          4472832,
+          8945664,
+          15,
+          240,
+          3840,
+          61440,
+          279168,
+          983040,
+          15728640,
+          1196324
+        ],
+        "modifications": [
+          {
+            "removed": null,
+            "added": [
+              1196324
+            ],
+            "phase": 1
+          }
+        ],
+        "phase": 1,
+        "predictions": [
+          {
+            "signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbffddd9fdddd9df7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          },
+          {
+            "signature": "0xf7ffbffddd9fdddd9df7ffbff7ffbff7ffbff7ffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          }
+        ],
+        "id": "s518-c00014"
+      },
+      "occurrences": [
+        {
+          "case": "case-08",
+          "kind": 0,
+          "added": [
+            140288,
+            279168
+          ],
+          "removed": [
+            18,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbfdddd9ddddd9df7ffbf",
+          "seed_loss_signature": "0x222222222222000000",
+          "seed_gain_signature": "0x80000080000000000",
+          "lost_line_ids": [
+            25,
+            29,
+            33,
+            37,
+            41,
+            45,
+            49,
+            53,
+            57,
+            61,
+            65,
+            69
+          ],
+          "gained_line_ids": [
+            43,
+            67
+          ]
+        },
+        {
+          "case": "case-08",
+          "kind": 1,
+          "added": [
+            140288,
+            279168
+          ],
+          "removed": [
+            18,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbfdddd9ddddd9df7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000000000000000000000",
+          "seed_gain_signature": "0x80000080000000000000000000000000000000000",
+          "lost_line_ids": [
+            121,
+            125,
+            129,
+            133,
+            137,
+            141,
+            145,
+            149,
+            153,
+            157,
+            161,
+            165
+          ],
+          "gained_line_ids": [
+            139,
+            163
+          ]
+        }
+      ],
+      "replay_remote": "/home/amax/xzq/connectplay-target-export-v1-20260906/replays/s518-c00014.json"
+    },
+    {
+      "answer": {
+        "seed": 520,
+        "candidate_id": "s520-c00015",
+        "status": "safe",
+        "path": "/home/amax/xzq/connectplay-target-strengthening-v1-20260906/results/seed-520/answers/s520-c00015.json.gz",
+        "bytes": 4759077,
+        "sha256": "d408f024511fe185eb0012e9f40a9e635a67186fb05379acdf5f4d37ab80113c",
+        "matrix_sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+      },
+      "seed_proof_source": {
+        "double_gap_index": 520,
+        "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-003.json.gz",
+        "sha256": "09d0b3b104910ba947f3418a265b89322728b6ee27c5a5567799691f57578561",
+        "checked_states": 352560,
+        "choices": 303300
+      },
+      "source_geometries": {
+        "case-08": {
+          "path": "certificates/defense-joint-v1/remote/results/case-08/result.json.gz",
+          "sha256": "6d1a696ab63109a6d98c49ca957a27a9f6ad130e55e3b560b66b34ee9107e09d"
+        }
+      },
+      "seed_targets": [
+        18,
+        4718592,
+        273,
+        546,
+        1092,
+        2184,
+        140288,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15,
+        240,
+        3840,
+        61440,
+        279168,
+        983040,
+        15728640
+      ],
+      "fixed_gap_targets": [
+        140288,
+        279168
+      ],
+      "candidate": {
+        "requested": [
+          18,
+          4718592,
+          273,
+          546,
+          1092,
+          2184,
+          140288,
+          1118208,
+          2236416,
+          4472832,
+          8945664,
+          15,
+          240,
+          3840,
+          61440,
+          279168,
+          983040,
+          15728640,
+          1196324
+        ],
+        "modifications": [
+          {
+            "removed": null,
+            "added": [
+              1196324
+            ],
+            "phase": 1
+          }
+        ],
+        "phase": 1,
+        "predictions": [
+          {
+            "signature": "0xf7ffbff7ffbff7ffbff7ffbfd5dd9dfddd9fffffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          },
+          {
+            "signature": "0xd5dd9dfddd9fffffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+            "covered": 168,
+            "gained": 2,
+            "lost": 0,
+            "strictly_contains_seed": true,
+            "retains_seed_gains": true
+          }
+        ],
+        "id": "s520-c00015"
+      },
+      "occurrences": [
+        {
+          "case": "case-08",
+          "kind": 0,
+          "added": [
+            140288,
+            279168
+          ],
+          "removed": [
+            72,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xf7ffbff7ffbff7ffbff7ffbfd5dd9ddddd9dffffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000",
+          "seed_gain_signature": "0x80000080000000000",
+          "lost_line_ids": [
+            49,
+            53,
+            57,
+            61,
+            65,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            93
+          ],
+          "gained_line_ids": [
+            43,
+            67
+          ]
+        },
+        {
+          "case": "case-08",
+          "kind": 1,
+          "added": [
+            140288,
+            279168
+          ],
+          "removed": [
+            72,
+            1179648
+          ],
+          "baseline_signature": "0xf7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_signature": "0xd5dd9ddddd9dffffbff7ffbff7ffbff7ffbff7ffbff7ffbf",
+          "seed_loss_signature": "0x222222222222000000000000000000000000000000000000",
+          "seed_gain_signature": "0x80000080000000000000000000000000000000000",
+          "lost_line_ids": [
+            145,
+            149,
+            153,
+            157,
+            161,
+            165,
+            169,
+            173,
+            177,
+            181,
+            185,
+            189
+          ],
+          "gained_line_ids": [
+            139,
+            163
+          ]
+        }
+      ],
+      "replay_remote": "/home/amax/xzq/connectplay-target-export-v1-20260906/replays/s520-c00015.json"
+    }
+  ]
+}

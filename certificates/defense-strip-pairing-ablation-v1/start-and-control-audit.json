@@ -1,0 +1,299 @@
+{
+  "utc": "2026-09-05T19:40:43.476719+00:00",
+  "launch-identity.json": {
+    "root": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+    "supervisor_pid": 26301,
+    "source_archive_sha256": "c4b239bb9867ce6ae2d7979d3c04332734c0d220e157c2c13223f1437aaaf78a",
+    "source_files_verified": 49,
+    "candidate_cpus": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "preflight.json": {
+    "utc": "2026-09-05T19:39:05.052714+00:00",
+    "memory_available": 1065215094784,
+    "disk_available": 307149643776,
+    "gpu": null,
+    "cpu_affinity": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "cpu_busy_fraction": {
+      "25": 0.0,
+      "26": 0.0,
+      "27": 0.0,
+      "28": 0.0
+    },
+    "stop_at": 1788638935.052698,
+    "deadline": 1788638945.052698
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "strip-pairing-budget-ablation",
+        "identity": {
+          "pid": 26341,
+          "start_ticks": 133478152,
+          "session": 26341,
+          "pgrp": 26341,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T20:08:55.052698+00:00",
+    "deadline_utc": "2026-09-05T20:09:05.052698+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "results/control.json": {
+    "name": "control-7-upper",
+    "exit_code": 0,
+    "schema": "connectplay-strip-pairing-result-v1",
+    "started_utc": "2026-09-05T19:39:05.213574+00:00",
+    "width": 7,
+    "height": 4,
+    "size": 28,
+    "corner": "upper",
+    "targets_sha256": "cb928c5b22d0013ade08db1c94e6dd4658ec17bcaca03217620fecaa1957aa4c",
+    "native_sha256": "371118e91251dcde1208135f5b62eeb0230cfd5020ea2fe919cc062a468597b4",
+    "status": "unsafe",
+    "native_source_path": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906/tools/local_game_pairing_residual.cpp",
+    "native_source_sha256": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb",
+    "proof_checked": true,
+    "full_g7_defense": false,
+    "max_states": 100000,
+    "native_wall_seconds": 30.0,
+    "pairing_nodes": 128,
+    "scope": "this fixed periodic partition and assigned target family",
+    "unknown_is_not_exclusion": true,
+    "native_seconds": 0.016192306065931916,
+    "native_exit_code": 0,
+    "native_output_sha256": "44741dfd01fd61d56257ddc048aa859606bf9f05182e34cd747517a16a04d2ff",
+    "native_statistics": {
+      "status": "unsafe",
+      "visited": 959,
+      "certificate_format": "residual-hypergraph-pairing64-v1",
+      "memo_hits": 97,
+      "pass_branches": 0,
+      "twin_moves_skipped": 48,
+      "potential_leaves": 0,
+      "pairing_attempts": 96,
+      "pairing_nodes": 463,
+      "pairing_leaves": 2,
+      "pairing_certificate_nodes": 1313,
+      "certificate_states": 965
+    },
+    "replayed_states": 965,
+    "replay_seconds": 0.08242695196531713,
+    "seconds": 0.10347877210006118,
+    "peak_rss_kib": 29604,
+    "finished_utc": "2026-09-05T19:39:05.321098+00:00"
+  },
+  "supervisor.stderr": "",
+  "completed": [
+    {
+      "width": 9,
+      "status": "unsafe",
+      "proof_checked": true,
+      "pairing_nodes": 0,
+      "native_seconds": 67.99230789695866,
+      "native_statistics": {
+        "status": "unsafe",
+        "visited": 25986045,
+        "certificate_format": "residual-hypergraph-pairing64-v1",
+        "memo_hits": 29789646,
+        "pass_branches": 2761746,
+        "twin_moves_skipped": 42023414,
+        "potential_leaves": 2926663,
+        "pairing_attempts": 0,
+        "pairing_nodes": 0,
+        "pairing_leaves": 0,
+        "pairing_certificate_nodes": 0,
+        "certificate_states": 5224
+      },
+      "replayed_states": 5224,
+      "replay_seconds": 0.49715348007157445
+    },
+    {
+      "width": 9,
+      "status": "unsafe",
+      "proof_checked": true,
+      "pairing_nodes": 8,
+      "native_seconds": 44.32708058087155,
+      "native_statistics": {
+        "status": "unsafe",
+        "visited": 16354797,
+        "certificate_format": "residual-hypergraph-pairing64-v1",
+        "memo_hits": 12735231,
+        "pass_branches": 1018105,
+        "twin_moves_skipped": 18552108,
+        "potential_leaves": 882757,
+        "pairing_attempts": 12249688,
+        "pairing_nodes": 56224724,
+        "pairing_leaves": 1736546,
+        "pairing_certificate_nodes": 6503,
+        "certificate_states": 5224
+      },
+      "replayed_states": 5224,
+      "replay_seconds": 0.49365724506787956
+    },
+    {
+      "width": 9,
+      "status": "unsafe",
+      "proof_checked": true,
+      "pairing_nodes": 32,
+      "native_seconds": 41.5743476820644,
+      "native_statistics": {
+        "status": "unsafe",
+        "visited": 15240765,
+        "certificate_format": "residual-hypergraph-pairing64-v1",
+        "memo_hits": 11406193,
+        "pass_branches": 946911,
+        "twin_moves_skipped": 16320895,
+        "potential_leaves": 770067,
+        "pairing_attempts": 11414900,
+        "pairing_nodes": 55405344,
+        "pairing_leaves": 1744097,
+        "pairing_certificate_nodes": 6515,
+        "certificate_states": 5224
+      },
+      "replayed_states": 5224,
+      "replay_seconds": 0.49418239993974566
+    },
+    {
+      "width": 9,
+      "status": "unsafe",
+      "proof_checked": true,
+      "pairing_nodes": 128,
+      "native_seconds": 41.629889267962426,
+      "native_statistics": {
+        "status": "unsafe",
+        "visited": 15227767,
+        "certificate_format": "residual-hypergraph-pairing64-v1",
+        "memo_hits": 11390844,
+        "pass_branches": 946455,
+        "twin_moves_skipped": 16299080,
+        "potential_leaves": 768260,
+        "pairing_attempts": 11404467,
+        "pairing_nodes": 55691793,
+        "pairing_leaves": 1744052,
+        "pairing_certificate_nodes": 6515,
+        "certificate_states": 5224
+      },
+      "replayed_states": 5224,
+      "replay_seconds": 0.49935078783892095
+    }
+  ],
+  "members": [
+    {
+      "pid": 26341,
+      "session": 26341,
+      "start_ticks": 133478152,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "16288 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28562,
+      "session": 26341,
+      "start_ticks": 133482401,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "27944 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28570,
+      "session": 26341,
+      "start_ticks": 133482405,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "28024 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28577,
+      "session": 26341,
+      "start_ticks": 133482409,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "4130380 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28591,
+      "session": 26341,
+      "start_ticks": 133482413,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "3441856 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28703,
+      "session": 26341,
+      "start_ticks": 133482674,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "27940 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 28716,
+      "session": 26341,
+      "start_ticks": 133482682,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "3309964 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 29806,
+      "session": 26341,
+      "start_ticks": 133485042,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "27952 kB",
+      "Cpus_allowed_list": "25-28"
+    },
+    {
+      "pid": 29814,
+      "session": 26341,
+      "start_ticks": 133485050,
+      "nice": 19,
+      "cwd": "/home/amax/xzq/connectplay-strip-pairing-ablation-v1-20260906",
+      "Uid": "1000\t1000\t1000\t1000",
+      "VmRSS": "1886700 kB",
+      "Cpus_allowed_list": "25-28"
+    }
+  ]
+}

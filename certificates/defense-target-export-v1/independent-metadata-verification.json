@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "independent_replay_reports": 226,
+  "fresh_physical_signatures": 452,
+  "source_answer_hash_bindings": 7805,
+  "unique_target_families": 222,
+  "universally_retained": 117,
+  "universal_dominance_witnesses": 105,
+  "guarded_export_result_sha256": "776007bf9eb63a882a2343261b4c9f93672c8d5406fee69cc7f508f76121220f",
+  "policy_index_sha256": "870bf689307311e57b61062e564da878f7aecad3221f054bde622c999627dbd4",
+  "library_hashes": {
+    "defense-pool-full.json.gz": {
+      "sha256": "1a00a4d706d2ee0055c96da8e4535061ff4bc7b7d5897e23fea838aa2de529d2",
+      "bytes": 560944807
+    },
+    "defense-pool-maximal.json.gz": {
+      "sha256": "127af9c6a1567436ece7e7259e056bc38605d6e2a147ad1911555d261d056686",
+      "bytes": 298715749
+    }
+  },
+  "large_proofs_replayed_locally": false,
+  "proof_basis": "Complete proof replays in the independently guarded export"
+}

@@ -1,0 +1,14 @@
+{
+  "shards": 16,
+  "disjoint_templates": 231,
+  "parent_sha256": "def2ad8a8eafa903152c4bc637d59f7d175c5ce17a3d60455e6003cc0b4b1426",
+  "counts": {
+    "unknown_template_time": 189,
+    "excluded_local_games": 29,
+    "unknown_local_budget": 13
+  },
+  "attack_cores": 5389,
+  "replayed_states": 15936839,
+  "verified_files": 51,
+  "remote_seconds": 926.768
+}

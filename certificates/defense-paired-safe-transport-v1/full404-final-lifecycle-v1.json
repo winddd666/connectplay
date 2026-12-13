@@ -1,0 +1,57 @@
+{
+  "schema": "connectplay-paired-retry-full404-final-lifecycle-v1",
+  "verified": true,
+  "audit_published_at_utc": "2026-09-06T19:07:40Z",
+  "audit_runner_finished_at_utc": "2026-09-06T19:07:41Z",
+  "acceptance_started_at_utc": "2026-09-06T19:07:56Z",
+  "acceptance_published_at_utc": "2026-09-06T19:11:44Z",
+  "acceptance_runner_finished_at_utc": "2026-09-06T19:11:45Z",
+  "audit": {
+    "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/audit.json",
+    "sha256": "e388a33f0f3af65315bdebbcbfb24e5647abd32bb3448d3b4ac0b17f819391e6"
+  },
+  "acceptance": {
+    "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-v1/acceptance.json",
+    "sha256": "a18e81822cdd951b21c51192e9cd3ed7c89cf8a90917059dafd6702133197341"
+  },
+  "checkpoint_manifest": {
+    "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoint-manifest.json",
+    "sha256": "746dd02ec01b6c4f44b8460fc0612f7382e8e3e31051b753149c8975234332db"
+  },
+  "completion": {
+    "minimization_checkpoints": 405,
+    "retained_checkpoints": 404,
+    "total_checkpoint_files": 809,
+    "audit_verified": true,
+    "acceptance_verified": true,
+    "tamper_rejection_kinds": 8
+  },
+  "systemd_watchdog_outcomes": {
+    "audit_unit": "connectplay-full404-audit-watchdog-v1.service",
+    "audit_unit_result": "success",
+    "audit_unit_action": "observed completed audit and exited without starting duplicate work",
+    "audit_unit_log_sha256": "b31e2145d8a04f738b955b97feb8239e33632c4be4ac2df54c926a1fda9dfbda",
+    "acceptance_unit": "connectplay-full404-acceptance-watchdog-v1.service",
+    "acceptance_unit_result": "success",
+    "acceptance_unit_action": "observed completed primary acceptance and exited without starting duplicate work",
+    "acceptance_unit_log_sha256": "acb7d1b4fb5595470748398ed6c909a2b90a64150a0e2ed0c4da01675d45363d"
+  },
+  "process_final_state": {
+    "checkpoint_auditors": 0,
+    "acceptance_finalizers": 0,
+    "legacy_waiters": 0,
+    "systemd_watchdogs": 0,
+    "all_observed_exit_before_hard_deadline": true
+  },
+  "promotion": {
+    "paired_cases": 61,
+    "structural_sat": 0,
+    "structural_unsat": 61,
+    "unsat_cores_without_new404": 33,
+    "unsat_cores_with_new404": 28,
+    "new404_dependent_status_before": "conditional",
+    "new404_dependent_status_after": "accepted structural UNSAT",
+    "condition": "The new404 full cold audit and final acceptance both passed and bind the exact catalog used by the 1447-type closure."
+  },
+  "boundary": "This promotes the 28 new404-dependent paired exclusions within the audited structural model. It is not an exact LocalGame defense, a global G7 defense, or a proof that G7 is impossible."
+}

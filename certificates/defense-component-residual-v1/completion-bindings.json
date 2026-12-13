@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "files": {
+    "final-audit.json": "5aff6b998bca8fb46eefe810e1a1a31c90e481cd0ac33ad4005b411944c792d5",
+    "comparison.json": "d8fc6562c6afca16ccd3d79d0781dcd064301a4f63ffcad6e219197b479a21db",
+    "deployment-source.tar.gz": "d323cb3cc74058fa34fe4bbfca63ea7cc987f52ff87ca3b6e4f549cc46b4c390",
+    "acceptance.json": "7c87eaffd407b99f2a860c6eebd577dbaed033d1a17699cfd8f139874d30693b",
+    "independent-review-root.json": "96bf1fd00432154e25f260cd8164f28db238d66b1049d654f8de1ed09a2e53aa",
+    "docs/DEFENSE_COMPONENT_RESIDUAL_V1.md": "7dc33ddf68c1dd770d4978e9147ce56d17be9b07ccd4e6604389093a60e5e4f0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "connectplay-strip-corner-pairing-terminal-collection-manifest-v1",
+  "created_utc": "2026-09-06T17:19:52Z",
+  "remote_host": "amax77",
+  "remote_root": "/home/amax/xzq/connectplay-strip-corner-pairing-v1-20260906-run-r7",
+  "local_root": "certificates/defense-strip-corner-pairing-v1/remote-r7-terminal-unsafe-raw-v1",
+  "acquisition": "read-only recursive copy after controller completion; source retained",
+  "remote_and_local_hashes_matched": true,
+  "files": {
+    "batch-summary.json": "fb01d7e4b17d1b6cfb81bdab6e7453b116e4377289af80b1358cec9666d443a2",
+    "control-width09-upper-nodes032-seed008-lifecycle.json": "dff8394c03bedbecaab70728bd0e57c87f46d8a6d86d1aaf89c0406f4587a7fe",
+    "control-width09-upper-nodes032-seed008.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "control-width09-upper-nodes032-seed008.stdout": "a74acdd58a5540932e89d350e42fe8abcc0b46607fd9fd07b565fa3f544e6a07",
+    "control-width09-upper-nodes032-seed008/config.json": "55bc5c2f75b84538a4768971461f9bfeaf1f059292efe3f4e081046124da51af",
+    "control-width09-upper-nodes032-seed008/geometric-coverage.json": "c8ad2761c090e763734165e120fc477cd3bbc66063636624f21d247ff7074692",
+    "control-width09-upper-nodes032-seed008/native-output.json.gz": "75ae79da6b1bf065eaab80e7d892bd5db17b0202b13c17ce642b6a078853d2c2",
+    "control-width09-upper-nodes032-seed008/native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "control-width09-upper-nodes032-seed008/result.json": "eaac83b95193bbefffa190b31349f8d2a2719031c43cb4c9b063506d485bf087",
+    "events.jsonl": "bfbbdba206a1154a0695c7a084e158c9def36dfade3778c1163bca8a9359871a",
+    "runtime-import.json": "b1dd20864bb2a048c97f4db18346cc64f44e87b2989226331ca7941f968977b9",
+    "width11-upper-nodes032-seed008-lifecycle.json": "4548860bbd84be2f30a325bba709f6899839cae22531a2b9754cfd6bb3b6a513",
+    "width11-upper-nodes032-seed008.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "width11-upper-nodes032-seed008.stdout": "67c11f5ae652efa83687cf3493a72e5e2b46195e9a16cb1336e919e98e7b1c49",
+    "width11-upper-nodes032-seed008/config.json": "899339a9b47e4476a541ed550da08eb357967aa28d0ccf794cb1faa90410f666",
+    "width11-upper-nodes032-seed008/geometric-coverage.json": "f6c7736c387041c1dc215b9e6f6d022b667c65aae95388c17f1d956c0d4790ad",
+    "width11-upper-nodes032-seed008/native-output.json.gz": "16e07f9b8c82a47021c28d2589b452ca7bb49b6d33202a316e2803cb06911362",
+    "width11-upper-nodes032-seed008/native.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "width11-upper-nodes032-seed008/result.json": "aa890058221585b9b81ddbb0528fcfcfd71aa408763a3b2be407ae7b3bfa4a75"
+  }
+}

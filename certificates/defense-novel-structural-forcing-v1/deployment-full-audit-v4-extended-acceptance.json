@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "archive_sha256": "e009dd287d09d2bffba69c16b4ac18a510e4cfc5a6f3dd945f7741d6cc334149",
+  "auditor_sha256": "210ea4b2aa0c6315141e9ba81cb28207994b956c558422a11cf931be0eeade03",
+  "cases": 235,
+  "constraints": {
+    "disk_floor_bytes": 107374182400,
+    "excluded_r9_cpus": [
+      0,
+      2,
+      3,
+      4,
+      32,
+      34,
+      35,
+      36
+    ],
+    "hard_deadline_utc": "2026-09-06T15:00:00Z",
+    "host": "amax77",
+    "memory_floor_bytes": 274877906944,
+    "nice": 19,
+    "no_delete_operations": true,
+    "remote_root": "/home/amax/xzq",
+    "soft_stop_utc": "2026-09-06T14:59:00Z"
+  },
+  "deployment_sha256": "dabd5f8835bcc3642d194dcf2864cedbc38b889c98b44595790f79db1dbe267d",
+  "deterministic_refreeze": true,
+  "runner_sha256": "83afa6fdd38165e1795454c6ea6817a52d0a293dd13f7f02505314bf90e7e5b6",
+  "schema": "connectplay-novel-full-audit-deployment-acceptance-v1",
+  "source_manifest_sha256": "8c11f4877aedfa220b6118fb0181390fb3e6fcd95ecbc467b8ab62992f748985",
+  "workers": 12
+}

@@ -28,3 +28,41 @@ runs/
 checkpoints/
 *.pt
 *.pth
+/history-talk.md
+
+# Defense research evidence: default-deny, allowlist the per-round conclusion
+# layer. The certificates/ tree is ~31 GB / 213k files of run artifacts; only
+# the first-level files of each round directory are tracked, and subdirectories
+# are pruned before git descends into them. See docs/COMMIT_BASELINE_20260914.md.
+/certificates/**
+!/certificates/g4-v2.txt
+# Cross-directory release indices, which sit directly under certificates/.
+!/certificates/*-release-index.json
+!/certificates/*/
+!/certificates/*/*.md
+!/certificates/*/*.txt
+!/certificates/*/*.html
+!/certificates/*/*.json
+!/certificates/*/*.json.gz
+!/certificates/*/*.pdf
+!/certificates/*/*.png
+# First-level files that are still bulk evidence. gitignore cannot filter by
+# size, so these are excluded by name pattern.
+/certificates/*/*.tar.gz
+/certificates/*/*.jsonl
+/certificates/*/window-scope.json
+/certificates/*/matrix.json
+/certificates/*/capacity-target-universes.json
+/certificates/*/unsafe-source-fingerprints.json
+/certificates/*/archive-source-list-v*.json
+/certificates/*/width0*-control-v1.json
+/certificates/*/capacity*-policy-geometry.json
+/certificates/*/case-*.json.gz
+/certificates/*/question-*.json.gz
+/certificates/*/job-*.json.gz
+/certificates/*/core-086-area-30-transfer.json.gz
+/certificates/*/prior-attack-pool.json.gz
+# First-level compiled helper binaries.
+/certificates/*/*-static
+/certificates/*/*-native
+/certificates/*/*-static-v1

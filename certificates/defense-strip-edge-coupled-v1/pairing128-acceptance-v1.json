@@ -1,0 +1,95 @@
+{
+  "schema": "connectplay-pairing-dfpn128-acceptance-v1",
+  "accepted": true,
+  "cases_per_configuration": 288,
+  "configurations": 8,
+  "native_cases_per_binary": 2304,
+  "terminal_proofs_replayed": 2304,
+  "rows": [
+    {
+      "pairing_nodes": 0,
+      "order_seed": 0,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "a5dd992d9f664e166dfb7f02be7119bd218620c39c9589da0284ca6b906e87fa",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 1,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "5ae20e5cbc4a92b925706c74d99e93963d04d189b0328c839db641e924395cd6",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 8,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "41f868755ba09ec378b3f95fcb66a95b6662e0c25748afa204e4da67e94bb655",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 0,
+      "order_seed": 18446744073709551615,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "bd98395d10156e050262f755b3b1d0af48df14673032accc586932488d693e5d",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 0,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "a8eb8a0ae0b5ed9e6521637d2aa805031e747330e5808d95ce2f8f9d1a95e956",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 1,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "2db930c52d6914236a10dc9694d382442f679cdb6827b4401b8f4745b6c87c1d",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 8,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "cb22240db1c6c8f87c9da30668728b21b5bfcd37ec6f4104ee2d44a37432783e",
+      "accepted64_static128_ubsan128_equal": true
+    },
+    {
+      "pairing_nodes": 32,
+      "order_seed": 18446744073709551615,
+      "cases": 288,
+      "terminal_replayed": 288,
+      "semantic_output_sha256": "6c07b4f233fb925d872ae2dddbafa624e050e355745fd498614e938a34d1f11d",
+      "accepted64_static128_ubsan128_equal": true
+    }
+  ],
+  "tamper_rejections": {
+    "wrong_size": true,
+    "wrong_side": true,
+    "missing_choice": true,
+    "wrong_turn": true,
+    "unreachable_choice": true,
+    "target_outside_board": true,
+    "overlapping_pair": true,
+    "decimal_overflow": true
+  },
+  "high_bit_controls": 2,
+  "sources": {
+    "certificates/defense-pairing-dfpn-compact-v1/build-v2b-bytes/pairing-dfpn-compact-bytes-static": "2767ee091a7cfbe91aa7060ddd30d93a7390041c4493f6fb8de45db25ba6be82",
+    "certificates/defense-strip-edge-coupled-v1/build-pairing128-v1/pairing-dfpn128-static": "141eaa004e293fc5e98ac4b25361d9bc29846469cadfac6aca5e8d3d9b83085d",
+    "certificates/defense-strip-edge-coupled-v1/build-pairing128-v1/pairing-dfpn128-ubsan": "d13f02da8331e54cf13dc6b3c0a225a2f2e9bf778c4c72c977c61b92f997c7c3",
+    "tools/local_game_pairing_dfpn128.cpp": "2cb2860dc26aea6c11576ec12783ed6c0f358d7dd926b060b52c8ceaea62992a",
+    "tools/residual_pairing128.hpp": "f0a2fabc510ba9b0f1ab78d3aa4f2959d5a4368b4ff86660bca3eddaa901a02b",
+    "src/connectplay/pairing_residual128.py": "6f1b3b3120255262200821bc8b3e1f3ba672e5ce7a91337e81e82b5fb766f31b"
+  },
+  "tool_sha256": "6699be8c55f4461baafc5d9c2a278aeec8f2bae0193e8c3c36194a84b686c803",
+  "boundary": "Acceptance covers this <=64 differential corpus, high-bit parser cases, and certificate replay. Every later terminal result still needs replay."
+}

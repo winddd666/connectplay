@@ -1,0 +1,51 @@
+{
+  "verified": true,
+  "policy_families_equal": true,
+  "scope": "Cold arithmetic and bound/problem identity check; full physical and source replay provided in each independent final11020 folder.",
+  "geometries": [
+    {
+      "geometry": 0,
+      "policy_count": 11020,
+      "wrapper_sha256": "5f297b441bc57a16a5b2adb54f3cf176786a5624fd69098e976f5d68e0381e45",
+      "problem_semantic_sha256": "d6da265c45577e2636dff64153ba5e6a5e3ffb44d26b5fc93b478f1452405a94",
+      "upper_bound": [
+        176,
+        1
+      ],
+      "kind_maxima": [
+        [
+          242,
+          15
+        ],
+        [
+          242,
+          15
+        ]
+      ],
+      "scale": 180,
+      "extended_dual_verified": true
+    },
+    {
+      "geometry": 1,
+      "policy_count": 11020,
+      "wrapper_sha256": "ef5f6261ffece5b7dd32be75828bf2c7393095b0f0d666916957da4382718bbd",
+      "problem_semantic_sha256": "2f3aa6dc5db979954bf98058de9159da7015a6b8c3e9ebfcd020534ea923e545",
+      "upper_bound": [
+        176,
+        1
+      ],
+      "kind_maxima": [
+        [
+          242,
+          15
+        ],
+        [
+          242,
+          15
+        ]
+      ],
+      "scale": 270,
+      "extended_dual_verified": true
+    }
+  ]
+}

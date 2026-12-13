@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "universes": 27,
+  "physical_occurrences": 212,
+  "safe_initial_target_and_capacity_bindings": 27,
+  "all_candidate_subset_indices_checked": true,
+  "local_disk_free_bytes": 196807086080,
+  "source_catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245"
+}

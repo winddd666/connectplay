@@ -1,0 +1,98 @@
+{
+  "created": {
+    "root": "/home/amax/xzq/connectplay-strip-components-dfpn-v1-20260906",
+    "old_pairing_dfpn_exit": {
+      "reason": "completed",
+      "exit_code": 0,
+      "seconds": 320.08507630298845,
+      "successful": true,
+      "session": 56965,
+      "remaining_members": 0
+    },
+    "memory_available": 1061665386496,
+    "disk_available": 304043880448,
+    "created_unix": 1788641604.8292334,
+    "absolute_deadline_unix": 1788654600.0
+  },
+  "root": "/home/amax/xzq/connectplay-strip-components-dfpn-v1-20260906",
+  "launcher_pid": 135534,
+  "archive_sha256": "d323cb3cc74058fa34fe4bbfca63ea7cc987f52ff87ca3b6e4f549cc46b4c390",
+  "source_manifest_sha256": "c9ffcfdbb8f71af36501b4917e276dcce0eba4f5dfd6cda99c06aaa1eb2636b8",
+  "files_verified": 67,
+  "candidate_cpus": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "cpu_busy_before_launch": {
+    "32": 0.0,
+    "33": 0.0,
+    "34": 0.0,
+    "35": 0.0,
+    "36": 0.4509803921568627,
+    "37": 0.0,
+    "38": 0.0,
+    "39": 0.0
+  },
+  "launch_unix": 1788641608.1105201,
+  "absolute_deadline_unix": 1788654600.0,
+  "launch_config_sha256": "dae96e947f5249c1533d3683fd4c4f6781f4e5e922f823c96285bc4788d0af86",
+  "matrix_sha256": "55ef43a808e801b49db427e8f84151cb350f03b9349ee43aa0e673bd67fda8af",
+  "native_sha256": "08f33f2b70904734b5fa8dbcda79cc5a7675202a5ffa353c526eda00fadb769d",
+  "native_source_sha256": "a821137a2a40c2abcc0bbf6caf34a77d6c818380dc90137167599d0012452e31",
+  "preflight.json": {
+    "utc": "2026-09-05T20:53:28.406613+00:00",
+    "memory_available": 1061640929280,
+    "disk_available": 304039469056,
+    "gpu": null,
+    "cpu_affinity": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "cpu_busy_fraction": {
+      "32": 0.0,
+      "33": 0.0,
+      "34": 0.0,
+      "35": 0.0
+    },
+    "stop_at": 1788643398.4065967,
+    "deadline": 1788643408.4065967
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-strip-components-dfpn-v1-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-strip-components-dfpn-v1-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "strip-components-dfpn-ablation",
+        "identity": {
+          "pid": 135535,
+          "start_ticks": 133924488,
+          "session": 135535,
+          "pgrp": 135535,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-strip-components-dfpn-v1-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T21:23:18.406597+00:00",
+    "deadline_utc": "2026-09-05T21:23:28.406597+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "launcher_poll": null
+}

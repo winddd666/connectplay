@@ -1,0 +1,137 @@
+[
+  {
+    "case": "control-eight",
+    "library_size": 37,
+    "previous_coverage": 96,
+    "optimum_within_library": 96,
+    "total": 96,
+    "assignments_after_dominance": 256,
+    "parent_sha256": "a8cbc8057ba67d645be6e6697cc2d3579c8d0b3e038176796bcf6d2926769d2c"
+  },
+  {
+    "case": "cross-p1-phase0",
+    "library_size": 37,
+    "previous_coverage": 88,
+    "optimum_within_library": 88,
+    "total": 96,
+    "assignments_after_dominance": 841,
+    "parent_sha256": "b1f2aa0e0a4cd13e76891a23860e562d302471669bd5ef0007779ce85f544a7a"
+  },
+  {
+    "case": "cross-p1-phase1",
+    "library_size": 37,
+    "previous_coverage": 88,
+    "optimum_within_library": 88,
+    "total": 96,
+    "assignments_after_dominance": 841,
+    "parent_sha256": "f7c8300ac59e24e561ba894239f8f63ca3f6ac69b9b5f9beb7abfe3e6f118808"
+  },
+  {
+    "case": "cross-p1-phase2",
+    "library_size": 37,
+    "previous_coverage": 88,
+    "optimum_within_library": 88,
+    "total": 96,
+    "assignments_after_dominance": 841,
+    "parent_sha256": "4edc83bc24aa80ef551ccf35fd6ee964aff81e3c6ff91d0305ba723edad43e94"
+  },
+  {
+    "case": "cross-p1-phase3",
+    "library_size": 37,
+    "previous_coverage": 88,
+    "optimum_within_library": 88,
+    "total": 96,
+    "assignments_after_dominance": 841,
+    "parent_sha256": "294ee9982eb8ef2ac4a21780b1aaf4eb495490e153ea135eb672f07cbd6ec430"
+  },
+  {
+    "case": "cross-p2-phase0",
+    "library_size": 37,
+    "previous_coverage": 176,
+    "optimum_within_library": 176,
+    "total": 192,
+    "assignments_after_dominance": 923521,
+    "parent_sha256": "8ccae450270f39ccfb11f7c962052370e4eef62d5b3503d1bc310dbffccbdd91"
+  },
+  {
+    "case": "cross-p2-phase1",
+    "library_size": 37,
+    "previous_coverage": 176,
+    "optimum_within_library": 176,
+    "total": 192,
+    "assignments_after_dominance": 923521,
+    "parent_sha256": "d25d1694c5aa5d8e6fac447e3aa28184aa4223e4f721fe3adeacf4919704903c"
+  },
+  {
+    "case": "cross-p2-phase2",
+    "library_size": 37,
+    "previous_coverage": 176,
+    "optimum_within_library": 176,
+    "total": 192,
+    "assignments_after_dominance": 923521,
+    "parent_sha256": "7f3e7479e354edb4ccbe8e7608d0bcc6a40f438e889d4d05de89df67b40cb3f7"
+  },
+  {
+    "case": "cross-p2-phase3",
+    "library_size": 37,
+    "previous_coverage": 176,
+    "optimum_within_library": 176,
+    "total": 192,
+    "assignments_after_dominance": 923521,
+    "parent_sha256": "a063f879dd0b01669c6659ab1760bf9e036300e3dd609a642438086d834a02cc"
+  },
+  {
+    "case": "four-bands-0000",
+    "library_size": 37,
+    "previous_coverage": 164,
+    "optimum_within_library": 164,
+    "total": 192,
+    "assignments_after_dominance": 1048576,
+    "parent_sha256": "eecd38234b027ebb11d27f6df253ec87d072427447f332ac035e09e79820c4d6"
+  },
+  {
+    "case": "four-bands-0011",
+    "library_size": 37,
+    "previous_coverage": 160,
+    "optimum_within_library": 162,
+    "total": 192,
+    "assignments_after_dominance": 1048576,
+    "parent_sha256": "37075fb4308645b4c963961563c5c43b6416fd6f31de280281c98cbaf5c1b884"
+  },
+  {
+    "case": "four-bands-0123",
+    "library_size": 37,
+    "previous_coverage": 161,
+    "optimum_within_library": 161,
+    "total": 192,
+    "assignments_after_dominance": 1048576,
+    "parent_sha256": "c62217488f94bd20c8636616825f3dc29ef51fe8f206ab66ac1d28d048732682"
+  },
+  {
+    "case": "profile-001",
+    "library_size": 37,
+    "previous_coverage": 81,
+    "optimum_within_library": 81,
+    "total": 96,
+    "assignments_after_dominance": 324,
+    "parent_sha256": "a0ac20e74d9cf928041f74e4bee182aa41a5669f418f4755074b7bdde38fda20"
+  },
+  {
+    "case": "profile-010",
+    "library_size": 37,
+    "previous_coverage": 79,
+    "optimum_within_library": 79,
+    "total": 96,
+    "assignments_after_dominance": 196,
+    "parent_sha256": "535c4c3da08b4e0883560796dfa36172f6c56d32b477f27889eac58d403dfb10"
+  },
+  {
+    "case": "profile-011",
+    "library_size": 37,
+    "previous_coverage": 81,
+    "optimum_within_library": 81,
+    "total": 96,
+    "assignments_after_dominance": 361,
+    "parent_sha256": "046379a3953a9680e53b2da51fa7104ef3ac69745b2350076213583743276d7b"
+  }
+]

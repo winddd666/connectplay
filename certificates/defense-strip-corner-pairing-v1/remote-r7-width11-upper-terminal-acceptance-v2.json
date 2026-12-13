@@ -1,0 +1,19 @@
+{
+  "schema": "connectplay-strip-corner-pairing-width11-upper-terminal-acceptance-v2",
+  "created_utc": "2026-09-06T17:22:00Z",
+  "verified": true,
+  "supersedes_acceptance_sha256": "d8e37b3777e8cc162f8859b78287037c78cfca10fa3a40d8a10541f07920f3b1",
+  "result_sha256": "aa890058221585b9b81ddbb0528fcfcfd71aa408763a3b2be407ae7b3bfa4a75",
+  "terminal_audit_v2_sha256": "416d05ba083fe3d940dcb464e677d390771b74395cefb910542f02920552466f",
+  "frozen_source_cold_audit_sha256": "620175353d249d03e09df01224490e4436dc88ad5da241ca1440b47f9cf7da67",
+  "frozen_source_cold_audit": {
+    "status": "unsafe",
+    "visited_states": 355340611,
+    "replayed_states": 24776,
+    "independent_physical_lines_checked": 1584,
+    "pythonpath_source_root": "deployment-amax77-r7/source/src",
+    "python_bytecode_writes_disabled": true,
+    "user_site_disabled": true
+  },
+  "boundary": "The exclusion applies only to the width-11 uniform-upper fixed periodic local model; it is not a global G7 impossibility result."
+}

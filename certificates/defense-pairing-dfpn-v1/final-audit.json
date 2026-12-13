@@ -1,0 +1,112 @@
+{
+  "verified": true,
+  "exit": {
+    "reason": "completed",
+    "exit_code": 0,
+    "seconds": 320.08507630298845,
+    "successful": true,
+    "session": 56965,
+    "remaining_members": 0
+  },
+  "closed_session_proc_scan_verified": true,
+  "source_payload_files_verified": 72,
+  "collection_manifest_sha256": "5c2654700a75691e35ddf9da0a41cc93e6a1b5338b7bd6d3b34f03991f04cf1a",
+  "collection_directory": "certificates/defense-pairing-dfpn-v1/completed-20260905T200722Z",
+  "known_proofs_cold_replayed": 4,
+  "unknown_native_outputs_bound": 3,
+  "results": [
+    {
+      "name": "control-7-upper",
+      "status": "unsafe",
+      "pairing_nodes": 32,
+      "visited": 16571,
+      "native_seconds": 0.06405604304745793,
+      "proof_states": 1048,
+      "proof_checked": true,
+      "pairing_attempts": 14586,
+      "pairing_search_nodes": 82896,
+      "pairing_safe_leaves": 117,
+      "native_output_sha256": "91f11f35fae3db30a33ae88f0d1dc34ad6d5900fb6ded77945f5cc647136b3cd"
+    },
+    {
+      "name": "strip-09-pairing-000",
+      "status": "unsafe",
+      "pairing_nodes": 0,
+      "visited": 5556619,
+      "native_seconds": 12.199221498100087,
+      "proof_states": 5889,
+      "proof_checked": true,
+      "pairing_attempts": 0,
+      "pairing_search_nodes": 0,
+      "pairing_safe_leaves": 0,
+      "native_output_sha256": "1566fc8a140ffdef5c66206d027d05c4f01fc1a3221c55ea1963e6854ab0d49d"
+    },
+    {
+      "name": "strip-09-pairing-032",
+      "status": "unsafe",
+      "pairing_nodes": 32,
+      "visited": 1002314,
+      "native_seconds": 3.621117718052119,
+      "proof_states": 2799,
+      "proof_checked": true,
+      "pairing_attempts": 895501,
+      "pairing_search_nodes": 5106310,
+      "pairing_safe_leaves": 56974,
+      "native_output_sha256": "3f07810d3ec0b9d726fab4d0740309e2badcc1719f8034118d4474decf2b0d84"
+    },
+    {
+      "name": "strip-09-pairing-128",
+      "status": "unsafe",
+      "pairing_nodes": 128,
+      "visited": 1001608,
+      "native_seconds": 3.572011600015685,
+      "proof_states": 2799,
+      "proof_checked": true,
+      "pairing_attempts": 894825,
+      "pairing_search_nodes": 5164102,
+      "pairing_safe_leaves": 56858,
+      "native_output_sha256": "efc298aef6a800018bde38a11e117faaee1c10afe5dd4ad26a6cb6ecb566e238"
+    },
+    {
+      "name": "strip-10-pairing-000",
+      "status": "unknown_state_limit",
+      "pairing_nodes": 0,
+      "visited": 50000001,
+      "native_seconds": 261.8170862698462,
+      "proof_states": null,
+      "proof_checked": false,
+      "pairing_attempts": 0,
+      "pairing_search_nodes": 0,
+      "pairing_safe_leaves": 0,
+      "native_output_sha256": "3a27fe489e7954bcba96dd75098777da0db0dd6c9e066906100ab1ae10132754"
+    },
+    {
+      "name": "strip-10-pairing-032",
+      "status": "unknown_state_limit",
+      "pairing_nodes": 32,
+      "visited": 50000001,
+      "native_seconds": 272.4410821108613,
+      "proof_states": null,
+      "proof_checked": false,
+      "pairing_attempts": 41508759,
+      "pairing_search_nodes": 388895356,
+      "pairing_safe_leaves": 1981632,
+      "native_output_sha256": "ab8464e2dfac9c445a7102113cecb38c929e6053d0e015939140a2ad17fa074d"
+    },
+    {
+      "name": "strip-10-pairing-128",
+      "status": "unknown_state_limit",
+      "pairing_nodes": 128,
+      "visited": 50000001,
+      "native_seconds": 314.7175979188178,
+      "proof_states": null,
+      "proof_checked": false,
+      "pairing_attempts": 41513981,
+      "pairing_search_nodes": 436621845,
+      "pairing_safe_leaves": 1970231,
+      "native_output_sha256": "ca8240661b90d74b5275a93c05c336ea434ae9c647cafcbf3768106c9a012a0a"
+    }
+  ],
+  "new_g7_defense": false,
+  "unknown_is_not_exclusion": true
+}

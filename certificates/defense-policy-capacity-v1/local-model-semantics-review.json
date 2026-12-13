@@ -1,0 +1,173 @@
+{
+  "verified": true,
+  "reviewed_source": "src/connectplay/local_capacity.py",
+  "reviewed_source_sha256": "99eb9b82b6e73841e36c0bc0925ac61937fdeaa5ce4782be8cc189c1e59f7a84",
+  "catalog_sha256": "177b0ed98e197d0fdc5352a91465cbeb0ef40f6c3235704d8ccf1da6042c4245",
+  "small_reduction": {
+    "cells": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "k": 3,
+    "arbitrary_target_masks": 57,
+    "whole_intersection_masks": 13,
+    "families": 1654,
+    "original_safe": 1594,
+    "transformed_safe": 1622,
+    "exact_game_states": 40848,
+    "strict_weakening_examples": [
+      {
+        "original_targets": [
+          3,
+          5
+        ],
+        "intersection_targets": [
+          3,
+          7
+        ],
+        "capacity": 2
+      },
+      {
+        "original_targets": [
+          3,
+          33
+        ],
+        "intersection_targets": [
+          3,
+          7
+        ],
+        "capacity": 2
+      },
+      {
+        "original_targets": [
+          5,
+          6
+        ],
+        "intersection_targets": [
+          6,
+          7
+        ],
+        "capacity": 2
+      }
+    ]
+  },
+  "geometry_model_checks": [
+    {
+      "universe_index": 0,
+      "physical_occurrence": 0,
+      "problem_sha256": "9ea1b1f2dbb95520c86e1bd45bd84e1e8668a4c993378e196327ab1341a6a9ac",
+      "candidate_masks": 96,
+      "real_lines": 198,
+      "fixed_selection_models_checked": 35,
+      "capacities": [
+        0,
+        198,
+        88,
+        185,
+        154,
+        111,
+        172,
+        140,
+        151,
+        114,
+        86,
+        196,
+        55,
+        156,
+        167,
+        186,
+        195,
+        182,
+        142,
+        103,
+        103,
+        169,
+        151,
+        185,
+        12,
+        149,
+        141,
+        166,
+        139,
+        80,
+        103,
+        106,
+        186,
+        7,
+        111
+      ],
+      "safe_initial_capacity": 88
+    },
+    {
+      "universe_index": 2,
+      "physical_occurrence": 4,
+      "problem_sha256": "63b62ffbe3436a1e5d9eee1b944a941a64dc610436150d863a8c533cb3cf4e14",
+      "candidate_masks": 101,
+      "real_lines": 190,
+      "fixed_selection_models_checked": 35,
+      "capacities": [
+        0,
+        190,
+        88,
+        102,
+        134,
+        64,
+        115,
+        146,
+        139,
+        120,
+        181,
+        169,
+        190,
+        130,
+        179,
+        141,
+        90,
+        190,
+        169,
+        114,
+        165,
+        55,
+        113,
+        129,
+        97,
+        48,
+        76,
+        180,
+        138,
+        100,
+        133,
+        110,
+        137,
+        34,
+        23
+      ],
+      "safe_initial_capacity": 88
+    }
+  ],
+  "general_completeness_argument": "For any safe family T without singleton targets, select every full physical intersection I containing some t in T. Each new target contains an old target, so the same defense is valid. Every previously protected line contains its own selected I, and every newly protected line contains an old t by transitivity. The physical line sets agree.",
+  "unsat_scope": "Replayed-attack UNSAT at threshold 89 excludes every safe declared target family on these exact physical cell coordinates, via the reduction. It does not exclude different shapes or strategies involving multiple blocks.",
+  "unknown_scope": "A separate proof solver contains only independently replayed attacks; exploration exclusions do not justify threshold_infeasible."
+}

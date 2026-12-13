@@ -1,0 +1,1681 @@
+{
+  "preflight.json": {
+    "utc": "2026-09-05T20:24:36.321006+00:00",
+    "memory_available": 1062977150976,
+    "disk_available": 304288858112,
+    "gpu": null,
+    "cpu_affinity": [
+      56
+    ],
+    "cpu_busy_fraction": {
+      "56": 0.0
+    },
+    "stop_at": 1788640466.3210015,
+    "deadline": 1788640476.3210015
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-capacity89-periodic-bound-v1-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-capacity89-periodic-bound-v1-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "capacity89-periodic-bound",
+        "identity": {
+          "pid": 121588,
+          "start_ticks": 133751279,
+          "session": 121588,
+          "pgrp": 121588,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-capacity89-periodic-bound-v1-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T20:34:26.321002+00:00",
+    "deadline_utc": "2026-09-05T20:34:36.321002+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "launch-identity.json": {
+    "root": "/home/amax/xzq/connectplay-capacity89-periodic-bound-v1-20260906",
+    "supervisor_pid": 121587,
+    "start_ticks": 133751249,
+    "session": 121587,
+    "archive_sha256": "737d172a3022ffad68820a8694dfb06df9c5375b3ac26f3244a40474d11e861d",
+    "source_files_verified": 83,
+    "candidate_cpus": [
+      56,
+      57,
+      58,
+      59
+    ]
+  },
+  "stderr": "",
+  "completed": [
+    {
+      "geometry_index": 0,
+      "name": "horizontal-phase0",
+      "geometry_sha256": "a67df7f78720b1e0f210a491266ca998c019f0d0102c2da7108de31437bc81e6",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 177,
+      "folded_counts_sha256": "bdf333b3a0caf101cd282fd674ac2033de074aa4ba68e7517c408c0765b31c71",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 2.1519290930591524
+    },
+    {
+      "geometry_index": 1,
+      "name": "horizontal-staggered-phase0",
+      "geometry_sha256": "c015cd43a82df949b2d8498a14babc73bf80908b6de766daf426e7e62cda2228",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 177,
+      "folded_counts_sha256": "56d7e4fd25d473e8e9dc37b0ca4d3bb5eaedc8cf44d7671356dc81b9c348f9af",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 2.1671971729956567
+    },
+    {
+      "geometry_index": 2,
+      "name": "vertical-phase0",
+      "geometry_sha256": "e0978d8389c80feee816f5db9e9ed70b91d4d5ada0435fba7f646f1fde7f9924",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 176,
+      "folded_counts_sha256": "8a800058a01365e8661a367428cef87bfca8dfad3a24a825149658d01a06692b",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 2.4096767099108547
+    },
+    {
+      "geometry_index": 3,
+      "name": "vertical-right-phase0",
+      "geometry_sha256": "0ad897a7727e586c0b8ba9b4f957cbe36fc7e87369b0bb9e597b05bfc1ddf556",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 176,
+      "folded_counts_sha256": "3afe1dfa7b7062b9f8e407c948b81ec3ff4aa28332c8e8a672905085dc92c7c9",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 2.2000023019500077
+    },
+    {
+      "geometry_index": 4,
+      "name": "mixed-phase0",
+      "geometry_sha256": "24db499b86caf972918d59ea781c6f545c922d7194d73074f2732f8c61e1bede",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "e4b3e28ab356d005ee9e1d35851354a0ea9a9e4398e755c5e925ccdf279ec034",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 4.408836686983705
+    },
+    {
+      "geometry_index": 5,
+      "name": "mixed-staggered-phase0",
+      "geometry_sha256": "1cf26f5d6e6e4eda532bda7108603838297bfe25a563530660b735143c9a78c9",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "2b87e4a7777bfd6d623673dafab855e40d7848d775806e376a85a55e244c235c",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.1858324429485947
+    },
+    {
+      "geometry_index": 6,
+      "name": "matching-4x2-0-phase0",
+      "geometry_sha256": "82a43dd8e326a0a54f87d0302d1293e0f2b6fa183e1a0bf4b476b25ad95bd613",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              -1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "8da9548a4e3d565ac369b489a7395eea669692388cb66706ea0754c8173ce53e",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.187738331966102
+    },
+    {
+      "geometry_index": 7,
+      "name": "matching-4x2-1-phase0",
+      "geometry_sha256": "0760e45625799ee3d9295c8a7be5823c0cb4f227007f835088379390d3b4a9a5",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "c5d286fba029e9a3bd2baa2d1da22f9e75cbb90cd0fc73a4518fe02be561bfd5",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.2083991791587323
+    },
+    {
+      "geometry_index": 8,
+      "name": "matching-4x2-2-phase0",
+      "geometry_sha256": "c4128cdf44950a53a67379ba3b939867dee808723a31b6d55415e6bc33ba8106",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "da0f21e8f759e19a1ed682d564666fda4b7aa8b93e69288686326c5d57e1fdcc",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.200475129066035
+    },
+    {
+      "geometry_index": 9,
+      "name": "matching-4x4-0-phase0",
+      "geometry_sha256": "d7206a8fa5c9ea59bbd099a8e662e67178f09c99b0965ef6ab816f5b800eb035",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 4,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        12
+      ],
+      "policy_count": 281,
+      "capacity_sum": 706,
+      "folded_counts_sha256": "8fb9e02b693e6c8a39219821350f3d79038c57af533b4ba5fb0e19cd6f4c5a52",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 2248,
+      "seconds": 7.0876623638905585
+    },
+    {
+      "geometry_index": 10,
+      "name": "matching-4x4-1-phase0",
+      "geometry_sha256": "1083e30b25141eedfc8f9bbe193d055eb74d5180ab9707881fdb931c63e4e082",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 4,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        12
+      ],
+      "policy_count": 281,
+      "capacity_sum": 706,
+      "folded_counts_sha256": "65539f836a4962b73d3ae1f3f399d829e03c372ac9f9c32010faa147b805900b",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 2248,
+      "seconds": 153.82490584696643
+    },
+    {
+      "geometry_index": 11,
+      "name": "matching-4x4-2-phase0",
+      "geometry_sha256": "4ab066011c5984f57541f4a0090d01506648718d2acca43483c4305fb5124fbc",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            0
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 4,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              -1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        12
+      ],
+      "policy_count": 281,
+      "capacity_sum": 705,
+      "folded_counts_sha256": "1ae1a5d819acca984f324214e8a91e3eedecfdd86c9abe5ac9ff9a568b0967e2",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 2248,
+      "seconds": 37.68230885709636
+    },
+    {
+      "geometry_index": 12,
+      "name": "horizontal-phase1",
+      "geometry_sha256": "1180b58db6e7332b778b683f2bf5a14e1a8cbbb09ff65b3290bc78212fd7c0c2",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 177,
+      "folded_counts_sha256": "6045a633e5b653ec7591c1e7030bbc881be5855012370faf17f05d308d53135b",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 1.5278071090579033
+    },
+    {
+      "geometry_index": 13,
+      "name": "horizontal-staggered-phase1",
+      "geometry_sha256": "64932c485dbd32581e5a053f9770dc8b20e015054e1806d92356345e60bd38c0",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 177,
+      "folded_counts_sha256": "7433a58907b346e39a8786982b3484156394053a3cdcbb674d7afaec0ba5057e",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 1.5214688400737941
+    },
+    {
+      "geometry_index": 14,
+      "name": "vertical-phase1",
+      "geometry_sha256": "50ecb8be518d71674bfecbe17ddb7ae9caf8e838b68e77e7e742cb92bfa1f16f",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 176,
+      "folded_counts_sha256": "da7a57c689c74d7572ceb1da43651a8fc5e52b763f1509d157ac6a5ce9100264",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 1.8178302240557969
+    },
+    {
+      "geometry_index": 15,
+      "name": "vertical-right-phase1",
+      "geometry_sha256": "94b6a9e241009e76f0c50c502df82d7096880714f4401580be09890fce63bcc9",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 2,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        8,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 176,
+      "folded_counts_sha256": "99dbe53d77dcb16414178ada3eff90bc84d7f0ef03e848fbb139cc3bdbb6d3fe",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 562,
+      "seconds": 1.6684596838895231
+    },
+    {
+      "geometry_index": 16,
+      "name": "mixed-phase1",
+      "geometry_sha256": "5f827d646198df35e1fd341343b07e5dc3f830349f371ff63073a246865fa4b5",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "9689a60df506fab80df18dd79aa746724c3229127b7d850c79ca9b393dbe97d6",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.478761258069426
+    },
+    {
+      "geometry_index": 17,
+      "name": "mixed-staggered-phase1",
+      "geometry_sha256": "9dbf30d86457031780f7ab64e6d96e5315f6848cb725252b76db989ce1badda8",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "ecad182c307d0dac96f23ecb93f277e2eae59766b66a796dd0f80306139dd38a",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.35454904101789
+    },
+    {
+      "geometry_index": 18,
+      "name": "matching-4x2-0-phase1",
+      "geometry_sha256": "2529fab760f8ebc4e13f2cc4193dbb1381b4795cff47cd0ad02378ee53f150d7",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              -1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              -1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 352,
+      "folded_counts_sha256": "2be34e66ffa657b6e85e8ca16ff447b764c6321ec64f216d7c68c75837dbf6bc",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.433429071912542
+    },
+    {
+      "geometry_index": 19,
+      "name": "matching-4x2-1-phase1",
+      "geometry_sha256": "b1765e199dcf64d7f4c1d10b0c43c6253b3b1988a95729baa42ccf421d0bc63c",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "596ec9625b36135bddcd4eb30e3d46e6a00e95e895b32656287b5bfcf27fc325",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.2697507820557803
+    },
+    {
+      "geometry_index": 20,
+      "name": "matching-4x2-2-phase1",
+      "geometry_sha256": "a4d03e61632ecec9759f7368f5bb86172f4405f413758cbdc4db3b67a407f4dc",
+      "tiling": {
+        "base": {
+          "width": 4,
+          "profile": [
+            0,
+            1,
+            2
+          ],
+          "signs": [
+            1,
+            -1
+          ],
+          "phases": [
+            0,
+            1
+          ],
+          "column_period": 1,
+          "shared": false
+        },
+        "columns": 4,
+        "bands": 2,
+        "groups": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              -1
+            ]
+          ]
+        ]
+      },
+      "period": [
+        16,
+        6
+      ],
+      "policy_count": 281,
+      "capacity_sum": 353,
+      "folded_counts_sha256": "66137adb323a1ecffb3a256de9b0f5b956e087f1b3cea37850d23ab2e069273a",
+      "periodic_multiplicity_preserved": true,
+      "independent_real_line_sets_checked": 1124,
+      "seconds": 3.37798788305372
+    }
+  ]
+}

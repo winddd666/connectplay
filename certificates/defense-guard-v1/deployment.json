@@ -1,0 +1,133 @@
+{
+  "schema": "connectplay-research-guard-deployment-v1",
+  "source_sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+  "local_source": "certificates/defense-guard-v1/source/guard_research_jobs.py",
+  "validation": "5 local tests passed, including process identity rejection, orphan descendant termination, memory and disk margins, and ctypes pidfd fallback; both remote guards observed alive without errors.",
+  "hosts": {
+    "amax77": {
+      "launch": {
+        "host": "amax77",
+        "guardian_pid": 3951204,
+        "source_sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+        "config": {
+          "schema": "connectplay-research-guard-v1",
+          "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+          "xzq_root": "/home/amax/xzq",
+          "allowed_roots": [
+            "/home/amax/xzq/connectplay-guard-v1-20260905",
+            "/home/amax/xzq/connectplay-joint-v2-20260905/coverage-v1"
+          ],
+          "log": "/home/amax/xzq/connectplay-guard-v1-20260905/events.jsonl",
+          "jobs": [
+            {
+              "name": "coverage-v1",
+              "identity": {
+                "pid": 1519329,
+                "start_ticks": 131808456,
+                "session": 1519329,
+                "pgrp": 1519329,
+                "uid": 1000,
+                "cwd": "/home/amax/xzq/connectplay-joint-v2-20260905/coverage-v1",
+                "state": "R"
+              }
+            }
+          ],
+          "stop_at_utc": "2026-09-06T00:59:00Z",
+          "deadline_utc": "2026-09-06T01:00:00Z",
+          "grace_seconds": 10,
+          "poll_seconds": 5,
+          "memory_floor_bytes": 68719476736,
+          "disk_floor_bytes": 8589934592
+        },
+        "launched_utc": "2026-09-05T15:29:16Z"
+      },
+      "verified": {
+        "host": "amax77",
+        "guardian_pid": 3951204,
+        "guardian_alive": true,
+        "events": {
+          "guard_started": 1,
+          "member_registered": 1,
+          "priority_set": 1,
+          "job_registered": 1,
+          "poll": 13
+        },
+        "last_poll": {
+          "alive": 1,
+          "available_bytes": 1069151363072,
+          "disk_available_bytes": 332760043520,
+          "event": "poll",
+          "reason": null,
+          "time_utc": "2026-09-05T15:30:16.305248+00:00",
+          "tracked_members": 1
+        },
+        "errors": [],
+        "stdout_log": "",
+        "root_nice": 19
+      }
+    },
+    "amax78": {
+      "launch": {
+        "host": "amax78",
+        "guardian_pid": 1784351,
+        "source_sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+        "config": {
+          "schema": "connectplay-research-guard-v1",
+          "boot_id": "67d36796-97de-4a74-9bfd-afed95a162c8",
+          "xzq_root": "/home/amax/xzq",
+          "allowed_roots": [
+            "/home/amax/xzq/connectplay-guard-v1-20260905",
+            "/home/amax/xzq/connectplay-large-area-v1-20260905"
+          ],
+          "log": "/home/amax/xzq/connectplay-guard-v1-20260905/events.jsonl",
+          "jobs": [
+            {
+              "name": "large-area-v1",
+              "identity": {
+                "pid": 1778269,
+                "start_ticks": 1387030901,
+                "session": 1778269,
+                "pgrp": 1778269,
+                "uid": 1000,
+                "cwd": "/home/amax/xzq/connectplay-large-area-v1-20260905",
+                "state": "S"
+              }
+            }
+          ],
+          "stop_at_utc": "2026-09-06T00:59:00Z",
+          "deadline_utc": "2026-09-06T01:00:00Z",
+          "grace_seconds": 10,
+          "poll_seconds": 5,
+          "memory_floor_bytes": 68719476736,
+          "disk_floor_bytes": 8589934592
+        },
+        "launched_utc": "2026-09-05T15:29:18Z"
+      },
+      "verified": {
+        "host": "amax78",
+        "guardian_pid": 1784351,
+        "guardian_alive": true,
+        "events": {
+          "guard_started": 1,
+          "member_registered": 21,
+          "priority_set": 21,
+          "job_registered": 1,
+          "poll": 13,
+          "member_exited": 8
+        },
+        "last_poll": {
+          "alive": 13,
+          "available_bytes": 190653820928,
+          "disk_available_bytes": 32150949888,
+          "event": "poll",
+          "reason": null,
+          "time_utc": "2026-09-05T15:30:19.599325+00:00",
+          "tracked_members": 13
+        },
+        "errors": [],
+        "stdout_log": "",
+        "root_nice": 19
+      }
+    }
+  }
+}

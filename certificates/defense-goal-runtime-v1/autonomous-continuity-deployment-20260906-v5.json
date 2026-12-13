@@ -1,0 +1,121 @@
+{
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v5",
+  "supersedes_snapshot_sha256": "194e239604b16cc2e74e7eababfc98c80809ad62d0680d372f9c7185d65e9c79",
+  "recorded_utc": "2026-09-06T16:52:00Z",
+  "final_hard_stop_utc": "2026-09-06T22:08:00Z",
+  "final_hard_stop_beijing": "2026-09-07T06:08:00+08:00",
+  "quota_policy": {
+    "observed_utc": "2026-09-06T16:47:49.078985Z",
+    "remaining_percent": 14,
+    "at_two_percent": "stop_new_model_directed_exploration_and_freeze_handoff",
+    "detached_jobs_at_two_percent": "continue_under_their_existing_resource_guards_until_terminal_or_final_hard_stop",
+    "reason": "Codex quota and detached operating-system processes are independent; completed checkpoints remain recoverable after quota reset"
+  },
+  "resource_observation": {
+    "host": "amax77",
+    "observed_utc": "2026-09-06T16:47:48Z",
+    "mem_available_gib": 664,
+    "disk_available_gib": 265,
+    "minimum_mem_available_gib": 128,
+    "minimum_disk_available_gib": 100
+  },
+  "corrected_paired_full_union": {
+    "library_type_count": 671,
+    "case_count": 61,
+    "sat": 13,
+    "unsat": 48,
+    "unknown": 0,
+    "interpretation": "32 old267 UNSAT are already fully audited; 16 new404-dependent UNSAT remain provisional until the full404 cold audit completes; 13 SAT are structural-relaxation survivors",
+    "readme_sha256": "59a879d91a628402023549a27cf6bcb117fcce9925a9b7854cb6d8bacc6228b0",
+    "collection_manifest_sha256": "865292e4bd66c737ab36d44071b2852aceda06c94089f015946099456d4087dc",
+    "independent_audit_sha256": "e3c3499980f126d967c13071405321c17224bce80a58baf7ebf2398acb819525",
+    "full_library_scope_correction_sha256": "564aee63d4acfbe8badc8632aea3a15830023d51c00d697e7a82c331bdd63ecd"
+  },
+  "detached_streams": [
+    {
+      "name": "paired-new404-full-cold-audit",
+      "host": "local",
+      "supervisor_pid": 1016221,
+      "supervisor_sid": 1016221,
+      "runner_pid": 1025484,
+      "cpu": 6,
+      "nice": 19,
+      "address_space_limit_gib": 8,
+      "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+      "completed_minimization_checkpoints_at_observation": 301,
+      "total_minimization_checkpoints": 405,
+      "latest_immutable_progress_snapshot_sha256": "1f32799d7438370e5d3befe5e62beba810a6ae7e529e8e9d1caddcc4d859ed11"
+    },
+    {
+      "name": "width11-uniform-upper-periodic-defense",
+      "host": "amax77",
+      "controller_pid": 2585956,
+      "controller_ppid": 1,
+      "controller_sid": 2585956,
+      "cpu": 21,
+      "smt_sibling_cpu": 53,
+      "nice": 19,
+      "output": "/home/amax/xzq/connectplay-strip-corner-pairing-v1-20260906-run-r7",
+      "launch_acceptance_sha256": "313caa49c678264ccd10bc5094eebb25634bb3917ba3f3f35da2fa511b8cc5df",
+      "control_cold_audit_sha256": "cac9980ceec95980017a25c8f67cc5704f11536c23abddb6544ebf9308d9f4d2",
+      "terminal_result_policy": "safe_or_unsafe_requires_local_independent_cold_audit; unknown_or_resource_stop_is_inconclusive"
+    },
+    {
+      "name": "compact-strip-final-horizon-r25-r30",
+      "host": "amax77",
+      "controller_pids": [2566756, 2566757, 2566758, 2566759],
+      "completed_short_streams": ["r29", "r30"],
+      "output_prefix": "/home/amax/xzq/connectplay-strip-diagonal-compact-v1-20260906-run-r",
+      "plan_sha256": "355e4729db0960557c3d07abdc8b601bacf65a0a3f2e54792fc6432f9bac2f9e"
+    },
+    {
+      "name": "novel-triple-full-audit",
+      "host": "amax77",
+      "controller_pid": 2568965,
+      "controller_ppid": 1,
+      "nice": 19,
+      "state": "/home/amax/xzq/connectplay-novel-full-audit-controller-v1-20260906-state-r1"
+    },
+    {
+      "name": "four-incremental-r9-r10",
+      "host": "amax77",
+      "controller_pids": [2580598, 2580600],
+      "controller_ppid": 1,
+      "nice": 19,
+      "recovery_acceptance_v2_sha256": "419ea639279bd28d295b18c0b764ce21c3e31637f4e0dc89b5517e52b09c3093",
+      "sat_scope_warning": "SAT means stored old clauses plus complete new518 avoidance, not full old267+new518 closure; UNSAT remains monotonic-valid"
+    },
+    {
+      "name": "triple-four-full785-union-repair",
+      "host": "local",
+      "supervisor_pid": 1046743,
+      "supervisor_sid": 1046743,
+      "cpu": 4,
+      "nice": 19,
+      "address_space_limit_gib": 8,
+      "output": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r1",
+      "job_sha256": "23b15b6021b9d006fb6fb401418ae57be0d87a9f8356845dbf4474c5589ae568",
+      "case_count": 123,
+      "library_type_count": 785,
+      "acceptance_rule": "each SAT is independently rebuilt and rescanned against all 785 types"
+    }
+  ],
+  "new_survivor_structure": {
+    "screened_raw_large_types": 750,
+    "hit_core_count": 8,
+    "hit_survivor_count": 4,
+    "rescreen_sha256": "87d45768f9593addebf057a657967f5ed50e7cf7c3bde48fc44bd5ada24b9dec",
+    "status": "independent_core_replay_and_true_full_union_closure_in_progress"
+  },
+  "deferred_streams": [
+    {
+      "name": "paired-large-type-shards",
+      "reason": "external MaskDLLM training occupied candidate physical cores",
+      "resource_deferral_sha256": "6587863453eabfa52fd26e38815e0fb1f953ec989a8225cc63835a516a0fbab8"
+    }
+  ],
+  "recovery_document_sha256": "ed68b895c6ad0e07d5b4d7a7428639056baa43a687cb466e1ad5cb7059850416",
+  "results_document_sha256": "3f0700677bd6d73746f8ea344fce9c96b28442d12a725ca6298f03d709991db4",
+  "append_only_evidence": true,
+  "no_delete_operations": true
+}

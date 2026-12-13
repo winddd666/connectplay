@@ -1,0 +1,31 @@
+{
+  "schema": "connectplay-static-dfpn-acceptance-v1",
+  "verified": true,
+  "source_sha256": "e9bd2ec378a241d914deff0868960a641aaffd262bfded16d072282b71afd83e",
+  "binary_sha256": "3f03858048414a74acf82566d1f1c78b3521ef55a816fbc07b0589872caed7f3",
+  "file": "certificates/defense-wide-dfpn-v1/wide-dfpn-static-v1: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=4a87c3c09ad21349fdb9561454885ecafb76056d, for GNU/Linux 4.4.0, not stripped",
+  "compile_command": [
+    "g++",
+    "-static",
+    "-O2",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "tools/local_game_wide_dfpn.cpp",
+    "-o",
+    "certificates/defense-wide-dfpn-v1/wide-dfpn-static-v1"
+  ],
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "independent_static_control": {
+    "width": 8,
+    "corner": "upper",
+    "status": "unsafe",
+    "visited": 527136,
+    "proof_checked": true,
+    "replayed_states": 1927,
+    "result_sha256": "d2c5707186615f8d0602dcd241d58c1fd0756a0728a450654d62c348b7e35060"
+  },
+  "wrapper_explicit_native_source_propagation_checked": true,
+  "utc": "2026-09-05T18:59:16.570903+00:00"
+}

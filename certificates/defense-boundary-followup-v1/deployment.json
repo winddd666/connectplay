@@ -1,0 +1,275 @@
+{
+  "schema": "connectplay-boundary-followup-deployment-v1",
+  "files": [
+    {
+      "path": "batch-config.json",
+      "sha256": "1f96869ff3ad99b67908d9ce2d90806e0659a4056b1f53320e765301fd9d019c",
+      "bytes": 4052
+    },
+    {
+      "path": "guard.py",
+      "sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+      "bytes": 16397
+    },
+    {
+      "path": "launch-config.json",
+      "sha256": "4a763988f4f33e215a9d4ee4b13c0abb8631cfe1395d27edd7e4789cfea78473",
+      "bytes": 879
+    },
+    {
+      "path": "run_guarded_research.py",
+      "sha256": "ba08707f6441063ea7408fe8ad4d135e19319bed7e32ff0f837d872037ce01ec",
+      "bytes": 10419
+    },
+    {
+      "path": "src/connectplay/__init__.py",
+      "sha256": "72f6d4f7fd63804d3c67ba4d599fc14a02f8d51961639d0ad8b3878b7cb198be",
+      "bytes": 546
+    },
+    {
+      "path": "src/connectplay/analysis.py",
+      "sha256": "265422b56b0f325af6ee35ab3312858de17a849ebc8c9ce954925f12bb791a4f",
+      "bytes": 4743
+    },
+    {
+      "path": "src/connectplay/block_coverage.py",
+      "sha256": "930b914f870ec9d20071ec0bec1e77d41c9988f644457f0c500f600a4f092af4",
+      "bytes": 44356
+    },
+    {
+      "path": "src/connectplay/block_geometry.py",
+      "sha256": "772db3249c80947f3ea0fa174e5575133675e74cf9dfc66d3e287564ea78a457",
+      "bytes": 1595
+    },
+    {
+      "path": "src/connectplay/block_grouped.py",
+      "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+      "bytes": 9173
+    },
+    {
+      "path": "src/connectplay/block_hybrid.py",
+      "sha256": "a882774d864a55947a4a4335a9c85fa5f0da7c909d6576635b3548049b931b4a",
+      "bytes": 2248
+    },
+    {
+      "path": "src/connectplay/block_native.py",
+      "sha256": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+      "bytes": 2588
+    },
+    {
+      "path": "src/connectplay/block_proof_cache.py",
+      "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+      "bytes": 5006
+    },
+    {
+      "path": "src/connectplay/block_records.py",
+      "sha256": "2a0bb1e4b5db6ffcc5b6e80f99c41b2f5ad53d70be570faae156662c544061c3",
+      "bytes": 627
+    },
+    {
+      "path": "src/connectplay/block_recursive.py",
+      "sha256": "6f6901978545d2bd0db138887a953d5014d6b81af35a3e01971f651d875677e6",
+      "bytes": 6694
+    },
+    {
+      "path": "src/connectplay/block_residual.py",
+      "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+      "bytes": 6895
+    },
+    {
+      "path": "src/connectplay/block_search.py",
+      "sha256": "f87bb2b5f33eba8b4c0658d8aabdeec0652c80bd76f5d78f0f9d597946a03473",
+      "bytes": 26342
+    },
+    {
+      "path": "src/connectplay/block_windows.py",
+      "sha256": "015259268fd674fc67334bd8f889d457cbc8702f919292faa09887e8a47cd436",
+      "bytes": 1282
+    },
+    {
+      "path": "src/connectplay/boundary_evidence.py",
+      "sha256": "1c2bd52ff9790e189bea7395d78924c7d46fcb91bdaf339d08206e816c4b1c92",
+      "bytes": 5884
+    },
+    {
+      "path": "src/connectplay/boundary_extension.py",
+      "sha256": "cbaa73bbee51d39e9dea69aa9bc1f0bd836a67b7535902f194a0f6031f8bb42e",
+      "bytes": 36410
+    },
+    {
+      "path": "src/connectplay/boundary_followup.py",
+      "sha256": "8aaad6313044cd0c698d3e4053aea099924c18e48436df5b594c7a7a6742a73a",
+      "bytes": 9884
+    },
+    {
+      "path": "src/connectplay/game.py",
+      "sha256": "544b561543b998f338d2296dce85bd08bea00ee7774925ca201608785fd4a046",
+      "bytes": 7179
+    },
+    {
+      "path": "src/connectplay/joint_defense.py",
+      "sha256": "84d4dd89924c71813835d758b80043f908f4a2418a0ea76387fdd023a9f77512",
+      "bytes": 5756
+    },
+    {
+      "path": "src/connectplay/joint_structure.py",
+      "sha256": "8211bc66bf0354614b553c92c8ffedf933069d42572fd6488e948dcba225d0d8",
+      "bytes": 26396
+    },
+    {
+      "path": "src/connectplay/pairing.py",
+      "sha256": "432fe1a8ef7fcdcf53ed32ca2684f97c8b5c6c41f7026b910c0b5bfb8df6b471",
+      "bytes": 1918
+    },
+    {
+      "path": "src/connectplay/policy_campaign_resume.py",
+      "sha256": "9444bd781a7677163157a95466ed9a78d0112c4624d8e811e39d7994b83f3caf",
+      "bytes": 2975
+    },
+    {
+      "path": "src/connectplay/policy_recombine.py",
+      "sha256": "0c3460151f2c2aa11bc4bf16fc5da21f6f98b9116f44abe182324a13f60e07e5",
+      "bytes": 11707
+    },
+    {
+      "path": "src/connectplay/proof_artifacts.py",
+      "sha256": "f0cb4a4831d3dc75d9d882a3f1408e4f51b1102ad57080cc3979027a9aa1e5ac",
+      "bytes": 4825
+    },
+    {
+      "path": "src/connectplay/reference.py",
+      "sha256": "f7ee52a8f145885fc848cc95f138e8b78c316024ec2ac8e4d03b0c14d3bceaf7",
+      "bytes": 1482
+    },
+    {
+      "path": "src/connectplay/search.py",
+      "sha256": "529bb41953097ee8df91ae41e7481e6565d3a97de4f83ea05e2647ea93bdaed7",
+      "bytes": 13695
+    },
+    {
+      "path": "src/connectplay/target_export.py",
+      "sha256": "902f98fc03c8c79505dcaa1b809043eec44a8d6b849ebf2ef6d338557dc9a693",
+      "bytes": 3908
+    },
+    {
+      "path": "src/connectplay/target_strengthening.py",
+      "sha256": "bd7187b4ce21efbfbf15f758f8d32ae5b21640f782912204172b0976b36fabfb",
+      "bytes": 14257
+    },
+    {
+      "path": "src/connectplay/web.py",
+      "sha256": "056e0c1856adc1d538a3aced908c8ff671113e3c13bbbde8930bf4d81df1afbf",
+      "bytes": 7573
+    },
+    {
+      "path": "src/connectplay/zetters.py",
+      "sha256": "ddc0b6da8c065eba6dfe5e82a7af42909b841dff768ada0fdf1f52d8a74db316",
+      "bytes": 8617
+    },
+    {
+      "path": "tools/run_boundary_followup_batch.py",
+      "sha256": "656693a3e7e42ccac6f7ea7a86efa5a308075731458f632e1489e4f622c34fe1",
+      "bytes": 3491
+    },
+    {
+      "path": "tools/search_boundary_followup.py",
+      "sha256": "254a71d04403ebba47c02ce10bbc5f364de730538e4aa2aa61fd25c7e947b1fb",
+      "bytes": 10215
+    }
+  ],
+  "inputs": [
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-extension-v1-20260906/certificates/defense-boundary-extension-v1/frontier.json",
+      "sha256": "f060e30c950df333c99c63ae77a7a45d0978b459b89107f62c1c6d91724be459"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/batch.json",
+      "sha256": "38f5f4c7b154a5fecea3e935df2015dd454dd207f5a34620c6a3955f59300924"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/exit.json",
+      "sha256": "14d007f931b379e14d61f49beeefe858ba3a61366642165e9ab48c0be0d30ae3"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/artifact-manifest.json",
+      "sha256": "c3dccdf84a26a75d1c60f915335e0bd7bfc1a0da6ddfbc44bc336f56573dee5c"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-extension-v1-20260906/native/local_game_residual",
+      "sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-28/summary.json",
+      "sha256": "1761bb5d4b0217177d1e9b42a465910cb4db37e890c10496bea28529abe4a9d5"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-28/library.json.gz",
+      "sha256": "31709d4cc08a0220d296a4fc0d5b9850d3780acc665b877ae9ca9451f9d17d88"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-28/recombined.json.gz",
+      "sha256": "969d08f3096b1d3525fc823259325a4e538b19640074785bceed05f76be904e4"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-28/attack-cores.json.gz",
+      "sha256": "7801c57fa28bc833090177786c014bd6cf8410ebfda9f025a528bcf9f40445fd"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-30/summary.json",
+      "sha256": "a812d89e2f588a6a78b9b63739980f4a9cff922b39ca7d5a8345b43e278e7a1e"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-30/library.json.gz",
+      "sha256": "1ae830ee0c715f452b136d90d35ccc35878c7f920e443c1d4cbcb9895811f49d"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-30/recombined.json.gz",
+      "sha256": "2b6279b868263b6ea6450d6a92ae9a314baacd9386332445c6b39900c216c967"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-30/attack-cores.json.gz",
+      "sha256": "c9ba9b30808812316b8d370ad1d53cd17dad6427b419e408c6ba9959506cdd6f"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-32/summary.json",
+      "sha256": "28779622077d77a1dbc95eff98226b4859c91c917ac2f32253c152420a520ff2"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-32/library.json.gz",
+      "sha256": "072d80c4b996012cb3f1c95de4a5efe9f9f9f8f82957d7b11901e6966d3bbe1b"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-32/recombined.json.gz",
+      "sha256": "30f2cbc2234ae4a9735f51d9cf2b2af9419edb4d59be63b420ebfd289d322315"
+    },
+    {
+      "path": "/home/amax/xzq/connectplay-boundary-analysis-v1-20260906/results/area-32/attack-cores.json.gz",
+      "sha256": "22b9b72962727f90f0d74e209c7993b5b45e965febf129b2c46acacd48737655"
+    }
+  ],
+  "candidate_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "validation": {
+    "tests_passed": 21,
+    "native_positive_cold_replay": "df75d088d58c802a239dc29b3db01bd06dd340bcac28e805f0f0d9eb1250796f",
+    "native_28_cli_negative_smoke": "56ba728c19c98c4e3cfc286ab35a4e615e00e3142e6e3712ad1760875822a3af"
+  },
+  "archive_sha256": "94ee362618d2c7459f8db7adc6223b8b7a39b5aefcc030af9916647a45ad7749",
+  "archive_bytes": 83727
+}

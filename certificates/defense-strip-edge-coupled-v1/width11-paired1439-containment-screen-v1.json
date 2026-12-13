@@ -1,0 +1,25 @@
+{
+  "schema": "connectplay-strip-edge-coupled-paired-containment-development-screen-v1",
+  "candidate": "width11-unsplit-edge-coupled",
+  "board_size": 88,
+  "target_count": 106,
+  "targets_sha256": "3e36381a3d5e97aa72466c40b0de1c9b998a184b59b0fd0d1880922a57c82f89",
+  "sources": {
+    "full1438_job": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-08-full1438-r1/job.json.gz",
+    "full1438_job_sha256": "53ece719010c69e10ab7d9b2a1bf79415fdae8b1a45aaa67d4d2126fdfd5b63d",
+    "full1438_types": 1438,
+    "cycle09_case": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-exact24-r1/case-00.json.gz",
+    "cycle09_case_sha256": "d28164657825d67b5e8c6eb76ba41d0ebfce4c2b8411111312b6221de730c4ab",
+    "cycle09_core_targets": 13,
+    "normalized_type_set_sha256": "8d97526088b10cbec6dd4048bb54b8d04eeef0c1db81046d234875a45fe8d86c",
+    "containment_implementation": "tools/screen_strip_forcing_containment.py:find_containment",
+    "containment_implementation_sha256": "cc10b86883e31b9704efa4b06104bb21b16b8e8a6faba7e1113eab3ae9cbbccd"
+  },
+  "tested_types": 1439,
+  "status": "no_direct_containment",
+  "elapsed_seconds": 485.321,
+  "criterion": "For every abstract attack edge, one candidate target is contained in its image under a common injective vertex map.",
+  "production_screen_completed": true,
+  "independent_solver_audit": false,
+  "boundary": "A miss excludes only this direct incidence-containment transport. It is not a LocalGame safety result and does not exclude a new or composed attack."
+}

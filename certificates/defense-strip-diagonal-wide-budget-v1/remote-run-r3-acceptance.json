@@ -1,0 +1,14 @@
+{
+  "schema": "connectplay-strip-diagonal-wide-seed0-remote-acceptance-v1",
+  "accepted": true,
+  "scope": "width 15/16 x pairing nodes 0/32, seed 0",
+  "deployment_sha256": "be3bd8dc330519f50cdb51dde8dbef7a1a34820d404a3ef1db38ae1c18861015",
+  "deployment_archive_sha256": "0fdcbd346b9bd08937e1fac3f0bbb18984f3d6f11134214a9f4e5f09b1f930b7",
+  "remote_archive_sha256": "c33f38688b81ee941d5c33612081f11369afe54e65f2416bd441107891138474",
+  "batch_summary_sha256": "a0aed0949a3d905ec173666088a721bbda5c65764bb15e7e3b15200faf5764ed",
+  "independent_audit_sha256": "6989ac00eac79d25a95dc823c5269bb5d4a85c0aabfcfc63c5895e5b6f5f6c5e",
+  "status_counts": {
+    "unknown_memory_limit": 4
+  },
+  "unknown_is_not_exclusion": true
+}

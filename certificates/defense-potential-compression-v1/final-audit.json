@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "exit": {
+    "reason": "completed",
+    "exit_code": 0,
+    "seconds": 1615.3008083510213,
+    "successful": true,
+    "session": 36983,
+    "remaining_members": 0
+  },
+  "collection_directory": "certificates/defense-potential-compression-v1/completed-20260905T201018Z",
+  "collection_manifest_sha256": "a9e5ad6f750755a217989c97f42f0b95efdd39262c5d78c4015be317d8d67575",
+  "source_payload_files_verified": 70,
+  "cold_results": 9,
+  "cold_safe_policy_count": 79,
+  "cold_policy_states": 91957562,
+  "cold_negative_witness_count": 3872,
+  "cold_negative_states": 565597,
+  "all_required_seed_gains_retained": true,
+  "unknown_count": 51,
+  "all_compression_source_report_bindings_checked": true,
+  "compressed_proofs": 8,
+  "compressed_proof_bytes": 95010669,
+  "all_29_jobs_verified": true,
+  "all_pairing_comparisons_verified": true,
+  "unknown_is_not_exclusion": true,
+  "originals_retained": true
+}

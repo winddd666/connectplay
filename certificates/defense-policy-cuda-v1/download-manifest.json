@@ -1,0 +1,82 @@
+{
+  "cuda-acceptance.json": {
+    "bytes": 617,
+    "sha256": "91b728d0c3698e3e6230c6c96f9f9346e3889fb1242c1e91665bd179a28eadce"
+  },
+  "cuda-differential.json": {
+    "bytes": 5546,
+    "sha256": "7cbb52ddeae43f692bb2fca0eb527f27597a493e73642aa71e26ec613ac0bdab"
+  },
+  "exit.json": {
+    "bytes": 148,
+    "sha256": "92fad7dbcc0280beb25315e466a5f1937afeac69a9818b4cde1a114424d820f4"
+  },
+  "preflight.json": {
+    "bytes": 472,
+    "sha256": "54646aa3654f0daabb237568980ba4ef19e2da3637e874f588a8448c69be725e"
+  },
+  "guard-config.json": {
+    "bytes": 835,
+    "sha256": "20b22352221c38dfba8f7624baf174e3fe08c75590737030d4455e2ecdcacf92"
+  },
+  "guard-events.jsonl": {
+    "bytes": 2910,
+    "sha256": "038f65dd7f52cabeb8336a0f7871779f694da245d3fa51676322bcf98446895e"
+  },
+  "source-manifest.json": {
+    "bytes": 4673,
+    "sha256": "692632ab90ce501823bc995f55b8a818aa42aea65f8b8fe5d0b72dbe56be21f5"
+  },
+  "supervisor.stdout": {
+    "bytes": 134,
+    "sha256": "871bce7644ae51398bfd8e2007ee84a6e5b65eb1fb498ce4b244d410e64cab30"
+  },
+  "supervisor.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "logs/worker.stdout": {
+    "bytes": 261,
+    "sha256": "b0981a0f859ee4182ba97555fd0b78567b0a27829c206cbbb3913e78d910d619"
+  },
+  "logs/worker.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "cuda-control/config.json": {
+    "bytes": 2084,
+    "sha256": "728372a17f168d44df73717da3022acd06b6a73f7f284632cec419705ca0b8d1"
+  },
+  "cuda-control/case-0000.json": {
+    "bytes": 23363,
+    "sha256": "b395a023e38ff67f2ec352f9dd659df06f4f80ec7c3e519364a9b68e8eeb6747"
+  },
+  "cuda-control/library.json.gz": {
+    "bytes": 237273,
+    "sha256": "5a6d2ab81d0b868f09f8bf9f532af00bf65bfa37cb09eabe78b7e7b569da9206"
+  },
+  "cuda-control/summary.json": {
+    "bytes": 456,
+    "sha256": "11442a756a79cb39eb155d7b5d0f2ba6b929560daaf818d52625dfa31912f1d0"
+  },
+  "cuda-control/checkpoints/case-0000-000004.json": {
+    "bytes": 1180,
+    "sha256": "f795824688c015804af22d3bf3f0ba5d125b3cb83a4a76ec143394016fa763d2"
+  },
+  "cuda-control/checkpoints/case-0000-000001.json": {
+    "bytes": 1178,
+    "sha256": "038a12565367b466ab28e0c0a8862fbaef3739b84f4b14155254903c5d783266"
+  },
+  "cuda-control/checkpoints/case-0000-000003.json": {
+    "bytes": 1179,
+    "sha256": "e2ee0dc641e68f620d5880880ab40213bbc3da68ca6c1ec3c1e53ca8a7f4606c"
+  },
+  "cuda-control/checkpoints/case-0000-000002.json": {
+    "bytes": 1178,
+    "sha256": "66a439c802e30873ebcc2328cf37e35d11fd6592e7135fdbb9f85da216677bf6"
+  },
+  "cuda-control/checkpoints/case-0000-000000.json": {
+    "bytes": 1176,
+    "sha256": "fc270c8f24fecce9ffc70adcd87382c0b0313556ac40307449857d266433ef75"
+  }
+}

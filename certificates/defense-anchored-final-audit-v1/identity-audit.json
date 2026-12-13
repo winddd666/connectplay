@@ -1,0 +1,111 @@
+{
+  "schema": "connectplay-owned-research-final-identity-audit-v2",
+  "utc": "2026-09-06T00:40:38.148271+00:00",
+  "prior_cwd_audit": {
+    "path": "/home/amax/xzq/connectplay-anchored-final-audit-v1-20260906/audit.json",
+    "sha256": "65fe4a942c9233872be2d33a5f6574c1dc3443dd2b1221a9958dc331ccfb8d87"
+  },
+  "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+  "registered_sessions": [
+    57630,
+    122597,
+    136777,
+    137215,
+    140119,
+    143019,
+    150700,
+    150757,
+    165903,
+    168524,
+    218691,
+    218693,
+    231157,
+    231158,
+    3994061,
+    4085837,
+    4144224,
+    4170522
+  ],
+  "current_members_in_registered_sessions": [],
+  "recorded_supervisors": {
+    "3994059": {
+      "root": "/home/amax/xzq/connectplay-anchored-coverage-v1-20260906",
+      "start_ticks": null
+    },
+    "4144221": {
+      "root": "/home/amax/xzq/connectplay-enhanced-037-1x2-v1-20260906",
+      "start_ticks": 133106997
+    },
+    "4170521": {
+      "root": "/home/amax/xzq/connectplay-local-capacity-v1-20260906",
+      "start_ticks": 133431741
+    },
+    "57627": {
+      "root": "/home/amax/xzq/connectplay-local-capacity-v2-20260906",
+      "start_ticks": 133620733
+    },
+    "119635": {
+      "root": "/home/amax/xzq/connectplay-local-capacity90-v1-20260906",
+      "start_ticks": 133746237
+    },
+    "122594": {
+      "root": "/home/amax/xzq/connectplay-local-capacity90-v2-20260906",
+      "start_ticks": 133793707
+    },
+    "137212": {
+      "root": "/home/amax/xzq/connectplay-local-capacity91-v1-20260906",
+      "start_ticks": 133989349
+    },
+    "140118": {
+      "root": "/home/amax/xzq/connectplay-local-capacity92-v1-20260906",
+      "start_ticks": 134085212
+    },
+    "143018": {
+      "root": "/home/amax/xzq/connectplay-local-capacity93-v1-20260906",
+      "start_ticks": 134174939
+    },
+    "150697": {
+      "root": "/home/amax/xzq/connectplay-local-capacity94-v1-20260906",
+      "start_ticks": 134371616
+    },
+    "165902": {
+      "root": "/home/amax/xzq/connectplay-local-capacity96-v1-20260906",
+      "start_ticks": 134452846
+    },
+    "168523": {
+      "root": "/home/amax/xzq/connectplay-local-capacity97-v1-20260906",
+      "start_ticks": 134538147
+    },
+    "150756": {
+      "root": "/home/amax/xzq/connectplay-local-u2-capacity90-v1-20260906",
+      "start_ticks": 134371712
+    },
+    "218686": {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g0-20260906",
+      "start_ticks": 135009613
+    },
+    "218688": {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v5-g1-20260906",
+      "start_ticks": 135009623
+    },
+    "231154": {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g0-20260906",
+      "start_ticks": 135138134
+    },
+    "231152": {
+      "root": "/home/amax/xzq/connectplay-rational-weighted-pricing-v6-g1-20260906",
+      "start_ticks": 135138129
+    },
+    "136774": {
+      "root": "/home/amax/xzq/connectplay-weighted-capacity-v1-20260906",
+      "start_ticks": 133984693
+    }
+  },
+  "current_exact_supervisor_identities": [],
+  "reused_supervisor_pids": [],
+  "completed_registered_runs": 18,
+  "all_registered_runs_exit0_remaining0": true,
+  "all_owned_research_stopped": true,
+  "unstarted_root_count": 1,
+  "no_signals_or_deletions_issued": true
+}

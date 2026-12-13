@@ -1,0 +1,68 @@
+{
+  "schema": "connectplay-strip-diagonal-wide-deployment-acceptance-v1",
+  "accepted": true,
+  "cases": [
+    [
+      "width15",
+      "nodes0",
+      "seed8"
+    ],
+    [
+      "width15",
+      "nodes32",
+      "seed8"
+    ],
+    [
+      "width16",
+      "nodes0",
+      "seed8"
+    ],
+    [
+      "width16",
+      "nodes32",
+      "seed8"
+    ]
+  ],
+  "archive_sha256": "078f343d1fa5f7073e5679982fd52ebaddca5db1e0922753e422f6f0a7f5295b",
+  "deployment_sha256": "1a39888aa6bd79714da0aa58488d6a976cd098082a1a6f2b96c2626d268cb487",
+  "source_manifest_sha256": "e21996de27b04cc923e3937c9bed4c3f8ef19d37fc0990eb5d419ce9c00d36e4",
+  "matrix_sha256": "5475ed0edd42ddfe8cf4f92d4738108186209deb9ffb5d9ff6311d2254a002e6",
+  "deterministic_refreeze": true,
+  "archive_members": 123,
+  "frozen_control": {
+    "width": 9,
+    "nodes": 32,
+    "seed": 8,
+    "status": "unsafe",
+    "proof_checked": true,
+    "result_sha256": "cd78daac957a1ce1da365db648ecf4c50ef3dbf40c470f94bc7b06d7cd13b08b"
+  },
+  "remote": {
+    "source_root": "/home/amax/xzq/connectplay-strip-diagonal-wide-v1-20260906-r2",
+    "run_root": "/home/amax/xzq/connectplay-strip-diagonal-wide-v1-20260906-run-r2",
+    "source_hashes_verified_before_launch": true,
+    "selected_cpus": [
+      0,
+      4,
+      15,
+      19
+    ],
+    "reserved_cpus": [
+      1,
+      2,
+      6,
+      7,
+      9,
+      10,
+      13,
+      20,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29
+    ],
+    "gpu_used": false
+  }
+}

@@ -1,0 +1,711 @@
+{
+  "schema": "connectplay-joint-local-frontier-v1",
+  "size": 24,
+  "k": 7,
+  "source_audit_sha256": "d7380a8bfcebc0815ffa89cf902b75403687dc9af71ab8dafdffee96e1b921b5",
+  "last_max_states": 30000000,
+  "questions": [
+    {
+      "targets": [
+        15,
+        18,
+        72,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        61440,
+        140288,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-08",
+          "index": 17,
+          "added": 140288,
+          "removed": 1179648,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-08",
+          "index": 19,
+          "added": 140288,
+          "removed": 1179648,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 25,
+          "added": 140288,
+          "removed": 1179648,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 27,
+          "added": 140288,
+          "removed": 1179648,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 1,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        72,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        61440,
+        557376,
+        983040,
+        1118208,
+        1179648,
+        2236416,
+        4472832,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-08",
+          "index": 13,
+          "added": 557376,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-08",
+          "index": 15,
+          "added": 557376,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 21,
+          "added": 557376,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 23,
+          "added": 557376,
+          "removed": 4718592,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 2,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        61440,
+        70656,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-02",
+          "index": 18,
+          "added": 70656,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-02",
+          "index": 21,
+          "added": 70656,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 26,
+          "added": 70656,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 29,
+          "added": 70656,
+          "removed": 73728,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 4,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        61440,
+        73728,
+        557096,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-02",
+          "index": 12,
+          "added": 557096,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-02",
+          "index": 15,
+          "added": 557096,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 20,
+          "added": 557096,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 23,
+          "added": 557096,
+          "removed": 4718592,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 5,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        61440,
+        73728,
+        559104,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-03",
+          "index": 18,
+          "added": 559104,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-03",
+          "index": 21,
+          "added": 559104,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 26,
+          "added": 559104,
+          "removed": 4718592,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 29,
+          "added": 559104,
+          "removed": 4718592,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 6,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        61440,
+        139904,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-02",
+          "index": 11,
+          "added": 139904,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-02",
+          "index": 14,
+          "added": 139904,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 19,
+          "added": 139904,
+          "removed": 73728,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 22,
+          "added": 139904,
+          "removed": 73728,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 7,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        10368,
+        61440,
+        73728,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-03",
+          "index": 16,
+          "added": 10368,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-03",
+          "index": 19,
+          "added": 10368,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 24,
+          "added": 10368,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 27,
+          "added": 10368,
+          "removed": 1152,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 9,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        61440,
+        73728,
+        83008,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-03",
+          "index": 10,
+          "added": 83008,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-03",
+          "index": 13,
+          "added": 83008,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 18,
+          "added": 83008,
+          "removed": 1152,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 21,
+          "added": 83008,
+          "removed": 1152,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 10,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        18,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        61440,
+        164928,
+        983040,
+        1118208,
+        1179648,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-09",
+          "index": 8,
+          "added": 164928,
+          "removed": 72,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-09",
+          "index": 13,
+          "added": 164928,
+          "removed": 72,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-11",
+          "index": 16,
+          "added": 164928,
+          "removed": 72,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-11",
+          "index": 21,
+          "added": 164928,
+          "removed": 72,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 11,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        72,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        8464,
+        61440,
+        983040,
+        1118208,
+        1179648,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-08",
+          "index": 16,
+          "added": 8464,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-08",
+          "index": 18,
+          "added": 8464,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 24,
+          "added": 8464,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-10",
+          "index": 26,
+          "added": 8464,
+          "removed": 18,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 12,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        72,
+        240,
+        273,
+        546,
+        1092,
+        2184,
+        3840,
+        61440,
+        983040,
+        1118208,
+        1179648,
+        2236416,
+        2621712,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-09",
+          "index": 11,
+          "added": 2621712,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-09",
+          "index": 16,
+          "added": 2621712,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-11",
+          "index": 19,
+          "added": 2621712,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-11",
+          "index": 24,
+          "added": 2621712,
+          "removed": 18,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 13,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        4368,
+        61440,
+        73728,
+        983040,
+        1118208,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-02",
+          "index": 16,
+          "added": 4368,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-02",
+          "index": 19,
+          "added": 4368,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 24,
+          "added": 4368,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-04",
+          "index": 27,
+          "added": 4368,
+          "removed": 18,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 14,
+      "reason": "native local state budget exhausted"
+    },
+    {
+      "targets": [
+        15,
+        240,
+        273,
+        546,
+        1092,
+        1152,
+        2184,
+        3840,
+        61440,
+        73728,
+        983040,
+        1118208,
+        1310992,
+        2236416,
+        4472832,
+        4718592,
+        8945664,
+        15728640
+      ],
+      "occurrences": [
+        {
+          "case": "case-03",
+          "index": 12,
+          "added": 1310992,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-03",
+          "index": 15,
+          "added": 1310992,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 20,
+          "added": 1310992,
+          "removed": 18,
+          "oracle_verdict": null
+        },
+        {
+          "case": "case-05",
+          "index": 23,
+          "added": 1310992,
+          "removed": 18,
+          "oracle_verdict": null
+        }
+      ],
+      "refinement_index": 15,
+      "reason": "native local state budget exhausted"
+    }
+  ]
+}

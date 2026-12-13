@@ -1,0 +1,37 @@
+{
+  "schema": "connectplay-full404-systemd-preflight-acceptance-v1",
+  "verified": true,
+  "run_at_utc": "2026-09-06T18:40:51Z",
+  "unit": "connectplay-full404-watchdog-preflight-v8.service",
+  "invocation_id": "4fa4a4b741904defaddcbda50ead58bb",
+  "result": "success",
+  "exit_status": 0,
+  "service_runtime_milliseconds": 61,
+  "memory_peak_reported": "2.2M",
+  "observed": {
+    "nice": 19,
+    "cpu_affinity": "6",
+    "memory_max_bytes": 8589934592
+  },
+  "preflight_script": "certificates/defense-paired-safe-transport-v1/full404_systemd_preflight_v1.sh",
+  "preflight_script_sha256": "2b5a22a8e857a18849f15cddfd98f5380ab3537679947e0574f172bfcafb6aa4",
+  "prior_diagnostic_attempts": {
+    "units": [
+      "connectplay-full404-watchdog-preflight-v1.service",
+      "connectplay-full404-watchdog-preflight-v2.service",
+      "connectplay-full404-watchdog-preflight-v4.service",
+      "connectplay-full404-watchdog-preflight-v5.service",
+      "connectplay-full404-watchdog-preflight-v6.service",
+      "connectplay-full404-watchdog-preflight-v7.service"
+    ],
+    "scope": "millisecond-scale shell/property probes only; no research computation and no research output writes",
+    "causes": [
+      "inline shell dollar escaping in v1/v2",
+      "unset-variable and output-order diagnostics in v4/v5",
+      "locale-dependent taskset parsing in v6",
+      "cpuset controller is not delegated to the user manager, so AllowedCPUs cannot be inspected through a child cpuset file in v7"
+    ],
+    "resolution": "Use systemd ExecContext CPUAffinity=6 and verify /proc/PID/status, together with Nice=19 and the service cgroup memory.max."
+  },
+  "boundary": "This is a resource-envelope and service-isolation preflight, not a mathematical result."
+}

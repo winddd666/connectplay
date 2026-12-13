@@ -1,0 +1,78 @@
+{
+  "schema": "connectplay-strip-corner-prelaunch-independent-acceptance-v1",
+  "verified": true,
+  "deployment_directory": "certificates/defense-strip-corner-pairing-v1/deployment-amax77-r5",
+  "source_archive_sha256": "c7fc2ad8f3a60db2212b8655c7b544906e10c525706cada2029793e3419c9fc6",
+  "source_manifest_sha256": "8e159124e24bf82510c8296eb3d12c76ec22dddebb860134d75d341bc4831512",
+  "matrix_sha256": "6fe4882d99ed8156a9f6316e42fef96cac1efba2e1998bf831248762248f8667",
+  "runner_sha256": "b7f1fd313607609bdb17dff576c75ecab78b6e38daf0c0794f316e131c0f184c",
+  "wrapper_acceptance_sha256": "7a4577f7e61ad19b5a6b9d3a036956d6d3ee5a4dfea6fd10a5641586d239052b",
+  "checks": {
+    "manifest_and_tar_contents_match": true,
+    "only_amax77_uid_hostname_boot_identity": true,
+    "only_xzq_source_run_tmp_paths": true,
+    "nice_19_single_core_affinity_no_threaded_preexec": true,
+    "physical_and_smt_idle_before_launch": true,
+    "smt_runtime_two_consecutive_over_20pct_yields_lane": true,
+    "sysfs_sibling_mapping_confirmed": {
+      "16": [
+        16,
+        48
+      ],
+      "17": [
+        17,
+        49
+      ],
+      "18": [
+        18,
+        50
+      ],
+      "19": [
+        19,
+        51
+      ],
+      "21": [
+        21,
+        53
+      ],
+      "22": [
+        22,
+        54
+      ],
+      "23": [
+        23,
+        55
+      ],
+      "24": [
+        24,
+        56
+      ],
+      "25": [
+        25,
+        57
+      ],
+      "26": [
+        26,
+        58
+      ]
+    },
+    "memory_floor_GiB": 128,
+    "disk_floor_GiB": 100,
+    "soft_stop_utc": "2026-09-06T22:03:00Z",
+    "hard_stop_utc": "2026-09-06T22:08:00Z",
+    "hard_stop_clamps_wait_and_termination_grace": true,
+    "monitor_exception_cleans_group_before_unregister": true,
+    "summary_requires_all_process_groups_cleared": true,
+    "no_delete_or_overwrite_result_operations": true,
+    "ruff_and_pycompile_passed": true
+  },
+  "forced_deadline_test": {
+    "ignored_SIGTERM": true,
+    "requested_grace_seconds": 30,
+    "hard_stop_after_seconds": 0.2,
+    "elapsed_seconds": 0.2011955339985434,
+    "exit_code": -9,
+    "group_absent_after": true
+  },
+  "boundary": "Frozen deployment and control accepted. Remote launch observation and terminal cold audit remain separate; no width11 mathematical result asserted."
+}

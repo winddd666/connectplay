@@ -1,0 +1,132 @@
+{
+  "schema": "connectplay-goal-readiness-v1",
+  "permissions": {
+    "sandbox_mode": "danger-full-access",
+    "approval_policy": "never"
+  },
+  "goal_created": false,
+  "servers": {
+    "amax77": {
+      "utc": "2026-09-05T15:35:38Z",
+      "host": "amax77",
+      "guardian_alive": true,
+      "guard_last_event": {
+        "alive": 1,
+        "available_bytes": 1067956281344,
+        "disk_available_bytes": 332760031232,
+        "event": "poll",
+        "reason": null,
+        "time_utc": "2026-09-05T15:35:37.077266+00:00",
+        "tracked_members": 1
+      },
+      "guard_last_poll": {
+        "alive": 1,
+        "available_bytes": 1067956281344,
+        "disk_available_bytes": 332760031232,
+        "event": "poll",
+        "reason": null,
+        "time_utc": "2026-09-05T15:35:37.077266+00:00",
+        "tracked_members": 1
+      },
+      "guard_errors": [],
+      "root_alive": true,
+      "completed": 144,
+      "planned": 144,
+      "statuses": {
+        "time_limit": 84,
+        "smt_unknown": 60
+      },
+      "coverage": {
+        "176/192": 42,
+        "352/384": 66,
+        "704/768": 36
+      },
+      "failures": [],
+      "started": 144,
+      "verification_count": 0,
+      "verification_sample": [],
+      "disk_free_gib": 309.91,
+      "mem_available_gib": 994.6,
+      "batch_outputs": [
+        {
+          "name": "batch.json",
+          "bytes": 170613
+        },
+        {
+          "name": "matrix.json",
+          "bytes": 75240
+        }
+      ]
+    },
+    "amax78": {
+      "utc": "2026-09-05T15:35:38Z",
+      "host": "amax78",
+      "guardian_alive": true,
+      "guard_last_event": {
+        "alive": 14,
+        "available_bytes": 192001822720,
+        "disk_available_bytes": 28745662464,
+        "event": "poll",
+        "reason": null,
+        "time_utc": "2026-09-05T15:35:37.991959+00:00",
+        "tracked_members": 14
+      },
+      "guard_last_poll": {
+        "alive": 14,
+        "available_bytes": 192001822720,
+        "disk_available_bytes": 28745662464,
+        "event": "poll",
+        "reason": null,
+        "time_utc": "2026-09-05T15:35:37.991959+00:00",
+        "tracked_members": 14
+      },
+      "guard_errors": [],
+      "root_alive": true,
+      "completed": 12,
+      "planned": 70,
+      "statuses": {
+        "time_limit": 12
+      },
+      "coverage": {
+        "115/224": 2,
+        "131/224": 1,
+        "124/224": 1,
+        "132/224": 2,
+        "134/224": 2,
+        "129/224": 1,
+        "122/224": 1,
+        "119/224": 1,
+        "126/224": 1
+      },
+      "failures": [],
+      "started": 24,
+      "verification_count": 12,
+      "verification_sample": [
+        {
+          "verified": true,
+          "result_sha256": "f468a3c2c52bc49f20fcc1ef6dc342119d9eaf7aa6b70ecfac1831024d3fd79c",
+          "parent_sha256": "18c2f4cba1e65365dac465fe4106e4abcba1bcd38dbb3a15410d6e398dcd633a",
+          "seconds": 368.154
+        },
+        {
+          "verified": true,
+          "result_sha256": "5e4c57167366e5776fe8b03fce4c583dc0bc32f73aca3fd383f18dd901b9e387",
+          "parent_sha256": "18c2f4cba1e65365dac465fe4106e4abcba1bcd38dbb3a15410d6e398dcd633a",
+          "seconds": 384.18
+        }
+      ],
+      "disk_free_gib": 26.74,
+      "mem_available_gib": 178.7,
+      "batch_outputs": [
+        {
+          "name": "batch.json",
+          "bytes": 14803
+        },
+        {
+          "name": "matrix.json",
+          "bytes": 1046
+        }
+      ]
+    }
+  }
+}

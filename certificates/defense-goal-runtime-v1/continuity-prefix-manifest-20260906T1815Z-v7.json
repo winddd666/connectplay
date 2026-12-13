@@ -1,0 +1,3184 @@
+{
+  "boundary": "This manifest authenticates completed prefixes. It does not claim that running audits or the global G7 objective are complete.",
+  "full404_minimization_prefix": {
+    "contiguous": true,
+    "count": 369,
+    "index_range": [
+      0,
+      368
+    ],
+    "items": [
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-000.json.gz",
+        "sha256": "4dec0fe0fd60c3b43bf5b310e421d151e97b4f4cdb83eeb1628bbaa29c251987",
+        "size_bytes": 452
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-001.json.gz",
+        "sha256": "ac9643b8ebd68a30fc7269613ef7ef6fa5c952a7c692baf9ad8f43430a2219e7",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-002.json.gz",
+        "sha256": "300afe587c05a6160d54cddd16b8b9ee5590abe6e3049c09bba24a08f18d9fcb",
+        "size_bytes": 455
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-003.json.gz",
+        "sha256": "2e15a702a01c73b91419379bd10ab095f9bda71bfc5df71aaff0d69e8303aef9",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-004.json.gz",
+        "sha256": "b04c50f0523da83b8ffe113ced4edfec431acc961e3ef0f3a6820a01822916c3",
+        "size_bytes": 461
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-005.json.gz",
+        "sha256": "9f22b823c30f8fd47082acff7613aff70a5463adbe6c80fff051e5a5d5a36bf6",
+        "size_bytes": 459
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-006.json.gz",
+        "sha256": "ee9b3ec07844b58b8ec320b6c7a8d13775208bc4f54c3eb6a2af3c9728f3536e",
+        "size_bytes": 459
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-007.json.gz",
+        "sha256": "7ece66945183a6dc11f883f14e8b02b3eccb38c183523785efdd9688bab645ce",
+        "size_bytes": 459
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-008.json.gz",
+        "sha256": "1788cbb1276686326e2bceaf0d851a6b2b9839a2942a6731893cefe9c46c1b0e",
+        "size_bytes": 461
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-009.json.gz",
+        "sha256": "b3f7d041455c4fd9e14246dd9aeefb9075fbd0613ab6fbc5ac1ebfcdbc8be249",
+        "size_bytes": 458
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-010.json.gz",
+        "sha256": "e6895730ad5fc5947a6cca8370dc8972eac78bdccf8cac06de4d3b7daeeb9fcd",
+        "size_bytes": 453
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-011.json.gz",
+        "sha256": "4cc8967e03a57ab493e1668a17487deb7e47d1c7bde135f9c2398ed9df174036",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-012.json.gz",
+        "sha256": "135b15ad834d8cc03efafc1f97247f834b0731cdd80b66141173241dc118728c",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-013.json.gz",
+        "sha256": "de104019b634724fe953a971aa0ae336eef94d80c1e067420a2be74e7488fbda",
+        "size_bytes": 460
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-014.json.gz",
+        "sha256": "835b965a9bd97689bde0b399ae31c6e8049b6006178041a0bd753d810d5271e2",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-015.json.gz",
+        "sha256": "64379054ca5b580e820a811f39a555c4c0b801ca295623e214e1f6e3eb09334c",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-016.json.gz",
+        "sha256": "c342a85d3decdc4d8f15ebcfc50056c29d50d297bf42e472d6b1dff2a924fc65",
+        "size_bytes": 460
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-017.json.gz",
+        "sha256": "70d5e667baacfa23e4ef3808da8c02e8b1f1f090c4bdae5f851190f138195ee2",
+        "size_bytes": 460
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-018.json.gz",
+        "sha256": "5b63193bf389d0d7ceedd547a696920df008fcb5c9720fde32f82c52c0463aa1",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-019.json.gz",
+        "sha256": "bd79410a7fdfd976e37f0b2d3b63b29aa731cc54fb4e561ba290104b5adb6984",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-020.json.gz",
+        "sha256": "4c7480a784abb9a33d201827a02c046b9230691bd8ccc943a8822c1f17eb4587",
+        "size_bytes": 456
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-021.json.gz",
+        "sha256": "c1a69ed47ee88a5c9379bc7877912967e74a55b7d4b5f7d6bc75b2f64f30445b",
+        "size_bytes": 457
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-022.json.gz",
+        "sha256": "f2c0e5a83e4cef825d6c9c1447b2317c6b47a9a49216fa5437304e6ca5b1024e",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-023.json.gz",
+        "sha256": "7e04ae2c08383e3f86b282d46c3138407215722feed571a88702736deb8a6d9f",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-024.json.gz",
+        "sha256": "9db4cd5b2d85d5a6aadc819d2018b2719e39534d7b7fbac592c5f234051c85e9",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-025.json.gz",
+        "sha256": "adc6fdb1736302bbec1d8b05979d55984d760fa3d88ff850d13161af4334da2b",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-026.json.gz",
+        "sha256": "6540b741a3b7c8f4739777006520f43c109e3d456eca9d03fc46cf8470a2b698",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-027.json.gz",
+        "sha256": "9236917068b44534fa5b904ac965dca20ead97fd0467a6180f894cbe27c647c9",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-028.json.gz",
+        "sha256": "fb3d4c966d3ba768ad6e394d30991d1f4358632a5b1f708113f440856c76d70c",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-029.json.gz",
+        "sha256": "39299ee6e46133cc6e8b845dd8eee9fd65af660919bf4df704269408ed0b077d",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-030.json.gz",
+        "sha256": "e4293fd24c9e2eb396970874cc5e85642eae8befcc06c2b3fef0a3ea01322f0f",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-031.json.gz",
+        "sha256": "f72d8090e3955dfaa48cc1226da08cadfbd63d8735d9a877457a57d6e6d7d95c",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-032.json.gz",
+        "sha256": "079108d7d9b8dd2b9adcf93ce50dabf63c10480c3188b1749145acd39762730f",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-033.json.gz",
+        "sha256": "0c8a6e58b24e976be37641ac2f1726dc0cf3e7a1884144afb3ca2820b19de705",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-034.json.gz",
+        "sha256": "14e983ce4e8be7ca03ceb7f84e13c95df8a66ba8694f475aadc5db8362c1a950",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-035.json.gz",
+        "sha256": "a157d5bda87bd17b9aaedaa4f1578474d8a193fbf4ba65608bc7f06decb6f3af",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-036.json.gz",
+        "sha256": "430cc473ac7c4027d0da09377ed2a468b0102372e8d89d2b08791f92a4f1a7d4",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-037.json.gz",
+        "sha256": "4b988ba510dc59bdd61291a53c59828a6a5faaf0c7cb2f4a0e4b90627b8d2d24",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-038.json.gz",
+        "sha256": "ad74687eaa93cbee282ea4797eb659c2146b7ee155e1b2497f270615dfacf530",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-039.json.gz",
+        "sha256": "9569f71aff8bfac50ef072407a3d7990f1e8b2b14166b97b3189247c248c3a67",
+        "size_bytes": 462
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-040.json.gz",
+        "sha256": "92178f9d51d16e253fbc96464adcb2a6dd2cff14aba0fa103053626b251773b1",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-041.json.gz",
+        "sha256": "a2802ca483f1d4aa5a17342bba222a3422a7168fe3d86d7a04faca0ccc91cd88",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-042.json.gz",
+        "sha256": "9d8a2d2b4b385429c1328be28c53e099aa6f88fdef117935f84030c4977b78e2",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-043.json.gz",
+        "sha256": "20852f0e46b8db006bef6689701662d7fa3a80839e5fbe7888e7141aca43f019",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-044.json.gz",
+        "sha256": "97f09e0d17bc3d920401ddc7aa60754ec988cf9036b0cbf6c76cca747724ffd2",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-045.json.gz",
+        "sha256": "6589c3252e56d6a87f7d9bb63063dccfc25886669a94151df1e37242ee31c982",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-046.json.gz",
+        "sha256": "b3dd2960d2dd265e521a84e0c6e82afc1302029aa720d02780d35c71e40855f4",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-047.json.gz",
+        "sha256": "432a25013a92efa8155eeec299991f8f2c02bbfb226cfbb9268401a8407fc389",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-048.json.gz",
+        "sha256": "4540927311551cbb589dc43078dfbc4bc60edaa2fe178684c6841a4f4731f66a",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-049.json.gz",
+        "sha256": "28c73afff06699ad676f3b9cf45e9a4ab2e167c32c4fd4b7aa9d63f1eb7dac18",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-050.json.gz",
+        "sha256": "c014a212b064350e6658ad630bc95a1b773d4986df38be39ba591febee3f99ad",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-051.json.gz",
+        "sha256": "cc34f87fe959c23755166ff8b0a1a30211a231d789bcaaa748bfd8b08f1346f4",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-052.json.gz",
+        "sha256": "b65de289df0b9e6f4559d5a88bae4c7ce22132a4b7af453dde851cb89e52b344",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-053.json.gz",
+        "sha256": "99eb7a43662cc2c45d3cc8463eaef84f34dd6b27c21fcd480d08819cb588807e",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-054.json.gz",
+        "sha256": "6adf91a1f57f267eba5c6a847b5698254693b7bbd582203cd4d31ac321f107cd",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-055.json.gz",
+        "sha256": "49a61e38aa83d91e16e4ef980b9081118cd7d78729b25072e7d2fdc1305c4022",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-056.json.gz",
+        "sha256": "5779b4df6901ea09de25eb7119d057fedaba9c81da6e5c83ad39772eb41e8a13",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-057.json.gz",
+        "sha256": "671398b1acbc9d25985dde79e00f51ac50025dc99b87ba2f158c1a83b1ac909f",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-058.json.gz",
+        "sha256": "62cb16365a9fa47661dda556a307c5e3ce9223fe434e723edf7dec2e5934e59d",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-059.json.gz",
+        "sha256": "8ef7463f39845426a3c6d4bc9dc4cdbfb05028cdd188046b6d26b6bf72e62150",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-060.json.gz",
+        "sha256": "e6ab2c797ce0d5423c1daa56ac6f648871dfe2a591a2a167c6eaf550ba377dda",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-061.json.gz",
+        "sha256": "e389da1d1092aa15c834a8067fa3bcd18b6a7a333462c7aea042abafc62c63d6",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-062.json.gz",
+        "sha256": "7f445b8d233c71b41aa2b3b167b91d64d419e017d23e490ecd6817da8179d5c0",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-063.json.gz",
+        "sha256": "c5443a2f40b1f339290c760d70e3287ceffff4b66076b7b4a5ed6bfc2a3eb39a",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-064.json.gz",
+        "sha256": "989890cd7f11cbf3f4ea5230c432ece36b17a879fa57022ce65b91b4fd974665",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-065.json.gz",
+        "sha256": "b7b873c174242680636a44e7eaa2668da959d9697aff46dd22783630f554b7a2",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-066.json.gz",
+        "sha256": "b4f39b9699ba73131d0459fb437186ebe76116a5471aefae72ab782d71875901",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-067.json.gz",
+        "sha256": "8f7246a3c96fe1cf683d8531c9953d8af603cdb323633e292a919daad2da7122",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-068.json.gz",
+        "sha256": "cc5915c6a69ab518e1b2cc26b0e160ee6a34a0e7367ee5933b92f48fdfe2f23b",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-069.json.gz",
+        "sha256": "9baa36589f3e2a2dcf451131beb9cd1c32a343a81115c326d77eb71a83b58a8a",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-070.json.gz",
+        "sha256": "f36ed2c804245168e7c0cd3996ff97a6cb4126ca2916aa560b6347ccb5525268",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-071.json.gz",
+        "sha256": "41f9f01fcb0334d412a378db632151aa071f76bea68060f0b7e4bf32377cecdd",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-072.json.gz",
+        "sha256": "d846b2529e2f9316ad55b4ab6b83edd90484134ac9afe5d578488e84a6eb33a1",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-073.json.gz",
+        "sha256": "b49f2c7ce7d53a1e6a31094c8583d01c3a630be0c6bedb58168abdf091376f07",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-074.json.gz",
+        "sha256": "728dc0df45820764d82e2108b3d44fec6dec392667b21c6c59aae8bff65f7965",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-075.json.gz",
+        "sha256": "bbc23cc0eb78bf08fbf5b41f0dda7240ac931c95641481ea7a69384d628de459",
+        "size_bytes": 478
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-076.json.gz",
+        "sha256": "4dccfeebdf39a72123fd4fdc86fbd253697bc4f5eb78ccc41a81ac72bff11d75",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-077.json.gz",
+        "sha256": "09fafe028a744de91e6e08fa8ca9558ae83b1999362259a99d86af7e9dcd8afa",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-078.json.gz",
+        "sha256": "fcdf9e870082e7c0f3fca06b3a953de6e65576a8683198b92735ff9824a622a7",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-079.json.gz",
+        "sha256": "3e19b762c6e07068b5d9c278933383dc218a668fa90d4d7fde16303ed122af3a",
+        "size_bytes": 470
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-080.json.gz",
+        "sha256": "6c760cb6e1a62f12f55e96a87d459f2fb635fc8cbb3ecaa56ca73d7d6aa4a690",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-081.json.gz",
+        "sha256": "a68908e1aa63710137ca0b677387fca97dd2b73c231bdeef1f14b7734dd57156",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-082.json.gz",
+        "sha256": "7f144377e775295ff3fcd05e68ba33a0f0752dfccd1d28eeb5b8c657ed1d51f5",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-083.json.gz",
+        "sha256": "a05f6c516b562a9ce67fef5be96609e579166c3a041fc470fa0446a53ad4e786",
+        "size_bytes": 477
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-084.json.gz",
+        "sha256": "c405f47d24b196865c816e2aa71f1ebcbe09b4c67fb5476fd46cacbc00ea2c69",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-085.json.gz",
+        "sha256": "55ceeed1c4d71f6c62302400e1b99591fbeb355dfe940341f17b39f64954f5eb",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-086.json.gz",
+        "sha256": "ce79df7f88f6030d7a2bc6749dc4b1e9ac100f2785e5eddf4d556d36ebf6366a",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-087.json.gz",
+        "sha256": "33724e821db1b50b0275726ed346e7477b5d7730ba85faa8f105b921dbd56cf1",
+        "size_bytes": 477
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-088.json.gz",
+        "sha256": "be0d257f32f4f795666d048d859abd4acc4db18f9707811826b8629b55f8e7a4",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-089.json.gz",
+        "sha256": "b468536537581d72c9b6c27b21015bb10aa7a0476bd40dc958e640e3e52a4e42",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-090.json.gz",
+        "sha256": "3c501a77fe35a0adb8097fce176ba3150befaf343c1e7817d0bab9613a894b5a",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-091.json.gz",
+        "sha256": "286d956aa4f2bc3cf3cb1b891b4992f42c6d408a0aa2fa1be6ad07f5f15776ad",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-092.json.gz",
+        "sha256": "eb940f8eeb0c5799ed0e87c56e1aa5621903e8e2c492f9c91fa87377abfe8959",
+        "size_bytes": 479
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-093.json.gz",
+        "sha256": "04052d9effa2b8419896e32a4700dec3f26c0cfd758f3df2ff7b11ce4d73fd19",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-094.json.gz",
+        "sha256": "47ca43a7ceba7cc8f4b1b8360fa7451315286fc6082d74d5f4d5e5feac7b7d18",
+        "size_bytes": 478
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-095.json.gz",
+        "sha256": "574ab18b358618151d7299ec16af773d31518da3a25aa849ab3018e02aae7b7a",
+        "size_bytes": 479
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-096.json.gz",
+        "sha256": "c9c70f8b4908907b8543d87aa23c906dbfc6d0def6225a4772ff4867beaf9f9f",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-097.json.gz",
+        "sha256": "f214c2982c6ef2fe6de2916996da09852594fde0e343a4f2f964ee6ab9ff2115",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-098.json.gz",
+        "sha256": "74c0dc64390d0bc28fb6b686727a9ab899d0dd6e36c718e103a4b8dc610aedaa",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-099.json.gz",
+        "sha256": "8e7fc011c42898f3437ba99004e8f0753c01ac6948b9730f1984379a695323db",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-100.json.gz",
+        "sha256": "e894e5ca508d0d366ccbdba189ced0abb0e858e9c962eb1d3e0d36687e9d564d",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-101.json.gz",
+        "sha256": "6c6607238a1300af0091ea1bf82b333f442b4e5b1094bee35d5ac503a9589282",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-102.json.gz",
+        "sha256": "e4120cf9e7787b8dbf7ac33dd6e2d9cee76431e8ff70ef430fa88e0211e5e2b0",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-103.json.gz",
+        "sha256": "ec27f9264cf320babdaa075bbb84ac181423d13fc558028f54c5a0d47d97fa08",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-104.json.gz",
+        "sha256": "f74efcdedc40bb3f03625ea3f617c7497dc8b07001b35019d7bdac8266185bb3",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-105.json.gz",
+        "sha256": "02c70d0400c08cdaef3660dbc9347846adedbf6a976d9ee19b1707ce8dfe7e2c",
+        "size_bytes": 471
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-106.json.gz",
+        "sha256": "f687e347711438fea2d92fce34bc9be4ed6f31b81bd626ac4c8b316db890e884",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-107.json.gz",
+        "sha256": "e38e73db9492b168319cb3e3adb353e7f363b79318126ab5ca0228ae2a01b619",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-108.json.gz",
+        "sha256": "d9e07c15274a03c93a2dc20d07ad484c68fd450934f1b299f4cfe42a48f06b40",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-109.json.gz",
+        "sha256": "c2bdc305d2afe045c2ee9cf4a2da2340b952b92e0aa9793c8285ccdc2409ee42",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-110.json.gz",
+        "sha256": "d7d590f8f4f85513e217d9fd8506bd92f401478b3f3bb41dd4e4a308cf4092c5",
+        "size_bytes": 473
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-111.json.gz",
+        "sha256": "38be330ac956edb40fa1a0de9244ffde5895400b13ace5ed6004470d0d54665f",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-112.json.gz",
+        "sha256": "3d1ad48ea8e83ca6be95c3713958b091b5f18845e38212b33ace0a0fcbd898da",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-113.json.gz",
+        "sha256": "8baa1c5bc3b30f0855fc6bd8f69520a8b7118da3c379f4e25d0dd88d9385173c",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-114.json.gz",
+        "sha256": "84002658ae88bb33bc4cea5cf4b95e780e4e61e44c46afe00ae0f6ec326a0de4",
+        "size_bytes": 477
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-115.json.gz",
+        "sha256": "4e754097ab1d1c1c22230211156285386b3dd08df86751d15492a938aa1bdbb1",
+        "size_bytes": 475
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-116.json.gz",
+        "sha256": "daebced2c3cc4e51318eaaf398bdfb7b1c191aad3c0284ab4b9cef98578c7ed4",
+        "size_bytes": 474
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-117.json.gz",
+        "sha256": "b9092e59d096f64860097e5dd38a8a6af6f6aaa2ff2d89d5628f94191fbac064",
+        "size_bytes": 476
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-118.json.gz",
+        "sha256": "255cd091170ccea457dd1779ca5147107631dc3cc4fbcf8dc0f0c701d83b9a35",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-119.json.gz",
+        "sha256": "4dd612c41bb063fa9fef24b843e4c57912fbd241161df7fd7cc528e0b818d6c6",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-120.json.gz",
+        "sha256": "b77d96b913c1eb8f1a9ab420861a853c2807cc699c5bbfd1e8eca926e91af420",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-121.json.gz",
+        "sha256": "ddcf84fc87575d8dfda8de8173f91c92bf5d6b2ae77bbdcef3a37cd450060416",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-122.json.gz",
+        "sha256": "cb040d1569f25fe45182beea065507f4dfd1d865b9afa20fa6f8313344c44763",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-123.json.gz",
+        "sha256": "0b5a3c5f1e57e793efcbdf9adbf0a2698ee836c6780ac045f68d4e153410a148",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-124.json.gz",
+        "sha256": "46c2ad578d33b0ab62464eea5fdc9ae372f8ba34c5a80cc3ad28917e4e95b239",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-125.json.gz",
+        "sha256": "5d55277af06c2ce2fffc6d239f42bd1e38769f36dc50754dd43f3b48de03be19",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-126.json.gz",
+        "sha256": "58e7578212e2b23c57e778fadb82f84a3187f7b15ba31f67b29c0d6183b92e9c",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-127.json.gz",
+        "sha256": "637c4c87bd507a78c0b6154f021614c889985df091740fa6acf5af0c31ac07b1",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-128.json.gz",
+        "sha256": "f39a9ddfed4502611f6d187463312c262a31dfff85e63b13896fd487dedea287",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-129.json.gz",
+        "sha256": "088e780eea6b0f1970529f43db733dec1f69c1a7e1fa44339c32a2aaeda35497",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-130.json.gz",
+        "sha256": "19938b364058ce6de8c6b219c34cd82db6551131ff10e5fdb54501b2986f1b62",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-131.json.gz",
+        "sha256": "cf7099ff23018b38e61a42a1f0e624b408f95fe77c0df29d2c0d3679917307f4",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-132.json.gz",
+        "sha256": "12968aa832eebc1260972308e4b50852c16ca6e1736089f29d7720b8f4ea70ae",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-133.json.gz",
+        "sha256": "cfa5922115692978c36df4acef7a9bc13deca89cfc5c47f1d840f5f258d2c1d3",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-134.json.gz",
+        "sha256": "d7a7c7134bf618fcf5acd7c306834e51c5861f0930d1d202ad4ea3286044cbe1",
+        "size_bytes": 465
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-135.json.gz",
+        "sha256": "d06873476b4c096e8f46d10f0623402f6a50c3952ace0db31e2e3ea94a95df05",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-136.json.gz",
+        "sha256": "2e098d6396a359fede9fa4daef206ba754a385aa442ea072ab01a3994c992675",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-137.json.gz",
+        "sha256": "dd1859262c29cdba91478785025767a5dd7ba14095a858c2294babd695fdb9e0",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-138.json.gz",
+        "sha256": "1116bf4e079996f27e9bea309541618be145b4d7dfdd6a0131ed1c2ea84c2303",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-139.json.gz",
+        "sha256": "a9ed52b7e4266b69ff9b45414d754b4b04ff4bcf2e08e0d2ff9874bacfe9ea29",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-140.json.gz",
+        "sha256": "8dbc537c5ec69d72fb096959f1483f274858fd538d1ea35d91cdfbc86b0cf910",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-141.json.gz",
+        "sha256": "10a36ea69dbaa2f51b6f4acfc002e4d823099782bf90d498854f9d5d3f40a866",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-142.json.gz",
+        "sha256": "f1f7fe4c08bcf3f98c8cc9cdbbf90b319c4f5d0acab20ba524d00bd05522aeac",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-143.json.gz",
+        "sha256": "40de8134f453291fb9481471fb88df4c1aa1c1550cc38c678e0b2b6aecad2ce4",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-144.json.gz",
+        "sha256": "c8fffffe6b094659d4baad84a2887d7e7c67974e3a2dba8405c6fb7bfd932fe8",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-145.json.gz",
+        "sha256": "fcb25451618c20d8a932e050cea0831ed63c7f4368756466999fd37827a112d4",
+        "size_bytes": 469
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-146.json.gz",
+        "sha256": "cef445cea90cc00b8fdc1ecf66c1dceefbe4caabf650cddf4712979024b34681",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-147.json.gz",
+        "sha256": "0ac2270ded1f5e44dcf4aa1e0266eb214e61100d4f7088cc48acad412c961a3c",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-148.json.gz",
+        "sha256": "2ba129276878c2af6bac4d6eefd96ca0071008de6cbabab7aeec2eb0498bb751",
+        "size_bytes": 459
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-149.json.gz",
+        "sha256": "82a9b5cc787aa739c3fd752f548454f29ccf8df9f02c7d9cc11244e05dcb3161",
+        "size_bytes": 463
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-150.json.gz",
+        "sha256": "4df99256d46c0ceeebca5e9352612c838c4aeaa4e4871d1d01ad50cf308d800d",
+        "size_bytes": 459
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-151.json.gz",
+        "sha256": "35e468a3752d69d880a864c49fb468f14c51d362fa8b06615aa9714f4ee3fe32",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-152.json.gz",
+        "sha256": "eb3a03c4aa803911487f0c588948100eb689dc9ef7b247c156263596b0ee2fb3",
+        "size_bytes": 466
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-153.json.gz",
+        "sha256": "78f6512fb69892bb37f6fc3ed1f59dd5e87e7fda1a7d8d3a3a1f4daf6dc30fef",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-154.json.gz",
+        "sha256": "fb7b6889e48ef39f06349923c721dbb3366d1fe062a64afb8b052978ab65e241",
+        "size_bytes": 464
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-155.json.gz",
+        "sha256": "de37a2e989438548511c932819b8512bd708dc86d394be754b0c7b2e914fe4b3",
+        "size_bytes": 467
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-156.json.gz",
+        "sha256": "f286b013aa59880701ec86519560f1958b94e54e21eb5831079551fc86ff6333",
+        "size_bytes": 462
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-157.json.gz",
+        "sha256": "a315b0b472cf575b822c20f3b61ff54a376741b41662903ec739de185024c6e3",
+        "size_bytes": 468
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-158.json.gz",
+        "sha256": "c2dcd66fe5627151d4b6e5cd21553c1b1c2afdb5ba721753fc21283c227eedfb",
+        "size_bytes": 472
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-159.json.gz",
+        "sha256": "d82f376f77496413e7bdcf2492aa42bcb4b0f0bfe3a5dd51d5fe035d87137af9",
+        "size_bytes": 457
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-160.json.gz",
+        "sha256": "ec694f6d5f0865b39f5c72d6f0c569fd75494158658aabcedbeeda82b8dfd05e",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-161.json.gz",
+        "sha256": "4c016cf1390b54daaf1063510828797435c1a4dc6f50acea1ee9f7564ef90b1d",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-162.json.gz",
+        "sha256": "acc8b880a17be9536a5893e9a08684200270f73f09520ff5169047af6cf4b11c",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-163.json.gz",
+        "sha256": "a7b9bbe623a37999d76b11549bd4c25d435123fa2c4b891e0aa48df262e423b8",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-164.json.gz",
+        "sha256": "a3f6f139f96fc434dd30073c7f5bcc444ca80e8e73c9ba074e6283a596547709",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-165.json.gz",
+        "sha256": "e03456dd6a81caa5ccf3d1301e5f6a85caf33c4a5f6afbf95c386edc25c959c4",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-166.json.gz",
+        "sha256": "57a7125dd4ab8f9fd2642e21644c447ce63d66be277b648d8b6bdd4b8c98fb40",
+        "size_bytes": 488
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-167.json.gz",
+        "sha256": "77f9fa383b11a65cc634a24ebd8dbf12eacfa3d4b0592d647b3b978e28696a5f",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-168.json.gz",
+        "sha256": "6438438153ec848ba3958330adfe720e29d0757e0c852f5ef311cb1c3e3bc39b",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-169.json.gz",
+        "sha256": "88982ad3f322bf7feb15d40d22fd807f738ca775e24bcfbf72d2771d6c9552ae",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-170.json.gz",
+        "sha256": "c7593645e3ba5c5937f13287c903cdfe5a48a4496a7b53f6cd4a3b986c1492a3",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-171.json.gz",
+        "sha256": "38ba775179b3f56eb7138181cef7774d9c673ee94f867d3f222e88941a211ece",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-172.json.gz",
+        "sha256": "52c5847ea05c18d1d4e1573fa2fae760c06ed8169ae8a47b2dacfda5f201ceaa",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-173.json.gz",
+        "sha256": "a2fc6b6a0f4473df58d508366c9ecf2f9aed11757af3440def2f5708be748fee",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-174.json.gz",
+        "sha256": "3141ff9cf0e16c893eddd347dfbb9d502816463aa388f6abe47fb9f0425d63fd",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-175.json.gz",
+        "sha256": "18891056eb50016ef97c7da0aeb1b0ec8f47adaee9f1a892632ca96f9f5fadcc",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-176.json.gz",
+        "sha256": "c340afb3968ec2a3b8cc1dee793efad12cf301f8c772e511dada1f9ae48e686b",
+        "size_bytes": 493
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-177.json.gz",
+        "sha256": "434d41c97567fdfc78e2bfc584183195cf6474ec3d8ab72b997e427a9c193e16",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-178.json.gz",
+        "sha256": "03302399e9689ae829dffe3f7b998a326606fd85e4eb9d6bf071b1ea8f56ce7a",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-179.json.gz",
+        "sha256": "a5d847fcaf141e23f3bfffbdcf679f032009205615b3f1969638e7d8d5c89a4c",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-180.json.gz",
+        "sha256": "01df8d7707913e1b5c30032dec74df31630ad349ddf4aaa354ec6eb345ee7662",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-181.json.gz",
+        "sha256": "c6789c693e7ff5fa6d6345604ae2a07bc1922d89bd8ad1a76faea75c42db4c1b",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-182.json.gz",
+        "sha256": "180d702bebc8f41640f80ad60c8c2af542a7ea3996d5b5ec6d836174aa1a9250",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-183.json.gz",
+        "sha256": "9f5e4cab6c2e4041028b61cf0db3bcab958e5eb43f136a795f7594c8c9558db8",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-184.json.gz",
+        "sha256": "7d094874963cb0c7a36051884316df955e9df58b18ae86049d3f4415d016215b",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-185.json.gz",
+        "sha256": "cfff1f1c1af2616ff0321df9bafda5ca622f53c3a7f78f93ce8aff21bc990b35",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-186.json.gz",
+        "sha256": "67f1d6501512612204abef3364e4848f958b8397b4b85ef8f492030471a4ac88",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-187.json.gz",
+        "sha256": "6345d5df47a3eedafd2fffdfcf7df3bc2538eb55aba985bc0b7ad9b7ac0efe00",
+        "size_bytes": 507
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-188.json.gz",
+        "sha256": "3c277c02f077573b075327c2754db3cb1fbe56f234072ec7e790c76e870028de",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-189.json.gz",
+        "sha256": "3df65dceca4b30e9b31d8a82c26625962999718408cba89e599acd963e363080",
+        "size_bytes": 488
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-190.json.gz",
+        "sha256": "605b26a29e1ca4ec126685078eca0f134bc3a5def7ff1ef3a853b885ca81692a",
+        "size_bytes": 490
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-191.json.gz",
+        "sha256": "593f47124f5671ab2d125c021f34a4e13708b8a8db039244808ad1840a48fac6",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-192.json.gz",
+        "sha256": "91273a841f80703eb8111bd6ab4e3ac1d73cb78c030731d6e735c0f4424eb696",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-193.json.gz",
+        "sha256": "3b23ecf53e537bcb91816b47647031a7106b6a5347abff3cf76c03f2b66abe3a",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-194.json.gz",
+        "sha256": "aa54bfd35a4a180007a4b206d01719d4ac16d081582fe54284cd4d5c9fe160a3",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-195.json.gz",
+        "sha256": "06bb3fa8966e6e4e4c95dab4136aa9dc5ae1deb7d33fd393dad91ae85ab1fc0c",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-196.json.gz",
+        "sha256": "8664b7690564dc2dcfe0e987b6c2ad0cdb7ccef93fa9f78e2cea0b7af3f60f9f",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-197.json.gz",
+        "sha256": "9c681c2a2c33a14ddd618afe3e4499c68f7bb52f7a7b467fedece3a3174f9363",
+        "size_bytes": 494
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-198.json.gz",
+        "sha256": "273febe4f697060aa1565595fe117459b2786c085e2ab8f0783250efa8a1c7fe",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-199.json.gz",
+        "sha256": "9849e53836ac0def8acda139516dd21b114cea1fcf6951bf9d025a4fdd954b60",
+        "size_bytes": 491
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-200.json.gz",
+        "sha256": "f9f595dd770043cda79b9ff55971ee42167c313008671713b8e60d64df27dfe9",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-201.json.gz",
+        "sha256": "66c78999a7af8e4bcc9511b829308bab4aec7b685ff08201740de824a350c301",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-202.json.gz",
+        "sha256": "c422e4dd9b2bef11ca75de67ac7d683e41e0488a933c0caa2af867a05a4742b5",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-203.json.gz",
+        "sha256": "36d8e6f62e055c64032fb7be9dd1fe28f95a15d63d9467ffeb2364ad0611d50d",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-204.json.gz",
+        "sha256": "8d26131f3d9999d9be6dc2de5046bc6a67f1dc0b4069a40f61fe02977b59e007",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-205.json.gz",
+        "sha256": "284f9ef61e74787182ed96d79a982d90e3f0376e6c72f022eb0084aa600dee9f",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-206.json.gz",
+        "sha256": "13a4f2829f8791b00ba29a0a13d10ee5d62d43d3caef0949f175c24a650b9fba",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-207.json.gz",
+        "sha256": "dfbcbc925c7867eb6845685cac76c7f97fb913d240638b54356b530b22b072d7",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-208.json.gz",
+        "sha256": "0301854cb5e657fa6f5a0eed77ed6df838588fc4ae33dc6090c11c4faa2615f1",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-209.json.gz",
+        "sha256": "f081dcbdf9240d3f4884c89538dc5be5ed52f5677de312f014a87c0491b5ad33",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-210.json.gz",
+        "sha256": "efc62d26b95ae9434b626bd38cc5176b62ff049f38883bdf8a1a6f9a0508559e",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-211.json.gz",
+        "sha256": "99cb740cbaeea3e82f6ce48a7a2060c9e3c9c36596d29a63686254e1bf78a5ba",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-212.json.gz",
+        "sha256": "7ebf3c651607d8b409c76f38862106d1e91bd8047735f316c2cb5e65a6e76850",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-213.json.gz",
+        "sha256": "ce84e4ed8d57b348858d1ed92c384f7a3360bd81042d0ecc66d8bebf48e2880e",
+        "size_bytes": 493
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-214.json.gz",
+        "sha256": "33a62b6d68edf470d6742967742b088041972e1fd23ea67693c2768d0b996dd9",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-215.json.gz",
+        "sha256": "87848298ddccd6781a5eb39da4a4aa1381533fa47d1547ceeac33965e7ec205a",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-216.json.gz",
+        "sha256": "f36bcd7a416648be4db5a02916611038f740ad39bba6c3909e87cd40d013d1f4",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-217.json.gz",
+        "sha256": "5113cfd6cbebed96f240e33083f1b9776a6f81f5ff25c007a7e272c5f118922c",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-218.json.gz",
+        "sha256": "0ca5fb6e030a399f2597fdaf5f682b42c9f4e1c9a1852f5f01c28dd703e20d7f",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-219.json.gz",
+        "sha256": "f92f2019ffa364f211b7839dd8450bf5eadce46005cadb46abda6fba421e3268",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-220.json.gz",
+        "sha256": "a00835c3d60a9aa9e7ec5840d44011ddf78ce755385aed0f07d95d13fd5e96f0",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-221.json.gz",
+        "sha256": "71a41d715e64598d08569b25758ab7404d883b4af041c6b854ab3910b8feafa4",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-222.json.gz",
+        "sha256": "b617c3bbf97bb31666eb8f8fbd37977ab04a36a014bcde5ccf4cb732bf5c8b40",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-223.json.gz",
+        "sha256": "ec6195c2903919fe203cb14a7ee546b44e0c3ca34bec5a6d72de368376437745",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-224.json.gz",
+        "sha256": "b386526f142fe991c204bd73c632c3e006702d7735f6f6f1363b27cf1b5de3f4",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-225.json.gz",
+        "sha256": "4771501f215cb665602c61331a40b73dbeb961350b9a39fe92cb568a3ef66986",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-226.json.gz",
+        "sha256": "52ab850ee9c7614afa18e76d0aebf8abdb7805217a24515c6e3b920d0369130a",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-227.json.gz",
+        "sha256": "668637dd207683010af0f9154fd8167cdb67206497e20c562b733a89cf83087f",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-228.json.gz",
+        "sha256": "d8ec753c545530163fd6705f8141d2b18c7f203517ec13f01dcba1f9fffc7a1d",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-229.json.gz",
+        "sha256": "9763c908f55370496518e4b6bb5f2a6ed5f27981ffcdcd5057512cad20734fb2",
+        "size_bytes": 493
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-230.json.gz",
+        "sha256": "b7409823e8db9608635ac5279610a1073b60277ee474e9a27a6fec80ca8d93df",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-231.json.gz",
+        "sha256": "83c31df71e44beb5bf1623890a3c261f55d886db2cb1d301577fefb668fedd5b",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-232.json.gz",
+        "sha256": "19dcce5af156b6945159fd6bcd2efb2286554fe954a20cf68b8bc916fcc03fad",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-233.json.gz",
+        "sha256": "b00747162f82ecc83f2ebdfc9a43af7d7e989036738e329243d5443d7e06dce1",
+        "size_bytes": 492
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-234.json.gz",
+        "sha256": "9e74cde1b4eff62ea3465df140908c5b3387b6e6fa2246c5e5a96d66b1dd83aa",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-235.json.gz",
+        "sha256": "b8fe15ca3dcc5899d46a1f5ea3a4a1a088327dcbb061b04aadf94dbd9fad5399",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-236.json.gz",
+        "sha256": "f66488e2b5d964abfe89e446c62693c26d184a9ccf61d8764926636846f09512",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-237.json.gz",
+        "sha256": "a78f72ff414f517a2f5a09e0c1646ee4856337becd299bb5be40f8f41d2d23a8",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-238.json.gz",
+        "sha256": "e469c4eeb913ec978f26bf18aa5cb8e73955c1985cb5ec00da4c5f11cf058d7f",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-239.json.gz",
+        "sha256": "61db25316c7248227a3015fba1aaca527a63b1e5bc9fe616abca0742dd06de75",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-240.json.gz",
+        "sha256": "08ec88fd8522c0d3d4b9d20b7b248896f71a14440c21577632f7af8351422e48",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-241.json.gz",
+        "sha256": "9caa6298d7b4ad1a169598857b80baa44ecfad44c7198b9909bb3b191adec204",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-242.json.gz",
+        "sha256": "5cdf6734364a45de92272a7531bb3706cd2868f2cce88472d54bce06dc2707a2",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-243.json.gz",
+        "sha256": "caa28332d460d9b95f7debc00f82f3793f1e52df26417282d2f2f8431043c16b",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-244.json.gz",
+        "sha256": "c2826f690a62cd201b4287847b793a6a8263bfef8bb1898012266ebd189c952e",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-245.json.gz",
+        "sha256": "7aa38596d850b67dabc71021ef1b195e58963befa8449d93d4942b54b638da74",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-246.json.gz",
+        "sha256": "4c6d04bb571bd432610ce0a5bc0a29fbf6d9b1f829a894ba48e2dc0831b8d2f6",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-247.json.gz",
+        "sha256": "da56eef2ad43a99999fe8f194803905207df56bedfe6dcecd06e1287734d7573",
+        "size_bytes": 507
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-248.json.gz",
+        "sha256": "6e75ccc06687996d30c0bb81de2f718ca7f7763e21ece4aacdd9c320f3a07ab7",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-249.json.gz",
+        "sha256": "96ab5a5891566c38828efee9e03c600bcc8f7e7a4d853b708b4fdef36eb4d8c4",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-250.json.gz",
+        "sha256": "769422b6b2e52eec1ff8432eed53c75f7db17e516f72a4d7bf7746d31a6d1c38",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-251.json.gz",
+        "sha256": "dc576b952e22f2f6839279887326ccbc681b76584a2a3d0d2a069cc5cb167079",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-252.json.gz",
+        "sha256": "c4dacda3ddaf741ad2bf8808fe491ad24ea8a26a31ed9564e622e8d533b2fc1e",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-253.json.gz",
+        "sha256": "67a1ed023d8320c462f8584b44448e6660fb7cfe10dc4ba68993b19b5bafb41b",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-254.json.gz",
+        "sha256": "a0bb044550b5241bb5b92f3f31b0e1d6550d668bb7c17280d620c124ae2ca73c",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-255.json.gz",
+        "sha256": "c27ebf4ce7bd01e85a629edb75c0f9561ead2de429a95486466c32fd5deb9b45",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-256.json.gz",
+        "sha256": "c2c2230dcf140d427a88d37fc63b119ff7574cda150c23f1044f31642b97d0ad",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-257.json.gz",
+        "sha256": "1f0971ec34f16e51c470583aeb77400477ff86ecc39f57c4ee4c2cc314d1606b",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-258.json.gz",
+        "sha256": "c418266dde37a637dad7a858ac811f21ebb35fc0a7169af95f7046715b13769a",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-259.json.gz",
+        "sha256": "31b253ba395191edd5a3719e2b01dc65bd138f8c3c31ca33c1a8846e188e8203",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-260.json.gz",
+        "sha256": "f440af6baaacd0036265c18c78cfc89d4dbb0c78a08877f95405cac722e80176",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-261.json.gz",
+        "sha256": "06344f5474709125caddf60255716835a28fb22e05ce46fbf8192f2facd7fecc",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-262.json.gz",
+        "sha256": "c71842d670eee6108040f7e1eed585ed2d41c26d8b78f4175a390401b0b8d2ff",
+        "size_bytes": 509
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-263.json.gz",
+        "sha256": "dcee5107d8d6ee2ae13fb7a7e78ab8acdfeb71ccd91bf60685ffb4ab4a529215",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-264.json.gz",
+        "sha256": "9c2abda9d085468a5cddef96ec336b45b26ba372127a76ebefcb05074ea77c25",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-265.json.gz",
+        "sha256": "58acfe4097109f147b4201c954c3ddeb5f090502bef871cb2c48474a8e493704",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-266.json.gz",
+        "sha256": "83e223bb467211ae3686e749d03b8e3b5df6f3be75b454fc7c894d7a03952ed9",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-267.json.gz",
+        "sha256": "fb3c955e4c79a540c3e70a206a318993fed4d810bcdd0b69a7d3e5eda118314e",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-268.json.gz",
+        "sha256": "f346f6a315d528203c4cd0aa6478b6afb201cfe208b49735c943b3c9a261f6df",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-269.json.gz",
+        "sha256": "0019b52eabb5edc8ebd0dd08c9b29438e0559050f271cade0917def659ce9939",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-270.json.gz",
+        "sha256": "47b3b95333ff1984228a9f217f10f8f3c608ca1e4c4986211b76c011ab3c7b6d",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-271.json.gz",
+        "sha256": "61c4fce5a5bdc7156b4860e7a31eb2c8700239850227add14865534ab603ccba",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-272.json.gz",
+        "sha256": "66dc57bc5bac446bea028c76f023739977e24d333577ee8f37eb50e8a5784d05",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-273.json.gz",
+        "sha256": "da856072adf2169a27659d36bcb595fd3e063e2c5e4adf3e3922ed2209376f08",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-274.json.gz",
+        "sha256": "3f078ff8437d277796ca2d1ef8fbaa9e75df3c31e727474a8d5bf746e4db84a5",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-275.json.gz",
+        "sha256": "7e9196bb15862393bf10c1929f8add6606db04860a8a6447989904788dad63b2",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-276.json.gz",
+        "sha256": "93fc8b4e97a4234575515cf0f3e2a5132d1ba7de50a21c0d0ad4c8eae4a862a9",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-277.json.gz",
+        "sha256": "cb4f7d42aba28ebdca79015a6e8a51e146e50904f67b1acf6be600f25402f941",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-278.json.gz",
+        "sha256": "693e8981cda48c8b9d0c838f666a2b5f4cda667a7972a5b118b5c3e65d3e1c05",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-279.json.gz",
+        "sha256": "2b8b7a8d45a1cd4e4f70147820bc401891016eaebf28256400c5cbeed4834c9b",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-280.json.gz",
+        "sha256": "fb1eedf21d2b4d1597e7cc583ca60ea956180bd8a94d77f0e3fb3abb6f543573",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-281.json.gz",
+        "sha256": "b639c599a382b6d6a6017223dd8e66aadad604b4d283ab300eda4c69b83138ce",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-282.json.gz",
+        "sha256": "ba6d6ee8e11286f726bbbe7dff11ea1e3a1f1947ece77372f0bdc2f4e5921b21",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-283.json.gz",
+        "sha256": "5b930c9b1daa9104475217965d84362de27b0ad82e85f071cb1027f3782ba5e1",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-284.json.gz",
+        "sha256": "788948b424396e0b42d9128e7ba4f95b53603f5064aad506a9ce4948d06bbadf",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-285.json.gz",
+        "sha256": "0b04fdfdc5ae31e80cbc10019c000f18d2128bfa0f7cde5b24c29cdd40314dbe",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-286.json.gz",
+        "sha256": "95b09685f60fb20a53762aebdb7f1e1e9428727356e44a9f8ace4e74ab918c7e",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-287.json.gz",
+        "sha256": "a9e30f5832ca8d1a974388b8bdf7c759e68383f45fc955fa7d75980932ad50d8",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-288.json.gz",
+        "sha256": "fcf47990c99e6592ba690bf53f42552b2f178167eeb9f7ea85a3e0b7a373f726",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-289.json.gz",
+        "sha256": "4b29f3d50e060c8d399f9aabc0dd020f124e3fbeee2c2bc9a722d982d73e7e6a",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-290.json.gz",
+        "sha256": "731f4ab4a99790b919fb9ac300a05244187ed1d369c0264a11b9b03a68771bdb",
+        "size_bytes": 508
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-291.json.gz",
+        "sha256": "d39b39e7c595e7368385790955106495293b2d1df83e816828a0aedd7c5fbb02",
+        "size_bytes": 508
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-292.json.gz",
+        "sha256": "3edf16cbdeddb7253ef172a1fa3d80c3a016a0409d7cb0a687e108463bf4af27",
+        "size_bytes": 509
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-293.json.gz",
+        "sha256": "305d5116ca14e4c0564ae8fa447f4a491a7c11dfe53fb088f88257de74057580",
+        "size_bytes": 507
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-294.json.gz",
+        "sha256": "e7926221fadb6f153fee672e69a3705d5d3768b408501a2c4e0e2218e4c9ea07",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-295.json.gz",
+        "sha256": "6a09d56fcd8fd8b8d6db455079d3d1527d34b49a1062c07402c9713f4cc261d3",
+        "size_bytes": 508
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-296.json.gz",
+        "sha256": "94116e76540dafc46329856cb2bda2b6035c2422fbfab9b29ae2b58cb2dfa8f0",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-297.json.gz",
+        "sha256": "fdaae4a3b64bed5b3fb6cfb5da6f2b139ddf67731fe552faab74b1e983c8518e",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-298.json.gz",
+        "sha256": "20031338221c6be90458f7470294e22a38c5abae704492aa12a89c8416dfdcd6",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-299.json.gz",
+        "sha256": "a3f1b94849d5abbb932fba3a4cf3879605b192b6158442058e493ead04b38613",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-300.json.gz",
+        "sha256": "880b31a79c1bc6bae9ff6ab1031c715ef590bd88ee89bb887d22cb05a3559efe",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-301.json.gz",
+        "sha256": "75a59da9c3939b1637a7269125ceda7dc85e42b5b4fd3950269816e4e8f6fdae",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-302.json.gz",
+        "sha256": "f3c1512c13094eb154227cbabfd74b6578e8ed34d96c99d2a5a42f74368074f0",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-303.json.gz",
+        "sha256": "75d4736b9546e653f77d86f0b9701661c3a2a9235ff3e81831ab45505e16f73c",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-304.json.gz",
+        "sha256": "da6560eeefb68f2106394e1153f8405348d4833b78ad98299cdd73a0b423d4b8",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-305.json.gz",
+        "sha256": "71fed8e1e283181686aed3438971c941846204a3c178f94832e7a4faf6d86c25",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-306.json.gz",
+        "sha256": "130dff8eda99e84e4d0d7ef006e437f336cd9499ee088106db1b77b4dc01449e",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-307.json.gz",
+        "sha256": "aea6c6dbdafab6e79a1fdc2d538932b9e3265193df8f02c154c15af4d6bff24a",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-308.json.gz",
+        "sha256": "84de9a18c35dfa8c171acf53c988015befce5a213271d793b56cf2a57d6656c1",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-309.json.gz",
+        "sha256": "37482f116122abb41d25b8c3d7c1038a34609331af3091915fd7cc354ea3d3cf",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-310.json.gz",
+        "sha256": "b463b6c0b8e5e1b8bb7e7d24f6bfe241175cd5e0f42767dc6577616ca4289713",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-311.json.gz",
+        "sha256": "0f0d5635482536eb992f310f4da2f2063922f4957d465b1b0aea182bb20f4293",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-312.json.gz",
+        "sha256": "38c92f2eb8229befbdd9d0c74a4c5d3be0b030f9c8cac58882f2c6ef5a603b65",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-313.json.gz",
+        "sha256": "10e04798fb903d581cff88bb81a0c0a576ff987897f9c8036508bcff6043d4ac",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-314.json.gz",
+        "sha256": "cacb1d788b69e7a07741d56dfef9735167d57c9d309a8a9a7fcfd267501b6499",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-315.json.gz",
+        "sha256": "094e87f827f5b95816fb52e869f8ffe284d6457d36c9c215652924b7689db600",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-316.json.gz",
+        "sha256": "f76049988f72e2dc8b5461acbb5c01686ca41ebde0437354e06ac9673549dd29",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-317.json.gz",
+        "sha256": "a1dcd3f504303f248c49860484d23fca759f3de1bd7a7e64c4189006146b76ae",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-318.json.gz",
+        "sha256": "2ae6ea24378b4490e2aa950d844571e5d0ea07a8a8dc1c28991817f0e4266483",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-319.json.gz",
+        "sha256": "a346056bc3259b54489f29e2e5668419c72dfc84d83dc7190174c31fcfe19405",
+        "size_bytes": 507
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-320.json.gz",
+        "sha256": "d73f883836827e6fc447cac3363123612a7220ba148fb41cfe7a78406b956a19",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-321.json.gz",
+        "sha256": "25bc899d961d28df6184cd02ccebb5d95f037c145ad87a8d581318f95f5d331f",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-322.json.gz",
+        "sha256": "45a0bc4865359d0f4fd30cfa9d934565cbbaa1fdba39804fc2efc0eaf51506d2",
+        "size_bytes": 508
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-323.json.gz",
+        "sha256": "ae92783b3ac6ac794af3007b3006393e2fabae3104f88a42f15fd9e82b063cca",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-324.json.gz",
+        "sha256": "5c7ea0977380b07777ad0b6a1dd7b0885bafc49a5e995623660393792f1dc201",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-325.json.gz",
+        "sha256": "994a2483cd382baf39b36417e2c66604c6ba772e5ec8bda659c32ba4ae026304",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-326.json.gz",
+        "sha256": "4d135b3c6a3c8744742039b75d6cadc096f46ad2740c4cd70eed0711011a756d",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-327.json.gz",
+        "sha256": "1d223daa6f11876c8b864164bb9be0800c1cd4e148bf517535df95c5131227cc",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-328.json.gz",
+        "sha256": "7ab63cf40a7c2457af3b45161f02dcdf3efed290e3b8e28897d28930c172387b",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-329.json.gz",
+        "sha256": "e22a5ebfbf01b4bf6d71980608cd78b395f1747912b0e36e5fc2caa24d4f024b",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-330.json.gz",
+        "sha256": "3f2c2d5fe8b7380b9cd2798285999357290291cde5ea9fcd0016e49ef314a931",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-331.json.gz",
+        "sha256": "88205bd1349637d72314d6e1c0e23a7e698458b2d5f6f5d8d44efdf8e56faaff",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-332.json.gz",
+        "sha256": "98b58ddbd7b8b65e80872c957eccf71204ce2e0e68a14a976653ee7f77630159",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-333.json.gz",
+        "sha256": "d262847619ae66764b98638bc1ca70411c2f4f85b962dbfd97fbb38d7ae3b398",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-334.json.gz",
+        "sha256": "271c55a4dd16320af9b2bcbd0a9a5b7440fb103702c910a767d0128ddb3aa14e",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-335.json.gz",
+        "sha256": "eaaac2b04f6e369a9c8537ba09bece3c6095735aeadd3bf1f97711de77d006ef",
+        "size_bytes": 495
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-336.json.gz",
+        "sha256": "af0c80163629331f66f290804422292632df647a805e8d4ea11fe5bb3d694fd3",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-337.json.gz",
+        "sha256": "4b9b7271625cd2233fd14c4c052d30edfc3265e516b92f22f51705ffca379be8",
+        "size_bytes": 508
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-338.json.gz",
+        "sha256": "ad727609f97599b1ccfc655662e63ab9276978fb06e039ab46f6a66dc0535632",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-339.json.gz",
+        "sha256": "593f309138f1c51c1bc69fba859169dbbc2d043047228c0d3eddfd122c24a82d",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-340.json.gz",
+        "sha256": "baab272dfe7dbf2b2bdc745664bf72bb3b0eeb4a39437d0212cc662e3c2e6012",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-341.json.gz",
+        "sha256": "ec54d552eb705ae84ea81e223404ae9cd0d2dd4ad28c9df8325305ea63068f62",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-342.json.gz",
+        "sha256": "1a4edc46a6c9bace5b325ccc3e0a40ae802a42a8e91dbdc714a8b709cce6365d",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-343.json.gz",
+        "sha256": "cc5fb7f3a560998acd7ce9fedc55d22bca2c2c60b426db643f4643d5dabaf1a6",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-344.json.gz",
+        "sha256": "1bf64bd3606c14650bc34fd818968a4035fd2912b87cbfdcadf0333654c88a7e",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-345.json.gz",
+        "sha256": "af9ea6f3fbf4d498869d38ccabc03b2f75d66d0b4f40d7e74855c0af6b840f1f",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-346.json.gz",
+        "sha256": "d96804182f8350a7febec6714000d8bebe230ff29602933cf9c756bcae20870e",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-347.json.gz",
+        "sha256": "d24e158d8088471c35e17d653d0fae68c067163d2af9803092573f54c03668bf",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-348.json.gz",
+        "sha256": "1730e84b3df798a42f954f2b950c458ab5374ec62fc6ab1044fa136d10965723",
+        "size_bytes": 504
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-349.json.gz",
+        "sha256": "4d2061b5f9840388a3c06b655bb5e09db453f197b6b7ee445654605c98139f53",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-350.json.gz",
+        "sha256": "53c3bd999ee6ac50da6b5b1919abf3b61e494a9e9d9d36687e9fa9d2ebdd0269",
+        "size_bytes": 497
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-351.json.gz",
+        "sha256": "eae289650172cd330e5ed4fd6b098309daf97561ad26dec03c85ceccea1f1069",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-352.json.gz",
+        "sha256": "d41cfb751872b51eb0c41da8e880c89fa229fec601c18ce423c2f39d0fb76b8c",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-353.json.gz",
+        "sha256": "ffce6af7e54d3b2d8892f54eb6c1857ca758315bcdd93c33f6b33f5d747ad1c7",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-354.json.gz",
+        "sha256": "097aea00157850391cc699df754bbd8236bf07cc22f4a952761d00dd3e36f767",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-355.json.gz",
+        "sha256": "fa3d19ebd274ed9f79d5e35279299a68fe52b3fd2d0f2f3b127e5774bdd80e9e",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-356.json.gz",
+        "sha256": "08cd8fa378cd74f33f37b71ee7fe295f805d6f5725e242a8c810d8614c357d16",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-357.json.gz",
+        "sha256": "412a1ca49873fcfb1bacde1d724765e51c20d2e5abe3b0b59c8c83fe17107f49",
+        "size_bytes": 502
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-358.json.gz",
+        "sha256": "94df968b6638aebeeaa88b2d09f4ade546ce189ec233981e076a127634dfe569",
+        "size_bytes": 505
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-359.json.gz",
+        "sha256": "986bf1fbdbaa5850cc229373be933df3bd600fea4a39d9a6f8935275b23f7709",
+        "size_bytes": 501
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-360.json.gz",
+        "sha256": "455708328021bb26f89089e0eee63f62adf8ba9e5388369c10dc155f89b37f40",
+        "size_bytes": 496
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-361.json.gz",
+        "sha256": "96e003d7b01de8e69949720fbfe3a35e328baf8ab17db437c869a672aa68066e",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-362.json.gz",
+        "sha256": "53bce0e2dcf2818a9d5febea09fcc51e8323bbbf1efd327516ab527b0eef9a8b",
+        "size_bytes": 503
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-363.json.gz",
+        "sha256": "fecb11b8818a222a9233c524795eb59b6a19cf82907c557646c72e3b1d7497d1",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-364.json.gz",
+        "sha256": "f52252ec81c54c55a2ee4fe8c6f6ff0beae3c7957369f4df706c09231de06711",
+        "size_bytes": 499
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-365.json.gz",
+        "sha256": "daea61fc657890aea52097098b8c81c7d45478807b048519689fca30539bd5c9",
+        "size_bytes": 498
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-366.json.gz",
+        "sha256": "afe4bf6524b1b09f0a23246a6b1fd67efa73e74078fd439dc050a6c6a5a2011d",
+        "size_bytes": 506
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-367.json.gz",
+        "sha256": "54ebf678f0f68c196505f999460c9445cbd5877e4add3b16f8a1b0a2cd9ce4f1",
+        "size_bytes": 500
+      },
+      {
+        "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/checkpoints/minimization/minimize-368.json.gz",
+        "sha256": "42bc582ced95bb876202c249dbed7fd49f859a3685bb2dbca52f47722c047aab",
+        "size_bytes": 499
+      }
+    ]
+  },
+  "full785_committed_triplets": {
+    "contiguous": true,
+    "count": 68,
+    "index_range": [
+      0,
+      67
+    ],
+    "items": [
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/000.json",
+          "sha256": "026fc50ab51a74be7cba4771f749391b2b6b1b13947cb80da9eff4d8be4536c7",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/000.json",
+          "sha256": "5ac60d762cad66d1b3d3b372f48fab737524c878363d0b0ffa9aa200848644fd",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/000.json.gz",
+          "sha256": "b917c856f018b22e8300ecf78816d63f1cd1ccf6da7b35c8b8b52ecdb098770d",
+          "size_bytes": 1119
+        },
+        "task_index": 0
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/001.json",
+          "sha256": "ea22b874fdcf8675b8c5daa6ec1562536f0a4cb3417bd06306fcb4fa79debcb3",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/001.json",
+          "sha256": "dce1680bca0b7a954ef535ef676a6685bb74e18f7b201e790460d4c25b365125",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/001.json.gz",
+          "sha256": "8e267e9d05d409884201c80ffbd638cd67fa9704afcde6d9f9ef22d2c73e1ccd",
+          "size_bytes": 1240
+        },
+        "task_index": 1
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/002.json",
+          "sha256": "24d9127987a8fddcbe8db60149d11124b556a8fd5c8db9acc71f9a5d113e4c8c",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/002.json",
+          "sha256": "1fb1e4c3f60297476c159ca7e2b756c7ec88d87149f38df13e1c945abaa3d8d0",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/002.json.gz",
+          "sha256": "b5825b43667d138ea81ca43bda4652d8c260ff97d98ef91bd64a42813a5ae2a3",
+          "size_bytes": 1208
+        },
+        "task_index": 2
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/003.json",
+          "sha256": "5aacdbf5a6d1c743e6c672924b089c0651ee1e2fa9b46ac1742a45f3a7e1916a",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/003.json",
+          "sha256": "2044d40f2c1c1fe5424c31ceca561e403eed87046e94c9ff03f2f10d6e49b295",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/003.json.gz",
+          "sha256": "edcc2d52ff4f6da9bb919887358d1000545cc84d877cbfe956dd9d43ded50681",
+          "size_bytes": 1244
+        },
+        "task_index": 3
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/004.json",
+          "sha256": "7f81448b83d4c7da0a3591143882b180ac60769e84a5897978a8a611b4e556af",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/004.json",
+          "sha256": "38d9cae00d0671b489abd9ccba5ad4c8ed770b505eeb1e0f7415b110bfc30565",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/004.json.gz",
+          "sha256": "3aa42d5191c16d66ccf3c613af5a2bce6c18c731838a810d764b21b0116c0b08",
+          "size_bytes": 1213
+        },
+        "task_index": 4
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/005.json",
+          "sha256": "e27df8b8f25d00d81e20dc54dcadb70de4eed28d6037b4feb26f79d7766432f0",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/005.json",
+          "sha256": "930cd76cbdae345fcf0d8f2c4e4fac74461d08bf64635e92139489406af98fa9",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/005.json.gz",
+          "sha256": "518fa608dac00e06546f8d8e1601b48c98b4dbe393050650b3bcfe08d10bc784",
+          "size_bytes": 1301
+        },
+        "task_index": 5
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/006.json",
+          "sha256": "c73e2eed38990e997864e26dc866f130bf18bfc47cfb40877036c60f0f3b7320",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/006.json",
+          "sha256": "0320cfe3ece9789397f9a7f66724a513de4822f5b055991d19532636966cfecb",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/006.json.gz",
+          "sha256": "284763d124f87dfb795f70411921f40fcd183a178d3a621ce3fd1054b10c58e1",
+          "size_bytes": 1265
+        },
+        "task_index": 6
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/007.json",
+          "sha256": "048aac0958f8f5701a2c43c5270d2862954078eece4cd4f0bba4963746f68553",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/007.json",
+          "sha256": "99ec416f9b6f0856ec713f58c0679dd0c5f943782017713434e6a38747cb0e3e",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/007.json.gz",
+          "sha256": "528cb303ef00623a82fdb2b7bbef9ae6dad861d1c43f59a32ea3c6a0ed1a721f",
+          "size_bytes": 1150
+        },
+        "task_index": 7
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/008.json",
+          "sha256": "0b99c37238dca3ae0a9251be6a99a17514bf42c44fe0d354490fdfad2089f100",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/008.json",
+          "sha256": "191cf3a92ee35079ed67bdc3a68c95f589dcc2917939b8f62676c6c3815f970d",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/008.json.gz",
+          "sha256": "92f9b42f471bc84fa7104ecb1b7c46894c5eb489d6233664d1b19243da35cb0d",
+          "size_bytes": 1247
+        },
+        "task_index": 8
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/009.json",
+          "sha256": "fa83d439306d053603aebb721759c983ff894e380a28e96ad80643d33300eecf",
+          "size_bytes": 856
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/009.json",
+          "sha256": "10dff81d40b87706c9ef4917dfcd587d2f7f5de38a6e657a252362efeba1cdc2",
+          "size_bytes": 319
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/009.json.gz",
+          "sha256": "6c003a4a84d36bdbe7ea28159909e65cef4b2f1529244160239177954e9b752c",
+          "size_bytes": 1290
+        },
+        "task_index": 9
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/010.json",
+          "sha256": "465e394b4c32612ffd02bdbe08293665bd9bc6dc28efc3109e3d60e0297d09a9",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/010.json",
+          "sha256": "32a49be6a3dacd3f2aba713f51aeedf4b8a5115e0427ac0ea3d6e21234619498",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/010.json.gz",
+          "sha256": "452c0e6554a683eedbc15700f9af9f936838fa96d74c9f27ef08d4c380e899b0",
+          "size_bytes": 1876
+        },
+        "task_index": 10
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/011.json",
+          "sha256": "cfb3e7df8d7a41323e99c5279e926d32f2c00b3f427431e9e311c8a40406d412",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/011.json",
+          "sha256": "05b880c388016523330f7c4c88be2772a4c87683de4792fcfa711af8bf0a281e",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/011.json.gz",
+          "sha256": "07cce94b77d7e9bd558093c2bed6a4adbc1050775484f942656b78b6f998d7e2",
+          "size_bytes": 1326
+        },
+        "task_index": 11
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/012.json",
+          "sha256": "3ba9d576c3e9bf7643f546e4807d6861bc4af927ef3ec107eaa4d660b1f6d30a",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/012.json",
+          "sha256": "b08eb86a35074d348285ce32f894787f20b77868cb24d1aadca7a2a19a947a57",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/012.json.gz",
+          "sha256": "a9fc8907cf781075205764c88ebc948779b0de71b7b59a109c7075e9acf24ca0",
+          "size_bytes": 1352
+        },
+        "task_index": 12
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/013.json",
+          "sha256": "f8779da9b359cb082d3e7a4d4d89016625ce7e23ebe0027955e7e5d771e744cc",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/013.json",
+          "sha256": "1077a6f4994993ab4a43ad2dbc135f9c046457c9b52c7eda4f747fad04b31940",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/013.json.gz",
+          "sha256": "34f447a8da97c69433c717fcf2b0762ad815c8020480d2cb2958aeba2ee9e56d",
+          "size_bytes": 1208
+        },
+        "task_index": 13
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/014.json",
+          "sha256": "aa9059eb010c21147bed6c92418b92f24fc8d7073abeb1dafb48e3d80423afd1",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/014.json",
+          "sha256": "69656d344d06965ceb17779bb471920c1aedb2ce2b85b47bb322bc2c5405d6ca",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/014.json.gz",
+          "sha256": "547ee0a8b22951a77b28d31f57bb5a3316fcd559c797a9ccd1312e5192911fac",
+          "size_bytes": 1410
+        },
+        "task_index": 14
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/015.json",
+          "sha256": "c996f89f7b47048daf923a7f4d9be066ea962ab5918f86aa5e87ebf5ddc14e41",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/015.json",
+          "sha256": "1c44ec532e42299dc1083470be369d6a155ae2d936e6c932741b885c267e189c",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/015.json.gz",
+          "sha256": "78bf33f342ad06470a48f24fe10fd259e01f134bb08abf27446463a8adf12ea4",
+          "size_bytes": 1378
+        },
+        "task_index": 15
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/016.json",
+          "sha256": "8c34bfb2b329b209e3b5d0609b7796f3eecb38c4d0dcb756e9516a2949419db1",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/016.json",
+          "sha256": "fd60805920517997f33fd280142fc6299a96f073393323c2a8f229a6ea698b1a",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/016.json.gz",
+          "sha256": "965b98792d5c3f80126e0e827306a88ecaf9a07717c1bce47b6bb4d2007bb754",
+          "size_bytes": 1573
+        },
+        "task_index": 16
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/017.json",
+          "sha256": "2aae28ca9fae1376adea5161d0249fd96abbf8a650e32dbc5fc812b4555cdcaa",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/017.json",
+          "sha256": "eddef6e4a1063d06d9d2b1a713c75676ae4e7132bdda96593655cab8f95bdc1f",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/017.json.gz",
+          "sha256": "b10bf091e587d099e039c9b2edb977214725cb4145da5a18c6bec98b6da209ce",
+          "size_bytes": 1403
+        },
+        "task_index": 17
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/018.json",
+          "sha256": "43d18fee6129d30a48b28b70bed44a6a8a053cd4f31b59315cf5f919a51ca3fb",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/018.json",
+          "sha256": "6f53fe2c4986cecce2ae5f9f80bfb48e4a67053cc66f1647cbb5a20206d44534",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/018.json.gz",
+          "sha256": "cf997f26a32cb619827d39f9796346c005519530391ab9b344d6cb03d237c9b5",
+          "size_bytes": 2339
+        },
+        "task_index": 18
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/019.json",
+          "sha256": "5e28d7068b0f7acf72ee47b45b8bdbcedcef6d57164f8aa04aa9a2e2fa613cb9",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/019.json",
+          "sha256": "8bd93a817a13a8d1cc278b632fcd9a0b928b268d589c9780c2e8a57c049305e5",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/019.json.gz",
+          "sha256": "c6098d1112fb218cb9a6875e18b049ab190fb23d6fbbcce5021d8fb8a7861bc0",
+          "size_bytes": 31617
+        },
+        "task_index": 19
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/020.json",
+          "sha256": "5ed91da99b3044c4995874fec9e76095b6b83a4f7d79ddd545a826d75b78c010",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/020.json",
+          "sha256": "9ffb6afc05cba974456f1c5fb3d67f350c25d9de9ef406052708cafbe7941cea",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/020.json.gz",
+          "sha256": "e28aaf956b8b6372cdec71ec50f38082510cc0752c58befc08717505df3c67ad",
+          "size_bytes": 2279
+        },
+        "task_index": 20
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/021.json",
+          "sha256": "1fda3a5cebb31de37e88ec20dbd045a8262aec44a9b6fe55b703dec1c99d8248",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/021.json",
+          "sha256": "b279529c6f9a5a3aea15b056cb317c91dba44d61cc09814a5fdd18251689304d",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/021.json.gz",
+          "sha256": "ba0ca81482867415c2e384e6b2c6f416f85fe34914f60cb5758b99d2ac91a8c2",
+          "size_bytes": 1572
+        },
+        "task_index": 21
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/022.json",
+          "sha256": "66468e9f197bcd8439977aa4cc15368178c2e2bfa6da37b009d909527c17eefb",
+          "size_bytes": 857
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/022.json",
+          "sha256": "8e2ef3f30393e32ffd3255d6ed8cc1decd5f9f98e8c5b9474fb410116761f6ab",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/022.json.gz",
+          "sha256": "a918183f2fe8d8f13df801f2abffe02de3fdaa6a21f1bdee5b9e425bd22caddd",
+          "size_bytes": 1427
+        },
+        "task_index": 22
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/023.json",
+          "sha256": "403ed71fcc0685f56a6a8f32c356014fff22429d05d736b9f8a6764b702861b8",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/023.json",
+          "sha256": "da5eb40d3ce6fbc6e595ff3ee87ba7e9d265e17a17fd3ed4029d4dd2476b7542",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/023.json.gz",
+          "sha256": "34eadea2d35adc59095ed7912feaa6e09edf02ca7346fde575586f5375c927b9",
+          "size_bytes": 2070
+        },
+        "task_index": 23
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/024.json",
+          "sha256": "afd3a40277130825af5634f6010a71104e1cefcb4018346a615923ffa6a6a064",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/024.json",
+          "sha256": "319b6e048e29623ade958b184fabd3eef0c95e158359f946c784d4151e7e4d16",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/024.json.gz",
+          "sha256": "eff23db248e1c575a744b7ea98a583b76c0204cf2af26759e7457c9f1f606f3f",
+          "size_bytes": 6402
+        },
+        "task_index": 24
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/025.json",
+          "sha256": "49e95b2253b463f7ae1b0cd5ce2bb27b30bd894f359d803c77c6c5361c3ddae1",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/025.json",
+          "sha256": "4493b5fdf0e78a6614a84e0b900fac7c6cbb422a4ae774e2e2de01ff0400f5c6",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/025.json.gz",
+          "sha256": "6ffdbf5d0ff8f7e3671dcae35b32b14a5d6c6826a7da062f20564632ec1a0c43",
+          "size_bytes": 27548
+        },
+        "task_index": 25
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/026.json",
+          "sha256": "efe48a244a83cebf820ce161623e9d04fe98cbcab0ca03f43b852ae0c8baf1e4",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/026.json",
+          "sha256": "ee929f2c03045ad44e2e9678a7e5f3ba71037a12a2e2938e9d5eb33636f970a9",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/026.json.gz",
+          "sha256": "7d6e2c8cc430c2bb7e77410f778ce3e859f9e677c178ac414369b24354564e6a",
+          "size_bytes": 3245
+        },
+        "task_index": 26
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/027.json",
+          "sha256": "bcdd647633901987d07a6e19de7686eb314e5007f868ab3a05133211601c8a47",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/027.json",
+          "sha256": "5127eeef0eb9e15889b7d286e048505637d638f9b66a5031c489f8089c2503ad",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/027.json.gz",
+          "sha256": "209dd1242b12bdee3c3457c1050205dcb48ef7485e8f88b82752b8a6d80ebc8d",
+          "size_bytes": 1870
+        },
+        "task_index": 27
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/028.json",
+          "sha256": "16f77521aa53847bad82142aeb6851639a2906611f65502f974d13f3483e7648",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/028.json",
+          "sha256": "1c7d547a65e586cbe7af2a266070c926f1ef167d3c0a192a47480963c3f8bb40",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/028.json.gz",
+          "sha256": "673e018604529d14e9ba6062ea98b40be98e6b3b2b58cfe04f96e3153d97cc67",
+          "size_bytes": 5010
+        },
+        "task_index": 28
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/029.json",
+          "sha256": "52ae49425553f788925630ebd7196b6bd32214db9bd2a547d2ff92af67e4e3f8",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/029.json",
+          "sha256": "96c2c8dda1125d434d4296892910bd39ced607d7ae4bb5b422c8a9de8eb3f515",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/029.json.gz",
+          "sha256": "3886edee0730829cff23411a0609f25bfda75667a4d016a3a227bdbf4622b688",
+          "size_bytes": 26369
+        },
+        "task_index": 29
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/030.json",
+          "sha256": "c8fe2e135b34c9591e2f113aaefc553b423c2fff4d139d4b45275d1c1810e54f",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/030.json",
+          "sha256": "8a7299ca8fe9b5812f1e07b8b1955b515dd227f4511af9e103dbbe9eaebb1b43",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/030.json.gz",
+          "sha256": "97d48b53b54dfd191da606bc9621221585863f7c7bb896230670aee3af490f58",
+          "size_bytes": 5619
+        },
+        "task_index": 30
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/031.json",
+          "sha256": "f17ea382cbfb755d4da1d413f239736bea4ee447aaedac5735a2f0e8c16f80e3",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/031.json",
+          "sha256": "69049174052ab3e97058e0e657558aefe2c51c8bbc8e02979502912b4acd83e3",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/031.json.gz",
+          "sha256": "13469a8c9d327592583ee74e5966d1e856087692431e54eec801849a93085e35",
+          "size_bytes": 2758
+        },
+        "task_index": 31
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/032.json",
+          "sha256": "c2212fa47b1479c6db34b8338e176774f69a799e31259a74e8242dbb6dc51e56",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/032.json",
+          "sha256": "acba07bd12995b1ee4bbe4c14322dae58c6fdfa29455a3347b3ff829ae7dd29e",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/032.json.gz",
+          "sha256": "4969731b3da42548e6135ba8bb4d11881109957ca5d707d4bed842a609819251",
+          "size_bytes": 2151
+        },
+        "task_index": 32
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/033.json",
+          "sha256": "d84728483fd2027385d80cd7b1e8c566bcd1fbfadfd20e049c65ce4a9076eea3",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/033.json",
+          "sha256": "dab9e8fbfd71d919a22c2344074867960bbb78d3bdb067156b5661c0af60afd9",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/033.json.gz",
+          "sha256": "94042e36946e4c9fead18f834f5c163a06a70e58af656f6112fb42934fe2400f",
+          "size_bytes": 2739
+        },
+        "task_index": 33
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/034.json",
+          "sha256": "2f98396df819e977700f750a55bb8c083e1da9bfdeebdf3b92c674032888a5fa",
+          "size_bytes": 858
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/034.json",
+          "sha256": "748046158c64f26d6f1d51c51c1b6ce65066cf58fd4b3a047308aedeefb33f3d",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/034.json.gz",
+          "sha256": "982e9591c6f79feb608ae06a509635ef7acdde9f382dea7819781ffcf59b6dcb",
+          "size_bytes": 2311
+        },
+        "task_index": 34
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/035.json",
+          "sha256": "a5fc5fe473a53e09b1492a293c8f1935dd96b481765c94c22573bc48ce0cf5e9",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/035.json",
+          "sha256": "07f080b9b115ffa227800209e73aef7d63155150b4252b0499b69e467d6b5295",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/035.json.gz",
+          "sha256": "386c29f1a0a5df45fe549885b4872b9b42312c1cb22e548cdc333b0986665837",
+          "size_bytes": 21483
+        },
+        "task_index": 35
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/036.json",
+          "sha256": "8a079e407a90d3efca3f4139ed1f4b07361766958c4a0b50720baeb4d50d961e",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/036.json",
+          "sha256": "ac4d7ca3d5593975d36527ff4991840446adb41fa80a876fbfd4cf785948cbc1",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/036.json.gz",
+          "sha256": "90b69ebde749a60883c9028b5a38c7b70f87177fa8cab42a188dbdd784d8c012",
+          "size_bytes": 7363
+        },
+        "task_index": 36
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/037.json",
+          "sha256": "9b5aedfdee27b05507973f54e1d7276b5e372f2c2af8cc8103eae65c4c6c86c6",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/037.json",
+          "sha256": "3b54558911b5e314f48672bab929718bab4797ff61ef3d5f77036a2357628bc4",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/037.json.gz",
+          "sha256": "a01d214602edf6b6a2f8942f097f44d686bb0cbfc47de9373dc8e0994542ef5c",
+          "size_bytes": 6568
+        },
+        "task_index": 37
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/038.json",
+          "sha256": "def31c1cfc73c0c9079985a7431c5686acb6f9b2e592107331bfeedc67dac81e",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/038.json",
+          "sha256": "3a0593cec5724a87d7de809cf405f722e7429550ea97b67f64618d1f20227dc8",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/038.json.gz",
+          "sha256": "bb16fc8a4645fdbfd5c659d8b5335259df9a9e18e506cd8dbb871ec2b94de05a",
+          "size_bytes": 3510
+        },
+        "task_index": 38
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/039.json",
+          "sha256": "afdddc722281fd8ef5c77a8e4f8682306b9b628c026b839d79562236d732f140",
+          "size_bytes": 863
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/039.json",
+          "sha256": "a447fc30a5af850348bbfc29ad6cddd65fcdfe56b109082c16e9f9de92279e5a",
+          "size_bytes": 322
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/039.json.gz",
+          "sha256": "6c28446048b380e1248a43cc4ec19e685712b20155473af96f382617f82a675f",
+          "size_bytes": 28109
+        },
+        "task_index": 39
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/040.json",
+          "sha256": "f9406630856c063cbfd1078b15d7e70de05768e090614e04a367af54cc8fbab9",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/040.json",
+          "sha256": "4835d80e72988e161423117a9459095e86edd15b4bb6dc79ba5c515b3a216652",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/040.json.gz",
+          "sha256": "aab5b1197d85136fe99a9f71f01f1c85378d0f127cd32dc6262224748569912b",
+          "size_bytes": 3229
+        },
+        "task_index": 40
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/041.json",
+          "sha256": "921d9f2f5140bdd24bb8e4420bf25bc6a504f6b913e0ad8eaf53f2edb8067060",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/041.json",
+          "sha256": "a8cf566c69872a95354b87e175ae6658d2e17943c3a39c4fd6c5364242bb7bc5",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/041.json.gz",
+          "sha256": "5f522968b468eed6e443fe8a788501cdab0fdde05b0902e32ca7a0233c037392",
+          "size_bytes": 3495
+        },
+        "task_index": 41
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/042.json",
+          "sha256": "52238245111d81c7cf33742598fc57fbb815d5493e59129d349f40154b442253",
+          "size_bytes": 824
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/042.json",
+          "sha256": "880145f5095754dcb73b141f57e5f4c7b879047ec06d2e530ef4088fbd92cbbd",
+          "size_bytes": 285
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/042.json.gz",
+          "sha256": "32810494f5df1fefb7094cb186b1d9e6284a74061a34473e7e8ca4e6d887390c",
+          "size_bytes": 5338
+        },
+        "task_index": 42
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/043.json",
+          "sha256": "3072c3f623cc92728276507c0cbea732047f045b68fdc3682d8c05dd49e471d6",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/043.json",
+          "sha256": "53da4fa1e564ff52aa5b43ab902eb534f29c4e699af96711ee2eb3ec207bd46e",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/043.json.gz",
+          "sha256": "8067399a91ee052e142e2b5db23c1458ccdc6aa7d57c6d2f137841b7038a12ae",
+          "size_bytes": 4535
+        },
+        "task_index": 43
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/044.json",
+          "sha256": "0a4609bdb419dc3c9d64a25eb3b51b99c546c9779ab4c258795329a15be64053",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/044.json",
+          "sha256": "57b7bda40ee3537423b61a960a99495c9f539a4d0e5c9a0e3c543572b7a44efe",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/044.json.gz",
+          "sha256": "abe53c85b5fb6424a35c250b16a7bd8733b1e46fda146dfcf68a748c07aeb18f",
+          "size_bytes": 9521
+        },
+        "task_index": 44
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/045.json",
+          "sha256": "ecd2b42f12cae35154d900b3e7440ff7211e51c92f2343c2cbe88899294740d4",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/045.json",
+          "sha256": "3edbf44de46f606a25add735d4b0a17a97c280797500cc0e88d21c9b01bb9709",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/045.json.gz",
+          "sha256": "5a43c27290a6651100ea1a481e12ea77f71e9f4d979245e7c7d54a512b2a6fe5",
+          "size_bytes": 4990
+        },
+        "task_index": 45
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/046.json",
+          "sha256": "cff7447b9db6d25182dffadb2fda93510be6c9e57cf298cd07a6d3dc4154ccd4",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/046.json",
+          "sha256": "2657dc3cfffe53ae25f04bf0aee03a3c56b423b27a339d37b3bcc80396dfd4a6",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/046.json.gz",
+          "sha256": "3c7e65cd362850a63ad257092bbaf7bf5a6557d9dcebcf984a0ca869332d8183",
+          "size_bytes": 7201
+        },
+        "task_index": 46
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/047.json",
+          "sha256": "a384bdb9a8201cef6881c36306bea8812551fbe654f77b59dd65029dfe3e9b1b",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/047.json",
+          "sha256": "9514af007b0c54e588316c8f35afaf90c2beddee8d09325f20a7fbb2e93cba08",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/047.json.gz",
+          "sha256": "8bd54624585455b5b5bb2200fbd14ecf6b3016e0e551195541f4bf8fcbc64dbf",
+          "size_bytes": 4111
+        },
+        "task_index": 47
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/048.json",
+          "sha256": "1da32bad432aa14a42d982ae2ac23b1507f868916e21817ddf6a32bcc71ac75e",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/048.json",
+          "sha256": "a253829e7f10fe83e294e343af13b435695e69ad7517f48bd754ef3fcdcf804f",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/048.json.gz",
+          "sha256": "5389a00c7a60767889889d143dfdce933274685149568b5aebd0db09fee4c430",
+          "size_bytes": 4042
+        },
+        "task_index": 48
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/049.json",
+          "sha256": "f5cf4f6cad7bfec5a69ad388b324ada78a6a885c92bd64556dbceec0e1ef1b87",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/049.json",
+          "sha256": "ccec895d9d2728b479192783cf30311036b645b2c50e7a70da5d34f3a6abb6d2",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/049.json.gz",
+          "sha256": "01f4d590496a61a4648d39c6a44b6c1585f042452f2fd83f6d7b9b719f662da5",
+          "size_bytes": 8500
+        },
+        "task_index": 49
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/050.json",
+          "sha256": "1f9d9427edfcd97ac961ddd6e7eca8278534ba5ae05ed0338c7b792ef7d05b45",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/050.json",
+          "sha256": "87c541ffdac5136681ca357fb8db7b4dd443476442e3548bad88e35c458557a8",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/050.json.gz",
+          "sha256": "f6042e7ea1c1f7deb59e2eb59313c847751740d3e287b23b4b54f758e85f52ce",
+          "size_bytes": 7333
+        },
+        "task_index": 50
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/051.json",
+          "sha256": "2dc819cc8a364859e214cfbac919df9dafe75b30e0ab0644f9a537452ad29c93",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/051.json",
+          "sha256": "8a07b87eee54605a8158a4c02dad99db90b9c1e92525a0f3b7d214935bf555d5",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/051.json.gz",
+          "sha256": "55dc03163d0e8265619c0d252a82c91de7895b2a0e545454a3ad25157d452875",
+          "size_bytes": 6806
+        },
+        "task_index": 51
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/052.json",
+          "sha256": "485b6a677cc75727a85782fe4d51227f4d70b6deeb180d27699c1abfa7390d8a",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/052.json",
+          "sha256": "1506583b1d165d8db887ee348b063f43a04117fa6277d3b35fb0ddf97910fa7e",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/052.json.gz",
+          "sha256": "1ef3725d01d0f3eb56b202bf9ffba4d7bf0799b38a31fd6c1963ad92e476a948",
+          "size_bytes": 5936
+        },
+        "task_index": 52
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/053.json",
+          "sha256": "24776d20b8bada6c84f6914a6391f615a0d1ab702f331a0d3817b92bdb1e0f65",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/053.json",
+          "sha256": "2756a111167d0f0953bae950057b1f4cca3e33c5257b82581034ad8a4de1a1c7",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/053.json.gz",
+          "sha256": "6a3f97c953be302d039bdc8454f2f6546240ec1771c9870d3f8d17d1d5da226a",
+          "size_bytes": 4291
+        },
+        "task_index": 53
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/054.json",
+          "sha256": "d10ace0a01e0a38e2756beb26c4960e53f4ad4835c2a43c047ace5a867a94f47",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/054.json",
+          "sha256": "740acbd9c1d5d85b0b879a34b7edaa984da1593d569bfee494f1326b1514d736",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/054.json.gz",
+          "sha256": "fc8355d48db4c0fa55970eb657b371d9f98e6ec21fd91c86544e85d95159ab04",
+          "size_bytes": 7448
+        },
+        "task_index": 54
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/055.json",
+          "sha256": "8aaf2fc0b761af91f3ea9ab5d35cf7c5219314dab3494b7112078abd72f8debc",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/055.json",
+          "sha256": "96f95f0253f8753e3c301bdc34b9f56f3d2f8d37d2af52852f37f154dc96fe14",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/055.json.gz",
+          "sha256": "3e4e17166b0562ecc70d78de363d933eb2a8c8a2751e5b2970fb89294611bbde",
+          "size_bytes": 4796
+        },
+        "task_index": 55
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/056.json",
+          "sha256": "b6d1f0d93457782464c66407f239dcb91ad32b48162906de0328df51744e5b09",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/056.json",
+          "sha256": "b779a72ed5047ca8f04290ea778067e1bc537f89ffd08c6f3f9777677337665a",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/056.json.gz",
+          "sha256": "c2e7d4372650de86612f9f4266f086652f2cc614270c9ef442180c9d0fb204d1",
+          "size_bytes": 7515
+        },
+        "task_index": 56
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/057.json",
+          "sha256": "7b34e9cc336853c5193722a66ecaa66c184e83892751740036029de593cdf84d",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/057.json",
+          "sha256": "068a9117ae56d257099b61b85552e0aa65b5823ff89cc924f5404e135b7bee4a",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/057.json.gz",
+          "sha256": "561b500da40775eb0f4fe096b844c376de59a64e8295ec4d10b8d3d10915c288",
+          "size_bytes": 10143
+        },
+        "task_index": 57
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/058.json",
+          "sha256": "d11328fb000ca58072a8db913d435b4224f1f702dd836e5651e1c840c209d305",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/058.json",
+          "sha256": "2c78254c2ab40f31dea4e6cd8c4337655675ddfb986a5e99b4957a284db9ec44",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/058.json.gz",
+          "sha256": "edba9272952693a7af2cc4b5b9f52d566ccc99a2829d97db481755bcac64f09a",
+          "size_bytes": 6623
+        },
+        "task_index": 58
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/059.json",
+          "sha256": "cf54b0e6345b307c7308353a9fa58ce5997cb3abba34824a5b17c32ac96ef90b",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/059.json",
+          "sha256": "d51ca4caf777f2fd66e986af66530419ed89156c22420cd7ae44acbe82baea3d",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/059.json.gz",
+          "sha256": "c63a7f19bb43a47aa1a6b0614316a0dc247542ca09996d37a92eaa2048f22f2c",
+          "size_bytes": 6845
+        },
+        "task_index": 59
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/060.json",
+          "sha256": "e05b8a61f12a7979a3354e259248e6e71a94e636f8243ddf4ccca8accf7ff00a",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/060.json",
+          "sha256": "7fed650378b8a5acc79e6a444a647c159b2849cb4e743d5d7fc798ff4337f82b",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/060.json.gz",
+          "sha256": "3ea72e19ad0fb0b654aeb47e48859e57b84b6f81fd22c5fa27ce5626bda62fe1",
+          "size_bytes": 16438
+        },
+        "task_index": 60
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/061.json",
+          "sha256": "ce52b99794f771f5f5471086966d9725fbd23016e29ece9fd847ee11b60352ac",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/061.json",
+          "sha256": "91c64f366d737d139278a3b236498f1d9b7dc6eecdac8d9a7e8d483826a7eb83",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/061.json.gz",
+          "sha256": "a927b2b2b27dc5c4c6d289d3ceb3fc13b3301306c02914e8ebfeb69e68db669c",
+          "size_bytes": 25636
+        },
+        "task_index": 61
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/062.json",
+          "sha256": "1de3800459aabdf9c6b0fee4ce5625ee9792fb3923d0a2966a7d44c6549a66c3",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/062.json",
+          "sha256": "770c1984be598d696b08a85366b08d2b09c202afbd22b9b03ad2a8b59486e0f6",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/062.json.gz",
+          "sha256": "8959f58a1863c16c7bdbccb624a7e14265136e6988c1f8a53e67fade11d29742",
+          "size_bytes": 5771
+        },
+        "task_index": 62
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/063.json",
+          "sha256": "f0da41b72469397b64df3177b5029a3de66b8c5f1863b74ecb70684f4c7c2f86",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/063.json",
+          "sha256": "33574e4c2ea78a925c89d4229e344774f6ba1081995c99ba21aa33b481159ebe",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/063.json.gz",
+          "sha256": "40b30625239c7dc9d0f66b421f0165ac055026e97e9088e3e2d8accb83fcba43",
+          "size_bytes": 9259
+        },
+        "task_index": 63
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/064.json",
+          "sha256": "7a1e877f67571aa8db60b9cf4364e68c087c8f9f16ac5f1ed8ac23f185656924",
+          "size_bytes": 825
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/064.json",
+          "sha256": "95f714e70e14837d92f759a587eed63c1d2e1414817de8e7aca33934daa2498a",
+          "size_bytes": 285
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/064.json.gz",
+          "sha256": "962b5088b97a36810337f2044ea1a41c30242e229300d592106f59d1f34c6799",
+          "size_bytes": 18161
+        },
+        "task_index": 64
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/065.json",
+          "sha256": "d7ac745ac3b3e69953e6ab9c6f404275f4c375e42f740d37b1c0f662823d34ee",
+          "size_bytes": 860
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/065.json",
+          "sha256": "96f6aa263f9618c9c4ce255e937dcd90b7266b1fb1d1a785a4e289451b416d1e",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/065.json.gz",
+          "sha256": "6f70bedc21c2cfcfdae0604e858a9364f242ac82edecbd47da8db4fdec14d243",
+          "size_bytes": 32030
+        },
+        "task_index": 65
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/066.json",
+          "sha256": "b9ef2621ad7ce8ece5af5e4a9b71db3b5b208b5a4812fe3079dbc599359ad79f",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/066.json",
+          "sha256": "b012778b9a070abe459b07852ef5550cea61e6c8d12957a37562fad70add160d",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/066.json.gz",
+          "sha256": "e9cf373cb802a162258510fc8080a9f678038345745bf50c499742b4f7b39507",
+          "size_bytes": 8968
+        },
+        "task_index": 66
+      },
+      {
+        "audit": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/audits/067.json",
+          "sha256": "3d7b190d615f1ac5018adf2c7b46db073da68036e60ccfc06f3a25a99bb94c56",
+          "size_bytes": 859
+        },
+        "lifecycle": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/lifecycles/067.json",
+          "sha256": "dc83a31bcfc2b902c9638c7f78b786ed62230372a9c1fdf11c278fc5215a408a",
+          "size_bytes": 320
+        },
+        "result": {
+          "path": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2/results/067.json.gz",
+          "sha256": "272b0723cac8a69b665b017eea4baa1d58293a00ee4f6dfe924e9f36714b44fa",
+          "size_bytes": 7587
+        },
+        "task_index": 67
+      }
+    ]
+  },
+  "paired_cycle09_and_alternatives": [
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-exact24-r1/summary.json",
+      "sha256": "bd6a6ba54c87a8bfdbcb22874cf11beb3e6af80271a9157ba5398e5ec3459aef",
+      "size_bytes": 1399
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-exact24-cold-audit-r1/audit.json",
+      "sha256": "dd83bfa226e49a7468f83a8ba8e21ce837a14d2569a871e4c4502bd0abf5d5a5",
+      "size_bytes": 1164
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-full1439-r1/job.json.gz",
+      "sha256": "ebce5f697b2149b07486b9942c5fc16e68c31f8d011771b8b46ad533e1c8e812",
+      "size_bytes": 147348
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-full1439-r1/run-local-r1/summary.json",
+      "sha256": "385cb63fe455704a403314e65af62c23b09120d0f1f80b3a16e72f8974bc1a79",
+      "size_bytes": 1109
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-full1439-r1/cold-audit-r1/audit.json",
+      "sha256": "b04cbfcaba10545b4af10ad794938c231b9ab94d1909179e94fdf39ee10d87d3",
+      "size_bytes": 1753
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-alternative-cores-r1/summary.json",
+      "sha256": "8c9cc16dc31e04ce135054c6683f14fd7fb7862904d438dde3d18944ceb8a191",
+      "size_bytes": 4782
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/raw1410-fresh-exact24-v1/cycle-09-alternative-cores-v3-r1/seed-000-raw.json.gz",
+      "sha256": "15045cde9962c1a626f751ba481fb3c4776f19ca67ae60afa59d49863d700045",
+      "size_bytes": 897
+    }
+  ],
+  "recorded_utc": "2026-09-06T18:15:40.117227Z",
+  "recovery_and_documentation": [
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/run.json",
+      "sha256": "22c3062edffed945237ba3e1e6042078d2a9ef9b264afb9a7c576f1a3c1eb5e7",
+      "size_bytes": 578
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3/monitor-baseline-20260906T180324Z.json",
+      "sha256": "83ca0a9a50c82e409a9a60cc930c9059342c72821721d26af504125ece563090",
+      "size_bytes": 2402
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-deployment-v1.json",
+      "sha256": "327cf7c49e8cd077cc528857a03639728c24611c23bfba984c8a08b16874dfa3",
+      "size_bytes": 1710
+    },
+    {
+      "path": "certificates/defense-paired-safe-transport-v1/run_full_cold_final_acceptance_until_reset.sh",
+      "sha256": "97614bfba1eb4e64ee54821bec8557172390881928316456a00da0f8e60a2853",
+      "size_bytes": 1619
+    },
+    {
+      "path": "tools/finalize_paired_retry_full_cold_audit.py",
+      "sha256": "00ce2089988880b60fbda5dc3ec34bf0425c5620712701e5a41dd0540ceac88c",
+      "size_bytes": 27858
+    },
+    {
+      "path": "tools/watch_amax77_authorized_metadata.py",
+      "sha256": "882581d43ccf4f1af96fa3ea6f28d5af7cde7b7317e940ee5438522b7a44f914",
+      "size_bytes": 21189
+    },
+    {
+      "path": "docs/DEFENSE_GOAL_RESULTS_20260906.md",
+      "sha256": "c304382aa0f79449a02e1d2688c330f5d8ac0cfd9282760087c9c173f93e3877",
+      "size_bytes": 14431
+    },
+    {
+      "path": "docs/DEFENSE_GOAL_RECOVERY_20260906.md",
+      "sha256": "354be574e0270f2e6e38390ea5a38e8b8fa6389f23e25c6772a95d314188814a",
+      "size_bytes": 10529
+    },
+    {
+      "path": "docs/DEFENSE_STRIP_CORNER_PAIRING_V1.md",
+      "sha256": "c1984e34729e3da75d2060f5f3054d8d2f1e663bcea3fc0b7d4ec0acc039a24b",
+      "size_bytes": 18437
+    },
+    {
+      "path": "docs/DEFENSE_PAIRING_DFPN_COMPACT_V1.md",
+      "sha256": "8e293ce1a0c5b2765ce089111c369879953ddde4b243e4fd43f3b4235684b652",
+      "size_bytes": 6427
+    }
+  ],
+  "schema": "connectplay-defense-continuity-prefix-manifest-v7",
+  "semantics": "Immutable hash inventory of completed atomic evidence visible at one instant; later append-only files are intentionally outside this prefix."
+}

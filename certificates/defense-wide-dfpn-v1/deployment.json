@@ -1,0 +1,96 @@
+{
+  "created": {
+    "root": "/home/amax/xzq/connectplay-strip64-dfpn-v1-20260906",
+    "old_basic_exit": {
+      "reason": "completed",
+      "exit_code": 0,
+      "seconds": 271.9657512109261,
+      "successful": true,
+      "session": 4144949,
+      "remaining_members": 0
+    },
+    "memory_available": 1005066522624,
+    "disk_available": 308575887360,
+    "created_unix": 1788634867.2210407
+  },
+  "root": "/home/amax/xzq/connectplay-strip64-dfpn-v1-20260906",
+  "launcher_pid": 4165975,
+  "archive_sha256": "785c2238f58d2b7cb3a5cacbc95981d8820dfcbf835b375f46c3094c78e62d1b",
+  "source_manifest_sha256": "1c875a200c0ea4ab544f34dfdf0e8b14a761aaf6a7723ce5bfc27197c7be7fb7",
+  "files_verified": 52,
+  "candidate_cpus": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "cpu_busy_before_launch": {
+    "24": 0.0,
+    "25": 0.0,
+    "26": 0.0,
+    "27": 0.0,
+    "28": 0.0,
+    "29": 0.0,
+    "30": 0.0,
+    "31": 0.0
+  },
+  "launch_unix": 1788634891.8768916,
+  "launch_config_sha256": "b821e0e7968fd3ab252cfbc094d40ab43e5b0bcb1a2e6bcf0d4259dfabb1c4df",
+  "matrix_sha256": "9e13bea92c6332d60f10eed6051d3e1228a2038dfd3816a637cf7a09849b5a60",
+  "native_sha256": "3f03858048414a74acf82566d1f1c78b3521ef55a816fbc07b0589872caed7f3",
+  "native_source_sha256": "e9bd2ec378a241d914deff0868960a641aaffd262bfded16d072282b71afd83e",
+  "preflight.json": {
+    "utc": "2026-09-05T19:01:32.172063+00:00",
+    "memory_available": 1019360403456,
+    "disk_available": 308531961856,
+    "gpu": null,
+    "cpu_affinity": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "cpu_busy_fraction": {
+      "24": 0.0,
+      "25": 0.0,
+      "26": 0.0,
+      "27": 0.0
+    },
+    "stop_at": 1788642082.1720474,
+    "deadline": 1788642092.1720474
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-strip64-dfpn-v1-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-strip64-dfpn-v1-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "strip64-dfpn-independent-proof-comparison-v1",
+        "identity": {
+          "pid": 4165976,
+          "start_ticks": 133252864,
+          "session": 4165976,
+          "pgrp": 4165976,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-strip64-dfpn-v1-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T21:01:22.172047+00:00",
+    "deadline_utc": "2026-09-05T21:01:32.172047+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "launcher_poll": null
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "connectplay-defense-wrap-up-v1",
+  "recorded_utc": "2026-09-07T06:09:58.087922+00:00",
+  "user_request": "把前面工作简单收个尾吧",
+  "wrap_up_document": {
+    "path": "docs/DEFENSE_WRAP_UP_20260907.md",
+    "sha256": "5890bd2978d197724d1901c068cc25f23ff71c20b041558d65d72f3445043930"
+  },
+  "baseline_checks": [
+    {
+      "companion": {
+        "path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V9_R2.md",
+        "sha256": "dcbe85f27cdbbb5183273fb63eda4929ce22384b5ed86d8c66d71f1be1c29c53",
+        "size_bytes": 4365
+      },
+      "manifest": {
+        "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v9-r2.json",
+        "sha256": "605c96b5715e4614d0d163b2b6acacfed7ded6fb1db8463971211cb84bfbd8b1",
+        "size_bytes": 16439
+      },
+      "prefix": {
+        "path": "certificates/defense-goal-runtime-v1/continuity-prefix-manifest-20260906T1922Z-v9-r2.json",
+        "sha256": "8414eab47054f0764cd2ac16db2566abfc19353eb0d0c00462540c6c4a30fe78",
+        "size_bytes": 459712
+      },
+      "references": 1672,
+      "verified": true
+    },
+    {
+      "verified": true,
+      "files": 544,
+      "manifest_sha256": "5b4eeca6e8f1aa39b5a7bd0eba5f59a18c6073a6054a95e01139592f7bba5110",
+      "archive_sha256": "4978f44f3b12673bd17c46a3be5f77799d6ea455bea546d475e8eb3fb1a266eb",
+      "remote_backup": "PENDING: amax77 SSH connection timeouts; no transfer receipt for this archive",
+      "g7_resolved": false
+    }
+  ],
+  "latest_recovery_files_verified": 84,
+  "latest_recovery_manifest": {
+    "path": "certificates/defense-goal-runtime-v1/post-cutoff-recovery-20260907-v2/recovery-manifest.json",
+    "sha256": "7d79e644d53ded255e5fecce5044e72c184afd818e8ad65f0cd2639b1f82d8a2"
+  },
+  "g7_resolved": false,
+  "new_incremental_cold_audit_pending": 105,
+  "new_computation_started": false,
+  "research_goal_marked_complete": false
+}

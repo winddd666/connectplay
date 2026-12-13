@@ -1,0 +1,65 @@
+{
+  "accepted": true,
+  "archive": {
+    "all_archive_payload_hashes_checked": true,
+    "archive_files_including_manifest": 123,
+    "bytes": 22225486,
+    "deterministic_rebuild_sha256": "07359390119383f98db0c704b016d21247817bc4663242689e890261c032a77d",
+    "manifest_payload_files": 122,
+    "path": "certificates/defense-strip-diagonal-budget-v1/deployment-v2/source.tar.gz",
+    "sha256": "07359390119383f98db0c704b016d21247817bc4663242689e890261c032a77d"
+  },
+  "constraints": {
+    "address_limit_bytes_per_child": 68719476736,
+    "disk_floor_bytes": 107374182400,
+    "hard_deadline_utc": "2026-09-06T12:00:00Z",
+    "maximum_selected_cpu_busy_fraction": 0.2,
+    "memory_floor_bytes": 274877906944,
+    "nice": 19,
+    "no_delete_operations": true,
+    "soft_stop_utc": "2026-09-06T11:59:00Z",
+    "workers": 4
+  },
+  "deployment": {
+    "path": "certificates/defense-strip-diagonal-budget-v1/deployment-v2/deployment.json",
+    "sha256": "30bfe4125627df52c21c714e490a4941bd53ba1c0829b7bb8e07a8ccc9af6fb6"
+  },
+  "fix_from_v1": "kernel hostname corrected from SSH alias amax77 to amax; v1 is retained and must not be deployed",
+  "frozen_control": {
+    "cold_audit_sha256": "fc71fb2772ba8b0082fb0e7cdeb02d328783039a504f5fd2b47c69e29ebe4e2e",
+    "native_output_sha256": "509d7b4e9a2ce1540fe2404a15bb76284c67b3de6e845bff160a45b0b2cc964a",
+    "replayed_states": 2735,
+    "result_sha256": "b8cfabd30e05deadfc9169360511555f1008eecf4559afd7ec3148bf7290fc43",
+    "searched_states": 908772,
+    "source_compatible_with_v2": true,
+    "status": "unsafe"
+  },
+  "frozen_matches_worktree": {
+    "src/connectplay/strip_periodic.py": true,
+    "tools/audit_strip_diagonal_batch.py": true,
+    "tools/freeze_strip_diagonal_deployment.py": true,
+    "tools/run_strip_diagonal_manifest.py": true,
+    "tools/solve_strip_diagonal_periodic.py": true
+  },
+  "geometry_acceptance_sha256": "e5aa8a0d338fc7489e28ce3162bd2e04bad7204b3c7782b4fecb1cffe980d14c",
+  "local_non_target_host_guard": {
+    "created_run_directory": false,
+    "rejected": true,
+    "stderr_sha256": "926884c2d394601a93af4d58b44e06eddf907a5402665975f3391bf9a795bb93"
+  },
+  "matrix": {
+    "path": "certificates/defense-strip-diagonal-budget-v1/deployment-v2/source/matrix.json",
+    "sha256": "7dea3831132ea73b15b12c12534b2e63b4d3c3bc308a8e777717415d1b9b8c8d"
+  },
+  "schema": "connectplay-strip-diagonal-deployment-acceptance-v2",
+  "source_manifest": {
+    "path": "certificates/defense-strip-diagonal-budget-v1/deployment-v2/source/source-manifest.json",
+    "sha256": "5fb8827e52e1a6be2950c87ad9d10d0b76b1b86506bacc56633a2cb4c7e3fd2d"
+  },
+  "target_identity": {
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "kernel_hostname": "amax",
+    "ssh_alias": "amax77",
+    "uid": 1000
+  }
+}

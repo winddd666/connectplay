@@ -1,0 +1,25 @@
+{
+  "schema": "connectplay-novel-triple-unsat-audit-deployment-acceptance-v1",
+  "accepted": true,
+  "cases": 17,
+  "deterministic_refreeze": true,
+  "deployment": "deployment-triple-unsat-audit-r1",
+  "deployment_sha256": "4ad385e9f3d3efd95ec4f3578c8efc206a6728ffca59ebae4890325ada75272f",
+  "archive_sha256": "0e12888dd1762cd73787e39c4a1e2ba9a56a4ec9ce42460d722ce879525eaaf5",
+  "source_manifest_sha256": "288842b0bb4d4113cbe4412c1e2fcf463f9f692029f994fd4c93175649ae199d",
+  "base_auditor_sha256": "210ea4b2aa0c6315141e9ba81cb28207994b956c558422a11cf931be0eeade03",
+  "shard_auditor_sha256": "c413e9610992e4a138d0aa3e11dc52de3376f122df7c83c42f9229a1a4b4da1c",
+  "runner_sha256": "72728da74e80d7433efa81501d824bbec39aed936a469ce1a4bd0383f838307d",
+  "constraints": {
+    "host": "amax77",
+    "remote_root": "/home/amax/xzq",
+    "workers": 12,
+    "nice": 19,
+    "address_limit_gib_per_process": 8,
+    "memory_floor_gib": 256,
+    "disk_floor_gib": 100,
+    "soft_stop_utc": "2026-09-06T11:59:00Z",
+    "hard_deadline_utc": "2026-09-06T12:00:00Z",
+    "no_delete_operations": true
+  }
+}

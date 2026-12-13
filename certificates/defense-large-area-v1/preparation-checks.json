@@ -1,0 +1,70 @@
+{
+  "schema": "connectplay-large-area-preparation-v1",
+  "frontier_count": 70,
+  "by_area": {
+    "28": 20,
+    "30": 30,
+    "32": 20
+  },
+  "tests": {
+    "command": ".venv/bin/python -m pytest tests/test_block_residual.py -k large_frontier -q",
+    "passed": 1,
+    "seconds": 41.2,
+    "scope": [
+      "70-record parent mapping and tamper rejection",
+      "nonzero pairing incumbent",
+      "checked search output",
+      "resume preserves the certified lower bound"
+    ],
+    "ruff": "passed"
+  },
+  "sources": {
+    "aggregate": {
+      "path": "certificates/defense-round10/aggregate.json",
+      "sha256": "56ff66906732cc05c06eeea4c85a2bf8df3adc7bcc5d11ffac6a5f627e0ca078"
+    },
+    "archive": {
+      "path": "certificates/defense-round2/larger/results.jsonl",
+      "sha256": "9cafe601e6bfefe526ae4a5bbd797bd7aebd27e5176cb0591a53897351b76b7d"
+    }
+  },
+  "oracle_binary_sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69",
+  "artifacts": {
+    "frontier.json": {
+      "sha256": "18c2f4cba1e65365dac465fe4106e4abcba1bcd38dbb3a15410d6e398dcd633a",
+      "bytes": 143646
+    },
+    "smoke28-pairing/checkpoint.json.gz": {
+      "sha256": "9396fc64951f9208c7445857b80ad646acf6b35f2cf8744afbb67b4bc3fc47d3",
+      "bytes": 5366
+    },
+    "smoke28-pairing/config.json": {
+      "sha256": "1a7be5f79ee0f2883cffcca15198162552f3f377ce72989e8c94b3a297a223f5",
+      "bytes": 184618
+    },
+    "smoke28-pairing/events.jsonl": {
+      "sha256": "b7d9cdfa9b0cb1029e5f01043409c84e0f15e417029ae84f0b5d24f8f89360cd",
+      "bytes": 52341
+    },
+    "smoke28-pairing/result.json.gz": {
+      "sha256": "9396fc64951f9208c7445857b80ad646acf6b35f2cf8744afbb67b4bc3fc47d3",
+      "bytes": 5366
+    },
+    "smoke28-pairing/summary.json": {
+      "sha256": "31d1f2601e3a5cce6988ee13f1466d9f2b423812035fb1b23257af6e70037bac",
+      "bytes": 1019
+    },
+    "smoke28-pairing/verification.json": {
+      "sha256": "d1e1d7bf55518fbcb4476ca1834b4e5163c4c84b738bf207aae03b7878980f10",
+      "bytes": 217
+    },
+    "sources/prepare_large_area_frontier.py": {
+      "sha256": "b3df48f9e02805b8a4aa1d0e55c931342b5b510c87444400995feaf6450cc01b",
+      "bytes": 4154
+    },
+    "sources/search_large_area_coverage.py": {
+      "sha256": "385a051214faab77e41a41758ad5a19fa7cc4a00a319cd3f6c4384c83e188712",
+      "bytes": 11179
+    }
+  }
+}

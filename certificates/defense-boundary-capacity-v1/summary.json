@@ -1,0 +1,126 @@
+{
+  "verified": true,
+  "areas": [
+    {
+      "area": 28,
+      "source_policy_occurrences": 42,
+      "followup_policy_occurrences": 38,
+      "old_complete_target_families": 24,
+      "complete_target_families": 62,
+      "retained_policies": 14,
+      "best_known_safe_single_block_capacity": 96,
+      "known_library_union_bound": {
+        "numerator": 6,
+        "denominator": 7
+      },
+      "capacity_threshold_to_beat_eleven_twelfths": 103,
+      "capacity_gap_to_threshold": 7,
+      "candidate_mask_count": 124,
+      "candidate_mask_size_histogram": {
+        "2": 50,
+        "3": 38,
+        "4": 24,
+        "5": 10,
+        "6": 2
+      },
+      "distinct_real_lines_meeting_at_least_two_cells": 215,
+      "known_unconstrained_two_kind_library_lower_bound": {
+        "covered": 184,
+        "total": 224,
+        "policy_indices": [
+          3,
+          3
+        ],
+        "coverage_signature": "0xfd77bbfff57bbfff77b9fff779bffd77bbfff57bbfff77b9fff779bf",
+        "all_assignments_counted": 3844,
+        "proof_basis": "Previously independently replayed source references and the hash-bound completed followup safe snapshot"
+      },
+      "path": "certificates/defense-boundary-capacity-v1/area-28.json",
+      "sha256": "25a43be4a451f8b37f4d239a8bae501cbb4d065716965518b072124e29fa1050"
+    },
+    {
+      "area": 30,
+      "source_policy_occurrences": 52,
+      "followup_policy_occurrences": 34,
+      "old_complete_target_families": 35,
+      "complete_target_families": 69,
+      "retained_policies": 16,
+      "best_known_safe_single_block_capacity": 100,
+      "known_library_union_bound": {
+        "numerator": 5,
+        "denominator": 6
+      },
+      "capacity_threshold_to_beat_eleven_twelfths": 111,
+      "capacity_gap_to_threshold": 11,
+      "candidate_mask_count": 139,
+      "candidate_mask_size_histogram": {
+        "2": 51,
+        "3": 40,
+        "4": 31,
+        "5": 15,
+        "6": 2
+      },
+      "distinct_real_lines_meeting_at_least_two_cells": 231,
+      "known_unconstrained_two_kind_library_lower_bound": {
+        "covered": 188,
+        "total": 240,
+        "policy_indices": [
+          22,
+          22
+        ],
+        "coverage_signature": "0xe7ffffdddc9df7ffaff7efbed4dd9de7ffffdddc9df7ffaff7efbed4dd9d",
+        "all_assignments_counted": 4761,
+        "proof_basis": "Previously independently replayed source references and the hash-bound completed followup safe snapshot"
+      },
+      "path": "certificates/defense-boundary-capacity-v1/area-30.json",
+      "sha256": "5305dbc1d0fa84105a9adced6baef743240211379d4ed5e05e3b4aae11b0a81a"
+    },
+    {
+      "area": 32,
+      "source_policy_occurrences": 34,
+      "followup_policy_occurrences": 7,
+      "old_complete_target_families": 16,
+      "complete_target_families": 23,
+      "retained_policies": 12,
+      "best_known_safe_single_block_capacity": 110,
+      "known_library_union_bound": {
+        "numerator": 55,
+        "denominator": 64
+      },
+      "capacity_threshold_to_beat_eleven_twelfths": 118,
+      "capacity_gap_to_threshold": 8,
+      "candidate_mask_count": 145,
+      "candidate_mask_size_histogram": {
+        "2": 57,
+        "3": 45,
+        "4": 27,
+        "5": 11,
+        "6": 5
+      },
+      "distinct_real_lines_meeting_at_least_two_cells": 248,
+      "known_unconstrained_two_kind_library_lower_bound": {
+        "covered": 200,
+        "total": 256,
+        "policy_indices": [
+          10,
+          10
+        ],
+        "coverage_signature": "0xfdd733bffff733bffff733bffff711bffdd733bffff733bffff733bffff711bf",
+        "all_assignments_counted": 529,
+        "proof_basis": "Previously independently replayed source references and the hash-bound completed followup safe snapshot"
+      },
+      "path": "certificates/defense-boundary-capacity-v1/area-32.json",
+      "sha256": "38ca864306aff9b16ac8ef9f9c4342ce3a489e3eab287d7d7f034b5ae51bcc78"
+    }
+  ],
+  "large_proofs_loaded_or_replayed": false,
+  "source_artifact_manifest_sha256": "c3dccdf84a26a75d1c60f915335e0bd7bfc1a0da6ddfbc44bc336f56573dee5c",
+  "followup_safe_snapshot_sha256": "9cc64530a6b3bfeac429ff01968208869f6f52350c3062a9c7456e8d588b878d",
+  "independent_geometry_method": "Target point collinearity and exact allowable line-start intervals, plus every unordered cell pair for candidate completeness",
+  "recommended_order": [
+    28,
+    32,
+    30
+  ],
+  "reason": "28 and 32 both need 1/16 more capacity density to reach the next integer above 11/12. The 28-cell game and intersection universe are smaller. The 24-cell capacity-89 problem remains closer, needing only one more line."
+}

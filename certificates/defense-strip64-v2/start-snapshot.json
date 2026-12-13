@@ -1,0 +1,103 @@
+{
+  "preflight.json": {
+    "utc": "2026-09-05T18:39:09.083069+00:00",
+    "memory_available": 995475468288,
+    "disk_available": 311026475008,
+    "gpu": null,
+    "cpu_affinity": [
+      24,
+      26,
+      27,
+      28
+    ],
+    "cpu_busy_fraction": {
+      "24": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0
+    },
+    "stop_at": 1788640739.083056,
+    "deadline": 1788640749.083056
+  },
+  "guard-config.json": {
+    "schema": "connectplay-research-guard-v1",
+    "boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+    "xzq_root": "/home/amax/xzq",
+    "allowed_roots": [
+      "/home/amax/xzq/connectplay-strip64-v2-20260906"
+    ],
+    "log": "/home/amax/xzq/connectplay-strip64-v2-20260906/guard-events.jsonl",
+    "jobs": [
+      {
+        "name": "strip64-independent-potential-search",
+        "identity": {
+          "pid": 4144949,
+          "start_ticks": 133118555,
+          "session": 4144949,
+          "pgrp": 4144949,
+          "uid": 1000,
+          "cwd": "/home/amax/xzq/connectplay-strip64-v2-20260906",
+          "state": "T"
+        }
+      }
+    ],
+    "stop_at_utc": "2026-09-05T20:38:59.083056+00:00",
+    "deadline_utc": "2026-09-05T20:39:09.083056+00:00",
+    "grace_seconds": 5,
+    "poll_seconds": 2,
+    "memory_floor_bytes": 68719476736,
+    "disk_floor_bytes": 8589934592
+  },
+  "results/control.json": {
+    "name": "control-7-upper",
+    "exit_code": 0,
+    "schema": "connectplay-strip-defense-result-v1",
+    "started_utc": "2026-09-05T18:39:09.243911+00:00",
+    "width": 7,
+    "height": 4,
+    "size": 28,
+    "corner": "upper",
+    "targets_sha256": "cb928c5b22d0013ade08db1c94e6dd4658ec17bcaca03217620fecaa1957aa4c",
+    "native_sha256": "cea2593c5b0354b3c1380773f7779146aaef71c1687ba358a9918798d97589cb",
+    "status": "unsafe",
+    "proof_checked": true,
+    "full_g7_defense": false,
+    "max_states": 100000,
+    "native_wall_seconds": 30,
+    "scope": "this fixed periodic partition and assigned target family",
+    "unknown_is_not_exclusion": true,
+    "native_seconds": 0.01615931512787938,
+    "native_exit_code": 0,
+    "native_output_sha256": "c40b185cd2741f17a88df522a71f4e2fa8517b7067eeb6cf301b1e5cb3b8a4ec",
+    "native_statistics": {
+      "status": "unsafe",
+      "visited": 994,
+      "certificate_format": "residual-hypergraph-potential64-v1",
+      "memo_hits": 112,
+      "pass_branches": 7,
+      "twin_moves_skipped": 74,
+      "potential_leaves": 13,
+      "certificate_states": 965
+    },
+    "replayed_states": 965,
+    "replay_seconds": 0.0814163729082793,
+    "seconds": 0.10389584815129638,
+    "peak_rss_kib": 29220,
+    "finished_utc": "2026-09-05T18:39:09.351560+00:00"
+  },
+  "supervisor.stderr": "",
+  "logs/worker.stderr": "",
+  "cases": [
+    "strip-10-upper",
+    "strip-14-upper",
+    "strip-09-upper",
+    "strip-15-upper",
+    "strip-08-upper",
+    "control-7-upper",
+    "strip-13-upper",
+    "strip-11-upper",
+    "strip-12-upper",
+    "strip-16-upper"
+  ],
+  "errors": {}
+}

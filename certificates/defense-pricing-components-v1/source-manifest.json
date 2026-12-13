@@ -1,0 +1,49 @@
+{
+  "tools/extract_pricing_components.py": {
+    "sha256": "f6023201ec767594f6e9eefca843e781ef6e421b2a0063569ea76dc445a788fd",
+    "bytes": 11820
+  },
+  "src/connectplay/fixed_matching_obstruction.py": {
+    "sha256": "ed94b0337f837abc8e7bdce5881b7e0401b19ca7c7c5dfb2c9697a215163eb6b",
+    "bytes": 11416
+  },
+  "tests/test_fixed_matching_obstruction.py": {
+    "sha256": "d1d891843b2ed1f522225beca7dcc30e43efdfb84e47d8260e29a1196ae8b385",
+    "bytes": 5098
+  },
+  "src/connectplay/block_grouped.py": {
+    "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+    "bytes": 9173
+  },
+  "src/connectplay/block_residual.py": {
+    "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+    "bytes": 6895
+  },
+  "src/connectplay/block_proof_cache.py": {
+    "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+    "bytes": 5006
+  },
+  "src/connectplay/label_transport.py": {
+    "sha256": "0b5ad1b22b73858a111b7fc44fcd29e8a416ee64826d154bd3117d682bfccd91",
+    "bytes": 9700
+  },
+  "docs/DEFENSE_PRICING_COMPONENTS_V1.md": {
+    "sha256": "04ad3879ac9ab7412722337d0bbb79305951daf248177ebda8976b1e1eebfdbb",
+    "bytes": 6415
+  },
+  "native/local_game_residual": {
+    "sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69",
+    "bytes": 2567624,
+    "original_path": "/home/xzq/projects/connectplay/certificates/defense-local-capacity96-v1/deployment-amax77/terminal-evidence/native/local_game_residual"
+  },
+  "tools/local_game_residual.cpp": {
+    "sha256": "96e15af4fe8229a8deb126fab39913d5deea8c8a74e27982b211f76c4069bae8",
+    "bytes": 14279,
+    "original_path": "/home/xzq/projects/connectplay/certificates/defense-local-capacity96-v1/deployment-amax77/terminal-evidence/tools/local_game_residual.cpp"
+  },
+  "tools/local_game.cpp": {
+    "sha256": "ddd15f22fdc21d884d033821e76597bdc553100fed31fda4e395f438ef3d3246",
+    "bytes": 6218,
+    "original_path": "/home/xzq/projects/connectplay/certificates/defense-local-capacity96-v1/deployment-amax77/terminal-evidence/tools/local_game.cpp"
+  }
+}

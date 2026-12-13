@@ -1,0 +1,340 @@
+{
+  "root": "/home/amax/xzq/connectplay-policy-capacity-v1-20260906",
+  "utc": "2026-09-05T19:10:45.566283+00:00",
+  "verified": true,
+  "source_manifest_sha256": "9174338d714c1967fd3b3aafb1bb5b14f865f69485b501eff8557a45dca6b73e",
+  "files": {
+    "capacity-plan.json": {
+      "sha256": "45966ee78a35d7199f6a584a58a4fdaeb00305b3bb84b8ae69bb4fa65772c692",
+      "bytes": 1133
+    },
+    "guard.py": {
+      "sha256": "8496f442e5406c2366c29fc6e2fd93a63e7724c095754f2f767ac1828002a6af",
+      "bytes": 16397
+    },
+    "inputs/geometries.json": {
+      "sha256": "057ddec633cd4cdb92ef3ba248adc1b8e238f416380ea1e327942aebb1f5ddcb",
+      "bytes": 11617
+    },
+    "inputs/geometries/parent-000.json.gz": {
+      "sha256": "3d3b9d29d4e7144a8e77273a5ff227576901a78b88c3a9138a883cd2e8976ed9",
+      "bytes": 46835
+    },
+    "inputs/geometries/parent-001.json.gz": {
+      "sha256": "a3028dc82bbaed3d32e5fde7fb64db134e6952a34729e34db8cf30715ff87936",
+      "bytes": 46845
+    },
+    "inputs/geometries/parent-002.json.gz": {
+      "sha256": "30de8f4cdff7ee4f0ea882c003493763c43e79b3d9dc9a84e09992d8e4959378",
+      "bytes": 46821
+    },
+    "inputs/geometries/parent-003.json.gz": {
+      "sha256": "b868e687ae14ed4e59745a1193590c647cfe70b9f3986212d4b5a63173f7186d",
+      "bytes": 46822
+    },
+    "inputs/geometries/parent-004.json.gz": {
+      "sha256": "d621bdce162bcab57a3792cc637f28db47ec90626ca667bee044a227249ebc51",
+      "bytes": 92557
+    },
+    "inputs/geometries/parent-005.json.gz": {
+      "sha256": "933f62d0ce5e075d1153f5ffa44cbfb9b9025cfc0c2d897e243a6c0b887a3bef",
+      "bytes": 92556
+    },
+    "inputs/geometries/parent-006.json.gz": {
+      "sha256": "ad36ec7e644390a16a3882fe8d0816718849ea6887ab22fd88bfa16947d91839",
+      "bytes": 92571
+    },
+    "inputs/geometries/parent-007.json.gz": {
+      "sha256": "675167e32ae8d6d93fc0964e982d3c0bb679480698ae1eb5bb25fc3ec35e972b",
+      "bytes": 92569
+    },
+    "inputs/geometries/parent-008.json.gz": {
+      "sha256": "18ee62edb33bff297d0adce33c52b39e138f4b8d8d8111e8d341e7500a1772f8",
+      "bytes": 92550
+    },
+    "inputs/geometries/parent-009.json.gz": {
+      "sha256": "a6ff1bb473871e01870b31f1a6c6e05c50528ee8c670d9c042a1dc9bd43168d9",
+      "bytes": 184050
+    },
+    "inputs/geometries/parent-010.json.gz": {
+      "sha256": "713c9b2b457a300228c378b3121824b04a39fb2ffec1b48b2473d132b046d74e",
+      "bytes": 184054
+    },
+    "inputs/geometries/parent-011.json.gz": {
+      "sha256": "67ad3d38e9811cf4650a31850297a701332b13161b1d7ff95926e86168332bfc",
+      "bytes": 184091
+    },
+    "inputs/geometries/parent-012.json.gz": {
+      "sha256": "155d164b4d1d8b9ee087c4e49b4e2debefed234dc612a659a4c809deabd742a6",
+      "bytes": 47662
+    },
+    "inputs/geometries/parent-013.json.gz": {
+      "sha256": "5bdf4bf51957aa0ea7413b089c9aab970c9e614e78d1c988c572100180a55b49",
+      "bytes": 47684
+    },
+    "inputs/geometries/parent-014.json.gz": {
+      "sha256": "39b2ecf0112a2b137fb1e3444bc63bffeb34460a4e3e574453783a1234e67844",
+      "bytes": 48028
+    },
+    "inputs/geometries/parent-015.json.gz": {
+      "sha256": "93124d02f53b7d8d9c73bf00130b28c9c0b95d536592bad647a3b22baf5bd5c8",
+      "bytes": 48055
+    },
+    "inputs/geometries/parent-016.json.gz": {
+      "sha256": "b192b5ad4c405693765583e85e8ad82ed49202b5922677ee484944ad04796cd9",
+      "bytes": 94877
+    },
+    "inputs/geometries/parent-017.json.gz": {
+      "sha256": "803ea45d0aa90f173bd0bdebac6ac710a35d8740314fc1a13cebcbf57cbea8cd",
+      "bytes": 94898
+    },
+    "inputs/geometries/parent-018.json.gz": {
+      "sha256": "2e8fdc3ebec1115845129ae2d9f18a50a3134b308c5ada2656a89237e12b9f17",
+      "bytes": 95289
+    },
+    "inputs/geometries/parent-019.json.gz": {
+      "sha256": "b264d64bf0ddb2562613d909369edb2138682038ba0dab87f2c4ba5cd495ff1f",
+      "bytes": 94937
+    },
+    "inputs/geometries/parent-020.json.gz": {
+      "sha256": "c4ce7ea1acc4f6e082f4aca229583a9ddd137f6623e648d27a251d5600a2a466",
+      "bytes": 94926
+    },
+    "inputs/geometries/parent-021.json.gz": {
+      "sha256": "56dab78a9a5d41763b0ff7d7acf3a2801cad555944479ffc69dac8b2616be7d7",
+      "bytes": 188645
+    },
+    "inputs/geometries/parent-022.json.gz": {
+      "sha256": "1e65e5fd1aaf581d58610050c35f2427f4f7fffd5a042bb099f5b1b10cf83d51",
+      "bytes": 188628
+    },
+    "inputs/geometries/parent-023.json.gz": {
+      "sha256": "19469331c392ac22a6a46a52ae0c57294276e2b9cbee3f261c1f1669eabe7b8d",
+      "bytes": 187993
+    },
+    "inputs/geometries/parent-024.json.gz": {
+      "sha256": "24b5868e6fca318e511d9d5b649032d7b21b61d498d9eed5da7461fb79272777",
+      "bytes": 46868
+    },
+    "inputs/geometries/parent-025.json.gz": {
+      "sha256": "7a7d849575f7dd84beec592bfd57ab87b84b0ff570ab4bc7efa8f6f1db1a4d8c",
+      "bytes": 46880
+    },
+    "inputs/geometries/parent-026.json.gz": {
+      "sha256": "c5af9e2050cfb3bc35a205174ba364b51d6a1fc647e6888e7cce6684f61c8034",
+      "bytes": 47284
+    },
+    "inputs/geometries/parent-027.json.gz": {
+      "sha256": "d80c8d33969c8dffe2ef1dfd1257e52d323d2f003e080bd9563c2227a8f53135",
+      "bytes": 93399
+    },
+    "inputs/geometries/parent-028.json.gz": {
+      "sha256": "eb8403c73e8ae694b2d6376584187901b456d4163eabc8713894c78b1db9e2c7",
+      "bytes": 93867
+    },
+    "inputs/geometries/parent-029.json.gz": {
+      "sha256": "5de4353129087f4546b3acd18cbaf63bdefe2321c357df8a3002e97e20a3a8ea",
+      "bytes": 93872
+    },
+    "inputs/geometries/parent-030.json.gz": {
+      "sha256": "c4c21623e51cfe6384da04fadb12c70345c2b6931dc5b01df1c303c2dc39abdc",
+      "bytes": 93868
+    },
+    "inputs/geometries/parent-031.json.gz": {
+      "sha256": "5a98071c3d272254ac89935a5b4fce05c72822525a47a6933622a58008cd4497",
+      "bytes": 93857
+    },
+    "inputs/geometries/parent-032.json.gz": {
+      "sha256": "14bf3eeb5d5e9dbd9cc3e89395b7cb0f2be63f173914226506a6d48336d3e76a",
+      "bytes": 92999
+    },
+    "inputs/geometries/parent-033.json.gz": {
+      "sha256": "2bf9a1b7117c8127a5c4114cad2f63f9c5151994bc96a7075659d538ec512308",
+      "bytes": 185223
+    },
+    "inputs/geometries/parent-034.json.gz": {
+      "sha256": "bcc4b8b8a56e9be48e0e6503e01f8a9a55773ce2cd2b277948f0d4f9889dfb8c",
+      "bytes": 185673
+    },
+    "inputs/geometries/parent-035.json.gz": {
+      "sha256": "978fab66019bcd7e1c38baa997795fcefb3ae0e235d30231d1e095c210ef003d",
+      "bytes": 185700
+    },
+    "inputs/geometries/parent-036.json.gz": {
+      "sha256": "b474d9120d695c69dcf1b6993d33500eb528bf9f9d5b1f3201d2491e67ecd249",
+      "bytes": 47688
+    },
+    "inputs/geometries/parent-037.json.gz": {
+      "sha256": "71499b87b1735a02bdc02fb571b4d5aeb71509fd80e2884d75b98ac3c3d454f7",
+      "bytes": 47694
+    },
+    "inputs/geometries/parent-038.json.gz": {
+      "sha256": "35ebcba1125a581927db3b60d78afecd98583e717e039be2b9a95e63609d2bbb",
+      "bytes": 48019
+    },
+    "inputs/geometries/parent-039.json.gz": {
+      "sha256": "9e102ddbf08b0bd0c268c4bfc68b92d797bcfe631a8f1126a1c4ffbbfe3a5523",
+      "bytes": 94870
+    },
+    "inputs/geometries/parent-040.json.gz": {
+      "sha256": "1e4eece54eebde19e471898b56da977107b3eccdc0a8a85083a607a8a8eaac29",
+      "bytes": 94907
+    },
+    "inputs/geometries/parent-041.json.gz": {
+      "sha256": "d89d550f39906674789b14a15a6967b12d5019be0f3963be2e9a6057e59fc7ff",
+      "bytes": 94761
+    },
+    "inputs/geometries/parent-042.json.gz": {
+      "sha256": "2dcc4efa947041661ab605efbaac6317b8dbf064e8e54cd868cac372be4f716a",
+      "bytes": 94895
+    },
+    "inputs/geometries/parent-043.json.gz": {
+      "sha256": "6b882a8c305341bfc42792445ca45cfdb2f7d1210b096394f644bc2163d7e0d4",
+      "bytes": 94912
+    },
+    "inputs/geometries/parent-044.json.gz": {
+      "sha256": "594f7d2bbcde8fab5e1936ccfcbd354bac9e8315ea13fe48ceda79f5a69f10c8",
+      "bytes": 94758
+    },
+    "inputs/geometries/parent-045.json.gz": {
+      "sha256": "fd83be1c35fedadeeb61fc7dfe587480f74210b83cc5a04af5d316c350188ac1",
+      "bytes": 188529
+    },
+    "inputs/geometries/parent-046.json.gz": {
+      "sha256": "6e54d64648370c643f0cd21a3a857335f688537438f006b0ebca6180df1c354c",
+      "bytes": 188217
+    },
+    "inputs/geometries/parent-047.json.gz": {
+      "sha256": "817bd7357f185817e6efec6114008f5d49d32780294966cd930e93f6d39d5bab",
+      "bytes": 188475
+    },
+    "inputs/previous-independent-verification.json": {
+      "sha256": "5a4cebbdc0768380613fc25a275934ca502e262cb14ed2c41a454b0491c522fe",
+      "bytes": 17365
+    },
+    "inputs/strengthening-export-result.json": {
+      "sha256": "776007bf9eb63a882a2343261b4c9f93672c8d5406fee69cc7f508f76121220f",
+      "bytes": 6440
+    },
+    "inputs/strengthening-policy-index.json": {
+      "sha256": "870bf689307311e57b61062e564da878f7aecad3221f054bde622c999627dbd4",
+      "bytes": 4096194
+    },
+    "launch-config.json": {
+      "sha256": "39a54938c6d8ad0da794d34c3012a599e41bf0f8a7dabade70885b48534fe309",
+      "bytes": 670
+    },
+    "src/connectplay/__init__.py": {
+      "sha256": "72f6d4f7fd63804d3c67ba4d599fc14a02f8d51961639d0ad8b3878b7cb198be",
+      "bytes": 546
+    },
+    "src/connectplay/analysis.py": {
+      "sha256": "265422b56b0f325af6ee35ab3312858de17a849ebc8c9ce954925f12bb791a4f",
+      "bytes": 4743
+    },
+    "src/connectplay/block_coverage.py": {
+      "sha256": "5ed9a245d179161d9fc8b20c43173b8c6628fe765b3c4d0f1d8f9c8ce1197f6c",
+      "bytes": 29207
+    },
+    "src/connectplay/block_geometry.py": {
+      "sha256": "772db3249c80947f3ea0fa174e5575133675e74cf9dfc66d3e287564ea78a457",
+      "bytes": 1595
+    },
+    "src/connectplay/block_grouped.py": {
+      "sha256": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+      "bytes": 9173
+    },
+    "src/connectplay/block_hybrid.py": {
+      "sha256": "a882774d864a55947a4a4335a9c85fa5f0da7c909d6576635b3548049b931b4a",
+      "bytes": 2248
+    },
+    "src/connectplay/block_native.py": {
+      "sha256": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+      "bytes": 2588
+    },
+    "src/connectplay/block_proof_cache.py": {
+      "sha256": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+      "bytes": 5006
+    },
+    "src/connectplay/block_records.py": {
+      "sha256": "2a0bb1e4b5db6ffcc5b6e80f99c41b2f5ad53d70be570faae156662c544061c3",
+      "bytes": 627
+    },
+    "src/connectplay/block_recursive.py": {
+      "sha256": "6f6901978545d2bd0db138887a953d5014d6b81af35a3e01971f651d875677e6",
+      "bytes": 6694
+    },
+    "src/connectplay/block_residual.py": {
+      "sha256": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+      "bytes": 6895
+    },
+    "src/connectplay/block_search.py": {
+      "sha256": "f87bb2b5f33eba8b4c0658d8aabdeec0652c80bd76f5d78f0f9d597946a03473",
+      "bytes": 26342
+    },
+    "src/connectplay/block_windows.py": {
+      "sha256": "015259268fd674fc67334bd8f889d457cbc8702f919292faa09887e8a47cd436",
+      "bytes": 1282
+    },
+    "src/connectplay/game.py": {
+      "sha256": "f656a0f9484ab28da1f62048f91cafb40cf84492e2b4c6d5ee3233886eb7ac67",
+      "bytes": 7169
+    },
+    "src/connectplay/joint_defense.py": {
+      "sha256": "84d4dd89924c71813835d758b80043f908f4a2418a0ea76387fdd023a9f77512",
+      "bytes": 5756
+    },
+    "src/connectplay/joint_structure.py": {
+      "sha256": "8211bc66bf0354614b553c92c8ffedf933069d42572fd6488e948dcba225d0d8",
+      "bytes": 26396
+    },
+    "src/connectplay/pairing.py": {
+      "sha256": "432fe1a8ef7fcdcf53ed32ca2684f97c8b5c6c41f7026b910c0b5bfb8df6b471",
+      "bytes": 1918
+    },
+    "src/connectplay/policy_campaign_resume.py": {
+      "sha256": "9444bd781a7677163157a95466ed9a78d0112c4624d8e811e39d7994b83f3caf",
+      "bytes": 2975
+    },
+    "src/connectplay/policy_capacity.py": {
+      "sha256": "a7562fb3295cc0922bd0ddd434d01b2aba08b31d13ed2bafeba09eb93b8811c3",
+      "bytes": 6597
+    },
+    "src/connectplay/policy_recombine.py": {
+      "sha256": "0c3460151f2c2aa11bc4bf16fc5da21f6f98b9116f44abe182324a13f60e07e5",
+      "bytes": 11707
+    },
+    "src/connectplay/reference.py": {
+      "sha256": "f7ee52a8f145885fc848cc95f138e8b78c316024ec2ac8e4d03b0c14d3bceaf7",
+      "bytes": 1482
+    },
+    "src/connectplay/search.py": {
+      "sha256": "529bb41953097ee8df91ae41e7481e6565d3a97de4f83ea05e2647ea93bdaed7",
+      "bytes": 13695
+    },
+    "src/connectplay/web.py": {
+      "sha256": "056e0c1856adc1d538a3aced908c8ff671113e3c13bbbde8930bf4d81df1afbf",
+      "bytes": 7573
+    },
+    "src/connectplay/zetters.py": {
+      "sha256": "ddc0b6da8c065eba6dfe5e82a7af42909b841dff768ada0fdf1f52d8a74db316",
+      "bytes": 8617
+    },
+    "tests/test_policy_capacity.py": {
+      "sha256": "9ee23c3c17f454eb3bfb87cc4110032ee2c564427037da282a62fcba99f8018b",
+      "bytes": 1750
+    },
+    "tools/build_policy_capacity_audit.py": {
+      "sha256": "830483fa8b0db18841ae0526103dd624d49a148d8fe07641a1e44d55809efa73",
+      "bytes": 5705
+    },
+    "tools/run_guarded_research.py": {
+      "sha256": "ba08707f6441063ea7408fe8ad4d135e19319bed7e32ff0f837d872037ce01ec",
+      "bytes": 10419
+    },
+    "tools/run_policy_capacity_audit.py": {
+      "sha256": "9b388e20bfa25f70cd3dcaf72e35c8321b2152568337e0db4d5872de54918564",
+      "bytes": 6801
+    }
+  }
+}

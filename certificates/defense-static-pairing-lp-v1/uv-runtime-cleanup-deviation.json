@@ -1,0 +1,19 @@
+{
+  "record_kind": "observed-tool-internal-cleanup-deviation",
+  "constraint": "User prohibits deletion and cleanup commands; root clarified this includes automatic uv temporary-environment cleanup",
+  "observed_behavior": "Earlier SciPy calls used uv run --with scipy. A later offline resolution returned sys.executable under uv-cache/builds-v0/.tmpanVNwU/bin/python; a direct follow-up execution returned ENOENT after uv exited. The temporary environment was internally cleaned up.",
+  "affected_observed_path": "/home/xzq/projects/connectplay/certificates/defense-static-pairing-lp-v1/uv-cache/builds-v0/.tmpanVNwU",
+  "explicit_file_deletion_command_issued_by_agent": false,
+  "automatic_temporary_environment_cleanup_observed": true,
+  "research_data_or_frozen_proof_loss_observed": false,
+  "response": "All uv run usage and recommendations stopped. Existing evidence is preserved. Stable downloaded packages are reused read-only via PYTHONPATH with the existing .venv Python.",
+  "stable_python": "/home/xzq/projects/connectplay/.venv/bin/python",
+  "stable_site_packages": "/home/xzq/projects/connectplay/certificates/defense-static-pairing-lp-v1/uv-cache/archive-v0/-RBw54ygb7Dw7wv5/lib/python3.12/site-packages",
+  "direct_import_control": {
+    "scipy": "1.18.1",
+    "numpy": "2.5.2",
+    "linprog_success": true,
+    "linprog_objective": -1
+  },
+  "utc_recorded": "2026-09-05T23:30:00Z"
+}

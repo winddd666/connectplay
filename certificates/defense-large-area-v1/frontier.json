@@ -1,0 +1,6732 @@
+{
+  "schema": "connectplay-large-area-frontier-v1",
+  "count": 70,
+  "by_area": {
+    "28": 20,
+    "30": 30,
+    "32": 20
+  },
+  "sources": {
+    "aggregate": {
+      "path": "certificates/defense-round10/aggregate.json",
+      "sha256": "56ff66906732cc05c06eeea4c85a2bf8df3adc7bcc5d11ffac6a5f627e0ca078"
+    },
+    "archive": {
+      "path": "certificates/defense-round2/larger/results.jsonl",
+      "sha256": "9cafe601e6bfefe526ae4a5bbd797bd7aebd27e5176cb0591a53897351b76b7d"
+    }
+  },
+  "scope": "Exactly the historical 70 unresolved parameter configurations; not an exhaustive family of large tilings.",
+  "cases": [
+    {
+      "name": "area28-legacy120",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 9,
+        "archive_line_index": 120,
+        "legacy_case_index": 120,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 120,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 28,
+          "local_states": 184819,
+          "status": "unknown_local_budget",
+          "case_index": 120
+        },
+        "legacy_record_sha256": "7042a3a1325865775f03821dfcb27f018f324bfd88bc38f390aaa7e6f99abcd7"
+      }
+    },
+    {
+      "name": "area28-legacy192",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 10,
+        "archive_line_index": 192,
+        "legacy_case_index": 192,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 192,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 192
+        },
+        "legacy_record_sha256": "a3f333f6920606617cfaa65ac46b23f4e02c212cb388d31a3aeb34e0149bd52f"
+      }
+    },
+    {
+      "name": "area28-legacy122",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 11,
+        "archive_line_index": 122,
+        "legacy_case_index": 122,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 122,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 254,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 31,
+          "local_states": 107075,
+          "status": "unknown_local_budget",
+          "case_index": 122
+        },
+        "legacy_record_sha256": "11c9191e91e4b8d0267d20ff6c1c0084723da58fd127fde7b0b3120c62784571"
+      }
+    },
+    {
+      "name": "area28-legacy194",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 12,
+        "archive_line_index": 194,
+        "legacy_case_index": 194,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 194,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 194
+        },
+        "legacy_record_sha256": "a6827854704a0258c44b072b3d2712b501628cd0e3572d1ff8267bd7e299d4da"
+      }
+    },
+    {
+      "name": "area28-legacy124",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 13,
+        "archive_line_index": 124,
+        "legacy_case_index": 124,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 124,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 182484,
+          "status": "unknown_local_budget",
+          "case_index": 124
+        },
+        "legacy_record_sha256": "2cf234623afd4f0e3b00b887940003ea607a3278f0b0278e8592ce2311a139fe"
+      }
+    },
+    {
+      "name": "area28-legacy196",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 14,
+        "archive_line_index": 196,
+        "legacy_case_index": 196,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 196,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 196
+        },
+        "legacy_record_sha256": "f7b8e8a8ac5019b14671a33c33dd2eed909f37fb6c8e786c124169f3ee14f6c6"
+      }
+    },
+    {
+      "name": "area28-legacy198",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 15,
+        "archive_line_index": 198,
+        "legacy_case_index": 198,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 198,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 215710,
+          "status": "unknown_local_budget",
+          "case_index": 198
+        },
+        "legacy_record_sha256": "747f9c3027a180a034ed49c9ca91ca7bbd613d7b988499aa6aef4fa9444ea85f"
+      }
+    },
+    {
+      "name": "area28-legacy126",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 16,
+        "archive_line_index": 126,
+        "legacy_case_index": 126,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 126,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 254,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 185761,
+          "status": "unknown_local_budget",
+          "case_index": 126
+        },
+        "legacy_record_sha256": "ec37c09866a6d86531549eee168960a694e4b86a58a7ddb908736aac2c4c799c"
+      }
+    },
+    {
+      "name": "area28-legacy128",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 17,
+        "archive_line_index": 128,
+        "legacy_case_index": 128,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 128,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 238,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 153283,
+          "status": "unknown_local_budget",
+          "case_index": 128
+        },
+        "legacy_record_sha256": "5d4978117690c7d28dfe69b9e236232907cd136a8be66c9f229655e03060222d"
+      }
+    },
+    {
+      "name": "area28-legacy200",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 18,
+        "archive_line_index": 200,
+        "legacy_case_index": 200,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 200,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 256,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 80268,
+          "status": "unknown_local_budget",
+          "case_index": 200
+        },
+        "legacy_record_sha256": "86755f601f44c316a92c4eb019dc4a01649a123618977c9936d0ddb066a7dc87"
+      }
+    },
+    {
+      "name": "area28-legacy121",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 19,
+        "archive_line_index": 121,
+        "legacy_case_index": 121,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 121,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 195116,
+          "status": "unknown_local_budget",
+          "case_index": 121
+        },
+        "legacy_record_sha256": "29aeaccc7f2494c624241a7e293a044de44325558042abc338f723731e81e94f"
+      }
+    },
+    {
+      "name": "area28-legacy123",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 20,
+        "archive_line_index": 123,
+        "legacy_case_index": 123,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 123,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 254,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 31,
+          "local_states": 220865,
+          "status": "unknown_local_budget",
+          "case_index": 123
+        },
+        "legacy_record_sha256": "ae584e06b407dd67b92096046d70b70fe8e75d803c6725bf2b0b4bb7e2f73a8d"
+      }
+    },
+    {
+      "name": "area28-legacy125",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 21,
+        "archive_line_index": 125,
+        "legacy_case_index": 125,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 125,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 256111,
+          "status": "unknown_local_budget",
+          "case_index": 125
+        },
+        "legacy_record_sha256": "2b13ab08209bfc80ac5f34c97504a4b23e0a04b310b9465d89fd13223069042e"
+      }
+    },
+    {
+      "name": "area28-legacy127",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 22,
+        "archive_line_index": 127,
+        "legacy_case_index": 127,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 127,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 254,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 201810,
+          "status": "unknown_local_budget",
+          "case_index": 127
+        },
+        "legacy_record_sha256": "16f1a0c7b3e7826499416c95c9fc851522c1573dc20c1406cb219ba2aca6d196"
+      }
+    },
+    {
+      "name": "area28-legacy129",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 23,
+        "archive_line_index": 129,
+        "legacy_case_index": 129,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 129,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 238,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 31,
+          "local_states": 148788,
+          "status": "unknown_local_budget",
+          "case_index": 129
+        },
+        "legacy_record_sha256": "3c0a03807e64e80e180f401ad615f5ad490121638f49123cfe05715bf62a6c6c"
+      }
+    },
+    {
+      "name": "area28-legacy193",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 24,
+        "archive_line_index": 193,
+        "legacy_case_index": 193,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 193,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 193
+        },
+        "legacy_record_sha256": "d5b2e57037fc0972ea5639f51f0e58cf8e286592bd72880a857fead9896be5d7"
+      }
+    },
+    {
+      "name": "area28-legacy195",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 25,
+        "archive_line_index": 195,
+        "legacy_case_index": 195,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 195,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 195
+        },
+        "legacy_record_sha256": "1aac7a7b85a2df272189039f12a4c22663a271b7ead2e40e2b4d4e42c8dec967"
+      }
+    },
+    {
+      "name": "area28-legacy197",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 26,
+        "archive_line_index": 197,
+        "legacy_case_index": 197,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 197,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 31,
+          "local_states": 217761,
+          "status": "unknown_local_budget",
+          "case_index": 197
+        },
+        "legacy_record_sha256": "0ff9951d8b48d3d92bc9ec42327e18142213e0bcad39f4419e600003589d26ec"
+      }
+    },
+    {
+      "name": "area28-legacy199",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 27,
+        "archive_line_index": 199,
+        "legacy_case_index": 199,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 199,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 264,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 199
+        },
+        "legacy_record_sha256": "d238a4fa32b351240965f01eeb9ee76f9b8fdb9c0f07a24b8b2981fec0f17e43"
+      }
+    },
+    {
+      "name": "area28-legacy201",
+      "area": 28,
+      "k": 7,
+      "tiling": {
+        "width": 7,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 28,
+        "archive_line_index": 201,
+        "legacy_case_index": 201,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 201,
+          "area": 28,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 7,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 224,
+          "target_variables": 256,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 201
+        },
+        "legacy_record_sha256": "ef08f74218fbcf755b53ad2d4709754ca704983f6b1b742029c6e5b613a2f047"
+      }
+    },
+    {
+      "name": "area30-legacy080",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 29,
+        "archive_line_index": 80,
+        "legacy_case_index": 80,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 80,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 248,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 36,
+          "local_states": 247451,
+          "status": "unknown_local_budget",
+          "case_index": 80
+        },
+        "legacy_record_sha256": "25be7c875894e48f4a46e4aeb211a19fc9124bfc1c411199f489596d7eb832dd"
+      }
+    },
+    {
+      "name": "area30-legacy150",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 30,
+        "archive_line_index": 150,
+        "legacy_case_index": 150,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 150,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 72710,
+          "status": "unknown_local_budget",
+          "case_index": 150
+        },
+        "legacy_record_sha256": "62aa67fc5e3a505bf7f3456b8d49c1b1742ffd018d7fee6556490ec35ee6b585"
+      }
+    },
+    {
+      "name": "area30-legacy178",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 31,
+        "archive_line_index": 178,
+        "legacy_case_index": 178,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 178,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 40,
+          "local_states": 126692,
+          "status": "unknown_local_budget",
+          "case_index": 178
+        },
+        "legacy_record_sha256": "5273b5a6ba23542fbc834617403edce4eba38d1fdeb978a9e8995f2a98537e05"
+      }
+    },
+    {
+      "name": "area30-legacy082",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 32,
+        "archive_line_index": 82,
+        "legacy_case_index": 82,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 82,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 242,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 63666,
+          "status": "unknown_local_budget",
+          "case_index": 82
+        },
+        "legacy_record_sha256": "fd4d350eeda356f3a16f054d2800e7ff4e23572beaf2b00dcbd64057005da9d1"
+      }
+    },
+    {
+      "name": "area30-legacy152",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 33,
+        "archive_line_index": 152,
+        "legacy_case_index": 152,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 152,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 30,
+          "local_states": 43184,
+          "status": "unknown_local_budget",
+          "case_index": 152
+        },
+        "legacy_record_sha256": "a69e518ab413c45c0a8b3ab65516bf936abd232bf9ac3378a0d4327f27799dfc"
+      }
+    },
+    {
+      "name": "area30-legacy180",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 34,
+        "archive_line_index": 180,
+        "legacy_case_index": 180,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 180,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 292,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 39,
+          "local_states": 169739,
+          "status": "unknown_local_budget",
+          "case_index": 180
+        },
+        "legacy_record_sha256": "2d20da4e48a9d53be5f97064bfba2d829628167bad6495cd429ead9c1fd02bbb"
+      }
+    },
+    {
+      "name": "area30-legacy084",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 35,
+        "archive_line_index": 84,
+        "legacy_case_index": 84,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 84,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 248,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 40,
+          "local_states": 312425,
+          "status": "unknown_local_budget",
+          "case_index": 84
+        },
+        "legacy_record_sha256": "71d80a666876f22647cafeba02e17b4d49ff832fe5563faf811096169a116849"
+      }
+    },
+    {
+      "name": "area30-legacy154",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 36,
+        "archive_line_index": 154,
+        "legacy_case_index": 154,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 154,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 36,
+          "local_states": 137134,
+          "status": "unknown_local_budget",
+          "case_index": 154
+        },
+        "legacy_record_sha256": "fe14f6f030ed3bd21c189cf86a1cf910a919860eccbc04f42e5d29b27939f871"
+      }
+    },
+    {
+      "name": "area30-legacy182",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 37,
+        "archive_line_index": 182,
+        "legacy_case_index": 182,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 182,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 38,
+          "local_states": 159557,
+          "status": "unknown_local_budget",
+          "case_index": 182
+        },
+        "legacy_record_sha256": "7d594ac9378f39267cd43c7b85dc6ea0ec6b71686f31f9a8a0381c1576246014"
+      }
+    },
+    {
+      "name": "area30-legacy184",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 38,
+        "archive_line_index": 184,
+        "legacy_case_index": 184,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 184,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 292,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 36,
+          "local_states": 171134,
+          "status": "unknown_local_budget",
+          "case_index": 184
+        },
+        "legacy_record_sha256": "0e79a0719184739cfe0b8ccdb369d119c7416fb503584cdd96e2085d0aea2a18"
+      }
+    },
+    {
+      "name": "area30-legacy156",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 39,
+        "archive_line_index": 156,
+        "legacy_case_index": 156,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 156,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 36,
+          "local_states": 187762,
+          "status": "unknown_local_budget",
+          "case_index": 156
+        },
+        "legacy_record_sha256": "cb5f2227d494b0b2699c71f2a06410f6590595cd62abee8086108bc8090f1b8a"
+      }
+    },
+    {
+      "name": "area30-legacy086",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 40,
+        "archive_line_index": 86,
+        "legacy_case_index": 86,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 86,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 238,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 223169,
+          "status": "unknown_local_budget",
+          "case_index": 86
+        },
+        "legacy_record_sha256": "7000af83cce877ef6b3786a2696db3127b78a48dcbca655e6a78ecb3682585eb"
+      }
+    },
+    {
+      "name": "area30-legacy088",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 41,
+        "archive_line_index": 88,
+        "legacy_case_index": 88,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 88,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 214,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 38,
+          "local_states": 269393,
+          "status": "unknown_local_budget",
+          "case_index": 88
+        },
+        "legacy_record_sha256": "f45ee4ff56f9404eed375a0e1760a9566feae346f8b155c385b1452f68c3815b"
+      }
+    },
+    {
+      "name": "area30-legacy158",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 42,
+        "archive_line_index": 158,
+        "legacy_case_index": 158,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 158,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 276,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 33,
+          "local_states": 160151,
+          "status": "unknown_local_budget",
+          "case_index": 158
+        },
+        "legacy_record_sha256": "1a33f99cdf0c9e62e83d5e179664971360826247ee2d1a44eb487976d08cdf9c"
+      }
+    },
+    {
+      "name": "area30-legacy186",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 43,
+        "archive_line_index": 186,
+        "legacy_case_index": 186,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 186,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 282,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 116836,
+          "status": "unknown_local_budget",
+          "case_index": 186
+        },
+        "legacy_record_sha256": "794eada337c7067509b6114df53c69cb22c3c316a7b1bf960cdbc068624c2708"
+      }
+    },
+    {
+      "name": "area30-legacy081",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 44,
+        "archive_line_index": 81,
+        "legacy_case_index": 81,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 81,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 248,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 81
+        },
+        "legacy_record_sha256": "ccb8dd3f11329f353f061c4a0d033189f376d7a0b66703fb820f8a7187dd1e97"
+      }
+    },
+    {
+      "name": "area30-legacy083",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 45,
+        "archive_line_index": 83,
+        "legacy_case_index": 83,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 83,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3,
+              4,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 242,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 95259,
+          "status": "unknown_local_budget",
+          "case_index": 83
+        },
+        "legacy_record_sha256": "b1f149fae4b6c2df1b682d9856d57536649d65944de1f5bbd6edfc63bd6aa7c5"
+      }
+    },
+    {
+      "name": "area30-legacy085",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 46,
+        "archive_line_index": 85,
+        "legacy_case_index": 85,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 85,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 248,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 37,
+          "local_states": 282111,
+          "status": "unknown_local_budget",
+          "case_index": 85
+        },
+        "legacy_record_sha256": "19fc8be11121cacfac41b8a4814c45ea443efdb5c56403c57e06c3ad403c55bf"
+      }
+    },
+    {
+      "name": "area30-legacy087",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 47,
+        "archive_line_index": 87,
+        "legacy_case_index": 87,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 87,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 238,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 43223,
+          "status": "unknown_local_budget",
+          "case_index": 87
+        },
+        "legacy_record_sha256": "bf0a71b1c66e963ac2f0802a7329b49cf18a0b70cf7bcc6f50d090848f750986"
+      }
+    },
+    {
+      "name": "area30-legacy089",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 3,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          1
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 48,
+        "archive_line_index": 89,
+        "legacy_case_index": 89,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 89,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 3,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 214,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 37,
+          "local_states": 224916,
+          "status": "unknown_local_budget",
+          "case_index": 89
+        },
+        "legacy_record_sha256": "90df304f4fa25acec908618880c404669fb975d3ae639181e006e2e59be0bc5b"
+      }
+    },
+    {
+      "name": "area30-legacy151",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 49,
+        "archive_line_index": 151,
+        "legacy_case_index": 151,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 151,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 51117,
+          "status": "unknown_local_budget",
+          "case_index": 151
+        },
+        "legacy_record_sha256": "c95c175499ba946e3cbd5e115cb14bbb8084364effa62e83330f65ccb55a9d02"
+      }
+    },
+    {
+      "name": "area30-legacy153",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 50,
+        "archive_line_index": 153,
+        "legacy_case_index": 153,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 153,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 33,
+          "local_states": 204231,
+          "status": "unknown_local_budget",
+          "case_index": 153
+        },
+        "legacy_record_sha256": "b08585a2ce747980f61b1f55ccfa0f1f21b5f07f22ebbe6fe1a179a2e3e0b607"
+      }
+    },
+    {
+      "name": "area30-legacy155",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 51,
+        "archive_line_index": 155,
+        "legacy_case_index": 155,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 155,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 78053,
+          "status": "unknown_local_budget",
+          "case_index": 155
+        },
+        "legacy_record_sha256": "78932a64e84eb7e6a260048c261d2affaeb01e233da45fc3362267d710c31276"
+      }
+    },
+    {
+      "name": "area30-legacy157",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 52,
+        "archive_line_index": 157,
+        "legacy_case_index": 157,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 157,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 205750,
+          "status": "unknown_local_budget",
+          "case_index": 157
+        },
+        "legacy_record_sha256": "4d7e3521b78996acc3a4b4cb843b330fd97000d9cf49eede76ef4634d8b9ad8b"
+      }
+    },
+    {
+      "name": "area30-legacy159",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 5,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 53,
+        "archive_line_index": 159,
+        "legacy_case_index": 159,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 159,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 5,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 276,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 39185,
+          "status": "unknown_local_budget",
+          "case_index": 159
+        },
+        "legacy_record_sha256": "7cb7031d1bd4b5447c2df9770457cebd37921d950149c43c1ee0aba78922dc7b"
+      }
+    },
+    {
+      "name": "area30-legacy179",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 54,
+        "archive_line_index": 179,
+        "legacy_case_index": 179,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 179,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 38,
+          "local_states": 198531,
+          "status": "unknown_local_budget",
+          "case_index": 179
+        },
+        "legacy_record_sha256": "9665dbb075cb13f58ac507ddd8580a43a21cbfbc16ebad58ec875fc918536885"
+      }
+    },
+    {
+      "name": "area30-legacy181",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 55,
+        "archive_line_index": 181,
+        "legacy_case_index": 181,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 181,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 292,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 37,
+          "local_states": 82088,
+          "status": "unknown_local_budget",
+          "case_index": 181
+        },
+        "legacy_record_sha256": "6bdfe4817d978bf0b1598d61544e27e5641370777a0764407b2fb6fde79eb30d"
+      }
+    },
+    {
+      "name": "area30-legacy183",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 56,
+        "archive_line_index": 183,
+        "legacy_case_index": 183,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 183,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 40,
+          "local_states": 62046,
+          "status": "unknown_local_budget",
+          "case_index": 183
+        },
+        "legacy_record_sha256": "5b5969ec0944941fca4ad723dbf9ff749ebe653b4050b50c756e00d1e7cca0bb"
+      }
+    },
+    {
+      "name": "area30-legacy185",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 57,
+        "archive_line_index": 185,
+        "legacy_case_index": 185,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 185,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 292,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 40,
+          "local_states": 93862,
+          "status": "unknown_local_budget",
+          "case_index": 185
+        },
+        "legacy_record_sha256": "34f8fc5617dd53e4aa0e4f74d9fe919a0c1a714997b539826496f2d955bec4bd"
+      }
+    },
+    {
+      "name": "area30-legacy187",
+      "area": 30,
+      "k": 7,
+      "tiling": {
+        "width": 6,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          3
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 58,
+        "archive_line_index": 187,
+        "legacy_case_index": 187,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 187,
+          "area": 30,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 6,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 240,
+          "target_variables": 282,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 52113,
+          "status": "unknown_local_budget",
+          "case_index": 187
+        },
+        "legacy_record_sha256": "6412a25bc1cd72c94c144dd5f6742f1cc33cef804501dfa0c90f0fc77132fadb"
+      }
+    },
+    {
+      "name": "area32-legacy130",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 59,
+        "archive_line_index": 130,
+        "legacy_case_index": 130,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 130,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 308,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 31,
+          "local_states": 226009,
+          "status": "unknown_local_budget",
+          "case_index": 130
+        },
+        "legacy_record_sha256": "4aed02322474251f942ceb148903b12dfcbc4574fd8aa077136f4638eedfa812"
+      }
+    },
+    {
+      "name": "area32-legacy214",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 60,
+        "archive_line_index": 214,
+        "legacy_case_index": 214,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 214,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 308,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 70115,
+          "status": "unknown_local_budget",
+          "case_index": 214
+        },
+        "legacy_record_sha256": "3ad364a43e4268a979ac3ee7ce8e4628a0753ab0b3c75d071053095b22fb32f1"
+      }
+    },
+    {
+      "name": "area32-legacy132",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 61,
+        "archive_line_index": 132,
+        "legacy_case_index": 132,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 132,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 132
+        },
+        "legacy_record_sha256": "fde409238022f3bfa315289021e58845e1e3a64a6f1fd53d713a1361f5e6eb44"
+      }
+    },
+    {
+      "name": "area32-legacy216",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 62,
+        "archive_line_index": 216,
+        "legacy_case_index": 216,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 216,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 216
+        },
+        "legacy_record_sha256": "efde5e58a2636e493a27175b5e16c6bfec4b1bad440c72ba6bf2a169ae5a4706"
+      }
+    },
+    {
+      "name": "area32-legacy134",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 63,
+        "archive_line_index": 134,
+        "legacy_case_index": 134,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 134,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 304,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 259926,
+          "status": "unknown_local_budget",
+          "case_index": 134
+        },
+        "legacy_record_sha256": "aa9bfc2f55e46e102d3d3627c748b4d77cfd2b858d46c922b5513ab7d7ba23ec"
+      }
+    },
+    {
+      "name": "area32-legacy218",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 64,
+        "archive_line_index": 218,
+        "legacy_case_index": 218,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 218,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 218
+        },
+        "legacy_record_sha256": "7f25a530ccd0ff2513ead8ab1a2eb0c0c0e40109db24eb4ce709b33f48fdef6b"
+      }
+    },
+    {
+      "name": "area32-legacy220",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 65,
+        "archive_line_index": 220,
+        "legacy_case_index": 220,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 220,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 204100,
+          "status": "unknown_local_budget",
+          "case_index": 220
+        },
+        "legacy_record_sha256": "612ede313962d1cce29b21f9a06d2088d14ac592eb49e9c1c27ae7f2f5776f1c"
+      }
+    },
+    {
+      "name": "area32-legacy136",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 66,
+        "archive_line_index": 136,
+        "legacy_case_index": 136,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 136,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 230624,
+          "status": "unknown_local_budget",
+          "case_index": 136
+        },
+        "legacy_record_sha256": "8c46e352d5626e215e3f4e280836f2a6205122cf901b49402d0443d5b842ea8f"
+      }
+    },
+    {
+      "name": "area32-legacy138",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 67,
+        "archive_line_index": 138,
+        "legacy_case_index": 138,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 138,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 138
+        },
+        "legacy_record_sha256": "3b62bf256aefbd40b2c3bdb33bff8127da3f59274386db929787304041d6474e"
+      }
+    },
+    {
+      "name": "area32-legacy222",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          0
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 68,
+        "archive_line_index": 222,
+        "legacy_case_index": 222,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 222,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              0
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 294,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 222
+        },
+        "legacy_record_sha256": "e761cc39120e689189cd4dd641bb5431cc08e4e595b311233f804116d17e4e8d"
+      }
+    },
+    {
+      "name": "area32-legacy131",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 69,
+        "archive_line_index": 131,
+        "legacy_case_index": 131,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 131,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 308,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 32,
+          "local_states": 30143,
+          "status": "unknown_local_budget",
+          "case_index": 131
+        },
+        "legacy_record_sha256": "8afa91b882f7ca36ca3aecc4cf33c7e69cef97b4cd532a603f09b3e021d1786d"
+      }
+    },
+    {
+      "name": "area32-legacy133",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 70,
+        "archive_line_index": 133,
+        "legacy_case_index": 133,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 133,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 296,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 133
+        },
+        "legacy_record_sha256": "ce4a49f7c94fe9461615932884428675a166d171e2bd2eabb2d083cbf2d6e415"
+      }
+    },
+    {
+      "name": "area32-legacy135",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 71,
+        "archive_line_index": 135,
+        "legacy_case_index": 135,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 135,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 304,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 35,
+          "local_states": 224890,
+          "status": "unknown_local_budget",
+          "case_index": 135
+        },
+        "legacy_record_sha256": "590028b7ca8ce622175e578dd2e804d2c868fbb08540a78ab0719964a82ef5dd"
+      }
+    },
+    {
+      "name": "area32-legacy137",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          3,
+          2,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 72,
+        "archive_line_index": 137,
+        "legacy_case_index": 137,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 137,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              3,
+              2,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 290,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 196834,
+          "status": "unknown_local_budget",
+          "case_index": 137
+        },
+        "legacy_record_sha256": "1247b30d6f152f9b1282f50d4fc29a03f0bdc117637115e30e49a7e66be21873"
+      }
+    },
+    {
+      "name": "area32-legacy139",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 4,
+        "profile": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 73,
+        "archive_line_index": 139,
+        "legacy_case_index": 139,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 139,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 4,
+            "profile": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              2
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 270,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 33,
+          "local_states": 60318,
+          "status": "unknown_local_budget",
+          "case_index": 139
+        },
+        "legacy_record_sha256": "2f9626cd9a9797f5efc2ffa927e3117b54844790a31f55710bcc613405495b29"
+      }
+    },
+    {
+      "name": "area32-legacy215",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 74,
+        "archive_line_index": 215,
+        "legacy_case_index": 215,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 215,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 308,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 215
+        },
+        "legacy_record_sha256": "6f54e013a88153018a16e2956f8024ac2b2d46fcc1579bea61dd20dd50ef2d81"
+      }
+    },
+    {
+      "name": "area32-legacy217",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 75,
+        "archive_line_index": 217,
+        "legacy_case_index": 217,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 217,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 33,
+          "local_states": 50117,
+          "status": "unknown_local_budget",
+          "case_index": 217
+        },
+        "legacy_record_sha256": "96fa4d403e4e295a66ceea7f35bc5d9a78c13ab2ea60aba47dff95ad28db8be7"
+      }
+    },
+    {
+      "name": "area32-legacy219",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 76,
+        "archive_line_index": 219,
+        "legacy_case_index": 219,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 219,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 219
+        },
+        "legacy_record_sha256": "48c33ff417990b7a2741871b0c7b1a5e720d77c6dc0db9b1c64867acfa974cb7"
+      }
+    },
+    {
+      "name": "area32-legacy221",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 77,
+        "archive_line_index": 221,
+        "legacy_case_index": 221,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 221,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 302,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 34,
+          "local_states": 203283,
+          "status": "unknown_local_budget",
+          "case_index": 221
+        },
+        "legacy_record_sha256": "6f95a2276380c8dc97407771e15abf5015ce540889e564f39f25a219c696a316"
+      }
+    },
+    {
+      "name": "area32-legacy223",
+      "area": 32,
+      "k": 7,
+      "tiling": {
+        "width": 8,
+        "profile": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "signs": [
+          1,
+          -1
+        ],
+        "phases": [
+          0,
+          4
+        ],
+        "column_period": 1,
+        "shared": false
+      },
+      "initial_certificates": [],
+      "parent": {
+        "aggregate_unknown_index": 78,
+        "archive_line_index": 223,
+        "legacy_case_index": 223,
+        "max_local_states": 10000,
+        "aggregate_record": {
+          "k": 7,
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "status": "unknown_local_budget",
+          "batch": "larger",
+          "case_index": 223,
+          "area": 32,
+          "max_local_states": 10000
+        },
+        "legacy_record": {
+          "tiling": {
+            "width": 8,
+            "profile": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "signs": [
+              1,
+              -1
+            ],
+            "phases": [
+              0,
+              4
+            ],
+            "column_period": 1,
+            "shared": false
+          },
+          "k": 7,
+          "line_classes": 256,
+          "target_variables": 294,
+          "rounds": 1,
+          "cores": [],
+          "local_calls": 1,
+          "local_states": 10001,
+          "status": "unknown_local_budget",
+          "case_index": 223
+        },
+        "legacy_record_sha256": "e0f6e05cd06209356ecd0f9edde77cfc3440a26d5dac40511c536a024ca02c94"
+      }
+    }
+  ]
+}

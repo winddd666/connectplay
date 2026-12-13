@@ -1,0 +1,15 @@
+[
+  "certificates/defense-local-capacity-v2/releases/universe-000-v1/release.json",
+  "certificates/defense-local-capacity-v2/releases/universe-002-v1/release.json",
+  "certificates/defense-local-capacity90-v2/releases/universe-000-capacity90-v1/release.json",
+  "certificates/defense-weighted-capacity-v1/releases/kind-000-v1/release.json",
+  "certificates/defense-weighted-capacity-v1/releases/kind-001-v1/release.json",
+  "certificates/defense-local-capacity91-v1/releases/universe-000-capacity91-v1/release.json",
+  "certificates/defense-label-transport-v1/releases/release-00-u0-89-kind0.json",
+  "certificates/defense-label-transport-v1/releases/release-01-u0-89-kind1.json",
+  "certificates/defense-label-transport-v1/releases/release-02-u0-90-kind0.json",
+  "certificates/defense-label-transport-v1/releases/release-03-u0-90-kind1.json",
+  "certificates/defense-label-transport-v1/releases/release-04-u0-91-kind0.json",
+  "certificates/defense-label-transport-v1/releases/release-05-u0-91-kind1.json",
+  "certificates/defense-local-capacity92-v1/releases/universe-000-capacity92-v1/release.json"
+]

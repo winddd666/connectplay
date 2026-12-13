@@ -1,0 +1,43 @@
+{
+  "schema": "connectplay-incremental-full-library-scope-correction-v1",
+  "observed_at": "2026-09-07T00:00:00+08:00",
+  "affected_domains": [
+    "paired",
+    "triple",
+    "four"
+  ],
+  "affected_flow": "common incremental runner/auditor with distinct prior_types and types libraries",
+  "implementation_bindings": {
+    "runner": {
+      "path": "tools/run_four_batch_forcing_incremental_case.py",
+      "sha256": "daeeb8dd5ec997bf5693ba8e23be9c20ffee303fddd193b5afba656d6b476316"
+    },
+    "auditor": {
+      "path": "tools/audit_four_batch_forcing_incremental_screen.py",
+      "sha256": "174426164acc0bd8365c787a37a9e845f40054784f0e855bbedaddaac2cf4d3c"
+    },
+    "representative_job": {
+      "path": "certificates/defense-four-batch-forcing-incremental-v1/job-v1.json.gz",
+      "sha256": "8d56e521d7c74218a60ca37a65817a13e3cdad14c3fd0f58e97bf1f95f84146b"
+    },
+    "detailed_scope_note": {
+      "path": "docs/DEFENSE_INCREMENTAL_FULL_LIBRARY_SCOPE_20260907.md",
+      "sha256": "1bc18287944658b14a168c4f79474839db298e8052aef0a3f4ae597dd466a0ad"
+    },
+    "certificate_note": {
+      "path": "certificates/defense-four-batch-forcing-incremental-v1/FULL-LIBRARY-SCOPE-CORRECTION-20260907.md",
+      "sha256": "3334153559b2b554704c71c90710b5753b3cc5faaab13f3697524aac5a1f1ecc"
+    }
+  },
+  "library_counts": {
+    "prior_types": 267,
+    "types": 518,
+    "union": 785
+  },
+  "paired_triple_sat_scope": "finite stored prior clauses plus complete avoidance of types; final models were not rescanned against every prior_types member",
+  "four_sat_scope": "finite coverage/pair/exact-core base plus complete avoidance of types; prior_types were not asserted or scanned",
+  "unsat_scope": "All UNSAT results remain valid after adding omitted sound prior-type clauses by monotonicity.",
+  "running_jobs": "r9/r10 need not stop; preserve UNSAT yield and interpret SAT only at the weaker scope.",
+  "required_upgrade": "Iteratively separate every fresh model over the ordered prior_types+types union and independently rescan the terminal SAT model over that full union.",
+  "boundary": "This record corrects result interpretation. It does not relabel or mutate historical outputs and does not independently recheck every historical SAT witness."
+}

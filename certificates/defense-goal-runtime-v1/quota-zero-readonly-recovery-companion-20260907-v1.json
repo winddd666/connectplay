@@ -1,0 +1,61 @@
+{
+  "schema": "connectplay-defense-quota-zero-readonly-recovery-companion-v1",
+  "created_at": "2026-09-06T16:59:58.095782+00:00",
+  "append_only_companion_to": {
+    "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v5.json",
+    "sha256": "c92d97c843dc10fd1c4c384431d76e0128dba307545ba9f3ce95be6b3fab7361",
+    "bytes": 5467
+  },
+  "unchanged_recovery_document": {
+    "path": "docs/DEFENSE_GOAL_RECOVERY_20260906.md",
+    "sha256": "ed68b895c6ad0e07d5b4d7a7428639056baa43a687cb466e1ad5cb7059850416",
+    "bytes": 10090
+  },
+  "new_companion_document": {
+    "path": "docs/DEFENSE_GOAL_RECOVERY_READONLY_WATCHER_20260907.md",
+    "sha256": "eff36bfd39f62c073d120fcb2bf2fd8ba0ce71a0ff4033356f7514cfb717ab94",
+    "bytes": 3324
+  },
+  "watcher": {
+    "path": "tools/watch_amax77_authorized_metadata.py",
+    "sha256": "882581d43ccf4f1af96fa3ea6f28d5af7cde7b7317e940ee5438522b7a44f914",
+    "bytes": 21189
+  },
+  "acceptance": {
+    "path": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/acceptance-v1.json",
+    "sha256": "00a32475558021055800391bfbf1471609455f167e5e93d389690b56aa3f173d",
+    "bytes": 2511
+  },
+  "deployment": {
+    "path": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/deployment-v1.json",
+    "sha256": "36a44b8153163b70b9fd53e5a460c5edc1569831d63dcecfc818f6bde392edaf",
+    "bytes": 2658
+  },
+  "live_run_root": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1",
+  "expected_final_manifest": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1/final-manifest.json",
+  "first_live_snapshot": {
+    "path": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1/snapshots/snapshot-0001-20260906T165720.310171Z.json",
+    "sha256": "56d2f8c35d937abbdb068670108dd0ef9adf642599f3ae75952c6d08e80e429f",
+    "bytes": 127444,
+    "items": 162,
+    "fetched": 162,
+    "read_errors": 0
+  },
+  "post_launch_survival_recheck": {
+    "observed_at": "2026-09-06T16:59:58.099073+00:00",
+    "pid": 1050652,
+    "ppid": 642,
+    "sid": 1050652,
+    "pgrp": 1050652,
+    "start_ticks": 25488637,
+    "state": "S",
+    "nice": 19,
+    "cwd": "/home/xzq/projects/connectplay",
+    "uid": "1000\t1000\t1000\t1000",
+    "elapsed_exceeds_30_seconds": true,
+    "launching_tool_session_is_not_parent": true,
+    "parent_identity": "local user systemd PID 642 / PPID 1"
+  },
+  "quota_zero_behavior": "The detached local process continues 180-second read-only metadata polls without a Codex turn. Each successful state is preserved by content hash and an exclusive snapshot. It finalizes locally before 22:20Z; recovery after quota reset starts from the final local manifest.",
+  "boundary": "No v5 record or SHA-bound recovery document was edited. This companion adds metadata recovery only and grants no new remote compute or mutation authority."
+}

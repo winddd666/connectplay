@@ -1,0 +1,70 @@
+{
+  "schema": "connectplay-wide-dfpn-audit-v1",
+  "verified": true,
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "18",
+    "time": "12.285",
+    "timestamp": "2026-09-05T11:55:45.265178-07:00",
+    "hostname": "acrh"
+  },
+  "exhaustive_four_cell_families_per_binary": 32768,
+  "exhaustive_full_proofs_checked": 65536,
+  "binaries": [
+    "final_static",
+    "fresh_ubsan"
+  ],
+  "local_cpu_affinity": [
+    0,
+    1
+  ],
+  "wall_budget_seconds": 119,
+  "explicit_basetemp": "certificates/defense-wide-dfpn-v1/pytest-basetemp-run02",
+  "files": {
+    "tools/local_game_wide_dfpn.cpp": {
+      "sha256": "e9bd2ec378a241d914deff0868960a641aaffd262bfded16d072282b71afd83e",
+      "bytes": 17073
+    },
+    "tools/local_game_wide_residual.cpp": {
+      "sha256": "d4ccf2d2a69a3773f36f6c677876a52f0f11a9b723d2f1d1a04393ff0eccd3b8",
+      "bytes": 12467
+    },
+    "src/connectplay/wide_residual.py": {
+      "sha256": "8bb4d71fd340e85f52e45f0e86529c8426c19e50e69459c54882adf4f254df5f",
+      "bytes": 8106
+    },
+    "src/connectplay/strip_defense.py": {
+      "sha256": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2",
+      "bytes": 4168
+    },
+    "tests/test_wide_residual.py": {
+      "sha256": "838762a8377213d4cb79ddbbc3da583110cfe1353620e2fbf6f9b9d9f5d2172d",
+      "bytes": 11524
+    },
+    "tools/solve_strip_defense.py": {
+      "sha256": "8c7fb2cf8066035d2c46e56db83f068655eec41f087c2c7731b2f700c9d6ff99",
+      "bytes": 7276
+    },
+    "tools/run_strip_defense_batch.py": {
+      "sha256": "4f654cb3a86eef82e7b8ba8c0a1da250a5ce3906d50f522f4c26d4138275f296",
+      "bytes": 5118
+    },
+    "certificates/defense-wide-dfpn-v1/wide-dfpn-static-v1": {
+      "sha256": "3f03858048414a74acf82566d1f1c78b3521ef55a816fbc07b0589872caed7f3",
+      "bytes": 2554760
+    },
+    "certificates/defense-wide-dfpn-v1/pytest-run02.log": {
+      "sha256": "71ba2907f7ac8d5fea1f32fa10aa648032e7c868fc5a339e1e663908235d5619",
+      "bytes": 960
+    },
+    "certificates/defense-wide-dfpn-v1/junit-run02.xml": {
+      "sha256": "7eb066744717bc77186f623f421a72e3384291297b42f719e94f6999482f63e1",
+      "bytes": 2755
+    }
+  },
+  "basic_core_unchanged": true,
+  "checker_unchanged": true
+}

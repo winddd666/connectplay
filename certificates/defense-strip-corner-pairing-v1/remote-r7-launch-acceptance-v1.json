@@ -1,0 +1,20 @@
+{
+  "utc": "2026-09-06T16:44:26.584352+00:00",
+  "sibling53_busy": 0.0,
+  "all_manifest_files_match": true,
+  "events": "{\"event\":\"controller_started\",\"utc\":\"2026-09-06T16:42:43.075280+00:00\",\"pid\":2585956,\"ppid\":1,\"memory_available\":748674686976,\"disk_available\":284195688448,\"control_cpu_busy\":{\"21\":0.0,\"53\":0.0}}\n{\"event\":\"case_finished\",\"case\":\"control-width09-upper-nodes032-seed008\",\"cpu\":21,\"sibling_cpu\":53,\"pid\":2585958,\"exit_code\":0,\"finish_reason\":\"completed\",\"elapsed_seconds\":2.619,\"result_sha256\":\"eaac83b95193bbefffa190b31349f8d2a2719031c43cb4c9b063506d485bf087\",\"direct_child_reaped\":true,\"process_group_cleared\":true}\n{\"event\":\"portfolio_launch\",\"utc\":\"2026-09-06T16:42:46.697556+00:00\",\"cpus\":[21],\"cpu_busy\":{\"21\":0.0,\"53\":0.0},\"memory_available\":748348088320,\"disk_available\":284195581952}\n",
+  "alive": {
+    "2585956": true,
+    "2585962": true,
+    "2585963": true
+  },
+  "result_exists": false,
+  "schema": "connectplay-strip-corner-r7-launch-acceptance-v1",
+  "verified": true,
+  "prelaunch_acceptance_sha256": "3e34f85c8fddd77d478fd339de8f9332aa48702438cbb23c23d50db0b5201957",
+  "first_observation_sha256": "c90cdfb76d9c615f57c93379b9f327935a2651c69ae00de2927a3693cf00247e",
+  "remote_control_cold_audit_sha256": "cac9980ceec95980017a25c8f67cc5704f11536c23abddb6544ebf9308d9f4d2",
+  "controller_ppid1_verified": true,
+  "workers_nice_affinity_address_limit_and_cwd_verified": true,
+  "boundary": "Actual single-lane launch verified after more than two SMT monitor windows. Search remains running; no width11 proof or exclusion claimed."
+}

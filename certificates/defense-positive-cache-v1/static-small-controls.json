@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "native_sha256": "644149f4fe61045122b87b2a72bebf9dc71b2efd74eac04ba5570b5b40edeb8b",
+  "native_source_sha256": "620290842c532364812067d18fc3acc5ebf964581800cd410c42c6cae3e56f53",
+  "static_elf_without_interpreter": true,
+  "small_positive": {
+    "replayed_states": 12,
+    "cache_hits": 8
+  },
+  "strip7_negative": {
+    "replayed_states": 965,
+    "visited": 981
+  },
+  "zero_budget_status": "unknown",
+  "fake_safe_rejected_before_verdict": true,
+  "fake_safe_exit": 3
+}

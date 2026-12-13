@@ -1,0 +1,22 @@
+{
+  "exit": {
+    "reason": "deadline_stop",
+    "exit_code": -15,
+    "seconds": 592.0493880030699,
+    "successful": false,
+    "session": 121588,
+    "remaining_members": 0
+  },
+  "complete_scope": false,
+  "geometries_with_results": 21,
+  "explicit_bounds": 19,
+  "unknown_geometries": [
+    10,
+    11
+  ],
+  "files": 115,
+  "archive_sha256": "22ad8d11a7b915a4435f43c8c0dc971674caebf02bc207b77df26b4c358db16e",
+  "archive_bytes": 998503,
+  "post_end_frozen_files_verified": 83,
+  "policy_count": 281
+}

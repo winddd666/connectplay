@@ -1,0 +1,15 @@
+{
+  "schema": "connectplay-independent-review-addendum-v1",
+  "utc": "2026-09-05T19:40:50.512132+00:00",
+  "prior_review_sha256": "9bf0d779b89711f9b3d168ac998dc23571ce92fe48337669cf7cd943cf7a2957",
+  "old_review_preserved": true,
+  "source_sha256": {
+    "src/connectplay/pairing_residual.py": "cb09e018cd4e865f33edb0d383f3461c0098aa47f9ecc67172a471a6f63cc31b",
+    "tools/residual_pairing.hpp": "745b68c8af9ebcf4334f879646e07f3736df033566ef9d0123398352f72cf14e",
+    "tools/local_game_pairing_residual.cpp": "5180c7930cc0cbf923c12772b1d14b101d11b40570b7688d895f2f60bafd6afb",
+    "tools/compress_residual_pairing.py": "ae70a5c1fb91674a476567a9d71cd40f42aebf2bfcb53a9a5253f7894c5d934e"
+  },
+  "review": "Read patched CLI: verification report is parsed and hashed from one byte string, exact bytes are saved, original report SHA is rechecked before success. This closes the reported provenance version gap. Mathematical module, header and native SHA are unchanged.",
+  "tests_repeated": false,
+  "root_owns_report_mutation_regression": true
+}

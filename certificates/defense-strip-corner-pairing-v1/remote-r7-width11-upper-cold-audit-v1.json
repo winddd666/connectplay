@@ -1,0 +1,21 @@
+{
+  "schema": "connectplay-strip-corner-pairing-cold-audit-v1",
+  "verified": true,
+  "created_utc": "2026-09-06T17:16:09.062157+00:00",
+  "case": {
+    "width": 11,
+    "corner": "upper",
+    "seed": 8,
+    "status": "unsafe",
+    "replayed_states": 24776,
+    "independent_physical_lines_checked": 1584,
+    "visited": 355340611,
+    "result_sha256": "aa890058221585b9b81ddbb0528fcfcfd71aa408763a3b2be407ae7b3bfa4a75",
+    "config_sha256": "899339a9b47e4476a541ed550da08eb357967aa28d0ccf794cb1faa90410f666",
+    "coverage_sha256": "f6c7736c387041c1dc215b9e6f6d022b667c65aae95388c17f1d956c0d4790ad",
+    "native_output_sha256": "16e07f9b8c82a47021c28d2589b452ca7bb49b6d33202a316e2803cb06911362",
+    "full_g7_defense": false
+  },
+  "auditor_sha256": "37e1486b7fe01397a8e433e0da850167e060a02c76f2fdc796eeb5b7cc14b4f9",
+  "boundary": "Unsafe excludes only this uniform-corner local game; unknown is inconclusive. A safe proof plus physical coverage establishes a tiled full G7 defense."
+}

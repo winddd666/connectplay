@@ -1,0 +1,11 @@
+{
+  "manifest": "/mnt/tb4-archive/xzq-connectplay-20260905/manifests/20260906T010008.json",
+  "manifest_sha256": "a938fbd8557741a13cfc9f8b6d06742ff018f6c268f02ee155e0cdaa6f7f64a6",
+  "files": 112,
+  "logical_bytes": 1464307,
+  "whole_disk_free_gib": 133.2702522277832,
+  "partition_free_gib": 21.747711181640625,
+  "originals_retained": true,
+  "completed": true,
+  "purpose": "Final frozen reports and read-only server cutoff audits"
+}

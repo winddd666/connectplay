@@ -1,0 +1,260 @@
+{
+  "authorization_boundary": {
+    "append_only_evidence": true,
+    "guard_idle_physical_cpu_and_smt_sibling": true,
+    "hard_stop_beijing": "2026-09-07T06:08:00+08:00",
+    "hard_stop_utc": "2026-09-06T22:08:00Z",
+    "minimum_disk_available_bytes": 107374182400,
+    "minimum_mem_available_bytes": 137438953472,
+    "nice": 19,
+    "no_delete_operations": true,
+    "remote_host_alias": "amax77",
+    "remote_work_root": "/home/amax/xzq"
+  },
+  "critical_long_runs": {
+    "amax77_detached_controllers": {
+      "four_incremental_r10_controller_pid": 2590747,
+      "four_incremental_r9_controller_pid": 2590683,
+      "novel_full_audit_controller_pid": 2568965,
+      "observed_utc": "2026-09-06T18:13:14Z",
+      "scope_warning": "Incremental UNSAT is monotonic-valid. Incremental SAT is only finite stored-old clauses plus complete new518 avoidance, not full old267+new518 closure.",
+      "status": "present with PPID 1 and nice 19; live structured metadata is harvested every 180 seconds by the local read-only watcher"
+    },
+    "full404_cold_audit": {
+      "auditor": {
+        "cpu": 6,
+        "nice": 19,
+        "pid": 1025484,
+        "ppid": 1025480,
+        "present": true,
+        "rss_kib": 59464,
+        "sid": 1016221,
+        "start_ticks": 25140259,
+        "state": "S"
+      },
+      "monitor_baseline_sha256": "83ca0a9a50c82e409a9a60cc930c9059342c72821721d26af504125ece563090",
+      "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-local-v3",
+      "retained_types_expected": 404,
+      "status": "running; completed prefix 0..368 is immutable in the v7 prefix manifest",
+      "supervisor": {
+        "cpu": 0,
+        "nice": 5,
+        "pid": 1016221,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 5132,
+        "sid": 1016221,
+        "start_ticks": 24968158,
+        "state": "S"
+      },
+      "timeout": {
+        "cpu": 7,
+        "nice": 5,
+        "pid": 1025480,
+        "ppid": 1016221,
+        "present": true,
+        "rss_kib": 3892,
+        "sid": 1016221,
+        "start_ticks": 25140258,
+        "state": "S"
+      },
+      "total_minimization_tasks": 405
+    },
+    "full404_detached_final_acceptance": {
+      "automatic_checks": "404 source attacks, depth 24/36/48 trees, 404x61 hits, 809 checkpoint/minimality checks, and tamper negatives",
+      "deployment_path": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-deployment-v1.json",
+      "deployment_sha256": "327cf7c49e8cd077cc528857a03639728c24611c23bfba984c8a08b16874dfa3",
+      "finalizer_sha256": "00ce2089988880b60fbda5dc3ec34bf0425c5620712701e5a41dd0540ceac88c",
+      "launcher_sha256": "97614bfba1eb4e64ee54821bec8557172390881928316456a00da0f8e60a2853",
+      "output": "certificates/defense-paired-safe-transport-v1/full-cold-audit-final-acceptance-v1",
+      "process": {
+        "cpu": 2,
+        "nice": 19,
+        "pid": 1084279,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 5912,
+        "sid": 1084279,
+        "start_ticks": 25912310,
+        "state": "S"
+      },
+      "status": "detached waiter; automatically starts only after main audit.json exists"
+    },
+    "full785_scope_repair": {
+      "guard": {
+        "cpu": 2,
+        "nice": 19,
+        "pid": 1048972,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 16648,
+        "sid": 1048972,
+        "start_ticks": 25468167,
+        "state": "S"
+      },
+      "job_sha256": "23b15b6021b9d006fb6fb401418ae57be0d87a9f8356845dbf4474c5589ae568",
+      "output": "certificates/defense-four-batch-forcing-incremental-v1/full-union-repair-v1/run-local-r2",
+      "runner": {
+        "cpu": 4,
+        "nice": 19,
+        "pid": 1048374,
+        "ppid": 1048373,
+        "present": true,
+        "rss_kib": 40832,
+        "sid": 1048373,
+        "start_ticks": 25459739,
+        "state": "S"
+      },
+      "status": "running; committed atomic prefix 0..67 is immutable in v7 prefix manifest",
+      "supplemental_waiter": {
+        "cpu": 0,
+        "nice": 19,
+        "pid": 1053047,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 16848,
+        "sid": 1053047,
+        "start_ticks": 25518868,
+        "state": "S"
+      },
+      "tasks_total": 123,
+      "timeout": {
+        "cpu": 1,
+        "nice": 0,
+        "pid": 1048373,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 4112,
+        "sid": 1048373,
+        "start_ticks": 25459739,
+        "state": "S"
+      }
+    }
+  },
+  "documentation_hashes": {
+    "compact": {
+      "path": "docs/DEFENSE_PAIRING_DFPN_COMPACT_V1.md",
+      "sha256": "8e293ce1a0c5b2765ce089111c369879953ddde4b243e4fd43f3b4235684b652"
+    },
+    "main_recovery": {
+      "path": "docs/DEFENSE_GOAL_RECOVERY_20260906.md",
+      "sha256": "354be574e0270f2e6e38390ea5a38e8b8fa6389f23e25c6772a95d314188814a"
+    },
+    "main_results": {
+      "path": "docs/DEFENSE_GOAL_RESULTS_20260906.md",
+      "sha256": "c304382aa0f79449a02e1d2688c330f5d8ac0cfd9282760087c9c173f93e3877"
+    },
+    "strip_corner": {
+      "path": "docs/DEFENSE_STRIP_CORNER_PAIRING_V1.md",
+      "sha256": "c1984e34729e3da75d2060f5f3054d8d2f1e663bcea3fc0b7d4ec0acc039a24b"
+    }
+  },
+  "immutability_notes": [
+    "All dynamic observations carry an observation time or are explicitly marked provisional.",
+    "The v7 prefix manifest hashes only files already fully committed at its instant; later append-only results remain outside that prefix until their own terminal audit.",
+    "No process was signaled or stopped and no file was removed while creating v7.",
+    "Terminal mathematical claims must be taken from accepted audit artifacts, not from process presence or progress counts."
+  ],
+  "immutable_recovery": {
+    "companion": {
+      "path": "docs/DEFENSE_GOAL_EMERGENCY_COMPANION_20260907_V7.md",
+      "sha256": "3e2dee9ca2f921a1910667f73a03b4be44998bfe1c33505b6b77e70f05307c6b"
+    },
+    "completed_prefix_manifest": {
+      "full404_checkpoints": 369,
+      "full404_index_range": [
+        0,
+        368
+      ],
+      "full785_committed_triplets": 68,
+      "full785_index_range": [
+        0,
+        67
+      ],
+      "path": "certificates/defense-goal-runtime-v1/continuity-prefix-manifest-20260906T1815Z-v7.json",
+      "sha256": "20556854d66e81facf005316743f101e1ec6d878dbe1bcee10ccd87433e7972a"
+    },
+    "remote_metadata_watcher": {
+      "finalization_deadline_utc": "2026-09-06T22:20:00Z",
+      "path": "tools/watch_amax77_authorized_metadata.py",
+      "poll_seconds": 180,
+      "process": {
+        "cpu": 1,
+        "nice": 19,
+        "pid": 1050652,
+        "ppid": 642,
+        "present": true,
+        "rss_kib": 24764,
+        "sid": 1050652,
+        "start_ticks": 25488637,
+        "state": "S"
+      },
+      "remote_behavior": "read_only",
+      "run_root": "certificates/defense-goal-runtime-v1/amax77-readonly-recovery-v1/live-run-v1",
+      "sha256": "882581d43ccf4f1af96fa3ea6f28d5af7cde7b7317e940ee5438522b7a44f914"
+    },
+    "resume_command": "codex resume --last -C /home/xzq/projects/connectplay --sandbox danger-full-access --ask-for-approval never"
+  },
+  "machine_observation": {
+    "above_floors": true,
+    "remote_disk_available_gib": 264,
+    "remote_mem_available_gib": 983,
+    "remote_note": "Values from free -g and df -BG; GiB figures are integer-rounded command output.",
+    "remote_observed_utc": "2026-09-06T18:13:14Z"
+  },
+  "mathematical_frontier": {
+    "compact_final_horizon": {
+      "conclusive": false,
+      "r25_r27": "unknown_state_limit",
+      "r28_r30": "unknown_memory_limit"
+    },
+    "global_g7_status": "unresolved",
+    "global_proven_coverage": "11/12",
+    "next_strategy_provisional": {
+      "conclusive": false,
+      "escapes_assumptions": [
+        "independent response for each 11x4 block",
+        "exact-one endpoint ownership for every boundary segment"
+      ],
+      "name": "width11 adjacent-half-block unsplit-edge coupling",
+      "preflight": "352/352 physical lines covered; 106 minimal targets; three elementary forcing classes have zero hits; exact negative controls w4-w7 unsafe; w8 reached unknown in 45 seconds",
+      "status": "implemented; direct containment screen in progress at snapshot"
+    },
+    "paired_exact24_feedback": {
+      "alternative_core_observation": "12 certificate-order variants canonicalized to one type; v3 seed000 produced a 20-target raw checkpoint with unknown deletion tests and is not a minimal accepted type",
+      "alternative_v3_checkpoint_sha256": "15045cde9962c1a626f751ba481fb3c4776f19ca67ae60afa59d49863d700045",
+      "boundary": "The survivor avoids the finite structural library; it is not a LocalGame-safe proof. New404-dependent UNSAT rows remain conditional until full404 final acceptance.",
+      "current_library_types": 1439,
+      "cycle09_exact_audit_sha256": "dd83bfa226e49a7468f83a8ba8e21ce837a14d2569a871e4c4502bd0abf5d5a5",
+      "cycle09_exact_summary_sha256": "bd6a6ba54c87a8bfdbcb22874cf11beb3e6af80271a9157ba5398e5ec3459aef",
+      "cycle09_full_audit_sha256": "b04cbfcaba10545b4af10ad794938c231b9ab94d1909179e94fdf39ee10d87d3",
+      "cycle09_full_summary_sha256": "385cb63fe455704a403314e65af62c23b09120d0f1f80b3a16e72f8974bc1a79",
+      "new_distinct_exact24_types_over_cycles": 29,
+      "population_cases": 61,
+      "structural_sat_survivors": 1,
+      "survivor_shape_class": 864,
+      "unsat": 60
+    },
+    "width11_endpoint_corner_family": {
+      "general_closure_sha256": "8b6a8a58ea9e37f0b328b3ff7d3d898178b623513748cff22b239f62892e0598",
+      "scope": "fixed width11x4 blocks, exact-one endpoint ownership, independent local response",
+      "status": "closed unsafe for every finite period in the fixed exact-one endpoint-corner independent-block model"
+    }
+  },
+  "purpose": "Quota-exhaustion-safe handoff of the active G7 defense research. This is a new immutable snapshot and does not modify v6.",
+  "quota": {
+    "documentation_only_threshold_percent": 4,
+    "observed_utc": "2026-09-06T18:13:15.602851Z",
+    "remaining_percent": 10.0,
+    "reset_utc": "2026-09-06T22:08:00Z",
+    "rule": "Detached guarded compute continues to terminal state or the authorized hard cutoff even if Codex quota reaches zero; at 2% no new model-directed exploration is started.",
+    "stop_new_model_directed_work_threshold_percent": 2
+  },
+  "recorded_utc": "2026-09-06T18:17:08.706358Z",
+  "schema": "connectplay-defense-autonomous-continuity-deployment-v7",
+  "supersedes": {
+    "immutable": true,
+    "path": "certificates/defense-goal-runtime-v1/autonomous-continuity-deployment-20260906-v6.json",
+    "sha256": "01a653e203582dede1df5a172091a3b71067a7d5c029efc9ffcd87d5ae38bf73"
+  }
+}

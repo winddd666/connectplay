@@ -1,0 +1,20 @@
+{
+  "control": {
+    "name": "control-7-upper",
+    "width": 7,
+    "corner": "upper",
+    "max_states": 100000,
+    "seconds": 15,
+    "pairing_nodes": 32
+  },
+  "cases": [
+    {
+      "name": "control-8-upper",
+      "width": 8,
+      "corner": "upper",
+      "max_states": 2000000,
+      "seconds": 20,
+      "pairing_nodes": 32
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "schema": "connectplay-strip-corner-reflection-audit-v1",
+  "created_utc": "2026-09-06T17:29:24.249144+00:00",
+  "verified": true,
+  "audit": {
+    "width": 11,
+    "tile_shape": [
+      11,
+      4
+    ],
+    "target_counts": {
+      "upper": 53,
+      "lower": 53,
+      "left": 53,
+      "right": 53
+    },
+    "reflection_mappings": {
+      "identity": {
+        "upper": "upper",
+        "lower": "lower",
+        "left": "left",
+        "right": "right"
+      },
+      "horizontal_reflection": {
+        "upper": "upper",
+        "lower": "lower",
+        "left": "right",
+        "right": "left"
+      },
+      "vertical_reflection": {
+        "upper": "lower",
+        "lower": "upper",
+        "left": "left",
+        "right": "right"
+      },
+      "half_turn": {
+        "upper": "lower",
+        "lower": "upper",
+        "left": "right",
+        "right": "left"
+      }
+    },
+    "reflection_orbits": [
+      [
+        "lower",
+        "upper"
+      ],
+      [
+        "left",
+        "right"
+      ]
+    ],
+    "pairwise_differences": {
+      "upper": {
+        "upper": {
+          "only_first": [],
+          "only_second": []
+        },
+        "lower": {
+          "only_first": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ]
+        },
+        "left": {
+          "only_first": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "right": {
+          "only_first": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ]
+        }
+      },
+      "lower": {
+        "upper": {
+          "only_first": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ]
+        },
+        "lower": {
+          "only_first": [],
+          "only_second": []
+        },
+        "left": {
+          "only_first": [
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        },
+        "right": {
+          "only_first": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ]
+        }
+      },
+      "left": {
+        "upper": {
+          "only_first": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ]
+        },
+        "lower": {
+          "only_first": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ]
+        },
+        "left": {
+          "only_first": [],
+          "only_second": []
+        },
+        "right": {
+          "only_first": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ]
+        }
+      },
+      "right": {
+        "upper": {
+          "only_first": [
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        },
+        "lower": {
+          "only_first": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "left": {
+          "only_first": [
+            [
+              [
+                9,
+                0
+              ],
+              [
+                10,
+                1
+              ]
+            ],
+            [
+              [
+                10,
+                2
+              ],
+              [
+                9,
+                3
+              ]
+            ]
+          ],
+          "only_second": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          ]
+        },
+        "right": {
+          "only_first": [],
+          "only_second": []
+        }
+      }
+    },
+    "scope": "All axis-aligned Euclidean self-isometries of the width-by-4 tile that preserve its rectangular tile partition. For width != 4 these are identity, horizontal/vertical reflection, and half-turn."
+  },
+  "sources": {
+    "tools/audit_strip_corner_symmetry.py": "9f378bd7fd16032ba5a707d849e366be1330e19f1c5d7e055c36e1a8b5b9f86a",
+    "src/connectplay/strip_defense.py": "9dbb89463f075225f09ed2341b4ac39dda4068cd0b97e31d43e3187f926832f2"
+  },
+  "conclusion": "uniform upper/lower and uniform left/right are two distinct reflection orbits for the width-by-4 rectangular partition"
+}

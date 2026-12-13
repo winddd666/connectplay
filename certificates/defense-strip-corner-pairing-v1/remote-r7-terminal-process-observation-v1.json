@@ -1,0 +1,21 @@
+{
+  "schema": "connectplay-strip-corner-pairing-process-observation-v1",
+  "observed_utc": "2026-09-06T17:16:32Z",
+  "host": "amax77",
+  "run_root": "/home/amax/xzq/connectplay-strip-corner-pairing-v1-20260906-run-r7",
+  "method": "read-only /proc PID existence checks after batch-summary publication",
+  "pids": {
+    "controller": {
+      "pid": 2585956,
+      "present": false
+    },
+    "wrapper": {
+      "pid": 2585962,
+      "present": false
+    },
+    "native": {
+      "pid": 2585963,
+      "present": false
+    }
+  }
+}

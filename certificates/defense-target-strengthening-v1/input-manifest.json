@@ -1,0 +1,133 @@
+{
+  "schema": "connectplay-target-strengthening-inputs-v1",
+  "matrix": {
+    "path": "certificates/defense-target-strengthening-v1/matrix.json",
+    "sha256": "d19d3fcd89440024c994dfe0a89cfa3aa3360c5986f9c3b6a3bc2c345b326981"
+  },
+  "sources": {
+    "src/connectplay/target_strengthening.py": "bd7187b4ce21efbfbf15f758f8d32ae5b21640f782912204172b0976b36fabfb",
+    "tools/prepare_target_strengthening.py": "5b7b9abeded6ae76532666ae709ea6753080443e61f775ff345312c02822b01b",
+    "tools/run_target_strengthening.py": "b1f42b15eaab4dde4973a9089973d831269e5ef1f8f64db6baf11a9e3e146f9a",
+    "tests/test_target_strengthening.py": "0434f359c1dadb91f4763adcbcb1d3310ca72f0a6c6fab0c001447b7aed549b0",
+    "docs/DEFENSE_TARGET_STRENGTHENING_V1.md": "ec1c3a47d536ea590137da826443e595feea4a6af2ed9dc1e061dc6d32592fbc",
+    "src/connectplay/block_residual.py": "2dbbfff7b082b884c6acf59a3afc84af5c855bcff3ece306266dc72fe0ccbf66",
+    "src/connectplay/block_native.py": "b6508626c9c0c9872225e5fa6c8ee38587230581e15369e9daf570947a1d08e7",
+    "src/connectplay/block_grouped.py": "378777e7dc80d0b006e64902097e98e27ed8e5786725f3c9890f029b0b2c8b54",
+    "src/connectplay/block_proof_cache.py": "a45d8445158b20b9ed4941498ea0a5fe123033a75375a3225c1fa922e716b277",
+    "src/connectplay/block_coverage.py": "c8d04fa73eb035e03deb00b43d8dd8e1db1e22bedd8a2ff17739775f2a5e3842",
+    "src/connectplay/block_search.py": "f87bb2b5f33eba8b4c0658d8aabdeec0652c80bd76f5d78f0f9d597946a03473",
+    "src/connectplay/game.py": "544b561543b998f338d2296dce85bd08bea00ee7774925ca201608785fd4a046",
+    "tools/local_game_residual.cpp": "96e15af4fe8229a8deb126fab39913d5deea8c8a74e27982b211f76c4069bae8"
+  },
+  "proof_inputs": [
+    {
+      "double_gap_index": 37,
+      "path": "certificates/defense-joint-v2/structure/cooperative-residual-proofs/question-00.json.gz",
+      "sha256": "e2d11adc5a8d99ee0b491deaa9ad9bdc3c9484d355b5f6524bd11cef779331a5",
+      "checked_states": 405828,
+      "choices": 346853
+    },
+    {
+      "double_gap_index": 86,
+      "path": "certificates/defense-joint-v2/structure/cooperative-residual-proofs/question-01.json.gz",
+      "sha256": "0546f6e7f8dce8b6376637ca4c4681ae75eda2bd1e49263dc8db3f347bbcd615",
+      "checked_states": 334176,
+      "choices": 287511
+    },
+    {
+      "double_gap_index": 118,
+      "path": "certificates/defense-joint-v2/structure/cooperative-residual-proofs/question-02.json.gz",
+      "sha256": "78281cf116759f469c66222c2fe867f1681cc32e9c094b989bb1a00f031b5578",
+      "checked_states": 369372,
+      "choices": 316794
+    },
+    {
+      "double_gap_index": 486,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-000.json.gz",
+      "sha256": "8fe073a6d2fca6df91d356e082fb12cef1023b2bc2451f2be1a701c032183a0a",
+      "checked_states": 384115,
+      "choices": 330041
+    },
+    {
+      "double_gap_index": 488,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-001.json.gz",
+      "sha256": "f0452eb25065da357d51dba791d39bb0ba3336c813fdebfa363278d373c3ebb2",
+      "checked_states": 357400,
+      "choices": 307459
+    },
+    {
+      "double_gap_index": 518,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-002.json.gz",
+      "sha256": "895599fbfb3c677b3f9b6bf0f4737b4a5d74b803bc7d26ae41431c23705201d2",
+      "checked_states": 355528,
+      "choices": 305766
+    },
+    {
+      "double_gap_index": 520,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-003.json.gz",
+      "sha256": "09d0b3b104910ba947f3418a265b89322728b6ee27c5a5567799691f57578561",
+      "checked_states": 352560,
+      "choices": 303300
+    },
+    {
+      "double_gap_index": 582,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-004.json.gz",
+      "sha256": "4b428dc95bd24aac810917b56bca2a341f5d1f074c57cf2dc0a824c484e80f66",
+      "checked_states": 448623,
+      "choices": 385232
+    },
+    {
+      "double_gap_index": 583,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-005.json.gz",
+      "sha256": "6d6b5693efb2674f9558099bc5679db08ece5e2b096030f66b546df023a740c2",
+      "checked_states": 315183,
+      "choices": 270906
+    },
+    {
+      "double_gap_index": 584,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-006.json.gz",
+      "sha256": "051733fbf2eb3ee9dfd03a874b086ef44f77277bb8918201c4d28b014974024e",
+      "checked_states": 472997,
+      "choices": 405953
+    },
+    {
+      "double_gap_index": 585,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-007.json.gz",
+      "sha256": "b59ce623133ba08b931f0fe47a29e308428eec33a7230514a56ee1a00bdfdf27",
+      "checked_states": 304383,
+      "choices": 261260
+    },
+    {
+      "double_gap_index": 598,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-008.json.gz",
+      "sha256": "68d72c1b8e51b50aba0ecad35f41ca22d4df12b234d21bb8169f03019b9478a8",
+      "checked_states": 287722,
+      "choices": 247509
+    },
+    {
+      "double_gap_index": 599,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-009.json.gz",
+      "sha256": "194a1f792af1af4e5146d22852514fbaf716e16177089351248bf9d39cc2221c",
+      "checked_states": 419601,
+      "choices": 359563
+    },
+    {
+      "double_gap_index": 616,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-010.json.gz",
+      "sha256": "ccd2447cf48386124030105b50f91048cc2ed39537f29628415fc142eccf04d5",
+      "checked_states": 480656,
+      "choices": 412149
+    },
+    {
+      "double_gap_index": 617,
+      "path": "certificates/defense-joint-v2/structure/remaining-cooperative-proofs/question-011.json.gz",
+      "sha256": "39a2ac0f5f6ab22e49603d4814ad5bae4da76a95b4281e8c906ff4abe666714b",
+      "checked_states": 239905,
+      "choices": 206824
+    }
+  ],
+  "binary": {
+    "path": "/tmp/connectplay-local-residual-v3",
+    "sha256": "04e2a6a7b7b2f15587117676a72c6c4e53966f84fba347ea3cbebed5dfeabc69"
+  }
+}

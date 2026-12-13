@@ -1,0 +1,65 @@
+{
+  "remote_root": "/home/amax/xzq/connectplay-strip-pairing-dfpn-v1-20260906",
+  "launcher_pid": 56964,
+  "identity": {
+    "pid": 56965,
+    "start_ticks": 133596146,
+    "session": 56965,
+    "pgrp": 56965,
+    "uid": 1000,
+    "cwd": "/home/amax/xzq/connectplay-strip-pairing-dfpn-v1-20260906",
+    "state": "T"
+  },
+  "cpu_affinity": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "nice": 19,
+  "virtual_memory_gib": 64,
+  "max_seconds": 1800,
+  "stop_at_utc": "2026-09-05T20:28:34.991237+00:00",
+  "deadline_utc": "2026-09-05T20:28:44.991237+00:00",
+  "source_archive_sha256": "d7a73245689354ccefd8175fc66ed66bd447ff6eef38c95263e38ee138b8cc87",
+  "source_cpp_sha256": "4cc4390615d19dee9419127c830b97718a6928212704d05074f5c62b3d3bab5c",
+  "native_sha256": "cb28f865559d5c306f361b402c6ace9a5f589ab7853df612f891d7e349ca2ec0",
+  "matrix_sha256": "6a808ab624f4ca3f40d4b6dd3ef399bc0e4d96140a988b54d8484e0b6596eeff",
+  "source_files_verified": 72,
+  "postlaunch_verified": true,
+  "initial_results": [
+    {
+      "name": "control-7-upper",
+      "status": "unsafe",
+      "proof_checked": true,
+      "states": 16571,
+      "native_seconds": 0.06405604304745793,
+      "proof_states": 1048
+    },
+    {
+      "name": "strip-09-pairing-000",
+      "status": "unsafe",
+      "proof_checked": true,
+      "states": 5556619,
+      "native_seconds": 12.199221498100087,
+      "proof_states": 5889
+    },
+    {
+      "name": "strip-09-pairing-032",
+      "status": "unsafe",
+      "proof_checked": true,
+      "states": 1002314,
+      "native_seconds": 3.621117718052119,
+      "proof_states": 2799
+    },
+    {
+      "name": "strip-09-pairing-128",
+      "status": "unsafe",
+      "proof_checked": true,
+      "states": 1001608,
+      "native_seconds": 3.572011600015685,
+      "proof_states": 2799
+    }
+  ],
+  "unknown_is_not_exclusion": true
+}

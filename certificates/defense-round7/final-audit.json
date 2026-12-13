@@ -1,0 +1,16 @@
+{
+  "templates": 1,
+  "counts": {
+    "excluded_local_games": 1
+  },
+  "cores": 94,
+  "seed_cores": 64,
+  "new_cores": 30,
+  "replayed_states": 78102,
+  "parent_sha256": "014c492516dff2b9f258e2f58f4f28ee96f0a4123e652da4fdd3a2d34d88ae64",
+  "hashes": {
+    "deep-00/results.jsonl.gz": "5b762a5b15107eb53e267f795a0242c052a8d420fb8c3de244212328e556637c",
+    "deep-00/summary.json": "7239f0773a240c19ac05fda54447936f0c6479afab488c4248bd9304b0cc934e",
+    "deep-00/verification.json": "5bace5050db55ec0acfccde25eb502deea568b56142dc25bbf0db04f1b9ab8cd"
+  }
+}
