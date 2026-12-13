@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>G7 七子棋防守形状与 T8 高密度原理解剖</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --ink: #1e2433;
+    --muted: #5a647a;
+    --border: #e2e6f0;
+    --accent: #2563eb;
+    --hub0: #2563eb;
+    --hub1: #ea580c;
+    --outer: #0f766e;
+    --gap: #dc2626;
+    --soft-blue: #eff6ff;
+    --soft-orange: #fff7ed;
+    --soft-teal: #f0fdfa;
+    --soft-red: #fef2f2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 28px 24px 24px;
+  }
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+  header h1 { margin: 0 0 8px; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; color: #cbd5e1; font-size: 14.5px; max-width: 860px; }
+  main { padding: 24px 0 56px; }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  }
+  .section h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--soft-blue);
+    color: var(--accent);
+  }
+  .subtitle { color: var(--muted); font-size: 13.5px; margin: 0 0 16px; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: minmax(340px, 1.15fr) minmax(300px, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  button {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button:hover { border-color: #94a3b8; background: #f8fafc; }
+  button.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  button.active-orange { background: var(--hub1); color: #fff; border-color: var(--hub1); }
+  button.active-red { background: var(--gap); color: #fff; border-color: var(--gap); }
+  .svg-box {
+    background: #fbfcfe;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .info-panel {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 13.5px;
+  }
+  .info-panel h3 { margin: 0 0 8px; font-size: 15.5px; }
+  .info-panel ul { margin: 8px 0 0; padding-left: 18px; }
+  .info-panel li { margin-bottom: 6px; }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 12px 0;
+  }
+  .kpi {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 9px 10px;
+    text-align: center;
+  }
+  .kpi .num { font-size: 18px; font-weight: 700; color: var(--ink); }
+  .kpi .lbl { font-size: 11.5px; color: var(--muted); }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .shape-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    background: #fff;
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .shape-card:hover {
+    transform: translateY(-2px);
+    border-color: #93c5fd;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.08);
+  }
+  .shape-card.selected {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.18);
+  }
+  .shape-card .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .shape-card .title { font-weight: 700; font-size: 14px; }
+  .shape-card .density {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--soft-blue);
+    color: var(--accent);
+  }
+  .shape-card .density.peak { background: #fef3c7; color: #b45309; }
+  .shape-card .meta { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .dot {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    margin-right: 5px;
+    vertical-align: -1px;
+  }
+  code {
+    background: #eef2ff;
+    color: #3730a3;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 12.5px;
+  }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .pill {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #fff;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>G7 七子棋防守形状与 T8 高密度原理解剖</h1>
+    <p>交互式可视化：直观解释为什么 8 格双中心共享环 <b>T8</b> 是 N ≤ 10 范围内的唯一孤峰（单块覆盖 36 条真实七连，密度 <b>4.50</b> 条/格），以及无限晶格缺口与近期搜索到的各类典型形状。</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- SECTION 1: T8 ANATOMY -->
+  <section class="section">
+    <h2>1. 核心解剖：为什么 T8 的密度会高达 4.50 条/格？ <span class="badge">可点击交互</span></h2>
+    <p class="subtitle">坐标系遵循纵轴向上。切换模式或直接点击 T8 格子，观察“2 个相邻斜向中心 + 6 个异向射线交点”如何像齿轮一样严丝合缝。</p>
+
+    <div class="controls" id="t8-mode-btns">
+      <button class="active" data-mode="rays">① 6 交点齿轮结构（为什么刚好 8 格）</button>
+      <button data-mode="play">② 点击任意格模拟黑首手（看动态配对切换）</button>
+      <button data-mode="lines-0">③ 展开水平 H（10条）</button>
+      <button data-mode="lines-1">④ 展开竖直 V（10条）</button>
+      <button data-mode="lines-2">⑤ 展开正斜 D+（6条）</button>
+      <button data-mode="lines-3">⑥ 展开反斜 D-（10条）</button>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <div class="svg-box">
+          <svg id="t8-svg" width="480" height="400" viewBox="0 0 480 400"></svg>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#2563eb"></i>中心 0 = (0,0)</span>
+          <span><i class="dot" style="background:#ea580c"></i>中心 1 = (1,1)</span>
+          <span><i class="dot" style="background:#0f766e"></i>外圈共享格 2..7（同时属于 0 与 1 的三连）</span>
+        </div>
+      </div>
+
+      <div class="info-panel" id="t8-info">
+        <!-- dynamically filled -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INFINITE TILING & GAPS -->
+  <section class="section">
+    <h2>2. T8 无限晶格平铺（30/32 = 15/16）：为什么会漏 2 类正斜缺口？ <span class="badge">晶格 (8,0), (2,1)</span></h2>
+    <p class="subtitle">单块 T8 有 36 条七连覆盖（富余 +4 条），但在平移铺满无限棋盘时，轴向与反斜产生 6 条重复覆盖（mult=2），而正斜 D+ 仅靠 {0,1} 覆盖 6/8，留下 2 类缺口。</p>
+
+    <div class="controls" id="tiling-btns">
+      <button class="active" data-tmode="gap">高亮剩余 2 类正斜缺口（公共 6 格 C）</button>
+      <button data-tmode="overlap">高亮轴向/反斜重复浪费（mult=2 样例）</button>
+      <button data-tmode="clean">仅看无缝平铺与 {0,1} 中心对</button>
+    </div>
+
+    <div class="grid-2">
+      <div class="svg-box">
+        <svg id="tiling-svg" width="520" height="440" viewBox="0 0 520 440"></svg>
+      </div>
+      <div class="info-panel" id="tiling-info">
+        <h3>无限平铺里的几何账本</h3>
+        <div class="kpi-row">
+          <div class="kpi"><div class="num">8/8</div><div class="lbl">水平 H</div></div>
+          <div class="kpi"><div class="num">8/8</div><div class="lbl">竖直 V</div></div>
+          <div class="kpi"><div class="num" style="color:#dc2626">6/8</div><div class="lbl">正斜 D+</div></div>
+          <div class="kpi"><div class="num">8/8</div><div class="lbl">反斜 D-</div></div>
+        </div>
+        <ul>
+          <li><b>为什么正斜刚好漏 2 条？</b>沿正斜线 <code>x - y = c</code> 每走 8 步才遇到一对 <code>{0, 1}</code>。两个相邻 <code>{0, 1}</code> 对之间夹着 6 个连续外圈格 <code>[4, 6, 5, 7, 3, 2]</code>（红框标出）。</li>
+          <li><b>两条缺口其实是同一段：</b>加上左下端 <code>1_A</code> 是 <code>r=7</code> 缺口，加上右上端 <code>0_B</code> 是 <code>r=6</code> 缺口。它们穿过 5 个块，段长为 <code>1+2+2+1+1</code>。</li>
+          <li><b>为什么单块 36 条掉到了 30 条？</b>T8 的 3 个满血方向各产出 10 条七连，但每块面积 8 每方向只需 8 条，多出的 <code>2+2+2 = 6</code> 条在相邻块之间发生双重覆盖（<code>mult=2</code>）而浪费，无法转移给正斜 D+。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: DENSITY CURVE -->
+  <section class="section">
+    <h2>3. 孤立有限块最大物理密度曲线（N = 2 .. 10） <span class="badge">单峰孤峰现象</span></h2>
+    <p class="subtitle">脱离晶格和模板限制，用精确 LocalGame 测得单块最高物理覆盖密度 C(T)/N。虚线 4.00 为无限棋盘全覆盖平均门槛。</p>
+    <div class="grid-2">
+      <div class="svg-box">
+        <svg id="curve-svg" width="520" height="270" viewBox="0 0 520 270"></svg>
+      </div>
+      <div class="info-panel">
+        <h3>为什么密度先升后降，唯独在 N = 8 陡然冲顶？</h3>
+        <ul>
+          <li><b>N = 2, 4（3.00）：</b>空间太小，放不下双中心共享环，只能做静态配对（每对 6 条）。</li>
+          <li><b>N = 6（3.50，524 个 8-邻接形精确天花板）：</b>只能做“缺一对共享环”（21/6），还不到 4.00 门槛。</li>
+          <li><b>N = 8（4.50，369 个 4-邻接形唯一尖峰）：</b>2 个斜向相邻中心 <code>(0,0),(1,1)</code> 恰好在 H/V/D- 上产生 <code>3×2 = 6</code> 个紧凑整数交点，每个外圈格打两份工，且全部 6 个三连跨度均为最小跨度 2（各覆 5 条），达到完美共振！</li>
+          <li><b>N = 10（4.20 回落）：</b>两点定线诅咒——若嵌套第二层中心，四元目标 <code>{0,2,x,y}</code> 被迫挤在唯一一条直线上无法铺满四方向；多出的 2 格退化成普通 2 格对（36+6=42），拉低均值。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SHAPE GALLERY -->
+  <section class="section">
+    <h2>4. 近期搜索的典型形状画廊 <span class="badge">点击卡片查看详情</span></h2>
+    <p class="subtitle">涵盖 2/4/6/8/10/12 格典型形状，以及 N=20 上首次实现双斜向 20/20 满覆盖的异朝向 T8 混铺样本。</p>
+    <div class="gallery" id="gallery"></div>
+    <div class="info-panel" id="gallery-detail" style="margin-top:16px"></div>
+  </section>
+
+</main>
+
+<script>
+const DIRECTIONS = [[1,0],[0,1],[1,1],[1,-1]];
+const DIR_NAMES = ["水平 H (1,0)", "竖直 V (0,1)", "正斜 D+ (1,1)", "反斜 D- (1,-1)"];
+
+// T8 canonical data (exact match with src/connectplay/shared_ring.py)
+const T8_PTS = [[0,0],[1,1],[1,0],[2,0],[0,1],[0,2],[-1,1],[1,-1]];
+const T8_MATCHINGS = [[[2,3],[4,5],[6,7]], [[4,6],[2,7],[3,5]]];
+const T8_TARGETS = [
+  [0,1],
+  [0,2,3],[0,4,5],[0,6,7],
+  [1,4,6],[1,2,7],[1,3,5]
+];
+const T8_INDEX = {};
+T8_PTS.forEach((p, i) => {
+  const r = (((p[0] - 2*p[1]) % 8) + 8) % 8;
+  T8_INDEX[r] = i;
+});
+
+function locateT8(x, y) {
+  const r = (((x - 2*y) % 8) + 8) % 8;
+  const i = T8_INDEX[r];
+  const [a, b] = T8_PTS[i];
+  return [[x - a, y - b], i];
+}
+
+function t8FirstResponse(black) {
+  const white = black === 0 ? 1 : 0;
+  const hub = 1 - white;
+  const pairs = T8_MATCHINGS[hub].map(pair => pair.map(c => c === black ? hub : c));
+  return { white, hub, pairs };
+}
+
+function svgEl(tag, attrs = {}, text = null) {
+  const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (text !== null) el.textContent = text;
+  return el;
+}
+
+// ---------- SECTION 1: T8 INTERACTIVE ANATOMY ----------
+let t8Mode = "rays";
+let t8BlackFirst = 2; // default outer cell 2 in play mode
+
+function getTargetLines(pts, target) {
+  const tPts = target.map(i => pts[i]);
+  for (let d = 0; d < 4; d++) {
+    const [dx, dy] = DIRECTIONS[d];
+    const p0 = tPts[0];
+    let ok = true;
+    const ks = [];
+    for (const p of tPts) {
+      const vx = p[0] - p0[0], vy = p[1] - p0[1];
+      if (dx === 0) { if (vx !== 0) { ok = false; break; } ks.push(vy / dy); }
+      else if (dy === 0) { if (vy !== 0) { ok = false; break; } ks.push(vx / dx); }
+      else { if (vx * dy !== vy * dx) { ok = false; break; } ks.push(vx / dx); }
+    }
+    if (!ok) continue;
+    const lo = Math.min(...ks), hi = Math.max(...ks);
+    const out = [];
+    for (let s = hi - 6; s <= lo; s++) {
+      const seg = [];
+      for (let j = 0; j < 7; j++) seg.push([p0[0] + (s+j)*dx, p0[1] + (s+j)*dy]);
+      out.push({ d, seg });
+    }
+    return { d, lines: out };
+  }
+  return { d: -1, lines: [] };
+}
+
+function renderT8() {
+  const svg = document.getElementById("t8-svg");
+  svg.innerHTML = "";
+  const info = document.getElementById("t8-info");
+
+  const isLineMode = t8Mode.startsWith("lines-");
+  const xmin = isLineMode ? -5 : -2, xmax = isLineMode ? 7 : 3;
+  const ymin = isLineMode ? -5 : -2, ymax = isLineMode ? 7 : 3;
+  const W = 480, H = 400, pad = 28;
+  const step = Math.min((W - 2*pad) / (xmax - xmin + 1), (H - 2*pad) / (ymax - ymin + 1));
+  const ox = (W - (xmax - xmin) * step) / 2;
+  const oy = (H + (ymax - ymin) * step) / 2;
+  const toX = x => ox + (x - xmin) * step;
+  const toY = y => oy - (y - ymin) * step;
+
+  // Grid lines
+  for (let x = xmin; x <= xmax; x++) {
+    svg.appendChild(svgEl("line", { x1: toX(x), y1: toY(ymin), x2: toX(x), y2: toY(ymax), stroke: "#e5e7eb", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: toX(x), y: toY(ymin) + 16, "text-anchor": "middle", "font-size": 10, fill: "#94a3b8" }, x));
+  }
+  for (let y = ymin; y <= ymax; y++) {
+    svg.appendChild(svgEl("line", { x1: toX(xmin), y1: toY(y), x2: toX(xmax), y2: toY(y), stroke: "#e5e7eb", "stroke-width": 1 }));
+    svg.appendChild(svgEl("text", { x: toX(xmin) - 12, y: toY(y) + 4, "text-anchor": "end", "font-size": 10, fill: "#94a3b8" }, y));
+  }
+
+  if (t8Mode === "rays") {
+    // Draw the 3 rays from 0 (blue) and 3 rays from 1 (orange), plus {0,1} diagonal
+    const rays0 = [
+      [[-1.6, 0], [2.6, 0]],   // H through (0,0)
+      [[0, -1.6], [0, 2.6]],   // V through (0,0)
+      [[-1.5, 1.5], [1.5, -1.5]] // D- through (0,0)
+    ];
+    const rays1 = [
+      [[-1.6, 1], [2.6, 1]],   // H through (1,1)
+      [[1, -1.6], [1, 2.6]],   // V through (1,1)
+      [[-0.5, 2.5], [2.5, -0.5]] // D- through (1,1)
+    ];
+    rays0.forEach(([a, b]) => svg.appendChild(svgEl("line", {
+      x1: toX(a[0]), y1: toY(a[1]), x2: toX(b[0]), y2: toY(b[1]),
+      stroke: "#2563eb", "stroke-width": 3, "stroke-opacity": 0.35, "stroke-dasharray": "6 4"
+    })));
+    rays1.forEach(([a, b]) => svg.appendChild(svgEl("line", {
+      x1: toX(a[0]), y1: toY(a[1]), x2: toX(b[0]), y2: toY(b[1]),
+      stroke: "#ea580c", "stroke-width": 3, "stroke-opacity": 0.35, "stroke-dasharray": "6 4"
+    })));
+    // {0,1} link
+    svg.appendChild(svgEl("line", {
+      x1: toX(0), y1: toY(0), x2: toX(1), y2: toY(1),
+      stroke: "#7c3aed", "stroke-width": 5, "stroke-opacity": 0.5
+    }));
+
+    info.innerHTML = `
+      <h3>为什么 T8 恰好是 8 格、密度高达 4.50？</h3>
+      <div class="kpi-row">
+        <div class="kpi"><div class="num">36</div><div class="lbl">覆盖真实七连</div></div>
+        <div class="kpi"><div class="num" style="color:#b45309">4.50</div><div class="lbl">条 / 格</div></div>
+        <div class="kpi"><div class="num">6</div><div class="lbl">异向整数交点</div></div>
+        <div class="kpi"><div class="num">2×</div><div class="lbl">外圈复用倍数</div></div>
+      </div>
+      <ul>
+        <li><b>3×2 = 6 个零浪费交点：</b>把两个中心 <code>0=(0,0)</code> 和 <code>1=(1,1)</code> 斜向紧邻放置，经过 0 的 H/V/D- 三条蓝线与经过 1 的 H/V/D- 三条橙线，<b>两两相交恰好产生 6 个整数格点 {2,3,4,5,6,7}</b>！（水平相邻时两条斜线交在半整数 (0.5,±0.5)，凑不够 6 个！）</li>
+        <li><b>最小跨度 2（满额 5 条/目标）：</b>所有 6 个外圈点都紧贴两个中心，使 6 个三元目标全部是<b>连续 3 连</b>（无跳格），每个三连满额覆盖 <code>7 - 3 + 1 = 5</code> 条七连！</li>
+        <li><b>每个外圈格打两份工：</b>例如格 <code>2=(1,0)</code> 同时在 0 的水平三连 <code>{0,2,3}</code> 和 1 的竖直三连 <code>{1,2,7}</code> 里；靠中心对 <code>{0,1}</code> 的二选一动态切换，白方只花 8 格空间就守住了 <code>1 二元(6) + 6 三元(30) = 36</code> 条互异七连！</li>
+      </ul>`;
+  } else if (t8Mode === "play") {
+    const { white, hub, pairs } = t8FirstResponse(t8BlackFirst);
+    const pairColors = ["#0d9488", "#9333ea", "#d97706"];
+    pairs.forEach((p, idx) => {
+      const a = T8_PTS[p[0]], b = T8_PTS[p[1]];
+      svg.appendChild(svgEl("line", {
+        x1: toX(a[0]), y1: toY(a[1]), x2: toX(b[0]), y2: toY(b[1]),
+        stroke: pairColors[idx], "stroke-width": 5, "stroke-linecap": "round", "stroke-opacity": 0.7
+      }));
+    });
+    const deadHub = white;
+    info.innerHTML = `
+      <h3>动态配对模拟：点击左侧任意格当黑方首手</h3>
+      <p>当前设定：<b>黑第 1 手 = 格 ${t8BlackFirst}</b> <code>(${T8_PTS[t8BlackFirst][0]},${T8_PTS[t8BlackFirst][1]})</code></p>
+      <ul>
+        <li><b>白方第 1 手立即落中心 ${white}：</b>瞬间封死中心对 <code>{0,1}</code> 以及全部 3 个含中心 <code>${deadHub}</code> 的三元目标！</li>
+        <li><b>存活目标：</b>只剩下含中心 <code>${hub}</code> 的 3 个三元目标。</li>
+        <li><b>启用互斥配对（3 色连线）：</b>
+          <div class="pill-row">
+            ${pairs.map((p, i) => `<span class="pill" style="border-color:${pairColors[i]};color:${pairColors[i]};font-weight:700">配对 {${p[0]}, ${p[1]}}</span>`).join("")}
+          </div>
+        </li>
+        <li>此后剩下 6 个空格恰好被这 3 条不相交配对完美分割，黑走一端、白走另一端，<b>100% 必守</b>！试着点 <code>0</code>、<code>1</code> 和任意外圈格感受两套匹配如何切换。</li>
+      </ul>`;
+  } else if (isLineMode) {
+    const dirIdx = parseInt(t8Mode.split("-")[1], 10);
+    const dirTargets = T8_TARGETS.filter(t => getTargetLines(T8_PTS, t).d === dirIdx);
+    const colors = ["#2563eb", "#ea580c"];
+    let totalLines = 0;
+    dirTargets.forEach((t, ti) => {
+      const { lines } = getTargetLines(T8_PTS, t);
+      totalLines += lines.length;
+      lines.forEach((ln, li) => {
+        const a = ln.seg[0], b = ln.seg[6];
+        const offset = (li - (lines.length - 1) / 2) * 3.5;
+        const nx = -DIRECTIONS[dirIdx][1] * offset * 0.45;
+        const ny = DIRECTIONS[dirIdx][0] * offset * 0.45;
+        svg.appendChild(svgEl("line", {
+          x1: toX(a[0]) + nx, y1: toY(a[1]) - ny,
+          x2: toX(b[0]) + nx, y2: toY(b[1]) - ny,
+          stroke: colors[ti % 2], "stroke-width": 4, "stroke-opacity": 0.35, "stroke-linecap": "round"
+        }));
+      });
+    });
+    info.innerHTML = `
+      <h3>${DIR_NAMES[dirIdx]}：本块覆盖 ${totalLines} 条互异物理七连</h3>
+      <ul>
+        <li>负责目标：${dirTargets.map(t => `<code>{${t.join(",")}}</code>`).join(" 与 ")}</li>
+        <li>${dirIdx === 2
+          ? "<b>唯一短板：</b>正斜方向只分到了 1 个二元目标 <code>{0,1}</code>，在长度 7 的窗口下最多只能覆盖 <b>6 条</b>（差 2 条达到 8/8）。"
+          : `<b>满血富余：</b>两条三连分布在<b>平行且不重合</b>的直线上，各覆盖 5 条，合计 <b>10 条</b>互异物理七连（单块面积 8 只需 8 条，富余 +2 条！）。`
+        }</li>
+      </ul>`;
+  }
+
+  // Draw T8 cells
+  const playRes = t8Mode === "play" ? t8FirstResponse(t8BlackFirst) : null;
+  T8_PTS.forEach((p, i) => {
+    const cx = toX(p[0]), cy = toY(p[1]);
+    const r = isLineMode ? step * 0.36 : step * 0.30;
+    let fill = i === 0 ? "#2563eb" : (i === 1 ? "#ea580c" : "#0f766e");
+    let stroke = "#fff", sw = 2;
+    let textColor = "#fff";
+    if (t8Mode === "play") {
+      if (i === t8BlackFirst) { fill = "#111827"; stroke = "#facc15"; sw = 3.5; }
+      else if (i === playRes.white) { fill = "#ffffff"; stroke = "#2563eb"; sw = 3.5; textColor = "#1e2433"; }
+    }
+    const g = svgEl("g", { style: "cursor:pointer" });
+    g.appendChild(svgEl("circle", { cx, cy, r, fill, stroke, "stroke-width": sw }));
+    g.appendChild(svgEl("text", { x: cx, y: cy + 4.5, "text-anchor": "middle", "font-size": isLineMode ? 11 : 14, "font-weight": 700, fill: textColor }, i));
+    g.addEventListener("click", () => {
+      t8Mode = "play";
+      t8BlackFirst = i;
+      updateT8Buttons();
+      renderT8();
+    });
+    svg.appendChild(g);
+  });
+}
+
+function updateT8Buttons() {
+  document.querySelectorAll("#t8-mode-btns button").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.mode === t8Mode);
+  });
+}
+document.querySelectorAll("#t8-mode-btns button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    t8Mode = btn.dataset.mode;
+    updateT8Buttons();
+    renderT8();
+  });
+});
+
+// ---------- SECTION 2: INFINITE TILING & GAP ----------
+let tilingMode = "gap";
+const TILE_PALETTE = [
+  "#dbeafe","#fce7f3","#dcfce7","#fef3c7","#e0e7ff","#ffedd5","#f3e8ff","#ccfbf1","#fee2e2","#ecfccb"
+];
+
+function renderTiling() {
+  const svg = document.getElementById("tiling-svg");
+  svg.innerHTML = "";
+  const xmin = -1, xmax = 10, ymin = -1, ymax = 9;
+  const W = 520, H = 440, pad = 26;
+  const step = Math.min((W - 2*pad) / (xmax - xmin + 1), (H - 2*pad) / (ymax - ymin + 1));
+  const ox = (W - (xmax - xmin + 1) * step) / 2;
+  const oy = (H + (ymax - ymin + 1) * step) / 2;
+  const cellX = x => ox + (x - xmin) * step;
+  const cellY = y => oy - (y - ymin + 1) * step;
+
+  const shiftColor = {};
+  let colorIdx = 0;
+
+  for (let y = ymin; y <= ymax; y++) {
+    for (let x = xmin; x <= xmax; x++) {
+      const [sh, lbl] = locateT8(x, y);
+      const key = sh.join(",");
+      if (!(key in shiftColor)) shiftColor[key] = TILE_PALETTE[(colorIdx++) % TILE_PALETTE.length];
+      const rx = cellX(x), ry = cellY(y);
+      const isHub = lbl === 0 || lbl === 1;
+      svg.appendChild(svgEl("rect", {
+        x: rx + 1, y: ry + 1, width: step - 2, height: step - 2, rx: 5,
+        fill: shiftColor[key],
+        stroke: isHub ? "#475569" : "#cbd5e1",
+        "stroke-width": isHub ? 1.8 : 0.9
+      }));
+      svg.appendChild(svgEl("text", {
+        x: rx + step/2, y: ry + step/2 + 4,
+        "text-anchor": "middle", "font-size": 11,
+        "font-weight": isHub ? 800 : 500,
+        fill: lbl === 0 ? "#1d4ed8" : (lbl === 1 ? "#c2410c" : "#334155")
+      }, lbl));
+    }
+  }
+
+  // Highlight {0,1} pairs
+  for (let y = ymin; y <= ymax; y++) {
+    for (let x = xmin; x <= xmax; x++) {
+      const [sh, lbl] = locateT8(x, y);
+      if (lbl === 0 && x + 1 <= xmax && y + 1 <= ymax) {
+        svg.appendChild(svgEl("line", {
+          x1: cellX(x) + step/2, y1: cellY(y) + step/2,
+          x2: cellX(x+1) + step/2, y2: cellY(y+1) + step/2,
+          stroke: "#7c3aed", "stroke-width": 3, "stroke-opacity": 0.55
+        }));
+      }
+    }
+  }
+
+  if (tilingMode === "gap") {
+    // Highlight positive diagonal L_0: (1,1)..(8,8), with common 6 cells (2,2)..(7,7)
+    svg.appendChild(svgEl("line", {
+      x1: cellX(1) + step/2, y1: cellY(1) + step/2,
+      x2: cellX(8) + step/2, y2: cellY(8) + step/2,
+      stroke: "#dc2626", "stroke-width": 5, "stroke-opacity": 0.45, "stroke-linecap": "round"
+    }));
+    for (let j = 2; j <= 7; j++) {
+      svg.appendChild(svgEl("rect", {
+        x: cellX(j) + 2, y: cellY(j) + 2, width: step - 4, height: step - 4, rx: 5,
+        fill: "none", stroke: "#dc2626", "stroke-width": 2.8
+      }));
+    }
+    svg.appendChild(svgEl("text", {
+      x: cellX(5) + step/2 + 24, y: cellY(4) + step/2,
+      "font-size": 12, "font-weight": 700, fill: "#dc2626"
+    }, "公共 6 格缺口 C"));
+  } else if (tilingMode === "overlap") {
+    // Highlight a mult=2 horizontal window: y=0, x=4..10 covered by (6,-1) {1,4,6} and (8,0) {0,2,3}
+    svg.appendChild(svgEl("line", {
+      x1: cellX(4) + step/2, y1: cellY(0) + step/2,
+      x2: cellX(10) + step/2, y2: cellY(0) + step/2,
+      stroke: "#0284c7", "stroke-width": 7, "stroke-opacity": 0.4, "stroke-linecap": "round"
+    }));
+    // Highlight a mult=2 vertical window: x=0, y=0..6 covered by (0,0) {0,4,5} and (0,4) {0,4,5}
+    svg.appendChild(svgEl("line", {
+      x1: cellX(0) + step/2, y1: cellY(0) + step/2,
+      x2: cellX(0) + step/2, y2: cellY(6) + step/2,
+      stroke: "#059669", "stroke-width": 7, "stroke-opacity": 0.4, "stroke-linecap": "round"
+    }));
+    svg.appendChild(svgEl("text", {
+      x: cellX(4) + 6, y: cellY(0) - 6, "font-size": 11.5, "font-weight": 700, fill: "#0369a1"
+    }, "水平双重覆盖 (mult=2)"));
+    svg.appendChild(svgEl("text", {
+      x: cellX(0) + step + 6, y: cellY(3) + 14, "font-size": 11.5, "font-weight": 700, fill: "#047857"
+    }, "竖直双重覆盖 (mult=2)"));
+  }
+}
+
+document.querySelectorAll("#tiling-btns button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    tilingMode = btn.dataset.tmode;
+    document.querySelectorAll("#tiling-btns button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderTiling();
+  });
+});
+
+// ---------- SECTION 3: DENSITY CURVE ----------
+function renderCurve() {
+  const svg = document.getElementById("curve-svg");
+  const data = [
+    { n: 2, d: 3.00, label: "T2 (6/2)" },
+    { n: 4, d: 3.00, label: "T4 (12/4)" },
+    { n: 6, d: 3.50, label: "T6 (21/6)" },
+    { n: 8, d: 4.50, label: "T8 (36/8) 孤峰!", peak: true },
+    { n: 10, d: 4.20, label: "T8+2 (42/10)" }
+  ];
+  const W = 520, H = 270, ml = 52, mr = 30, mt = 28, mb = 40;
+  const xOf = n => ml + ((n - 2) / 8) * (W - ml - mr);
+  const yOf = d => H - mb - ((d - 2.5) / 2.3) * (H - mt - mb);
+
+  // Horizontal grid
+  [3.0, 3.5, 4.0, 4.5].forEach(v => {
+    const y = yOf(v);
+    svg.appendChild(svgEl("line", {
+      x1: ml, y1: y, x2: W - mr, y2: y,
+      stroke: v === 4.0 ? "#dc2626" : "#e2e8f0",
+      "stroke-width": v === 4.0 ? 1.8 : 1,
+      "stroke-dasharray": v === 4.0 ? "6 4" : ""
+    }));
+    svg.appendChild(svgEl("text", {
+      x: ml - 8, y: y + 4, "text-anchor": "end", "font-size": 11,
+      fill: v === 4.0 ? "#dc2626" : "#64748b", "font-weight": v === 4.0 ? 700 : 400
+    }, v.toFixed(1)));
+  });
+  svg.appendChild(svgEl("text", {
+    x: W - mr - 4, y: yOf(4.0) - 6, "text-anchor": "end", "font-size": 11, "font-weight": 700, fill: "#dc2626"
+  }, "无限棋盘 100% 需求基线 (4.00 条/格)"));
+
+  // Path
+  const pathD = data.map((p, i) => `${i === 0 ? "M" : "L"} ${xOf(p.n)} ${yOf(p.d)}`).join(" ");
+  svg.appendChild(svgEl("path", { d: pathD, fill: "none", stroke: "#2563eb", "stroke-width": 3 }));
+
+  data.forEach(p => {
+    const cx = xOf(p.n), cy = yOf(p.d);
+    svg.appendChild(svgEl("circle", {
+      cx, cy, r: p.peak ? 7 : 5,
+      fill: p.peak ? "#f59e0b" : "#2563eb", stroke: "#fff", "stroke-width": 2
+    }));
+    svg.appendChild(svgEl("text", {
+      x: cx, y: H - mb + 18, "text-anchor": "middle", "font-size": 12, "font-weight": 600, fill: "#334155"
+    }, `N=${p.n}`));
+    svg.appendChild(svgEl("text", {
+      x: p.n === 10 ? cx - 10 : cx, y: cy - 12,
+      "text-anchor": p.n === 10 ? "end" : "middle",
+      "font-size": 11.5, "font-weight": 700,
+      fill: p.peak ? "#b45309" : "#1e3a8a"
+    }, p.label));
+  });
+}
+
+// ---------- SECTION 4: SHAPE GALLERY ----------
+const GALLERY_SHAPES = [
+  {
+    id: "t8",
+    name: "T8：8 格双中心共享环",
+    density: "4.50",
+    peak: true,
+    cov: "36 / 32 (单块)",
+    byDir: "(10, 10, 6, 10)",
+    pts: [[0,0],[1,1],[1,0],[2,0],[0,1],[0,2],[-1,1],[1,-1]],
+    hubs: [0, 1],
+    note: "全部 369 个 4-邻接 8-连块中的唯一尖峰！2 个斜向相邻中心 + 6 个异向交点，每外圈格打两份工。无限平移晶格 (8,0),(2,1) 覆盖 30/32 (15/16)。"
+  },
+  {
+    id: "t8m",
+    name: "T8 镜像朝向（补正斜）",
+    density: "4.50",
+    peak: true,
+    cov: "36 / 32 (单块)",
+    byDir: "(10, 10, 10, 6)",
+    pts: [[1,0],[0,1],[0,0],[-1,0],[1,1],[1,2],[2,1],[0,-1]],
+    hubs: [0, 1],
+    note: "T8 左右镜像，中心对沿反斜 D-，因此正斜 D+ 满血 10 条、反斜 D- 6 条。与原 T8 在 N=20 混铺时可把双斜向同时拉满。"
+  },
+  {
+    id: "t6",
+    name: "T6：6 格缺一对共享环",
+    density: "3.50",
+    cov: "21 / 24 (单块)",
+    byDir: "(5, 5, 6, 5)",
+    pts: [[0,0],[1,1],[1,0],[2,0],[0,1],[0,2]],
+    hubs: [0, 1],
+    note: "全部 524 个 8-邻接 6-格自由形的全局天花板（无一 >= 22）。由 T8 删去一对外圈 (-1,1),(1,-1) 得到，但因 3.50 < 4.00 无法单独撑起全覆盖。"
+  },
+  {
+    id: "t4",
+    name: "T4：4 格最优形",
+    density: "3.00",
+    cov: "12 / 16 (单块)",
+    byDir: "(6, 6, 0, 0)",
+    pts: [[0,0],[0,1],[0,2],[1,0]],
+    hubs: [],
+    note: "全部 22 个 8-邻接 4-格自由形的精确天花板。4 格内无法建立有效动态共享，等价于 2 个普通 2 格静态配对。"
+  },
+  {
+    id: "t10_ext",
+    name: "T8+2：10 格最优扩展形",
+    density: "4.20",
+    cov: "42 / 40 (单块)",
+    byDir: "(10, 10, 6, 16)",
+    pts: [[0,0],[1,1],[1,0],[2,0],[0,1],[0,2],[-1,1],[1,-1],[-1,0],[0,-1]],
+    hubs: [0, 1],
+    note: "在 T8 基础上加 2 格 (-1,0),(0,-1) 构成额外 1 个反斜对 (+6 条)，总覆 42 条，但密度从 4.50 回落到 4.20；在面积-10 晶格上全部 618 个紧致形均 < 38/40。"
+  },
+  {
+    id: "t10_twohub",
+    name: "10 格双中心拉大形（33/40）",
+    density: "3.30 (晶格)",
+    cov: "33 / 40 (晶格)",
+    byDir: "(8, 10, 7, 8)",
+    pts: [[0,0],[1,1],[-1,1],[0,1],[0,2],[1,-1],[1,0],[2,0],[5,5],[6,6]],
+    hubs: [0, 1],
+    note: "硬把双中心共享环拉大到 10 格时，多出的 2 格没有紧凑交点可放，被迫甩到远端 (5,5),(6,6)，跨度暴涨导致净覆盖大跌至 33/40。"
+  },
+  {
+    id: "t12_ray",
+    name: "12 格 3-中心射线菱形",
+    density: "< 3.83 (晶格)",
+    cov: "< 46 / 48 (晶格)",
+    byDir: "晶格 (4,2,3) 精确 UNSAT",
+    pts: [[0,2],[1,1],[1,2],[1,3],[2,0],[2,1],[2,2],[2,3],[2,4],[3,1],[3,2],[3,3]],
+    hubs: [2, 6, 10],
+    note: "本轮 89 个 3-中心射线紧致 12-格基本域中最顽强的一个（135 轮 CEGIS 剪枝后精确证伪 >= 46/48），受限于两点定线诅咒与算术容错。"
+  },
+  {
+    id: "n20_mix",
+    name: "N=20 异朝向 T8 混铺样本",
+    density: "3.70 (混铺)",
+    cov: "68~74 / 80",
+    byDir: "首次双斜向满血 D+=20, D-=20",
+    multi: [
+      { color: "#2563eb", pts: [[1,1],[2,2],[2,1],[3,1],[1,2],[1,3],[0,2],[2,0]] },
+      { color: "#ea580c", pts: [[5,2],[6,1],[6,2],[7,2],[5,1],[5,0],[4,1],[6,3]] },
+      { color: "#0f766e", pts: [[4,0],[5,-1]] },
+      { color: "#7c3aed", pts: [[0,0],[1,-1]] }
+    ],
+    note: "面积 20 起首次可同时容纳 T8 原朝向（蓝）与 T8 镜像朝向（橙）+ 2 个胶水对（绿/紫），成功把双斜向补满，但异朝向 T8 咬合时竖直 V 重叠浪费 4 条，全 42 晶格均 < 76/80。"
+  }
+];
+
+function drawMiniShape(svg, shape) {
+  let allPts = shape.multi ? shape.multi.flatMap(g => g.pts) : shape.pts;
+  const xs = allPts.map(p => p[0]), ys = allPts.map(p => p[1]);
+  const xmin = Math.min(...xs), xmax = Math.max(...xs);
+  const ymin = Math.min(...ys), ymax = Math.max(...ys);
+  const W = 225, H = 128, pad = 14;
+  const cols = Math.max(4, xmax - xmin + 1);
+  const rows = Math.max(3, ymax - ymin + 1);
+  const step = Math.min((W - 2*pad) / cols, (H - 2*pad) / rows);
+  const ox = (W - (xmax - xmin + 1) * step) / 2;
+  const oy = (H + (ymax - ymin + 1) * step) / 2;
+
+  const drawCell = (x, y, fill, stroke="#fff") => {
+    const rx = ox + (x - xmin) * step;
+    const ry = oy - (y - ymin + 1) * step;
+    svg.appendChild(svgEl("rect", {
+      x: rx + 1.5, y: ry + 1.5, width: step - 3, height: step - 3, rx: 4,
+      fill, stroke, "stroke-width": 1.2
+    }));
+  };
+
+  if (shape.multi) {
+    shape.multi.forEach(g => g.pts.forEach(([x, y]) => drawCell(x, y, g.color)));
+  } else {
+    shape.pts.forEach(([x, y], i) => {
+      let fill = "#0f766e";
+      if (shape.hubs.includes(i)) fill = i === shape.hubs[0] ? "#2563eb" : "#ea580c";
+      drawCell(x, y, fill);
+    });
+  }
+}
+
+let selectedShapeId = "t8";
+function renderGallery() {
+  const wrap = document.getElementById("gallery");
+  wrap.innerHTML = "";
+  GALLERY_SHAPES.forEach(sh => {
+    const card = document.createElement("div");
+    card.className = "shape-card" + (sh.id === selectedShapeId ? " selected" : "");
+    card.innerHTML = `
+      <div class="top">
+        <span class="title">${sh.name}</span>
+        <span class="density ${sh.peak ? "peak" : ""}">${sh.density}</span>
+      </div>
+      <div class="svg-box" style="padding:4px"><svg width="225" height="128" viewBox="0 0 225 128"></svg></div>
+      <div class="meta">覆盖：<b>${sh.cov}</b> · ${sh.byDir}</div>
+    `;
+    drawMiniShape(card.querySelector("svg"), sh);
+    card.addEventListener("click", () => {
+      selectedShapeId = sh.id;
+      renderGallery();
+    });
+    wrap.appendChild(card);
+  });
+
+  const cur = GALLERY_SHAPES.find(s => s.id === selectedShapeId);
+  const coordStr = cur.multi
+    ? cur.multi.map((g, idx) => `块${idx+1}: [${g.pts.map(p => `(${p[0]},${p[1]})`).join(", ")}]`).join(" | ")
+    : cur.pts.map(p => `(${p[0]},${p[1]})`).join(", ");
+  document.getElementById("gallery-detail").innerHTML = `
+    <h3>${cur.name}（密度 ${cur.density}）</h3>
+    <p style="margin:6px 0">${cur.note}</p>
+    <p style="margin:6px 0;font-size:12.5px;color:#475569"><b>精确坐标：</b><code>${coordStr}</code></p>
+  `;
+}
+
+renderT8();
+renderTiling();
+renderCurve();
+renderGallery();
+</script>
+</body>
+</html>

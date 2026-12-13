@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W12_TRUE · 七子棋斜条带防守实验室</title>
+<style>
+
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --ink: #1e2433;
+    --muted: #5a647a;
+    --border: #e2e6f0;
+    --accent: #2563eb;
+    --hub0: #2563eb;
+    --hub1: #ea580c;
+    --outer: #0f766e;
+    --gap: #dc2626;
+    --soft-blue: #eff6ff;
+    --soft-orange: #fff7ed;
+    --soft-teal: #f0fdfa;
+    --soft-red: #fef2f2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 28px 24px 24px;
+  }
+  .wrap { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+  header h1 { margin: 0 0 8px; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; color: #cbd5e1; font-size: 14.5px; max-width: 860px; }
+  main { padding: 24px 0 56px; }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  }
+  .section h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: var(--soft-blue);
+    color: var(--accent);
+  }
+  .subtitle { color: var(--muted); font-size: 13.5px; margin: 0 0 16px; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: minmax(340px, 1.15fr) minmax(300px, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  button {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--ink);
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  button:hover { border-color: #94a3b8; background: #f8fafc; }
+  button.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  button.active-orange { background: var(--hub1); color: #fff; border-color: var(--hub1); }
+  button.active-red { background: var(--gap); color: #fff; border-color: var(--gap); }
+  .svg-box {
+    background: #fbfcfe;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  .info-panel {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 13.5px;
+  }
+  .info-panel h3 { margin: 0 0 8px; font-size: 15.5px; }
+  .info-panel ul { margin: 8px 0 0; padding-left: 18px; }
+  .info-panel li { margin-bottom: 6px; }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 12px 0;
+  }
+  .kpi {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 9px 10px;
+    text-align: center;
+  }
+  .kpi .num { font-size: 18px; font-weight: 700; color: var(--ink); }
+  .kpi .lbl { font-size: 11.5px; color: var(--muted); }
+
+:root{--teal:#0f766e;--orange:#c2410c}
+body{font-size:14px}main.wrap{padding-top:22px}
+header .wrap{position:relative}header{padding:23px 0;background:linear-gradient(110deg,#0d1934,#1c438a)}
+.eyebrow{color:#9ec9ff;font-weight:700;font-size:12px;letter-spacing:2px;margin-bottom:8px}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:15px}nav a{color:white;text-decoration:none;font-weight:600;font-size:13px}nav a:hover{text-decoration:underline}
+a{color:var(--accent)}.section h2{flex-wrap:wrap} .grid-2{grid-template-columns:minmax(0,1.52fr) minmax(0,1fr)}
+p{margin:8px 0}button{font:inherit;font-weight:600;font-size:13px;touch-action:manipulation}
+button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:3px solid #f59e0b}
+svg{width:100%;display:block}.svg-box{padding:6px}
+.good{color:var(--teal);background:#e0f7f2}.warm{color:var(--orange);background:#fff1e6}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:12px 0;gap:6px}
+.stats span{background:white;border:1px solid var(--border);padding:8px 1px;border-radius:9px;text-align:center;font-size:12px;color:#526179}
+.stats b{display:block;font-size:21px;color:#142b55}
+.note{border-left:3px solid #0d9488;background:#edfaf8;color:#115e59;padding:10px 13px;margin-top:12px;border-radius:0 8px 8px 0}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.chips button{min-width:32px;padding:5px 9px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:10px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.board{display:grid;grid-template-columns:20px repeat(12,1fr);gap:3px;align-items:center;text-align:center;color:#667085;font-size:12px}
+.cell{border-radius:50%;aspect-ratio:1;min-width:0;width:100%;display:grid;place-items:center;padding:0;color:#51637d;background:#edf2f9;border:1px solid #dce4f1;font-size:clamp(11px,1.3vw,15px);font-weight:500}
+.cell:disabled{opacity:1}.cell.mid{background:#ffeddb;border-color:#fed7aa;color:#9a4216}
+.cell.black{background:linear-gradient(140deg,#41516b,#0b1121);color:white;border:1px solid #16233a;font-weight:700}
+.cell.white{background:white;border:2px solid #0d9488;color:#07665d;font-weight:700;box-shadow:0 2px 4px #0f766e25}
+.cell:not(:disabled):hover{background:#c7dcff;cursor:pointer;color:#142b55}
+.cell.last{outline:2px solid #2563eb;outline-offset:1px}
+.legend+ .controls{margin-top:15px}
+.strip{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:10px 0}
+.line{padding:5px 0;border-radius:6px;background:#ffedd5;color:#9a3412;text-align:center;font-size:12px;font-weight:600}
+.line.ok{background:#ccf4ea;color:#115e59}
+.moves{min-height:30px}.moves span{border-radius:6px;padding:4px 7px;background:#16233a;color:white;display:inline-block;margin:2px}.moves span:nth-child(even){background:white;color:#0f766e;border:1px solid #0f766e}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13px}
+th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--border)}td:first-child,th:first-child{text-align:left}th{color:#56657b}tr.selected{background:#dbeafe}
+small{color:var(--muted)}.bar{display:flex;height:16px;overflow:hidden;border-radius:6px;margin:16px 0 6px}
+.bar i{background:#2762c9}.bar i+i{background:#ea7b34}
+@media(max-width:900px){.grid-2{grid-template-columns:1fr}.cell{font-size:clamp(10px,2.8vw,16px)}}
+@media(max-width:560px){.wrap{padding:0 10px}header .wrap{padding:0 16px}header h1{font-size:23px}.section{padding:15px 11px}.section h2{font-size:17px}.board{gap:2px;grid-template-columns:14px repeat(12,1fr)}.info-panel{padding:12px}nav{gap:10px}.strip{gap:2px}.grid-2{gap:12px}.svg-box{padding:0}}
+#starts{display:grid;grid-template-columns:repeat(6,1fr)}
+summary{cursor:pointer;color:#2355ab}
+</style>
+<body><header><div class="wrap">
+<div class="eyebrow">CONNECTPLAY　/　G7　 ·　防守策略研究</div>
+<h1>W12_TRUE　十二格斜条带</h1>
+<p>黑方占满中央四格，白方还能守住七连吗？从一条真实七连开始，看看外围两枚白子如何改变局面。</p>
+<nav><a href="#geometry">01　切分七连</a><a href="#replay">02　回放攻防</a><a href="#play">03　试下两轮</a><a href="#audit">04　证据与边界</a></nav>
+</div></header>
+<main class="wrap">
+<section class="section" id="geometry">
+<h2>1. 把无限棋盘分成斜条带 <span class="badge">48 类七连可切换</span></h2>
+<p class="subtitle">每条七连交给包含它最长一段的条带。白方只要在这一段抢到一格，就挡住了整条七连。</p>
+<div class="grid-2"><div>
+<div class="controls" id="dirs"></div>
+<div class="svg-box" id="geo"></div>
+<div class="legend"><span><i class="dot" style="background:#2563eb"></i>带内防守目标</span><span><i class="dot" style="background:#ea580c"></i>同一七连的其余格</span><span>虚线为条带边界</span></div>
+</div><aside class="info-panel">
+<h3>选一个起点余数 r</h3>
+<div id="starts" class="chips"></div>
+<div id="split" aria-live="polite"></div>
+<div class="stats"><span><b>48/48</b>几何覆盖</span><span><b>11</b>四元目标 / 行</span><span><b>8</b>七元目标 / 行</span></div>
+<p>令 u = x − 2y。每 12 个连续的 u 值构成一条带，带内列号 r = u mod 12。沿 (2, 1) 平移一行，r 保持不变。</p>
+<p>四个方向各有 12 种起点。去掉重复目标和包含更小目标的长段后，每行只需处理 19 个目标。</p>
+<div class="note">W8 的反斜线会留下三格目标。宽度增至 12，步长为 3 的反斜线也能在某一带内留下四格。几何覆盖仍需配上白方应答策略。</div>
+</aside></div>
+<details><summary>查看每行 19 个目标的列号</summary>
+<table><thead><tr><th>方向</th><th>四元目标</th><th>七元目标</th></tr></thead>
+<tbody><tr><td>水平、正斜各自</td><td>0–3，8–11</td><td>1–7，2–8，3–9，4–10</td></tr>
+<tr><td>竖直</td><td>0 2 4 6，1 3 5 7<br>4 6 8 10，5 7 9 11</td><td>无</td></tr><tr><td>反斜</td><td>0 3 6 9，1 4 7 10，2 5 8 11</td><td>无</td></tr></tbody></table>
+<p>按列号递增读。水平的行号不变，其余方向每步下降一行。</p></details>
+</section>
+<section class="section" id="replay">
+<h2>2. 外围两子如何守住四条七连 <span class="badge good">已核验的攻击树分支</span></h2>
+<p class="subtitle">将三行闭环里的一条正斜线拉直。上排标出列号 r，圆内是闭环格号。橙色为中央四格，下面四条横带代表四个重叠的真实目标。</p>
+<div class="grid-2"><div>
+<div id="path" class="strip"></div>
+<div class="controls"><button id="prev">‹ 上一步</button><button id="next">下一步 ›</button><button id="auto">从头播放</button><button id="end">看终局</button></div>
+<div id="history" class="moves"></div>
+<p id="stepText" aria-live="polite"></p>
+</div><div class="info-panel"><h3>同一局面，两种防守要求</h3>
+<div id="compare"></div>
+<h3 style="margin-top:18px">试试其他外围组合</h3>
+<p>假定中央已经全黑，选一对白子，或直接点击外围格增减白子。要封住全部四条七连，左右都要有白子，且最近两子的列号差至多为 7。</p>
+<div id="pairs" class="chips"></div><button id="clear">清空外围</button> <button id="back">回到棋谱</button>
+</div></div>
+</section>
+<section class="section" id="play">
+<h2>3. 你执黑，试下前两轮 <span class="badge">三行闭环 · 36 格</span></h2>
+<p class="subtitle">点击任意空格落黑，白方按求解日志自动回应。此处将行号对 3 取模，格号 = 12y + r。首尾相接会改变目标之间的交点。</p>
+<div class="grid-2"><div><div class="board" id="board"></div>
+<div class="legend"><span>横向为 r，纵向为 y</span><span>橙底为中央四列</span><span>蓝圈为最新应手</span></div>
+<div class="moves" id="played"></div><p id="hint" aria-live="polite"></p>
+<div class="controls"><button id="restart">重新开局</button><button id="undo">撤销一轮</button><button id="sample">试攻中央</button></div></div>
+<div class="info-panel"><h3>六类首手的应答表</h3>
+<table><thead><tr><th>黑首手代表</th><th>白首应格号</th><th>黑次手分支</th></tr></thead><tbody id="orbits"></tbody></table>
+<p>将行号平移，必要时再将棋盘旋转 180°，就能把 36 个首手归为 6 类。表中列出代表局面的应答，落子时自动还原到当前棋盘。</p>
+<small>数据来自 cyc3_mt64.log 中的 204 条次手记录。只演示前两轮，每个局面展示一条应答。</small></div></div>
+</section>
+<section class="section" id="audit">
+<h2>4. 哪些结论可以带回无限棋盘？</h2>
+<div class="grid-2"><div><h3>把四元攻击树放回真实七连</h3>
+<div class="bar"><i style="width:85.03%"></i><i style="flex:1"></i></div>
+<div class="legend"><span style="color:#2153b4">47,099 条仍达成目标</span><span style="color:#b94709">8,289 条尚未完成目标</span></div>
+<p>原攻击证书包含 27,936 个节点，展开为 55,388 条路径。中央四元结束的 8,305 条中，仅 16 条已经完成真实目标。路径数量不能换算成胜率。</p>
+<p>在未完成的 8,289 条路径中，按固定规则取样白方应手，仍有 1,990 条留下至少两个直接胜点。放弃中央之前必须检查其他方向。</p>
+</div><aside class="info-panel"><h3>三行闭环与无限条带</h3>
+<p><b>4UNIFORM</b>　强制守中央四格，已有可独立核验的黑方攻击证书。</p>
+<p><b>W12_TRUE</b>　保留长边，三行闭环的六类首手均由求解器报告 WHITE。此页未独立核验完整白方证书。</p>
+<div class="note">无限条带仍待证明。若能在一条无限带内守住全部目标，白方就能在黑方落子的条带内独立回应，进而保护全棋盘。</div></aside></div>
+</section>
+<p><a href="g7_shapes_explorer.html">T8 形状探索</a>　·　<a href="G7_W12_REPLAY.md">W12 回放报告</a>　·　<a href="G7_SLANTED_STRIP.md">W8 反例</a>　·　<a href="../certificates/g7-w12-replay/cyclic3.txt">攻击证书</a></p>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const directions=[['水平 →',1,0],['竖直 ↓',0,-1],['正斜 ↙',-1,-1],['反斜 ↘',1,-1]];
+let dir=3,start=2;
+function choices(id,items,selected,cb){
+ $(id).replaceChildren(...items.map((item,i)=>{
+ const btn=document.createElement('button');btn.textContent=item;
+ btn.className=i===selected?'active':'';btn.setAttribute('aria-pressed',String(i===selected));
+ btn.onclick=()=>cb(i);return btn;
+ }));
+}
+function geo(){
+ choices('dirs',directions.map(d=>d[0]),dir,i=>{dir=i;geo()});
+ choices('starts',Array.from({length:12},(_,i)=>i),start,i=>{start=i;geo()});
+ const [name,dx,dy]=directions[dir], step=dx-2*dy;
+ const parts=[], points=[];
+ for(let i=0;i<7;i++){
+  const u=start+i*step,m=Math.floor(u/12);
+  parts[m]=(parts[m]||0)+1;
+  points.push([start+i*dx,i*dy,m,u%12]);
+ }
+ const n=Math.max(...parts),best=parts.indexOf(n);
+ $('split').innerHTML='<b>'+name+'　'+parts.join(' + ')+' = 7</b><p>蓝段有 '+n+' 格，列号为 '+points.filter(p=>p[2]===best).map(p=>p[3]).join('、')+'。白占其中任一格即可挡住这条七连。</p>';
+ const L=start+3*dx-9,Y=3*dy+5,X=x=>32+(x-L)*34,Z=y=>29+(Y-y)*34;
+ let s='<svg viewBox="0 0 676 398" role="img" aria-label="条带切分示意，蓝色为选中七连的最长段">';
+ for(let j=-3;j<=4;j++){
+ const left=12*j-.5;
+ const a=X(left+2*Y),b=X(left+2*(Y-10));
+ s+='<path d="M'+a+' 29h408L'+(b+408)+' 369H'+b+'Z" fill="'+(j===best?'#e3edff':j%2?'#f2f5fb':'#fbfcfe')+'"/>';
+ s+='<path d="M'+a+' 29L'+b+' 369" stroke="#6986b2" stroke-width="2" stroke-dasharray="6 5"/>';
+ }
+ for(let i=0;i<=18;i++)s+='<path stroke="#c4d2e6" d="M'+X(L+i)+' 29v340"/>';
+ for(let i=0;i<=10;i++)s+='<path stroke="#c4d2e6" d="M32 '+Z(Y-i)+'h612"/>';
+ for(const [x,y,m,r] of points){
+ const c=m===best?'#2563eb':'#c2410c';
+ s+='<circle cx="'+X(x)+'" cy="'+Z(y)+'" r="15.5" fill="'+c+'"/><text x="'+X(x)+'" y="'+(Z(y)+5.5)+'" text-anchor="middle" font-size="16" font-weight="700" fill="white">'+r+'</text>';
+ }
+ $('geo').innerHTML=s+'<text x="32" y="19" font-size="15" fill="#42567b">圆内数字为 r　·　每步 u 增加 '+step+'</text></svg>';
+}
+const line=[25,14,3,28,17,6,31,20,9,34],game=[31,20,28,3,17,0,6];
+const comments=['沿正斜方向展开，观察中央和两翼。','黑 31 先占中央右端。','白 20 占据 r = 8，一手挡住右侧三条七连。','黑 28 占中央左端。三行闭环让它与 31 同时处在水平和正斜中央组。','白 3 补上左翼。四条七连现在都已封住。','黑 17 让中央只差 6。四元模型要求白立即应手，真实长边已经安全。','白 0 落在这条线之外，腾出一手。此处仅演示原攻击树的分支。','黑 6 填满中央。真实模型中，黑下一手也没有直接胜点。'];
+const pairs=[[1,8],[2,8],[2,9],[3,8],[3,9],[3,10]];
+let step=7,custom=null,timer=null;
+function cell(id,color,mid,last,fn){
+ const b=document.createElement('button');b.className='cell '+color+(mid?' mid':'')+(last?' last':'');
+ b.textContent=id;b.disabled=!fn;b.onclick=fn;
+ b.setAttribute('aria-label','格 '+id+'，'+(color==='white'?'白棋':color==='black'?'黑棋':'空位'));
+ return b;
+}
+function moves(ms){return ms.map((v,i)=>'<span>'+(i%2?'白 ':'黑 ')+v+'</span>').join('')}
+function stop(){clearInterval(timer);timer=null;$('auto').textContent=step>0&&step<7&&!custom?'继续播放':'从头播放'}
+function go(n){custom=null;step=n;stop();replay()}
+function edit(a){custom=a;stop();replay()}
+function replay(){
+ const ms=game.slice(0,step),p=$('path');p.innerHTML='';
+ const white=custom||line.flatMap((v,i)=>ms.indexOf(v)%2===1?[i+1]:[]);
+ const blacks=custom?[28,17,6,31]:ms.filter((v,i)=>i%2===0);
+ for(let r=1;r<=10;r++)p.insertAdjacentHTML('beforeend','<small style="text-align:center">'+r+'</small>');
+ line.forEach((id,i)=>{
+  const r=i+1,mid=r>=4&&r<=7,has=white.includes(r);
+  p.append(cell(id,has?'white':blacks.includes(id)?'black':'',mid,!custom&&ms.at(-1)===id,mid?null:()=>edit(has?white.filter(v=>v!==r):[...white,r])));
+ });
+ let hits=0;
+ for(let a=1;a<=4;a++){
+  const ok=white.some(r=>r>=a&&r<a+7);hits+=Number(ok);
+  p.insertAdjacentHTML('beforeend','<div class="line '+(ok?'ok':'')+'" style="grid-column:'+a+' / span 7">r '+a+' – '+(a+6)+'　'+(ok?'✓ 已封堵':'仍开放')+'</div>');
+ }
+ const center=line.slice(3,7).filter(v=>blacks.includes(v)).length;
+ $('compare').innerHTML='<p><b>四元收紧版</b>　中央黑子 '+center+'/4　<span class="badge warm">'+(center===4?'局部突破':'尚未填满')+'</span></p><p><b>W12_TRUE</b>　七连封堵 '+hits+'/4　<span class="badge '+(hits===4?'good':'warm')+'">'+(hits===4?'本组安全':'仍需防守')+'</span></p>';
+ $('history').innerHTML=custom?'自由摆子 · 白子列号 '+(white.slice().sort((a,b)=>a-b).join('、')||'无'):moves(ms);
+ $('stepText').textContent=custom?'自由摆子只检查这四条七连，不代表完整对局。':'第 '+step+' / 7 手　'+comments[step];
+ $('prev').disabled=!!custom||step===0;$('next').disabled=!!custom||step===7;
+ choices('pairs',pairs.map(a=>a.join(' + ')),pairs.findIndex(a=>white.length===2&&a.every(v=>white.includes(v))),i=>edit([...pairs[i]]));
+}
+$('prev').onclick=()=>go(step-1);$('next').onclick=()=>go(step+1);$('end').onclick=()=>go(7);
+$('clear').onclick=()=>edit([]);$('back').onclick=()=>go(step);
+$('auto').onclick=()=>{if(timer){stop();$('auto').textContent='继续播放';return}if(step===7||custom)go(0);$('auto').textContent='暂停';timer=setInterval(()=>{step++;replay();if(step===7)stop()},1350)};
+const first=[3,3,3,0,30,31],second=[[null, 27, 27, null, 26, 27, 16, 27, 26, 27, 9, 8, 15, 27, 15, 26, 26, 27, 27, 9, 9, 32, 16, 20, 27, 27, 16, 9, 18, 9, 27, 27, 16, 27, 9, 32], [27, null, 27, null, 10, 15, 15, 27, 26, 27, 28, 8, 15, 15, 15, 26, 26, 7, 15, 10, 10, 10, 15, 20, 27, 15, 15, 26, 10, 15, 27, 15, 10, 15, 15, 32], [27, 27, null, null, 20, 27, 16, 27, 11, 27, 20, 20, 18, 27, 15, 12, 27, 27, 28, 27, 11, 20, 20, 20, 27, 27, 27, 24, 18, 20, 27, 27, 27, 27, 20, 32], [null, 12, 13, null, 30, 21, 15, 17, 11, 8, 21, 8, 21, 19, 13, 12, 19, 7, 28, 29, 21, 12, 21, 20, 13, 15, 8, 13, 8, 19, 21, 21, 21, 8, 20, 32], [3, 7, 13, 13, null, 31, 15, 1, 9, 8, 8, 8, 15, 22, 15, 13, 6, 7, 15, 13, 22, 22, 13, 22, 13, 15, 15, 13, 18, 13, null, 13, 22, 15, 7, 32], [3, 2, 3, 2, 8, null, 16, 8, 9, 8, 8, 8, 14, 14, 32, 14, 32, 7, 8, 8, 23, 32, 8, 32, 27, 14, 8, 2, 8, 19, 8, null, 14, 8, 8, 32]];
+let played=[];
+function transform(id,opening,inverse=false){
+ const flip=opening%12>=6,s=flip?-1:1,y=Math.floor(opening/12),t=Math.floor(id/12);
+ return 12*((3+(inverse?s*(t-y):s*t+y))%3)+(flip?11-id%12:id%12);
+}
+function reply(a,b){
+ const r=transform(a,a,true);
+ return transform(b===undefined?first[r]:second[r][transform(b,a,true)],a);
+}
+function play(x){played.push(x,played.length?reply(played[0],x):reply(x));board()}
+function board(){
+ const el=$('board');el.innerHTML='<small>r</small>'+Array.from({length:12},(_,i)=>'<small>'+i+'</small>').join('');
+ for(let y=2;y>=0;y--){
+  el.insertAdjacentHTML('beforeend','<small>'+y+'</small>');
+  for(let r=0;r<12;r++){
+   const id=y*12+r,k=played.indexOf(id);
+   el.append(cell(id,k<0?'':k%2?'white':'black',r>=4&&r<=7,id===played.at(-1),k<0&&played.length<4?()=>play(id):null));
+  }
+ }
+ $('played').innerHTML=moves(played);
+ const orbit=played.length?transform(played[0],played[0],true):-1;
+ $('orbits').innerHTML=first.map((w,i)=>'<tr class="'+(orbit===i?'selected':'')+'"><td>'+i+'</td><td>'+w+'</td><td>34 / 34</td></tr>').join('');
+ $('hint').textContent=played.length?'对应首手代表 '+orbit+'。'+(played.length===2?'请再走一手黑棋。':'已演示两轮。可撤销并尝试另一种次手。'):'先试试黑 4 或 5，看看白方会在哪一行落子。';
+ $('undo').disabled=!played.length;
+}
+$('restart').onclick=()=>{played=[];board()};$('undo').onclick=()=>{played.splice(-2);board()};
+$('sample').onclick=()=>{played=[];play(4)};
+geo();replay();board();
+</script></body></html>
