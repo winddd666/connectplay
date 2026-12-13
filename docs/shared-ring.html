@@ -1,0 +1,84 @@
+<div id="g7shared">
+  <div class="viz-row">
+    <button class="btn" type="button">八格首手</button>
+    <button class="btn" type="button">斜线缺口 6</button>
+    <button class="btn" type="button">斜线缺口 7</button>
+  </div>
+  <div class="gboard">
+    <svg width="100%" height="100%" role="img" aria-label="八格首手和剩余配对"></svg>
+    <div class="gspots"></div>
+  </div>
+  <div class="tabular-nums text-center" aria-live="polite"></div>
+</div>
+<style>
+#g7shared .gboard {position:relative;margin:1em auto; width:min(100%,340px); aspect-ratio:1}
+#g7shared .gspots {position:absolute; inset:0; display:grid; grid-template:repeat(4,1fr)/repeat(4,1fr);place-items:center}
+#g7shared .gboard svg {position:absolute;inset:0}
+</style>
+<script>
+(()=>{
+const root=document.getElementById("g7shared"),svg=root.querySelector("svg"),spots=root.querySelector(".gspots"),detail=root.querySelector("[aria-live]")
+const modes=[...root.querySelectorAll(".viz-row button")]
+const pts=[[0,0],[1,1],[1,0],[2,0],[0,1],[0,2],[-1,1],[1,-1]]
+const match=[[[2,3],[4,5],[6,7]],[[4,6],[2,7],[3,5]]]
+const buttons=pts.map(([x,y],i)=>{
+  const b=document.createElement("button")
+  b.type="button";b.className="btn";b.textContent=i
+  b.style.gridColumn=x+2;b.style.gridRow=3-y
+  b.setAttribute("aria-label","黑方首手 "+i);b.onclick=()=>render(0,i,true)
+  spots.appendChild(b);return b
+})
+let current=2
+function draw(tag,attrs,label){
+  const e=document.createElementNS("http://www.w3.org/2000/svg",tag)
+  for(const [k,v] of Object.entries(attrs)) e.setAttribute(k,v)
+  if(label!==undefined)e.textContent=label
+  svg.appendChild(e)
+}
+function line(a,b,c="var(--border)",sw=1){
+  draw("line",{x1:a[0]+"%",y1:a[1]+"%",x2:b[0]+"%",y2:b[1]+"%",stroke:c,"stroke-width":sw})
+}
+function render(mode,b,save){
+  current=b
+  modes.forEach((el,i)=>el.setAttribute("aria-pressed",i===mode))
+  svg.replaceChildren()
+  spots.style.display=mode?"none":"grid"
+  if(!mode){
+    for(let i=12.5;i<100;i+=25){line([i,6],[i,94]);line([6,i],[94,i])}
+    const w=b===0?1:0
+    const pairs=match[1-w].map(pair=>pair.map(i=>i===b?1-w:i))
+    const pos=i=>[37.5+25*pts[i][0],62.5-25*pts[i][1]]
+    pairs.forEach(([a,z],i)=>line(pos(a),pos(z),"var(--viz-series-"+(i+1)+")",4))
+    buttons.forEach((el,i)=>{
+      el.setAttribute("aria-pressed",i===b)
+      el.textContent=(i===b?"黑 ":i===w?"白 ":"")+i
+    })
+    detail.textContent="配对　"+pairs.map(p=>p.join("–")).join("　")
+    svg.setAttribute("aria-label","黑 "+b+"，白 "+w+"。"+detail.textContent)
+  }else{
+    const start=5+mode
+    for(let i=0;i<10;i++){line([5+i*10,5],[5+i*10,95]);line([5,5+i*10],[95,5+i*10])}
+    const grid=([x,y])=>[5+(x-5)*10,95-(y+1)*10]
+    const whites=mode===1?[[6,-1],[8,0],[10,0],[8,4],[8,6],[10,5]]:[[6,-1],[8,0],[10,1],[12,1],[10,5],[10,7]]
+    line(grid([start,0]),grid([start+6,6]),"var(--viz-series-1)",5)
+    function stone(p,n,black){
+      const [x,y]=grid(p),fill=black?"var(--foreground)":"var(--background)"
+      draw("circle",{cx:x+"%",cy:y+"%",r:"4.4%",fill,stroke:"var(--foreground)","stroke-width":1.5})
+      draw("text",{x:x+"%",y:y+"%","text-anchor":"middle","dominant-baseline":"central",fill:black?"var(--background)":"var(--foreground)"},n)
+    }
+    for(let j=0;j<7;j++)stone([start+j,j],2*j+1,true)
+    whites.forEach((p,j)=>stone(p,2*j+2,false))
+    detail.textContent="黑从 ("+start+", 0) 起手，第 13 手成七连"
+    svg.setAttribute("aria-label",detail.textContent+"，实心为黑，空心为白，数字为手序")
+  }
+  if(save)window.openai?.setWidgetState?.({modelContent:{mode,black:b},privateContent:null}).catch(()=>{})
+}
+modes.forEach((el,i)=>el.onclick=()=>render(i,current,true))
+function restore(state){
+  const s=state?.modelContent
+  render([0,1,2].includes(s?.mode)?s.mode:0,Number.isInteger(s?.black)&&s.black>=0&&s.black<8?s.black:2,false)
+}
+restore(window.openai?.widgetState)
+window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.widgetState)restore(e.detail.globals.widgetState)})
+})()
+</script>

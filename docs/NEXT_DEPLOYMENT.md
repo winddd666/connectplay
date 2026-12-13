@@ -1,8 +1,34 @@
 # Next deployment
 
+Latest G7 result: [defense rule extraction](DEFENSE_RULE_EXTRACTION_V1.md).
+The stored policy on the 24-cell joint block compresses to one scoring rule —
+rank active cells by weighted coverage, play the first safe one — which is
+already safe on 97.58% of states without any safety check, with an exception
+table covering the remaining 8,404. Rule plus table matches the stored
+certificate exactly on all 346,853 states, and the same rule was re-verified on
+all 15 joint representatives. [Capability completion](DEFENSE_CAPABILITY_COMPLETION_V1.md)
+measures what the frozen policy actually protects; [the orientation page](ORIENTATION_7_IN_A_ROW.html)
+introduces the problem and the observed play to a reader new to 7-in-a-row.
+The preceding [joint neighboring-block experiment](DEFENSE_JOINT_V1.md) — the
+24-cell joint search retaining coverage 11/12, with 240 of 292 registered
+repairs certified unsafe, 52 unknown across 13 distinct local games, and all 144
+registered additions preserving the inherited targets unsafe — and the
+[partial defense experiment](DEFENSE_PARTIAL_V1.md) remain archived.
+
+Latest local status and prepared queue: [2026-09-05 review](STATUS_2026-09-05.md).
+That review updates branch progress below and includes the defense-search work;
+the ownership and convergence gates remain in force. The ten rounds of research
+code, reports, and per-round certificate summaries are now tracked in Git under
+the baseline recorded in [the 2026-09-14 commit baseline](COMMIT_BASELINE_20260914.md).
+
 This document records the current execution queue. It is not a permanent
 worktree topology: a prepared worktree may remain idle until its dependency
 gate is reached.
+
+Branch ownership, worker pause requirements, and the ordered convergence
+procedure are maintained in `docs/BRANCH_WORKPLAN.md`. If this queue and that
+document differ on who may merge or when a worktree must stop, the workplan is
+authoritative.
 
 ## Frozen baselines
 
