@@ -1,0 +1,184 @@
+"""Freeze the accepted seed-8 strip portfolio for amax77."""
+
+import argparse
+import gzip
+import hashlib
+import json
+import shutil
+import tarfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+EVIDENCE = ROOT / "certificates/defense-pairing-dfpn-portfolio-v2"
+ACCEPTANCE = EVIDENCE / "acceptance.json"
+NATIVE = EVIDENCE / "pairing-dfpn-portfolio-static"
+VENDOR = (
+    ROOT / "certificates/defense-twelve-cell-frontier-v1/deployment-v4/source/vendor"
+)
+TOOLS = (
+    "tools/freeze_strip_portfolio_deployment.py",
+    "tools/local_game_pairing_dfpn_v2.cpp",
+    "tools/residual_pairing.hpp",
+    "tools/run_strip_portfolio_manifest.py",
+    "tools/solve_strip_pairing_portfolio.py",
+)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def copy_file(source, destination):
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(source, destination)
+
+
+def add_archive_file(archive, path, arcname):
+    info = archive.gettarinfo(str(path), arcname=arcname)
+    info.uid = 0
+    info.gid = 0
+    info.uname = ""
+    info.gname = ""
+    info.mtime = 0
+    with path.open("rb") as stream:
+        archive.addfile(info, stream)
+
+
+def write_archive(source, destination):
+    with (
+        destination.open("xb") as raw,
+        gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as zipped,
+        tarfile.open(fileobj=zipped, mode="w", format=tarfile.GNU_FORMAT) as archive,
+    ):
+        for path in sorted(item for item in source.rglob("*") if item.is_file()):
+            add_archive_file(archive, path, f"source/{path.relative_to(source)}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    output = args.output.resolve()
+    if output.exists():
+        parser.error("deployment output must be new")
+    acceptance = json.loads(ACCEPTANCE.read_text())
+    if (
+        acceptance.get("accepted") is not True
+        or acceptance.get("selected_seed") != 8
+        or acceptance.get("build", {}).get("binary_sha256")
+        != "b6fe59509c2bb1412d2bbb17fa1a72c5e786ca62eb2ab98928284855cd7888db"
+        or digest(NATIVE) != acceptance["build"]["binary_sha256"]
+        or any(digest(ROOT / name) != row["sha256"] for name, row in acceptance["sources"].items())
+    ):
+        raise ValueError("accepted pairing DFPN evidence differs")
+    output.mkdir(parents=True)
+    source_root = output / "source"
+    source_root.mkdir()
+    for source in sorted((ROOT / "src/connectplay").glob("*.py")):
+        copy_file(source, source_root / source.relative_to(ROOT))
+    for relative in acceptance["sources"]:
+        source = ROOT / relative
+        copy_file(source, source_root / source.relative_to(ROOT))
+    for relative in TOOLS:
+        copy_file(ROOT / relative, source_root / relative)
+    for source in sorted(EVIDENCE.rglob("*")):
+        if source.is_file() and "__pycache__" not in source.parts:
+            copy_file(source, source_root / source.relative_to(ROOT))
+    for source in sorted(VENDOR.rglob("*")):
+        if source.is_file() and "__pycache__" not in source.parts and source.suffix != ".pyc":
+            copy_file(source, source_root / "vendor" / source.relative_to(VENDOR))
+    copy_file(ACCEPTANCE, source_root / "acceptance.json")
+    copy_file(NATIVE, source_root / "native/pairing-dfpn-portfolio-static")
+    matrix = {
+        "schema": "connectplay-strip-portfolio-budget-v2",
+        "purpose": (
+            "use the accepted seed-8 ordering with two pairing budgets on unresolved widths"
+        ),
+        "cases": [
+            {
+                "name": (
+                    f"strip-{width:02d}-upper-pairing-{nodes:03d}-seed-008"
+                ),
+                "width": width,
+                "corner": "upper",
+                "max_states": 1_000_000_000,
+                "seconds": 7200,
+                "pairing_nodes": nodes,
+                "order_seed": 8,
+            }
+            for width in (15, 16)
+            for nodes in (0, 32)
+        ],
+        "unknown_remains_inconclusive": True,
+        "positive_requires_full_python_replay_and_geometric_coverage": True,
+    }
+    matrix_path = source_root / "matrix.json"
+    matrix_path.write_text(json.dumps(matrix, indent=2) + "\n")
+    files = sorted(path for path in source_root.rglob("*") if path.is_file())
+    source_manifest = {
+        str(path.relative_to(source_root)): digest(path) for path in files
+    }
+    manifest_path = source_root / "source-manifest.json"
+    manifest_path.write_text(json.dumps(source_manifest, indent=2, sort_keys=True) + "\n")
+    if any(
+        digest(source_root / relative) != expected
+        for relative, expected in source_manifest.items()
+    ):
+        raise ValueError("frozen strip deployment differs after creation")
+    archive_path = output / "source.tar.gz"
+    write_archive(source_root, archive_path)
+    deployment = {
+        "schema": "connectplay-strip-portfolio-budget-deployment-v2",
+        "authorized_host": "amax77",
+        "authorized_boot_id": "e54ff058-bbb3-49d4-baa4-a5be866519f4",
+        "authorized_uid": 1000,
+        "remote_source_must_be_below": "/home/amax/xzq",
+        "remote_run_must_be_below": "/home/amax/xzq",
+        "widths": [15, 16],
+        "corner_allocations": ["upper"],
+        "cases": 4,
+        "workers": 4,
+        "nice": 19,
+        "cpus_per_child": 1,
+        "address_limit_bytes_per_child": 64 * 1024**3,
+        "memory_floor_bytes": 256 * 1024**3,
+        "disk_floor_bytes": 100 * 1024**3,
+        "load_limit_fraction": 0.5,
+        "seconds_per_case": 7200,
+        "max_states": 1_000_000_000,
+        "pairing_nodes": [0, 32],
+        "order_seed": 8,
+        "reserved_cpus": [0, 1, 2, 4, 5, 7, 8, 11, 14, 15, 16, 17],
+        "native_sha256": digest(NATIVE),
+        "native_source_sha256": digest(
+            ROOT / "tools/local_game_pairing_dfpn_v2.cpp"
+        ),
+        "acceptance_sha256": digest(ACCEPTANCE),
+        "source_manifest_sha256": digest(manifest_path),
+        "matrix_sha256": digest(matrix_path),
+        "archive": archive_path.name,
+        "archive_sha256": digest(archive_path),
+        "archive_bytes": archive_path.stat().st_size,
+        "runner": "source/tools/run_strip_portfolio_manifest.py",
+        "unknown_is_not_exclusion": True,
+        "no_delete_operations": True,
+    }
+    deployment_path = output / "deployment.json"
+    deployment_path.write_text(json.dumps(deployment, indent=2) + "\n")
+    print(
+        json.dumps(
+            {
+                "files": len(source_manifest),
+                "archive_sha256": deployment["archive_sha256"],
+                "archive_bytes": deployment["archive_bytes"],
+                "source_manifest_sha256": deployment["source_manifest_sha256"],
+                "matrix_sha256": deployment["matrix_sha256"],
+                "deployment_sha256": digest(deployment_path),
+            }
+        ),
+        flush=True,
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,356 @@
+"""Run the frozen width-15/16 strip matrix on spare amax77 CPUs."""
+
+import argparse
+import hashlib
+import json
+import os
+import resource
+import signal
+import subprocess
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import suppress
+from pathlib import Path
+from time import monotonic, sleep
+
+AMAX_ROOT = Path("/home/amax/xzq")
+AMAX77_BOOT_ID = "e54ff058-bbb3-49d4-baa4-a5be866519f4"
+PYTHON = Path(
+    "/home/amax/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12"
+)
+NATIVE_SHA256 = "cb28f865559d5c306f361b402c6ace9a5f589ab7853df612f891d7e349ca2ec0"
+SOURCE_SHA256 = "4cc4390615d19dee9419127c830b97718a6928212704d05074f5c62b3d3bab5c"
+MEMORY_FLOOR = 256 * 1024**3
+DISK_FLOOR = 100 * 1024**3
+ADDRESS_LIMIT = 64 * 1024**3
+WORKERS = 8
+SECONDS = 7200
+MAX_STATES = 1_000_000_000
+PAIRING_NODES = 32
+CHILD_TIMEOUT = SECONDS + 300
+EXPECTED_CASES = tuple(
+    (f"strip-{width:02d}-{corner}-pairing-032", width, corner)
+    for width in (15, 16)
+    for corner in ("upper", "lower", "left", "right")
+)
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def available_memory():
+    for line in Path("/proc/meminfo").read_text().splitlines():
+        if line.startswith("MemAvailable:"):
+            return int(line.split()[1]) * 1024
+    raise RuntimeError("MemAvailable is unavailable")
+
+
+def free_bytes(path):
+    stat = os.statvfs(path)
+    return stat.f_bavail * stat.f_frsize
+
+
+def cpu_counters():
+    counters = {}
+    for line in Path("/proc/stat").read_text().splitlines():
+        fields = line.split()
+        if fields[0].startswith("cpu") and fields[0][3:].isdigit():
+            values = list(map(int, fields[1:]))
+            counters[int(fields[0][3:])] = (sum(values[:8]), values[3] + values[4])
+    return counters
+
+
+def select_idle_cpus(count):
+    before = cpu_counters()
+    sleep(0.5)
+    after = cpu_counters()
+    allowed = os.sched_getaffinity(0)
+    busy = {
+        cpu: 1 - (after[cpu][1] - before[cpu][1])
+        / max(1, after[cpu][0] - before[cpu][0])
+        for cpu in allowed
+    }
+    eligible = sorted(
+        (cpu for cpu in allowed if busy[cpu] <= 0.2), key=lambda cpu: (busy[cpu], cpu)
+    )
+    if len(eligible) < count:
+        raise RuntimeError("fewer than eight idle amax77 CPUs are available")
+    return eligible[:count], {str(cpu): busy[cpu] for cpu in eligible[:count]}
+
+
+def safe_child(root, relative):
+    path = (root / relative).resolve(strict=True)
+    if not path.is_relative_to(root):
+        raise ValueError("frozen strip source path escaped its root")
+    return path
+
+
+def terminate_group(process):
+    if process.poll() is not None:
+        return process.returncode
+    with suppress(ProcessLookupError):
+        os.killpg(process.pid, signal.SIGTERM)
+    try:
+        return process.wait(timeout=5)
+    except subprocess.TimeoutExpired:
+        with suppress(ProcessLookupError):
+            os.killpg(process.pid, signal.SIGKILL)
+        return process.wait()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("run_root", type=Path)
+    args = parser.parse_args()
+    source = Path(__file__).resolve().parents[1]
+    run_root = args.run_root.resolve()
+    boot = Path("/proc/sys/kernel/random/boot_id").read_text().strip()
+    load_one = os.getloadavg()[0]
+    load_limit = max(16.0, 0.375 * len(os.sched_getaffinity(0)))
+    if (
+        os.getuid() != 1000
+        or boot != AMAX77_BOOT_ID
+        or not PYTHON.is_file()
+        or not source.is_relative_to(AMAX_ROOT)
+        or not run_root.is_relative_to(AMAX_ROOT)
+        or run_root.exists()
+        or not run_root.parent.is_dir()
+        or available_memory() < MEMORY_FLOOR
+        or free_bytes(run_root.parent) < DISK_FLOOR
+        or load_one > load_limit
+    ):
+        raise RuntimeError("amax77 identity, output or spare-resource preflight failed")
+    manifest_path = source / "source-manifest.json"
+    manifest = json.loads(manifest_path.read_text())
+    if any(
+        digest(safe_child(source, relative)) != expected
+        for relative, expected in manifest.items()
+    ):
+        raise ValueError("frozen strip source differs before launch")
+    matrix_path = safe_child(source, "matrix.json")
+    matrix = json.loads(matrix_path.read_text())
+    actual_cases = tuple(
+        (row.get("name"), row.get("width"), row.get("corner"))
+        for row in matrix.get("cases", ())
+    )
+    if (
+        matrix.get("schema") != "connectplay-strip-high-budget-v1"
+        or actual_cases != EXPECTED_CASES
+        or any(
+            row.get("max_states") != MAX_STATES
+            or row.get("seconds") != SECONDS
+            or row.get("pairing_nodes") != PAIRING_NODES
+            for row in matrix["cases"]
+        )
+    ):
+        raise ValueError("frozen strip matrix differs")
+    native = safe_child(source, "native/pairing-dfpn-static")
+    native_source = safe_child(source, "tools/local_game_pairing_dfpn.cpp")
+    if digest(native) != NATIVE_SHA256 or digest(native_source) != SOURCE_SHA256:
+        raise ValueError("accepted pairing DFPN binary or source differs")
+    cpus, cpu_busy = select_idle_cpus(WORKERS)
+    run_root.mkdir()
+    stop = threading.Event()
+    active = {}
+    active_lock = threading.Lock()
+
+    def request_stop(_signum, _frame):
+        stop.set()
+        with active_lock:
+            processes = list(active.values())
+        for process in processes:
+            if process.poll() is None:
+                with suppress(ProcessLookupError):
+                    os.killpg(process.pid, signal.SIGTERM)
+
+    for signum in (signal.SIGINT, signal.SIGTERM, signal.SIGHUP):
+        signal.signal(signum, request_stop)
+
+    def resources_ok():
+        return (
+            available_memory() >= MEMORY_FLOOR
+            and free_bytes(run_root) >= DISK_FLOOR
+            and os.getloadavg()[0] <= load_limit
+        )
+
+    def launch(cpu, row):
+        if stop.is_set() or not resources_ok():
+            stop.set()
+            raise RuntimeError("resource floor reached before strip child launch")
+        output = run_root / row["name"]
+        temporary = run_root / (row["name"] + "-supervisor-tmp")
+        temporary.mkdir()
+        environment = dict(os.environ)
+        environment.update(
+            {
+                "PYTHONPATH": ":".join(
+                    (str(source / "src"), str(source), str(source / "vendor"))
+                ),
+                "PYTHONDONTWRITEBYTECODE": "1",
+                "PYTHONNOUSERSITE": "1",
+                "TMPDIR": str(temporary),
+                "TMP": str(temporary),
+                "TEMP": str(temporary),
+            }
+        )
+
+        def limits():
+            os.nice(19)
+            os.sched_setaffinity(0, {cpu})
+            resource.setrlimit(resource.RLIMIT_AS, (ADDRESS_LIMIT, ADDRESS_LIMIT))
+
+        command = [
+            str(PYTHON),
+            str(source / "tools/solve_strip_pairing.py"),
+            str(output),
+            "--native",
+            str(native),
+            "--native-source",
+            str(native_source),
+            "--width",
+            str(row["width"]),
+            "--corner",
+            row["corner"],
+            "--pairing-nodes",
+            str(PAIRING_NODES),
+            "--max-states",
+            str(MAX_STATES),
+            "--seconds",
+            str(SECONDS),
+        ]
+        started = monotonic()
+        with (run_root / (row["name"] + ".stdout")).open("x") as stdout, (
+            run_root / (row["name"] + ".stderr")
+        ).open("x") as stderr:
+            process = subprocess.Popen(
+                command,
+                cwd=source,
+                env=environment,
+                stdin=subprocess.DEVNULL,
+                stdout=stdout,
+                stderr=stderr,
+                preexec_fn=limits,
+                start_new_session=True,
+            )
+            with active_lock:
+                active[process.pid] = process
+            hard_timeout = False
+            resource_stopped = False
+            try:
+                while True:
+                    try:
+                        code = process.wait(timeout=5)
+                        break
+                    except subprocess.TimeoutExpired:
+                        if monotonic() - started >= CHILD_TIMEOUT:
+                            hard_timeout = True
+                            stop.set()
+                            code = terminate_group(process)
+                            break
+                        if stop.is_set() or not resources_ok():
+                            resource_stopped = True
+                            stop.set()
+                            code = terminate_group(process)
+                            break
+            finally:
+                with active_lock:
+                    active.pop(process.pid, None)
+        result_path = output / "result.json"
+        lifecycle = {
+            "case": row["name"],
+            "cpu": cpu,
+            "pid": process.pid,
+            "exit_code": code,
+            "hard_timeout": hard_timeout,
+            "resource_stopped": resource_stopped,
+            "direct_child_reaped": True,
+            "seconds": round(monotonic() - started, 3),
+            "result_sha256": digest(result_path) if result_path.is_file() else None,
+        }
+        with (run_root / (row["name"] + "-lifecycle.json")).open("x") as stream:
+            stream.write(json.dumps(lifecycle, indent=2) + "\n")
+        print(json.dumps(lifecycle), flush=True)
+        return lifecycle
+
+    control = {
+        "name": "control-strip-09-upper-pairing-032",
+        "width": 9,
+        "corner": "upper",
+    }
+    control_result = launch(cpus[0], control)
+    result = json.loads((run_root / control["name"] / "result.json").read_text())
+    if (
+        control_result["exit_code"] != 0
+        or result.get("status") != "unsafe"
+        or result.get("proof_checked") is not True
+    ):
+        raise RuntimeError("known width-9 control did not independently replay")
+
+    rows = []
+    error = None
+    with ThreadPoolExecutor(max_workers=WORKERS) as executor:
+        futures = {
+            executor.submit(launch, cpu, row): row["name"]
+            for cpu, row in zip(cpus, matrix["cases"], strict=True)
+        }
+        for future in as_completed(futures):
+            try:
+                rows.append(future.result())
+            except Exception as caught:
+                stop.set()
+                if error is None:
+                    error = repr(caught)
+    rows.sort(key=lambda row: row["case"])
+    source_unchanged = all(
+        digest(safe_child(source, relative)) == expected
+        for relative, expected in manifest.items()
+    )
+    summary = {
+        "schema": "connectplay-strip-high-budget-batch-v1",
+        "boot_id": boot,
+        "uid": os.getuid(),
+        "workers": WORKERS,
+        "cases": len(matrix["cases"]),
+        "max_states": MAX_STATES,
+        "seconds_per_case": SECONDS,
+        "pairing_nodes": PAIRING_NODES,
+        "control": control_result,
+        "results": rows,
+        "completed_cases": len(rows),
+        "all_exit_zero": len(rows) == len(matrix["cases"])
+        and all(row["exit_code"] == 0 for row in rows),
+        "all_children_reaped": all(row["direct_child_reaped"] for row in rows),
+        "no_hard_timeouts": not any(row["hard_timeout"] for row in rows),
+        "no_resource_stops": not any(row["resource_stopped"] for row in rows),
+        "source_unchanged": source_unchanged,
+        "source_manifest_sha256": digest(manifest_path),
+        "matrix_sha256": digest(matrix_path),
+        "native_sha256": digest(native),
+        "native_source_sha256": digest(native_source),
+        "memory_floor_bytes": MEMORY_FLOOR,
+        "disk_floor_bytes": DISK_FLOOR,
+        "address_limit_bytes_per_child": ADDRESS_LIMIT,
+        "load_one_at_preflight": load_one,
+        "load_limit": load_limit,
+        "lane_cpus": cpus,
+        "lane_cpu_busy_fraction": cpu_busy,
+        "supervisor_error": error,
+    }
+    with (run_root / "batch-summary.json").open("x") as stream:
+        stream.write(json.dumps(summary, indent=2) + "\n")
+    if not all(
+        (
+            summary["all_exit_zero"],
+            summary["all_children_reaped"],
+            summary["no_hard_timeouts"],
+            summary["no_resource_stops"],
+            summary["source_unchanged"],
+            summary["supervisor_error"] is None,
+        )
+    ):
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()

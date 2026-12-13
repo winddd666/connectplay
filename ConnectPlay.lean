@@ -7,3 +7,4 @@ import ConnectPlay.FourCertificate
 import ConnectPlay.FourInRowGeometry
 import ConnectPlay.FourInRowSoundness
 import ConnectPlay.FourInRow
+import ConnectPlay.StrategyStealing

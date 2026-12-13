@@ -1,0 +1,153 @@
+"""Solve one explicit four-row strip; preserve native output before proof replay."""
+
+import argparse
+import gzip
+import hashlib
+import json
+import resource
+import subprocess
+import threading
+from datetime import UTC, datetime
+from pathlib import Path
+from time import monotonic
+
+from connectplay.strip_defense import strip_targets, verify_strip_coverage
+from connectplay.wide_residual import FORMAT, replay_wide_residual
+
+
+def digest(path):
+    with Path(path).open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def write_new(path, value):
+    with Path(path).open("x") as stream:
+        json.dump(value, stream, indent=2)
+        stream.write("\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--width", type=int, required=True)
+    parser.add_argument("--corner", choices=("upper", "lower", "left", "right"), default="upper")
+    parser.add_argument("--native", type=Path, required=True)
+    parser.add_argument("--native-source", type=Path,
+                        default=Path(__file__).with_name("local_game_wide_residual.cpp"))
+    parser.add_argument("--max-states", type=int, default=50_000_000)
+    parser.add_argument("--seconds", type=float, default=1200)
+    args = parser.parse_args()
+    if args.max_states < 0 or args.seconds <= 0:
+        raise ValueError("invalid search budget")
+    args.output.mkdir(parents=True)
+    targets = strip_targets(args.width, args.corner)
+    coverage = verify_strip_coverage(args.width, targets)
+    if not coverage["complete"]:
+        raise ValueError("strip target family does not cover every physical seven-line")
+    target_bytes = json.dumps(list(targets), separators=(",", ":")).encode()
+    report = {"schema": "connectplay-strip-defense-result-v1",
+              "started_utc": datetime.now(UTC).isoformat(), "width": args.width,
+              "height": 4, "size": 4 * args.width, "corner": args.corner,
+              "targets": list(targets), "targets_sha256": hashlib.sha256(target_bytes).hexdigest(),
+              "native_sha256": digest(args.native), "status": "not_started",
+              "native_source_path": str(args.native_source.resolve(strict=True)),
+              "native_source_sha256": digest(args.native_source),
+              "proof_checked": False, "full_g7_defense": False,
+              "max_states": args.max_states, "native_wall_seconds": args.seconds,
+              "scope": "this fixed periodic partition and assigned target family",
+              "unknown_is_not_exclusion": True, "sources": {}}
+    project = Path(__file__).resolve().parents[1]
+    for name in ("tools/solve_strip_defense.py",
+                 "src/connectplay/wide_residual.py", "src/connectplay/strip_defense.py"):
+        report["sources"][name] = digest(project / name)
+    native_source = args.native_source.resolve(strict=True)
+    native_source_name = (str(native_source.relative_to(project))
+                          if native_source.is_relative_to(project) else str(native_source))
+    report["sources"][native_source_name] = report["native_source_sha256"]
+    write_new(args.output / "config.json", report)
+    write_new(args.output / "geometric-coverage.json", coverage)
+    started = monotonic()
+    output_path = args.output / "native-output.json.gz"
+    request_values = [args.width * 4, args.max_states, 2, len(targets), *targets]
+    request = " ".join(map(str, request_values)) + "\n"
+    pump_errors = []
+    with (args.output / "native.stderr").open("xb") as stderr:
+        process = subprocess.Popen([str(args.native.resolve())], stdin=subprocess.PIPE,
+                                   stdout=subprocess.PIPE, stderr=stderr)
+
+        def preserve_output():
+            try:
+                with gzip.open(output_path, "xb", compresslevel=1) as stream:
+                    while chunk := process.stdout.read(1024 * 1024):
+                        stream.write(chunk)
+            except Exception as error:
+                pump_errors.append(repr(error))
+            finally:
+                process.stdout.close()
+
+        pump = threading.Thread(target=preserve_output, daemon=True)
+        pump.start()
+        try:
+            process.stdin.write(request.encode())
+            process.stdin.close()
+            process.wait(timeout=args.seconds)
+        except subprocess.TimeoutExpired:
+            # The exact Popen child is ours and has not yet been reaped.
+            process.kill()
+            process.wait()
+            report["status"] = "unknown_native_time_limit"
+        except Exception:
+            if process.poll() is None:
+                process.kill()
+                process.wait()
+            raise
+        finally:
+            pump.join()
+    report["native_seconds"] = monotonic() - started
+    report["native_exit_code"] = process.returncode
+    report["native_output_sha256"] = digest(output_path)
+    try:
+        if pump_errors:
+            raise RuntimeError("native output preservation failed: " + "; ".join(pump_errors))
+        if report["status"] == "unknown_native_time_limit":
+            return_code = 0
+        elif process.returncode:
+            report["status"] = "native_process_failure"
+            return_code = 1
+        else:
+            with gzip.open(output_path, "rt") as stream:
+                native = json.load(stream)
+            report["native_statistics"] = {k: value for k, value in native.items()
+                                           if k not in ("choices", "residual_choices")}
+            if native["status"] == "unknown":
+                report["status"] = "unknown_" + native.get("reason", "state_limit")
+                return_code = 0
+            elif native["status"] in ("safe", "unsafe"):
+                if native.get("certificate_format") != FORMAT:
+                    raise ValueError("unexpected native proof format")
+                defender = native["status"] == "safe"
+                certificate = {"format": FORMAT, "size": 4 * args.width,
+                               "targets": list(targets), "defender": defender,
+                               "choices": native["residual_choices"]}
+                replay_start = monotonic()
+                states = replay_wide_residual(4 * args.width, targets, certificate, defender)
+                report.update(status=native["status"], proof_checked=True,
+                              replayed_states=states, replay_seconds=monotonic() - replay_start,
+                              full_g7_defense=defender and coverage["complete"])
+                return_code = 0
+            else:
+                raise ValueError("invalid native result status")
+    except Exception as error:
+        report.update(status="verification_or_artifact_failure", error=repr(error))
+        return_code = 1
+    report["seconds"] = monotonic() - started
+    report["peak_rss_kib"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    report["finished_utc"] = datetime.now(UTC).isoformat()
+    write_new(args.output / "result.json", report)
+    printed = {k: value for k, value in report.items() if k not in ("targets", "sources")}
+    print(json.dumps(printed), flush=True)
+    return return_code
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
