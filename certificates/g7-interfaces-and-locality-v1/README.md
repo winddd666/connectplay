@@ -1,7 +1,7 @@
 # G7: a separate 232/240 construction and local strategy tests
 
 Run `python3 -B certificates/g7-interfaces-and-locality-v1/verify_all.py`.
-The four packages use only the Python 3.10+ standard library, offline.
+The six packages use only the Python 3.10+ standard library, offline.
 
 - [Five-site cross relay](cross-pulse/README.md): a distinct physical
   partition achieves 232/240. Relative to its own all-A comparison it
@@ -18,3 +18,14 @@ The four packages use only the Python 3.10+ standard library, offline.
   empty, White can prevent Black from filling a seven through Black's
   fifteenth move with replies at radius at most three in the specified
   metric. It does not assert that Black wins on move sixteen.
+
+## Matching upper bound and a separate radius obstruction
+
+- [Five-site cross wall](cross-wall/README.md): if every cross retains the
+  stated two axial triples and one specified diagonal pair, the exact
+  real-window density ceiling is 29/30 even for nonperiodic assignments
+  and unrestricted White moves. This does not bar other duties.
+- [Thirteen target lines](radius-thirteen-lines/README.md): a radius-3
+  static defender rules out an attack tree with only thirteen lines
+  in the union of all leaf witnesses. The union condition is not a
+  per-history requirement and is separate from the move-fifteen bound.

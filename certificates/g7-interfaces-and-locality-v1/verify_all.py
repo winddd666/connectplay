@@ -9,6 +9,8 @@ CHECKS = (
     ("dual-seam", "check.py"),
     ("delayed-risk", "verify.py"),
     ("radius-fifteen", "check.py"),
+    ("cross-wall", "check.py"),
+    ("radius-thirteen-lines", "check.py"),
 )
 if __name__ == "__main__":
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
