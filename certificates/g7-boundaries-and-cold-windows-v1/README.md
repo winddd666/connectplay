@@ -29,4 +29,11 @@ rank-three supplement links the previously published lemmas it uses.
   protocol. Three markers suffice and two do not. This is not an
   impossibility for arbitrary interactive protocols.
 
+- [Linear three-load without anchoring](linear-three-load/README.md):
+  135/136 is a strict full-plane upper bound with no anchoring, grid,
+  period, or component-size assumption. It still requires fixed linear
+  rank-two/three duties and at most three duties per point. White may
+  use global history and respond anywhere. This number is weaker than
+  the anchored upper bound because the hypotheses are broader.
+
 These are pure-blocking results. No new whole-plane coverage record is claimed.

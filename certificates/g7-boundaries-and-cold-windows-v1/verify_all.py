@@ -10,6 +10,7 @@ CHECKS = (
     ("all-k-free", "verify.py"),
     ("short-bridge", "check.py"),
     ("triple-seam", "check.py"),
+    ("linear-three-load", "check.py"),
 )
 if __name__ == "__main__":
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
