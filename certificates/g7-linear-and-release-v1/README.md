@@ -33,4 +33,10 @@ finite classifications and the README gives the structural argument.
   latest Black move. No hidden port state or station history is needed.
   The radius-two lower result is under the prescribed short-duty set.
 
+- [Seeded diagonal relay](diagonal-relay/README.md) and [two-axis fan](diagonal-fan/README.md):
+  when explicitly stated physical triggers occur, replace short duties
+  and protect additional actual real windows while preserving every
+  old 232 target. These are not unconditional empty-board density gains;
+  the extra copies depend on which stations Black first enters.
+
 No new density record or unrestricted game outcome is claimed.

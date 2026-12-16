@@ -4,7 +4,7 @@ import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-CHECKS = (("linear-below-31","check.py"), ("diagonal-cascade","check.py"), ("opening-reserve","check.py"), ("two-open-moves","verify.py"), ("short-pulse","check.py"))
+CHECKS = (("linear-below-31","check.py"), ("diagonal-cascade","check.py"), ("opening-reserve","check.py"), ("two-open-moves","verify.py"), ("short-pulse","check.py"), ("diagonal-relay","check.py"), ("diagonal-fan","check.py"))
 if __name__ == "__main__":
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
         raise SystemExit("Disable -O and PYTHONOPTIMIZE: the verifiers use assertions.")
