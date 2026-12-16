@@ -24,4 +24,9 @@ rank-three supplement links the previously published lemmas it uses.
   under the given mandatory-pair-response rule. Its negative direction
   is not an impossibility for unrestricted White.
 
+- [Three mirrored signals](triple-seam/README.md): two actual disjoint
+  windows form a finite separation inside the stated mirrored monotone
+  protocol. Three markers suffice and two do not. This is not an
+  impossibility for arbitrary interactive protocols.
+
 These are pure-blocking results. No new whole-plane coverage record is claimed.
