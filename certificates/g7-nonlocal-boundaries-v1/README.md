@@ -1,7 +1,7 @@
 # G7: nonlocal certificate limits and a cold-window decoy
 
 Run `python3 -B certificates/g7-nonlocal-boundaries-v1/verify_all.py`.
-Six computational checks use only the Python 3.10+ standard library
+Seven computational checks use only the Python 3.10+ standard library
 and included data. The additional horizon result is a separately
 reviewed hand proof, not counted as an executable check.
 
@@ -36,6 +36,12 @@ reviewed hand proof, not counted as an executable check.
   least three sevenths of points outside those pairs. If axis windows
   are almost all directly guarded by adjacent hard dominoes, total
   coverage is at most eight ninths under the stated premises.
+
+- [Width-15 relay](radius-bridge15-relay/README.md): one bilateral
+  handoff protects the horizontal window not guarded by the fixed short
+  duties. As a result White covers 168/168 in-strip windows with true
+  radius-3 replies. Direct plane replication gives only 198/240. This
+  positive uses cross-core play excluded by the width-15 wall above.
 
 These statements concern pure blocking; none is a new full-plane
 coverage record or a solution of G7.

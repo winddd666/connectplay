@@ -11,6 +11,7 @@ CHECKS = (
     ("four-free-decoy", "verify.py"),
     ("real-rail", "check.py"),
     ("color-buffer", "check.py"),
+    ("radius-bridge15-relay", "check.py"),
 )
 if __name__ == "__main__":
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
