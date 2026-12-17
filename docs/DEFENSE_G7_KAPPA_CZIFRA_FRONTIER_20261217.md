@@ -102,3 +102,26 @@ gzip -dkc certificates/defense-g7-kappa-czifra-v1/shields/cert_white_left7_free_
 python3 tools/g7_frontier/verify_czifra_policy.py /tmp/cert_y12.json
 rm -f /tmp/cert_y12.json
 ```
+
+---
+
+## 6. Converged Next-Stage Roadmap: Seam-Free `4 × ∞` ($\mathcal{H}_4^*$) Pairing-Ledger Closure
+
+Synthesizing all 51 tracks, the campaign converges onto **seam-free `4 × ∞` ($\mathcal{H}_4^*$: horizontal/diagonal 4-edges + vertical 7-edges)** as the primary target:
+- **Exact sufficiency & slack**: Any Breaker win on $\mathcal{H}_4^*$ tiles $\mathbb{Z}^2$ horizontally with zero inter-strip communication and zero leaked 7-lines. Unlike finite cut bricks (`ES/N = 0.0729..0.0820`, carrying boundary 2-edges and 3-edges), uncut $\mathcal{H}_4^*$ has **zero 2-edges, zero 3-edges**, and asymptotic density **`ES/cell = 7/128 ≈ 0.05469`**, with minimal 4-cell cross-section.
+
+### Ruled-Out Dead Ends (Do Not Re-enter)
+1. **Fixed horizontal seams + 1-to-1 trigger state machines**: Chopping `4 × ∞` at fixed rows truncates vertical 7-lines into 4-edges (`V4`) and diagonals into `3+1`/`2+2`. Track 41 proved that any 1-to-1 cross-seam trigger relaxation beyond `C1A` fails locally on `EndCap 4×6` (hence for all $H \to \infty$), while `C1A` itself fails at `4×10, 4×11`; stateless midline firewalls/3-block splits likewise fail under `d3_cross + outer_h4` (Tracks 46, 47, 49).
+2. **Memoryless board-only sliding-window invariants**: Pure `{E, B, W}` window invariants without an explicit commitment ledger collapse under cross-window pulling (Track 33), and finite-horizon heuristics without persistent pair locking suffer dual-center double-borrowing (`4×20 y-torus` `atk=2` move-29 counterexample, Track 45).
+3. **Isolated zero-communication 2D tiles (`N ≤ 48`) & wide-strip (`W = 8..12`) grinding**: All `N ≤ 48` zero-communication candidates are falsified (`BLACK_WINS`), and further widening isolated open strips does not bridge inter-strip 7-line coupling.
+
+### Three-Step Execution Plan
+1. **Step 0 — Pure Uncut `4 × L` ($\mathcal{H}_4^*|_{4 \times L}$) Bidirectional Audit & Policy Mining**:
+   - Use multi-core `fast_czifra_solver` to solve pure induced subhypergraphs $\mathcal{H}_4^*|_{4 \times L}$ ($L = 10, 12, 14, \dots$, with **no** artificial boundary-cut 2/3-edges).
+   - Serves both as a red-team sanity check at dual-center separation scales ($\Delta y \ge 10$, which `4×8 y-torus` cannot test) and as an empirical source of exact local pairing responses against dual-center attacks.
+2. **Step 1 — Seam-Free Persistent Local Pairing Ledger ($\mathcal{P}$) + Local Rewiring**:
+   - Maintain an explicit disjoint committed pairing ledger $\mathcal{P}$ on `4 × ∞` (if Maker plays $u \in \{u,v\} \in \mathcal{P}$, Breaker immediately replies $v$ and retires the pair, preventing double-borrowing).
+   - When Maker plays on an uncommitted cell, Breaker responds within a bounded local window (`4×7 .. 4×9`), locking 1–2 new local pairs into $\mathcal{P}$ (or performing bounded local augmenting-path rewiring) so every sliding window's residual open-edge deficit stays strictly bounded.
+3. **Step 2 — CEGIS + SAT / Safety-Game Greatest-Fixed-Point Verification**:
+   - Synthesize finite window transition / pair-locking rules via SAT/SMT (CaDiCaL/Z3) or explicit safety-game greatest-fixed-point iteration, using `fast_czifra_solver` and `vct_t32` as counterexample oracles in a CEGIS loop, and export an independently verifiable zero-trust certificate for $\mathcal{H}_4^*$.
+
