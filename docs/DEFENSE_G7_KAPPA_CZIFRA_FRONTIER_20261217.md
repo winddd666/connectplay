@@ -15,7 +15,8 @@ All computations were executed single-threaded under a strict 2 GiB virtual memo
 | `czifra_c1a_solver.cpp` | Cooperative `C1A` trigger-PASS solver | Strict 1-to-1 trigger PASS grafted onto Czifra reductions (19×–25× node compression) |
 | `midline_cutset_solver.cpp` | Multi-edge cutset & firewall solver | `MULTI_CUT`, `FIREWALL_CUT`, `FIREWALL_ES` / `FIREWALL_ES_WHITE` (2.23×–2.31× without Paving) |
 | `czifra_es_peel_solver.cpp` | Hybrid-ES + Subregion-Peel solver | Exact 128-bit shrunk `HYBRID_LEAF` + `SUBREGION_PEEL` (full & selective) |
-| `batch_czifra_solver.cpp` | Zero-Search Batch-AND + symmetry solver | Dead-after-`w` + Proof-Tree Replay + Free ES-Batch + HSP abort + grid automorphism orbits (**1.53×** real speedup over `czifra_kappa_solver`, up to `54k nodes/s`) |
+| `batch_czifra_solver.cpp` | Zero-Search Batch-AND + symmetry solver | Dead-after-`w` + Proof-Tree Replay + Free ES-Batch + HSP abort + grid automorphism orbits (**1.53×** real speedup over `czifra_kappa_solver`) |
+| `fast_czifra_solver.cpp` | High-performance C++20 engine | Stack zero-alloc `SmallVec`, flat open-addressing hash table + `u64` arena, single-pass Tarjan cut/bridge, `--no-policy` (**12.8× less RAM**, 21.5 MB on `4×8`), LUT `--canon-memo`, and `--threads T` work-stealing root-split (`4×8` in **1.33s**, `4×9` 36/36 in **29.4s**, `11×4 s=5` at **750k nodes/s**) |
 | `vct_t32.cpp` | 128-bit Maker VCT falsifier | Fast `prep + VCF` attack search with exportable Black-win proof trees |
 | `verify_czifra_policy.py` | Independent Czifra verifier | Pure Python zero-trust DAG verifier (exact `Fraction(1, 2)` ES check) |
 | `verify_policy_stream.py` | Streaming low-RAM verifier | Byte-offset indexed pure-Python verifier for 100MB–350MB policies under 2 GiB RAM |
@@ -80,8 +81,8 @@ Proving `WHITE_WINS` on **any single** hypergraph below directly proves `WhiteNo
 ## 5. Quick Compile & Zero-Trust Verification
 
 ```bash
-# 1. Compile latest Batch-AND Czifra solver
-g++ -O3 -std=c++20 tools/g7_frontier/batch_czifra_solver.cpp -o /tmp/batch_czifra_solver
+# 1. Compile high-performance C++20 solver (supports --no-policy and --threads N)
+g++ -O3 -std=c++20 -march=native -flto -pthread tools/g7_frontier/fast_czifra_solver.cpp -o /tmp/fast_czifra_solver
 
 # 2. Run adversarial negative verifier test suite (9/9 tampered proofs caught)
 python3 tools/g7_frontier/test_negative_verifier.py
