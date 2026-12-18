@@ -14,6 +14,7 @@
 #include <random>
 #include <string>
 #include <thread>
+#include <tuple>
 #include <utility>
 #include <vector>
 
@@ -171,7 +172,7 @@ struct LocalVCF {
             }
             if (dead) continue;
             int pc = popc128(rem_mask);
-            int cap = mode_free ? 3 : ((e.len == 7 && b_cnt >= 2) ? 5 : 4);
+            int cap = (e.len == 7 && b_cnt >= 2) ? 5 : 4;
             if (pc <= cap && n_edges < 256) {
                 rmask[n_edges] = rm;
                 rval[n_edges] = rv;
@@ -269,6 +270,11 @@ struct EvalScore {
                fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
                v7_barrel_cnt == 0 && bal_over == 0;
     }
+    bool is_free_clean() const {
+        return lethal_raw1 == 0 && vcf_win != 2 && vcf_win != 1 && eff1_cnt == 0 &&
+               fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
+               v7_barrel_cnt == 0 && bal_over == 0;
+    }
     bool is_phi_clean_novcf() const {
         return lethal_raw1 == 0 && eff1_cnt == 0 &&
                fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
@@ -276,7 +282,7 @@ struct EvalScore {
     }
     bool operator<(const EvalScore& o) const {
         if (lethal_raw1 != o.lethal_raw1) return lethal_raw1 < o.lethal_raw1;
-        int fv = (vcf_win == 2) ? 1 : 0, ofv = (o.vcf_win == 2) ? 1 : 0;
+        int fv = (vcf_win == 2 || vcf_win == 1) ? 1 : 0, ofv = (o.vcf_win == 2 || o.vcf_win == 1) ? 1 : 0;
         if (fv != ofv) return fv < ofv;
         if (eff1_cnt != o.eff1_cnt) return eff1_cnt < o.eff1_cnt;
         if (fork22_cnt != o.fork22_cnt) return fork22_cnt < o.fork22_cnt;
@@ -298,46 +304,49 @@ inline int check_both_vcfs(const Strip& S, const State& st, int y_lo, int y_hi) 
     LocalVCF free_vcf;
     free_vcf.init(S, st, y_lo, y_hi, true);
     if (free_vcf.black_has_vcf(0, 0, 6)) return 2;
+
+    // Exact Witness-Guided Depth-4 1-Quiet-Move Free-Cell VCT Detector (runs BEFORE raw_vcf so pair-covered raw_vcf==3 never masks VCT!):
+    {
+        u128 seen1 = 0, multi_warm = 0, all_warm = 0;
+        bool has_any_pc2 = false;
+        for (int i = 0; i < free_vcf.n_edges; ++i) {
+            u128 m = free_vcf.live_masks[i];
+            int pc = LocalVCF::popc128(m);
+            if (pc == 2) has_any_pc2 = true;
+            if (pc <= 3) {
+                multi_warm |= (seen1 & m);
+                seen1 |= m;
+                all_warm |= m;
+            }
+        }
+        u128 cand_q = has_any_pc2 ? all_warm : multi_warm;
+        while (cand_q) {
+            int q = LocalVCF::ctz128(cand_q);
+            u128 bq = (u128)1 << q;
+            cand_q &= ~bq;
+            u128 used_cells = 0;
+            free_vcf.nodes = 0; std::memset(free_vcf.tt_keys, 0, sizeof(free_vcf.tt_keys));
+            if (!free_vcf.black_has_vcf(bq, 0, 4, &used_cells)) continue;
+            u128 tested = bq;
+            u128 defs = used_cells & ~tested;
+            bool all_lose = true;
+            while (defs) {
+                int wd = LocalVCF::ctz128(defs);
+                u128 wm = (u128)1 << wd;
+                defs &= ~wm;
+                tested |= wm;
+                u128 alt_used = 0;
+                free_vcf.nodes = 0; std::memset(free_vcf.tt_keys, 0, sizeof(free_vcf.tt_keys));
+                if (!free_vcf.black_has_vcf(bq, wm, 4, &alt_used)) { all_lose = false; break; }
+                defs |= (alt_used & ~tested);
+            }
+            if (all_lose) return 1;
+        }
+    }
+
     LocalVCF raw_vcf;
     raw_vcf.init(S, st, y_lo, y_hi, false);
     if (raw_vcf.black_has_vcf(0, 0, 8)) return 3;
-
-    // Exact Witness-Guided Depth-4 1-Quiet-Move VCT Detector:
-    u128 seen1 = 0, multi_warm = 0, all_warm = 0;
-    bool has_any_pc2 = false;
-    for (int i = 0; i < raw_vcf.n_edges; ++i) {
-        u128 m = raw_vcf.live_masks[i];
-        int pc = LocalVCF::popc128(m);
-        if (pc == 2) has_any_pc2 = true;
-        if (pc <= 3) {
-            multi_warm |= (seen1 & m);
-            seen1 |= m;
-            all_warm |= m;
-        }
-    }
-    u128 cand_q = has_any_pc2 ? all_warm : multi_warm;
-    while (cand_q) {
-        int q = LocalVCF::ctz128(cand_q);
-        u128 bq = (u128)1 << q;
-        cand_q &= ~bq;
-        u128 used_cells = 0;
-        raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
-        if (!raw_vcf.black_has_vcf(bq, 0, 4, &used_cells)) continue;
-        u128 tested = bq;
-        u128 defs = used_cells & ~tested;
-        bool all_lose = true;
-        while (defs) {
-            int wd = LocalVCF::ctz128(defs);
-            u128 wm = (u128)1 << wd;
-            defs &= ~wm;
-            tested |= wm;
-            u128 alt_used = 0;
-            raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
-            if (!raw_vcf.black_has_vcf(bq, wm, 4, &alt_used)) { all_lose = false; break; }
-            defs |= (alt_used & ~tested);
-        }
-        if (all_lose) return 1;
-    }
     return 0;
 }
 
@@ -663,7 +672,7 @@ bool repair_free_vcf_lazy(const Strip& S, State& cur, int y_lo, int y_hi, State&
         EvalScore rsc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
         if (repair_phi_novcf_dfs(S, cur, y_lo, y_hi, 1, rep, rsc)) {
             rsc.vcf_win = check_both_vcfs(S, rep, y_lo, y_hi);
-            if (rsc.vcf_win == 0 && rsc < best_sc) {
+            if ((rsc.vcf_win == 0 || rsc.vcf_win == 3) && rsc < best_sc) {
                 best_sc = rsc; out_st = rep; solved = true;
             }
         }
@@ -783,7 +792,7 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
             State fx = auto_st;
             if (repair_free_vcf_lazy(S, auto_st, y_lo, y_hi, fx, asc)) auto_st = fx;
         }
-        if (asc.is_hard_clean()) {
+        if (asc.is_free_clean()) {
             st = auto_st;
             return true;
         }
@@ -852,7 +861,7 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
     }
 
     // Pass 2: If no hard-clean reply without rewiring, test 1 local pair deletion + multi-pair repair/lock
-    if (!best_sc.is_hard_clean()) {
+    if (!best_sc.is_free_clean()) {
         int all_loc[64], n_all = 0;
         for (int y = y_lo; y <= y_hi; ++y)
             for (int x = 0; x < W; ++x)
@@ -872,12 +881,16 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
                     if (!(sc < best_sc)) continue;
                     if (sc.lethal_raw1 == 0) {
                         sc.vcf_win = check_both_vcfs(S, cur, y_lo, y_hi);
-                        if (sc.vcf_win == 1 && best_sc.vcf_win > 0) {
+                        if ((sc.vcf_win == 1 || sc.vcf_win == 2) && best_sc.vcf_win > 0) {
                             State fixed_st = cur;
                             if (repair_free_vcf_lazy(S, cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
                         }
                     }
-                    if (sc < best_sc) { best_sc = sc; best_st = cur; }
+                    auto hard_key = [](const EvalScore& x) {
+                        return std::make_tuple(x.lethal_raw1, ((x.vcf_win == 2 || x.vcf_win == 1) ? 1 : 0),
+                                               x.eff1_cnt, x.fork22_cnt, x.v7_ladder2_cnt, x.tri4e_cnt, x.v7_barrel_cnt, x.bal_over);
+                    };
+                    if (hard_key(sc) < hard_key(best_sc) || (sc.is_free_clean() && sc < best_sc)) { best_sc = sc; best_st = cur; }
                 }
             }
         }
@@ -1249,6 +1262,22 @@ int main(int argc, char** argv) {
                 if (!white_respond_det_v4(S24, st24_h, b, 6)) { ok24_h = false; break; }
             }
             printf("[Regression 17: 24-move 4x24(buf=4) RawAboveBal] defeated?: %s\n", ok24_h ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
+            State st24_i; bool ok24_i = true;
+            const int r18[][2] = {{0,6},{2,15},{3,11},{3,17},{2,6},{3,6},{0,16},{1,17},{0,18},{3,4},{3,5},{1,9},{3,18},{0,8},{1,8},{1,13},{1,12},{2,12},{0,10},{3,14},{3,13},{3,15},{0,12},{2,14}};
+            for (int i = 0; i < 24; ++i) {
+                int b = r18[i][1] * 4 + r18[i][0];
+                if (st24_i.cell[b] != 0) break;
+                if (!white_respond_det_v4(S24, st24_i, b, 6)) { ok24_i = false; break; }
+            }
+            printf("[Regression 18: 24-move 4x24(buf=4) ShieldPair-FreeCap4] defeated?: %s\n", ok24_i ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
+            State st24_j; bool ok24_j = true;
+            const int r19[][2] = {{0,6},{1,16},{2,11},{3,5},{2,18},{0,13},{3,10},{2,6},{0,8},{2,10},{3,17},{1,19},{2,17},{2,16},{2,9},{3,19},{2,13},{2,14},{1,13},{2,15},{1,15},{1,14},{1,17},{0,17}};
+            for (int i = 0; i < 24; ++i) {
+                int b = r19[i][1] * 4 + r19[i][0];
+                if (st24_j.cell[b] != 0) break;
+                if (!white_respond_det_v4(S24, st24_j, b, 6)) { ok24_j = false; break; }
+            }
+            printf("[Regression 19: 24-move 4x24(buf=4) FreeVCF-Cap4-VCT] defeated?: %s\n", ok24_j ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
         }
         fflush(stdout);
     }

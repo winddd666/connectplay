@@ -1252,12 +1252,57 @@ def run_exact_psi_crossover(
     print(f"[BUDGET_REACHED ({time.time()-t0:.2f}s)] Psi_({w2},{w3})<={C_psi} pairs={allow_p} bx={bx} max_|A|={max_A_seen}", flush=True)
 
 
-def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx: int = 0, max_credit: int = 2, max_iters: int = 40) -> None:
+def extract_pure_vcf_core(ab: AdversarialBoxGeometry, B: set[int], W_st: set[int], bp: int, max_depth: int = 6) -> list[int] | None:
+    """
+    Zero-trust monotone VCF-core extractor: when B cup {bp} already admits a depth-<=max_depth
+    forced pure-stone Connect7 win against W_st, extracts an edge-minimal winning hyperedge
+    subset E_core and verifies directly via real_vcf_exists that E_core wins even when EVERY
+    cell outside cup_{e in E_core} e is occupied by White.
+    """
+    B1 = B | {bp}
+    if not real_vcf_exists(ab, B1, W0=W_st, depth=max_depth):
+        return None
+    edge_sets = {idx: set(cs) for idx, _, cs, _, _ in ab.edges}
+    cand_eids = [
+        idx for idx, _, cs, _, _ in ab.edges
+        if not any(c in W_st for c in cs) and sum(1 for c in cs if c not in B1) <= 4
+    ]
+
+    def core_wins_maximally(eids: list[int]) -> bool:
+        if not eids:
+            return False
+        e_u = set().union(*(edge_sets[i] for i in eids))
+        b_c = (B & e_u) - {bp}
+        w_max = {c for c in range(ab.N) if c not in e_u and c != bp} | (W_st & e_u)
+        return real_vcf_exists(ab, b_c | {bp}, w_max, depth=max_depth)
+
+    if not core_wins_maximally(cand_eids):
+        # Edge case: all local empty cells in |y - cy| <= 6 were occupied in W_st (vacuous cand_w in real_vcf_exists)
+        return None
+    core = list(cand_eids)
+    for ei in list(cand_eids):
+        trial = [x for x in core if x != ei]
+        if core_wins_maximally(trial):
+            core = trial
+    return core
+
+
+def run_banked_reserve_2qbf(
+    H0: int = 8,
+    R_edit: int = 6,
+    ext_rows: int = 2,
+    bx: int = 0,
+    w2: int = 2,
+    w3: int = 1,
+    max_credit: int = 2,
+    max_iters: int = 60,
+    lazy_vcf_cut: bool = True,
+) -> None:
     """
     Preseeded 52-Pure-Stone + Unrestricted Multi-Pair Hales-Jewett Z3 2-QBF Verifier for the
     Banked-Reserve Window Potential Law:
-        Psi_(3, 1)(W_k) <= 3 + min(max_credit, |P_res(W_k)|)
-    coupled with depth-4 Tri4E & V7-Ladder precursor exclusion.
+        Psi_(w2, w3)(W_k) <= 3 + min(max_credit, |P_res(W_k)|)
+    with True Intersecting (2, 2) 2-Helly (|F(e_1) cap F(e_2)| == 1) and Zero-Trust Lazy Monotone VCF-Core Cutting.
     """
     t0 = time.time()
     ab = AdversarialBoxGeometry(H0=H0, R=R_edit)
@@ -1336,15 +1381,16 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
         for e in (ia, ib, ec, etr):
             lprec_by_e[e].append(idx_p)
 
-    coupled9 = [
+    inter_pairs = [
         (
             e1[0],
             e2[0],
+            tuple(sorted(edge_sets[e1[0]] & edge_sets[e2[0]])),
             [pid for pid, (u, v) in enumerate(ab.cand_pairs) if (u in (edge_sets[e1[0]] - edge_sets[e2[0]]) and v in (edge_sets[e2[0]] - edge_sets[e1[0]])) or (v in (edge_sets[e1[0]] - edge_sets[e2[0]]) and u in (edge_sets[e2[0]] - edge_sets[e1[0]]))],
         )
         for i, e1 in enumerate(ab.edges)
         for e2 in ab.edges[i + 1 :]
-        if max(e1[3], e2[3]) <= min(e1[4], e2[4]) + 9
+        if edge_sets[e1[0]] & edge_sets[e2[0]]
     ]
 
     s_ex = z3.SolverFor("QF_FD")
@@ -1371,8 +1417,8 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
         s_ex.add(f3[idx] == z3.And(lv[idx], z3.PbEq(fl, 3)))
         s_ex.add(le3[idx] == z3.Or(f2[idx], f3[idx]))
 
-    for i1, i2, _ in coupled9:
-        s_ex.add(z3.Not(z3.And(f2[i1], f2[i2])))
+    for i1, i2, sh, _ in inter_pairs:
+        s_ex.add(z3.Not(z3.And(f2[i1], f2[i2], z3.PbEq([(F_v[c], 1) for c in sh], 1))))
     for ia, ib, sh_v, _ in gen_v7_split1:
         s_ex.add(z3.Not(z3.And(le3[ia], le3[ib], z3.PbEq([(F_v[c], 1) for c in sh_v], 1))))
     for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
@@ -1386,7 +1432,7 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
     for ia, ib, c_sh, ec, ctr, etr in lad_prec:
         s_ex.add(z3.Not(z3.And(le3[ia], le3[ib], le3[ec], f2[etr], F_v[c_sh], F_v[ctr])))
     for eids in win_edge_ids:
-        s_ex.add(z3.PbLe([(f2[e], 3) for e in eids] + [(f3[e], 1) for e in eids], 3))
+        s_ex.add(z3.PbLe([(f2[e], w2) for e in eids] + [(f3[e], w3) for e in eids], 3))
 
     win_res_pids = [
         [pid for pid, (u, v) in enumerate(ab.cand_pairs) if u in win_cell_sets[k] and v in win_cell_sets[k] and any(u in edge_sets[e] and v in edge_sets[e] for e in eids)]
@@ -1423,10 +1469,12 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
                     s_ex.add(b3 == z3.And(lv[idx], z3.PbEq(fl1, 3)))
                     f2_1[idx], f3_1[idx], le3_1[idx] = b2, b3, z3.Or(b2, b3)
 
-        for i1, i2, bps in coupled9:
+        for i1, i2, sh, bps in inter_pairs:
             if (i1 in te or i2 in te) and not (add_s & set(bps)):
                 if not (z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2])):
-                    conds.append(z3.Not(z3.And(f2_1[i1], f2_1[i2])))
+                    shf = [(F_post[c], 1) for c in sh if not z3.is_false(F_post[c])]
+                    if shf:
+                        conds.append(z3.Not(z3.And(f2_1[i1], f2_1[i2], z3.PbEq(shf, 1))))
         for ia, ib, sh_v, bps in gen_v7_split1:
             if (ia in te or ib in te) and not (add_s & set(bps)):
                 if not (z3.is_false(le3_1[ia]) or z3.is_false(le3_1[ib])):
@@ -1465,7 +1513,7 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
                     ge = [lv[e] if bp in edge_sets[e] else no_w_and_att[e] for e in eids if u in edge_sets[e] and v in edge_sets[e] and (wc is None or wc not in edge_sets[e])]
                     if ge:
                         rp_l.append(z3.Or(ge))
-                pt = [(f2_1[e], 3) for e in eids if not z3.is_false(f2_1[e])] + [(f3_1[e], 1) for e in eids if not z3.is_false(f3_1[e])]
+                pt = [(f2_1[e], w2) for e in eids if not z3.is_false(f2_1[e])] + [(f3_1[e], w3) for e in eids if not z3.is_false(f3_1[e])]
                 conds.append(z3.PbLe(pt, 3 + max_credit))
                 conds.append(z3.PbLe(pt + [(z3.Not(r), 1) for r in rp_l], 3 + len(rp_l)))
         s_ex.add(z3.Not(z3.And(conds)))
@@ -1521,10 +1569,12 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
             si.add(b2 == z3.And(lb, z3.PbEq(fl, 2)))
             si.add(b3 == z3.And(lb, z3.PbEq(fl, 3)))
             f2_1[idx], f3_1[idx], le3_1[idx] = b2, b3, z3.Or(b2, b3)
-        for i1, i2, bps in coupled9:
+        for i1, i2, sh, bps in inter_pairs:
             if not (z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2])):
-                br = z3.Or([P1v[pid] for pid in bps if not z3.is_false(P1v[pid])]) if bps else z3.BoolVal(False)
-                si.add(z3.Implies(z3.And(f2_1[i1], f2_1[i2]), br))
+                shf = [(F1v[c], 1) for c in sh if not z3.is_false(F1v[c])]
+                if shf:
+                    br = z3.Or([P1v[pid] for pid in bps if not z3.is_false(P1v[pid])]) if bps else z3.BoolVal(False)
+                    si.add(z3.Implies(z3.And(f2_1[i1], f2_1[i2], z3.PbEq(shf, 1)), br))
         for ia, ib, sh_v, bps in gen_v7_split1:
             if not (z3.is_false(le3_1[ia]) or z3.is_false(le3_1[ib])):
                 shf = [(F1v[c], 1) for c in sh_v if not z3.is_false(F1v[c])]
@@ -1556,7 +1606,7 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
                 ]
                 if ge:
                     rp_l.append(z3.And(P1v[pid], z3.Or(ge)))
-            pt = [(f2_1[e], 3) for e in eids if not z3.is_false(f2_1[e])] + [(f3_1[e], 1) for e in eids if not z3.is_false(f3_1[e])]
+            pt = [(f2_1[e], w2) for e in eids if not z3.is_false(f2_1[e])] + [(f3_1[e], w3) for e in eids if not z3.is_false(f3_1[e])]
             if pt:
                 si.add(z3.PbLe(pt, 3 + max_credit))
                 si.add(z3.PbLe(pt + [(z3.Not(r), 1) for r in rp_l], 3 + len(rp_l)))
@@ -1568,30 +1618,45 @@ def run_banked_reserve_2qbf(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, bx:
         return wc, A_tup
 
     max_A = 0
+    tau_cuts = 0
+    vcf_cuts = 0
     for it in range(1, max_iters + 1):
         if s_ex.check() == z3.unsat:
-            print(f"[BANKED 2-QBF UNIVERSAL UNSAT!] bx={bx} closed in {it-1} multi-pair iters ({time.time()-t0:.2f}s)! max_|A|={max_A}", flush=True)
+            print(f"[BANKED 2-QBF UNIVERSAL UNSAT!] bx={bx} w=({w2},{w3}) credit={max_credit} closed in tau_mp={tau_cuts} (+{len(local_cells)+1} pure), vcf_cuts={vcf_cuts} ({time.time()-t0:.2f}s)! max_|A|={max_A}", flush=True)
             return
         m = s_ex.model()
         B0 = {c for c in range(ab.N) if z3.is_true(m.eval(B_v[c], model_completion=True))}
         W0 = {c for c in range(ab.N) if z3.is_true(m.eval(W_v[c], model_completion=True))}
+        if lazy_vcf_cut:
+            core = extract_pure_vcf_core(ab, B0, W0, bp, max_depth=6)
+            if core is not None:
+                e_union = set().union(*(edge_sets[ei] for ei in core))
+                b_core = (B0 & e_union) - {bp}
+                non_b_core = e_union - b_core
+                W_maximal = {c for c in range(ab.N) if c not in e_union and c != bp}
+                assert real_vcf_exists(ab, b_core | {bp}, W_maximal, depth=6), "VCF core soundness check failed!"
+                s_ex.add(z3.Or([z3.Not(B_v[c]) for c in b_core] + [W_v[c] for c in non_b_core]))
+                vcf_cuts += 1
+                print(f"  [bx={bx} vcf-cut {vcf_cuts:3d} | {time.time()-t0:5.2f}s] cut {len(core)}-edge monotone VCF core (|B_core|={len(b_core)}, |E_core|={len(e_union)})", flush=True)
+                continue
         tau = solve_inner(B0, W0, R_edit)
         if tau is None:
             tau_inf = solve_inner(B0, W0, 99)
             vcf = real_vcf_exists(ab, B0 | {bp}, W0, depth=6)
-            print(f"[BANKED 2-QBF CE at multi-pair iter {it} ({time.time()-t0:.2f}s)] bx={bx} -> real_VCF={vcf}, R_inf_solves={tau_inf is not None}, max_|A|={max_A}", flush=True)
+            print(f"[BANKED 2-QBF CE at iter {it} ({time.time()-t0:.2f}s)] bx={bx} w=({w2},{w3}) credit={max_credit} -> real_VCF={vcf}, R_inf_solves={tau_inf is not None}, tau_mp={tau_cuts}, vcf_cuts={vcf_cuts}, max_|A|={max_A}", flush=True)
             return
+        tau_cuts += 1
         if len(tau[1]) > max_A:
             max_A = len(tau[1])
-        if it <= 5 or it % 10 == 0:
-            print(f"  [bx={bx} mp-iter {it:3d} | {time.time()-t0:5.2f}s] blocked w={cxy(tau[0]) if tau[0] is not None else None}, +|A|={len(tau[1])} (max_|A|={max_A})", flush=True)
-        block_tau(f"mp_{it}", *tau)
-    print(f"[bx={bx} SURVIVED {max_iters} PURE MULTI-PAIR ITERS ({time.time()-t0:.2f}s)!] max_|A|={max_A}", flush=True)
+        if tau_cuts <= 6 or tau_cuts % 10 == 0:
+            print(f"  [bx={bx} mp-tau {tau_cuts:3d} | {time.time()-t0:5.2f}s] blocked w={cxy(tau[0]) if tau[0] is not None else None}, +|A|={len(tau[1])} (max_|A|={max_A}, vcf_cuts={vcf_cuts})", flush=True)
+        block_tau(f"mp_{tau_cuts}", *tau)
+    print(f"[bx={bx} SURVIVED {max_iters} ITERS ({time.time()-t0:.2f}s)!] w=({w2},{w3}) credit={max_credit} tau_mp={tau_cuts} (+{len(local_cells)+1} pure), vcf_cuts={vcf_cuts}, max_|A|={max_A}", flush=True)
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase", "exact-psi-crossover", "banked-reserve-2qbf"], default="cegis-v4")
+    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase", "exact-psi-crossover", "banked-reserve-2qbf", "banked-lazy-vcf-2qbf"], default="cegis-v4")
     ap.add_argument("--H0", type=int, default=9)
     ap.add_argument("--R", type=int, default=6)
     ap.add_argument("--ext-rows", type=int, default=3)
@@ -1610,10 +1675,11 @@ if __name__ == "__main__":
             H0=args.H0, R_edit=args.R, ext_rows=args.ext_rows, bx=args.bx,
             w2=args.w2, w3=args.w3, C_psi=args.c_psi, allow_p=args.allow_pairs, max_iters=args.max_iters,
         )
-    elif args.mode == "banked-reserve-2qbf":
+    elif args.mode in ("banked-reserve-2qbf", "banked-lazy-vcf-2qbf"):
         run_banked_reserve_2qbf(
             H0=args.H0, R_edit=args.R, ext_rows=args.ext_rows, bx=args.bx,
-            max_credit=args.max_credit, max_iters=args.max_iters,
+            w2=args.w2, w3=args.w3, max_credit=args.max_credit, max_iters=args.max_iters,
+            lazy_vcf_cut=(args.mode == "banked-lazy-vcf-2qbf"),
         )
     else:
         run_cegis(args.H0, args.R, args.ext_rows, args.bx, args.max_iters)

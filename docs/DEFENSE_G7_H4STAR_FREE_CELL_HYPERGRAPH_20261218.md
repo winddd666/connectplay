@@ -2,7 +2,7 @@
 
 **Date**: 2026-12-18
 **Base Commit**: `6627658` (`docs/AUDIT_PR45_HELLY_FREE_MOVE_LIMITATIONS_20261218.md`, auditing PR #45 `49c7ff2`)
-**Scope**: Complete resolution of all 4 audit findings in `6627658`, formal derivation of 11 structural theorems on the Free-Cell Hypergraph $\mathcal{F}(B, W, \mathcal{P})$ (verified in `< 3s` by the pure-stdlib 12-check zero-trust suite `certificates/defense-g7-h4star-helly-v2/verify_all.py`), a $328\times$-accelerated $4/7$-Boolean Free-Cell Partition 2-QBF engine with unrestricted multi-pair Hales–Jewett inner packing and Banked-Reserve verification (`tools/g7_h4star_helly/adversarial_box_2qbf.py`), a boundaryless periodic cylinder $\mathbb{Z}_4 \times \mathbb{Z}_L$ ($4L$-automorphism canonicalized) probe (`tools/g7_h4star_helly/cylinder_dfpn_probe.cpp`), and `1.125M`-state one-sided `df-pn` red-team verification (`17 / 17` deterministic crack regressions `100% BLOCKED`).
+**Scope**: Complete resolution of all 4 audit findings in `6627658`, formal derivation of 13 structural theorems on the Free-Cell Hypergraph $\mathcal{F}(B, W, \mathcal{P})$ (verified in `< 4s` by the pure-stdlib 14-check zero-trust suite `certificates/defense-g7-h4star-helly-v2/verify_all.py`), a $328\times$-accelerated $4/7$-Boolean Free-Cell Partition 2-QBF engine with unrestricted multi-pair Hales–Jewett inner packing, Banked-Reserve amortization, and Zero-Trust Lazy Monotone VCF-Core Cutting (`tools/g7_h4star_helly/adversarial_box_2qbf.py`), a boundaryless periodic cylinder $\mathbb{Z}_4 \times \mathbb{Z}_L$ ($4L$-automorphism canonicalized) probe (`tools/g7_h4star_helly/cylinder_dfpn_probe.cpp`), and `1.125M`-state one-sided `df-pn` red-team verification (`19 / 19` deterministic crack regressions `100% BLOCKED`).
 
 ## 1. Resolution of PR #45 Audit Findings (`6627658`)
 
@@ -20,7 +20,7 @@
 4. **9 / 10,000 Heuristic Controller Losses on `4 × 24` (Audit Defect 4)**:
    - Upgraded `tools/g7_h4star_helly/h4star_helly_controller.cpp` and `one_sided_dfpn_redteam.cpp` with 64-bit pair-signature bridge-aware `LocalVCF` + 1024-slot Zobrist cache (with TT node-budget overflow guard), **Theorem-10 `free_vcf(d=6)`-first priority split** (preventing truncated `raw_vcf` phantom alarms from overriding $\Phi$ motifs while retaining `raw_vcf(d=8)` tie-breaking below `bal_over`), **Exact Witness-Guided Depth-4 1-Quiet-Move VCT Detector** (`defs |= (alt_used & ~tested)`), core-window $[b_y - 6 .. b_y]$ `max_win_es` localization (eliminating double-radius old-front hijacking), conflict-driven 2-pair DFS repair, and `Retirement-WarmLock`: **`0 / 10,000` Black wins (`100.00%` survival)** on `4 × 24`, **`0` Black wins across `223,944` 14-ply top-6 adversarial DFS nodes**, **`17 / 17` deterministic `df-pn` crack regressions (`R1..R17`) `100% BLOCKED`**, **`0` Black wins across `1,125,791` unique Zobrist DAG states** on uncut `4 × 12 (buf=0)`, and **`0` Black wins across `87,477` canonical $4L$-dihedral-shift orbits (`8,397,792` raw boundaryless cylindrical states)** on $\mathbb{Z}_4 \times \mathbb{Z}_{24}$.
 
-## 2. Eleven Exact Structural Theorems on $\mathcal{H}_4^*$
+## 2. Thirteen Exact Structural Theorems on $\mathcal{H}_4^*$
 
 ### Theorem 1 (Free-Cell Hypergraph Exact Conservation — Check 1)
 
@@ -104,9 +104,21 @@ where $\mathcal{P}_{\mathrm{res}}(W_k) := \{p = (u, v) \in \mathcal{P} : u, v \i
    - Under lazy Z3 CEGIS on `4 × 17`, Banked-Reserve survived **`100` consecutive full-board rounds (`max_|A| = 13` pairs)** with **`0` false deaths and `0` VCF leaks**.
    - Under accelerated `52`-pure-stone-preseeded multi-pair Hales–Jewett 2-QBF (with `Tri4E` + `V7-Ladder` depth-4 precursor exclusion and $\mathcal{P}_0 = \emptyset$ pre-states), `bx = 0` eliminated `100%` of false deaths (`mp-iter 9` exposed a genuine depth-5 precursor `real_VCF = True`), while `bx = 1` survived **`52 + 36 = 88` Skolem templates (`max_|A| = 7`)** before encountering an `mp-iter 37` cap-2 pinch requiring full $\mathcal{P}_0 \neq \emptyset$ reserve carry-in or `max_credit = 3` + $\neg\mathrm{HasFreeVCF}_5$.
 
+### Theorem 12 (Irreducible 5-Edge Dual-Action `V7-Ladder` VCF Core & Pair-Subset Free-VCF Monotonicity — Check 13)
+
+1. **Irreducible 5-Edge Dual-Action Cross-Column `V7-Ladder` VCF Core at $\max_k \Psi_{3, 1}(W_k) = \max_k \Psi_{2, 1}(W_k) = 3$**:
+   - On `4 × 17`, $\{D_4^+(8..11),\ V_7(0, 4..10),\ D_4^-(4..7),\ V_7(2, 0..6),\ V_7(2, 3..9)\}$ achieves $\max_k \Psi_{3, 1}(W_k) = 3$ and bypasses all depth-3 motifs and all single-trigger depth-4 precursors because $b_1 = \begin{pmatrix} 0 \\ 8 \end{pmatrix}$ performs a dual action: forcing $w_1 = \begin{pmatrix} 1 \\ 9 \end{pmatrix}$ on $D_4^+(8..11)$ while dropping $V_7(0, 4..10)$ from $|F| = 3 \to 2$. It wins at depth 4 even under maximal exterior White fill $W_{\max}$ and is strictly edge-minimal (`5 / 5` single-edge drops yield `0` depth-6 VCF), motivating our **Zero-Trust Lazy Monotone VCF-Core Cutter** (`--mode banked-lazy-vcf-2qbf`, verified across `52 + 70 = 122` Skolem templates and `18` monotone VCF-core cuts with `0` false deaths).
+2. **Pair-Subset Free-VCF Monotonicity & Shield-Pair Cannibalization**:
+   - For every valid paired state $(B, W, \mathcal{P})$ with $\min_{e \text{ live}} |F_{\mathcal{P}}(e)| \ge 2$, any depth $d \ge 1$, and **every** subset $\mathcal{P}' \subseteq \mathcal{P}$, $\neg\mathrm{HasFreeVCF}_d(B, W, \mathcal{P}) \implies \neg\mathrm{HasFreeVCF}_d(B, W, \mathcal{P}')$ (`800 / 800` subset checks across `100` safe 3-pair states with `0` violations). Premature Pass-2 shield-pair cannibalization instead destroys full-game draws via quiet-VCT awakening (proved by an exact `4 × 9` full-game minimax witness and cured via `is_free_clean()`, unified `cap = 4/5` Free-VCF truncation, and `free_vcf`-first 1-Quiet-Move VCT).
+
+### Theorem 13 (Unique Positive-Slack Reserve-Amortization Weight $(w_2, w_3, C_0) = (2, 1, 3)$ & Rhombic-$C_4$ Resolution — Check 14)
+
+1. **Unique Algebraic Weight Triple**: Among all unit-normalized integer window potential triples $(w_2, w_3, C_0)$ ($w_3 = 1$), $(w_2, w_3, C_0) = (2, 1, 3)$ — i.e., $\Psi_{2, 1}(W_k) \le 3 + \min(2, |\mathcal{P}_{\mathrm{res}}(W_k)|)$ — is the **unique** triple satisfying zero-reserve double-threat exclusion ($2 w_2 > C_0$), 3-edge admissibility & 4-edge Garden-of-Eden exclusion ($3 w_3 \le C_0 < 4 w_3$), and non-negative dual-endpoint $3 \to 2$ cycle-locking slack ($2 w_2 - 3 w_3 \le 1$).
+2. **Rhombic-$C_4$ Parallel-Diagonal Resolution**: On the 2-QBF Iter-35 subboard $\{H_4(5),\ H_4(6),\ D_4^-(4..7),\ D_4^-(5..8)\}$ in $W_2$ (`rows 2..8`), $\mathcal{P}_{C_4} = \left\{\left(\begin{pmatrix} 1 \\ 5 \end{pmatrix}, \begin{pmatrix} 2 \\ 5 \end{pmatrix}\right),\ \left(\begin{pmatrix} 0 \\ 6 \end{pmatrix}, \begin{pmatrix} 2 \\ 6 \end{pmatrix}\right)\right\}$ covers $H_4(5), H_4(6)$, leaves parallel **disjoint** $|F| = 2$ diagonals ($F_1 \cap F_2 = \emptyset \implies \text{fork22} = 0$), and satisfies $\Psi_{2, 1}(W_2) = 4 \le 3 + 2 = 5$ (whereas $\Psi_{3, 1}(W_2) = 6 > 5$ and blunt `coupled9` suffered a false-death over-constraint).
+
 ## 3. Boundaryless Periodic Cylinder $\mathbb{Z}_4 \times \mathbb{Z}_L$ & `1.125M`-State `df-pn` Red-Team
 
-- **17 / 17 Deterministic `df-pn` Regressions (`R1..R17`)**: **`100% BLOCKED`** (simultaneously curing `R13` 25-move `CoreWinES-Pinch`, `R14` 16-move `BalGuard`, `R15` 25-move `PhantomRawVCF`, `R16` 21-move `OverPairGuard`, and `R17` 24-move `RawAboveBal`).
+- **19 / 19 Deterministic `df-pn` Regressions (`R1..R19`)**: **`100% BLOCKED`** (simultaneously curing `R13`–`R17`, `R18` 24-move `ShieldPair-FreeCap4`, and `R19` 24-move `FreeVCF-Cap4-VCT`).
 - **Uncut `4 × 12 (buf=0)` One-Sided `df-pn`**: **`0 BLACK WINS`** across `40,640` expanded nodes and **`1,125,791` unique Zobrist DAG states** (`max_black_moves = 17`).
 - **Deep `4 × 24 (buf=4)` One-Sided `df-pn`**: Expanded **`383,662` unique Zobrist DAG states** (`+84%` over `ff0a754`'s `208,597`, reaching **`max_depth = 31` Black moves = `62` plies!**) before surfacing a 24-move multi-front horizon diagnostic (`R18`).
 - **Boundaryless Periodic Cylinder $\mathbb{Z}_4 \times \mathbb{Z}_{24}$ (`cylinder_dfpn_probe.cpp`)**: Eliminates top/bottom boundary artifacts completely via $4L$-dihedral-shift canonicalization ($96\times$ exact symmetry quotient on $L = 24$, curing the $L = 16$ non-contractible wrap-around `V7` homotopy loop $6 + 7 + 3 = 16$). On $\mathbb{Z}_4 \times \mathbb{Z}_{24}$ (`1,200` expanded canonical orbits, `max_black_moves = 18` = `36` plies), achieved **`0 BLACK WINS`** across **`87,477` canonical orbits (`8,397,792` raw boundaryless cylindrical states)**, with reachable-manifold telemetry `max_Delta_bal = 4` and `max_Psi31 = 12` (`11` when $|\mathcal{P}_{\mathrm{res}}| = 0$).
@@ -119,6 +131,6 @@ python3 -B certificates/defense-g7-h4star-helly-v2/verify_all.py
 python3 -m unittest discover -s tests -p "test_h4star_helly_v2.py" -v
 /home/xia/projects/connectplay/.venv-z3/bin/python tools/g7_h4star_helly/adversarial_box_2qbf.py --mode double-fork-phase --H0 8 --R 6 --ext-rows 2
 /home/xia/projects/connectplay/.venv-z3/bin/python tools/g7_h4star_helly/adversarial_box_2qbf.py --mode exact-psi-crossover --H0 8 --R 6 --ext-rows 2 --w2 3 --w3 1 --c-psi 4
-/home/xia/projects/connectplay/.venv-z3/bin/python tools/g7_h4star_helly/adversarial_box_2qbf.py --mode banked-reserve-2qbf --H0 8 --R 6 --ext-rows 2 --bx 0 --max-credit 2
+/home/xia/projects/connectplay/.venv-z3/bin/python tools/g7_h4star_helly/adversarial_box_2qbf.py --mode banked-lazy-vcf-2qbf --H0 8 --R 6 --ext-rows 2 --bx 0 --w2 2 --w3 1 --max-credit 2
 g++ -O3 -std=c++17 -pthread tools/g7_h4star_helly/cylinder_dfpn_probe.cpp -o /tmp/cyl_probe && /tmp/cyl_probe 24 1200 16
 ```

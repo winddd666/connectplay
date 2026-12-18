@@ -13,6 +13,7 @@
 #include <queue>
 #include <string>
 #include <thread>
+#include <tuple>
 #include <utility>
 #include <vector>
 
@@ -165,7 +166,7 @@ struct LocalVCF {
             }
             if (dead) continue;
             int pc = popc128(rem_mask);
-            int cap = mode_free ? 3 : ((e.len == 7 && b_cnt >= 2) ? 5 : 4);
+            int cap = (e.len == 7 && b_cnt >= 2) ? 5 : 4;
             if (pc <= cap && n_edges < 256) {
                 rmask[n_edges] = rm; rval[n_edges] = rv; live_masks[n_edges++] = rem_mask;
             }
@@ -254,6 +255,11 @@ struct EvalScore {
                fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
                v7_barrel_cnt == 0 && bal_over == 0;
     }
+    bool is_free_clean() const {
+        return lethal_raw1 == 0 && vcf_win != 2 && vcf_win != 1 && eff1_cnt == 0 &&
+               fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
+               v7_barrel_cnt == 0 && bal_over == 0;
+    }
     bool is_phi_clean_novcf() const {
         return lethal_raw1 == 0 && eff1_cnt == 0 &&
                fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
@@ -261,7 +267,7 @@ struct EvalScore {
     }
     bool operator<(const EvalScore& o) const {
         if (lethal_raw1 != o.lethal_raw1) return lethal_raw1 < o.lethal_raw1;
-        int fv = (vcf_win == 2) ? 1 : 0, ofv = (o.vcf_win == 2) ? 1 : 0;
+        int fv = (vcf_win == 2 || vcf_win == 1) ? 1 : 0, ofv = (o.vcf_win == 2 || o.vcf_win == 1) ? 1 : 0;
         if (fv != ofv) return fv < ofv;
         if (eff1_cnt != o.eff1_cnt) return eff1_cnt < o.eff1_cnt;
         if (fork22_cnt != o.fork22_cnt) return fork22_cnt < o.fork22_cnt;
@@ -282,44 +288,45 @@ struct EvalScore {
 inline int check_both_vcfs_cyl(const CylinderStrip& S, const State& st) {
     LocalVCF free_vcf; free_vcf.init_all(S, st, true);
     if (free_vcf.black_has_vcf(0, 0, 6)) return 2;
+    {
+        u128 seen1 = 0, multi_warm = 0, all_warm = 0;
+        bool has_any_pc2 = false;
+        for (int i = 0; i < free_vcf.n_edges; ++i) {
+            u128 m = free_vcf.live_masks[i];
+            int pc = LocalVCF::popc128(m);
+            if (pc == 2) has_any_pc2 = true;
+            if (pc <= 3) {
+                multi_warm |= (seen1 & m);
+                seen1 |= m;
+                all_warm |= m;
+            }
+        }
+        u128 cand_q = has_any_pc2 ? all_warm : multi_warm;
+        while (cand_q) {
+            int q = LocalVCF::ctz128(cand_q);
+            u128 bq = (u128)1 << q;
+            cand_q &= ~bq;
+            u128 used_cells = 0;
+            free_vcf.nodes = 0; std::memset(free_vcf.tt_keys, 0, sizeof(free_vcf.tt_keys));
+            if (!free_vcf.black_has_vcf(bq, 0, 4, &used_cells)) continue;
+            u128 tested = bq;
+            u128 defs = used_cells & ~tested;
+            bool all_lose = true;
+            while (defs) {
+                int wd = LocalVCF::ctz128(defs);
+                u128 wm = (u128)1 << wd;
+                defs &= ~wm;
+                tested |= wm;
+                u128 alt_used = 0;
+                free_vcf.nodes = 0; std::memset(free_vcf.tt_keys, 0, sizeof(free_vcf.tt_keys));
+                if (!free_vcf.black_has_vcf(bq, wm, 4, &alt_used)) { all_lose = false; break; }
+                defs |= (alt_used & ~tested);
+            }
+            if (all_lose) return 1;
+        }
+    }
     LocalVCF raw_vcf; raw_vcf.init_all(S, st, false);
     if (raw_vcf.black_has_vcf(0, 0, 8)) return 3;
-
-    u128 seen1 = 0, multi_warm = 0, all_warm = 0;
-    bool has_any_pc2 = false;
-    for (int i = 0; i < raw_vcf.n_edges; ++i) {
-        u128 m = raw_vcf.live_masks[i];
-        int pc = LocalVCF::popc128(m);
-        if (pc == 2) has_any_pc2 = true;
-        if (pc <= 3) {
-            multi_warm |= (seen1 & m);
-            seen1 |= m;
-            all_warm |= m;
-        }
-    }
-    u128 cand_q = has_any_pc2 ? all_warm : multi_warm;
-    while (cand_q) {
-        int q = LocalVCF::ctz128(cand_q);
-        u128 bq = (u128)1 << q;
-        cand_q &= ~bq;
-        u128 used_cells = 0;
-        raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
-        if (!raw_vcf.black_has_vcf(bq, 0, 4, &used_cells)) continue;
-        u128 tested = bq;
-        u128 defs = used_cells & ~tested;
-        bool all_lose = true;
-        while (defs) {
-            int wd = LocalVCF::ctz128(defs);
-            u128 wm = (u128)1 << wd;
-            defs &= ~wm;
-            tested |= wm;
-            u128 alt_used = 0;
-            raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
-            if (!raw_vcf.black_has_vcf(bq, wm, 4, &alt_used)) { all_lose = false; break; }
-            defs |= (alt_used & ~tested);
-        }
-        if (all_lose) return 1;
-    }
     return 0;
 }
 
@@ -581,7 +588,7 @@ bool repair_free_vcf_cyl(const CylinderStrip& S, State& cur, int by, int radius,
         EvalScore rsc{9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,999999,999999};
         if (repair_cyl_dfs(S, cur, by, radius, 1, rep, rsc)) {
             rsc.vcf_win = check_both_vcfs_cyl(S, rep);
-            if (rsc.vcf_win == 0 && rsc < best_sc) { best_sc = rsc; out_st = rep; solved = true; }
+            if ((rsc.vcf_win == 0 || rsc.vcf_win == 3) && rsc < best_sc) { best_sc = rsc; out_st = rep; solved = true; }
         }
         cur.partner[u] = -1; cur.partner[v] = -1;
     }
@@ -670,7 +677,7 @@ bool white_respond_cyl(const CylinderStrip& S, State& st, int b, int radius = 6)
             State fx = auto_st;
             if (repair_free_vcf_cyl(S, auto_st, by, radius, fx, asc)) auto_st = fx;
         }
-        if (asc.is_hard_clean()) { st = auto_st; return true; }
+        if (asc.is_free_clean()) { st = auto_st; return true; }
         int pb = st.partner[b]; st.partner[b] = -1; st.partner[pb] = -1;
     }
 
@@ -715,7 +722,7 @@ bool white_respond_cyl(const CylinderStrip& S, State& st, int b, int radius = 6)
         }
         if (sc < best_sc) { best_sc = sc; best_st = cur; }
     }
-    if (!best_sc.is_hard_clean()) {
+    if (!best_sc.is_free_clean()) {
         int all_loc[64], n_all = 0;
         for (int c = 0; c < S.N; ++c) if (st.cell[c] == 0 && S.cdist(c / W, by) <= radius) all_loc[n_all++] = c;
         for (int i = 0; i < n_all; ++i) {
@@ -730,12 +737,16 @@ bool white_respond_cyl(const CylinderStrip& S, State& st, int b, int radius = 6)
                     if (!(sc < best_sc)) continue;
                     if (sc.lethal_raw1 == 0) {
                         sc.vcf_win = check_both_vcfs_cyl(S, cur);
-                        if (sc.vcf_win == 1 && best_sc.vcf_win > 0) {
+                        if ((sc.vcf_win == 1 || sc.vcf_win == 2) && best_sc.vcf_win > 0) {
                             State fx = cur;
                             if (repair_free_vcf_cyl(S, cur, by, radius, fx, sc)) cur = fx;
                         }
                     }
-                    if (sc < best_sc) { best_sc = sc; best_st = cur; }
+                    auto hard_key = [](const EvalScore& x) {
+                        return std::make_tuple(x.lethal_raw1, ((x.vcf_win == 2 || x.vcf_win == 1) ? 1 : 0),
+                                               x.eff1_cnt, x.fork22_cnt, x.v7_ladder2_cnt, x.tri4e_cnt, x.v7_barrel_cnt, x.bal_over);
+                    };
+                    if (hard_key(sc) < hard_key(best_sc) || (sc.is_free_clean() && sc < best_sc)) { best_sc = sc; best_st = cur; }
                 }
             }
         }
