@@ -10,7 +10,7 @@ def test_h4star_helly_v2_zero_trust_suite() -> None:
     repo_root = Path(__file__).resolve().parents[1]
     verifier = repo_root / "certificates" / "defense-g7-h4star-helly-v2" / "verify_all.py"
     out = subprocess.check_output([sys.executable, "-B", str(verifier)], text=True)
-    assert "ALL 14 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!" in out
+    assert "ALL 15 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!" in out
 
 
 class TestH4StarHellyV2(unittest.TestCase):

@@ -181,7 +181,7 @@ struct LocalVCF {
             }
             if (dead) continue;
             int pc = popc128(rem_mask);
-            int cap = (e.len == 7 && b_cnt >= 2) ? 5 : 4;
+            int cap = (e.len == 7 && b_cnt >= (mode_free ? 1 : 2)) ? 5 : 4;
             if (pc <= cap && n_edges < 256) {
                 rmask[n_edges] = rm;
                 rval[n_edges] = rv;
@@ -691,8 +691,29 @@ bool repair_free_vcf_lazy(const Strip& S, State& cur, int y_lo, int y_hi, State&
     return solved;
 }
 
+// Theorem-5 True Zombie-Pair Garbage Collector: releases pairs whose covered edges are all killed by White stones.
+inline void gc_true_zombie_pairs(const Strip& S, State& st) {
+    for (int u = 0; u < S.N; ++u) {
+        int v = st.partner[u];
+        if (v <= u) continue;
+        bool has_live_cov = false;
+        for (int ei : S.cell_edges[u]) {
+            const auto& e = S.edges[ei];
+            bool has_v = false, has_w = false;
+            for (int k = 0; k < e.len; ++k) {
+                int c = e.cells[k];
+                if (c == v) has_v = true;
+                if (st.cell[c] == 2) { has_w = true; break; }
+            }
+            if (has_v && !has_w) { has_live_cov = true; break; }
+        }
+        if (!has_live_cov) { st.partner[u] = -1; st.partner[v] = -1; }
+    }
+}
+
 // Demand-driven warm pair locking WITH fast zero-VCF 2-pair saddle-point lookahead!
 void lock_pairs_with_lookahead_v4(const Strip& S, State& cur, const int* loc_empty, int n_loc, int y_lo, int y_hi, EvalScore& out_sc) {
+    gc_true_zombie_pairs(S, cur);
     State best_feas = cur;
     EvalScore best_sc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
 
@@ -794,12 +815,15 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
         for (int yy = y_lo; yy <= y_hi; ++yy)
             for (int xx = 0; xx < W; ++xx)
                 if (auto_st.cell[yy * W + xx] == 0) ret_emp[n_ret++] = yy * W + xx;
+        State base_auto = auto_st;
+        gc_true_zombie_pairs(S, base_auto);
         EvalScore asc;
         lock_pairs_with_lookahead_v4(S, auto_st, ret_emp, n_ret, y_lo, y_hi, asc);
         asc.vcf_win = check_both_vcfs(S, auto_st, y_lo, y_hi);
         if (asc.vcf_win == 1 || asc.vcf_win == 2) {
             State fx = auto_st;
             if (repair_free_vcf_lazy(S, auto_st, y_lo, y_hi, fx, asc)) auto_st = fx;
+            else if (repair_free_vcf_lazy(S, base_auto, y_lo, y_hi, fx, asc)) auto_st = fx;
         }
         if (asc.is_free_clean()) {
             st = auto_st;
@@ -809,6 +833,10 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
         st.partner[b] = -1; st.partner[pb] = -1;
     }
 
+    int all_empty[64], n_all_emp = 0;
+    for (int y = y_lo; y <= y_hi; ++y)
+        for (int x = 0; x < W; ++x)
+            if (st.cell[y * W + x] == 0) all_empty[n_all_emp++] = y * W + x;
     int loc_empty[64], n_loc = 0;
     // Fast raw_rem==1 forced-block pre-filter: if Black already has an immediate 1-move winning threat,
     // White MUST play that cell (or loses immediately on next ply if >=2 distinct raw_rem==1 cells exist)!
@@ -855,8 +883,10 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
         State cur = st;
         if (cur.partner[w] >= 0) { int pw = cur.partner[w]; cur.partner[w] = -1; cur.partner[pw] = -1; }
         cur.cell[w] = 2;
+        State base_cur = cur;
+        gc_true_zombie_pairs(S, base_cur);
         EvalScore sc;
-        lock_pairs_with_lookahead_v4(S, cur, loc_empty, n_loc, y_lo, y_hi, sc);
+        lock_pairs_with_lookahead_v4(S, cur, all_empty, n_all_emp, y_lo, y_hi, sc);
         sc.vcf_win = 0;
         if (!(sc < best_sc)) continue;
         if (sc.lethal_raw1 == 0) {
@@ -864,6 +894,7 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
             if (sc.vcf_win == 1 || sc.vcf_win == 2) {
                 State fixed_st = cur;
                 if (repair_free_vcf_lazy(S, cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
+                else if (repair_free_vcf_lazy(S, base_cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
             }
         }
         if (sc < best_sc) { best_sc = sc; best_st = cur; }

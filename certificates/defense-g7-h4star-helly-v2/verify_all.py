@@ -1724,6 +1724,43 @@ def check_14_unique_reserve_amortization_weight_and_rhombic_c4_resolution() -> N
     )
 
 
+def check_15_reserve_pair_retirement_cap_drop_and_replenishment() -> None:
+    """
+    Zero-trust verification of Theorem 14 (Reserve-Pair Retirement Cap-Drop Obstruction & Local Replenishment Law):
+      Under the symmetric carry-in Banked-Reserve invariant Psi_(2,1)(W_k) <= 3 + min(2, |P_res(W_k)|) (P_0 != empty),
+      when Black steps on an active reserve pair p_1 = (u_1, v_1) in P_res(W_0) of a saturated Psi_(2,1)(W_0) = 5 window:
+        1. Naive pair retirement alone (w = v_1, P_1 = P_0 \ {p_1}, A* = empty) leaves F'(e) == F(e) on surviving
+           live edges (Psi_(2,1)'(W_0) = 5) while dropping |P_res'(W_0)| from 2 -> 1 (cap 5 -> 4 < 5, VIOLATED!).
+        2. Replenished retirement (w = v_1, P_1 = (P_0 \ {p_1}) cup {p_new}) locks a local live threat in W_0,
+           simultaneously dropping Psi_(2,1)'(W_0) from 5 -> 3 and restoring |P_res'(W_0)| = 2 (3 <= 5, CLOSED!).
+    """
+    strip7 = PureH4Strip(H=7)
+    es7 = [frozenset(cs) for _, _, cs, _, _ in strip7.edges]
+    B0 = {cid(2, 0), cid(3, 0), cid(2, 1), cid(3, 1), cid(2, 2), cid(3, 2), cid(2, 4), cid(3, 4), cid(3, 6)}
+    W0 = {cid(x, 3) for x in range(W)} | {cid(x, 5) for x in range(W)}
+    p1, p2 = (cid(0, 0), cid(1, 0)), (cid(0, 1), cid(1, 1))
+    P0 = [p1, p2]
+
+    def eval_w0(B: set[int], W_s: set[int], P: list[tuple[int, int]]) -> tuple[int, int, int]:
+        supp = {x for p in P for x in p}
+        F = {c for c in range(strip7.N) if c not in B and c not in W_s and c not in supp}
+        live = [es & F for es in es7 if not (es & W_s) and not any(u in es and v in es for u, v in P)]
+        assert all(len(fe) >= 2 for fe in live)
+        f2s = [fe for fe in live if len(fe) == 2]
+        assert all(len(f2s[i] & f2s[j]) != 1 for i in range(len(f2s)) for j in range(i + 1, len(f2s)))
+        pres = [p for p in P if any(p[0] in es and p[1] in es and not (es & W_s) and bool(es & B) for es in es7)]
+        psi21 = sum(2 if len(fe) == 2 else (1 if len(fe) == 3 else 0) for fe in live)
+        return len(pres), psi21, 3 + min(2, len(pres))
+
+    assert eval_w0(B0, W0, P0) == (2, 5, 5)
+    assert eval_w0(B0 | {cid(0, 0)}, W0 | {cid(1, 0)}, [p2]) == (1, 5, 4)
+    assert eval_w0(B0 | {cid(0, 0)}, W0 | {cid(1, 0)}, [p2, (cid(0, 2), cid(1, 2))]) == (2, 3, 5)
+    print(
+        "[PASS] Check 15: Reserve-Pair Retirement Cap-Drop Obstruction (Psi_21=5 > 4 on naive A*=empty) & "
+        "Local Replenishment Closure (Psi_21'=3 <= 5) Verified"
+    )
+
+
 def main() -> None:
     check_1_free_cell_hypergraph_conservation()
     check_2_audit_pr45_defects_resolved()
@@ -1739,7 +1776,8 @@ def main() -> None:
     check_12_banked_reserve_window_potential_odd_pentagon_resolution()
     check_13_dual_action_v7_ladder_vcf_core_and_pair_subset_monotonicity()
     check_14_unique_reserve_amortization_weight_and_rhombic_c4_resolution()
-    print("\nALL 14 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!")
+    check_15_reserve_pair_retirement_cap_drop_and_replenishment()
+    print("\nALL 15 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!")
 
 
 if __name__ == "__main__":

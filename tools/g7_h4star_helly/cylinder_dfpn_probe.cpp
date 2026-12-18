@@ -166,7 +166,7 @@ struct LocalVCF {
             }
             if (dead) continue;
             int pc = popc128(rem_mask);
-            int cap = (e.len == 7 && b_cnt >= 2) ? 5 : 4;
+            int cap = (e.len == 7 && b_cnt >= (mode_free ? 1 : 2)) ? 5 : 4;
             if (pc <= cap && n_edges < 256) {
                 rmask[n_edges] = rm; rval[n_edges] = rv; live_masks[n_edges++] = rem_mask;
             }
@@ -596,7 +596,27 @@ bool repair_free_vcf_cyl(const CylinderStrip& S, State& cur, int by, int radius,
     return solved;
 }
 
+inline void gc_true_zombie_pairs_cyl(const CylinderStrip& S, State& st) {
+    for (int u = 0; u < S.N; ++u) {
+        int v = st.partner[u];
+        if (v <= u) continue;
+        bool has_live_cov = false;
+        for (int ei : S.cell_edges[u]) {
+            const auto& e = S.edges[ei];
+            bool has_v = false, has_w = false;
+            for (int k = 0; k < e.len; ++k) {
+                int c = e.cells[k];
+                if (c == v) has_v = true;
+                if (st.cell[c] == 2) { has_w = true; break; }
+            }
+            if (has_v && !has_w) { has_live_cov = true; break; }
+        }
+        if (!has_live_cov) { st.partner[u] = -1; st.partner[v] = -1; }
+    }
+}
+
 void lock_pairs_cyl(const CylinderStrip& S, State& cur, const int* loc_empty, int n_loc, int by, int radius, EvalScore& out_sc) {
+    gc_true_zombie_pairs_cyl(S, cur);
     State best_feas = cur;
     EvalScore best_sc{9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,9999,999999,999999};
     if (!repair_cyl_dfs(S, cur, by, radius, 2, best_feas, best_sc)) {
@@ -670,17 +690,22 @@ bool white_respond_cyl(const CylinderStrip& S, State& st, int b, int radius = 6)
         auto_st.partner[b] = -1; auto_st.partner[w] = -1; auto_st.cell[w] = 2;
         int ret_emp[64], n_ret = 0;
         for (int c = 0; c < S.N; ++c) if (auto_st.cell[c] == 0 && S.cdist(c / W, by) <= radius) ret_emp[n_ret++] = c;
+        State base_auto = auto_st;
+        gc_true_zombie_pairs_cyl(S, base_auto);
         EvalScore asc;
         lock_pairs_cyl(S, auto_st, ret_emp, n_ret, by, radius, asc);
         asc.vcf_win = check_both_vcfs_cyl(S, auto_st);
         if (asc.vcf_win == 1 || asc.vcf_win == 2) {
             State fx = auto_st;
             if (repair_free_vcf_cyl(S, auto_st, by, radius, fx, asc)) auto_st = fx;
+            else if (repair_free_vcf_cyl(S, base_auto, by, radius, fx, asc)) auto_st = fx;
         }
         if (asc.is_free_clean()) { st = auto_st; return true; }
         int pb = st.partner[b]; st.partner[b] = -1; st.partner[pb] = -1;
     }
 
+    int all_empty[64], n_all_emp = 0;
+    for (int c = 0; c < S.N; ++c) if (st.cell[c] == 0 && S.cdist(c / W, by) <= radius) all_empty[n_all_emp++] = c;
     int loc_empty[64], n_loc = 0, forced_cell = -1;
     for (const auto& e : S.edges) {
         bool dead = false; int emp_c = -1, emp_cnt = 0;
@@ -711,13 +736,16 @@ bool white_respond_cyl(const CylinderStrip& S, State& st, int b, int radius = 6)
         int w = loc_empty[i]; State cur = st;
         if (cur.partner[w] >= 0) { int pw = cur.partner[w]; cur.partner[w] = -1; cur.partner[pw] = -1; }
         cur.cell[w] = 2;
-        EvalScore sc; lock_pairs_cyl(S, cur, loc_empty, n_loc, by, radius, sc); sc.vcf_win = 0;
+        State base_cur = cur;
+        gc_true_zombie_pairs_cyl(S, base_cur);
+        EvalScore sc; lock_pairs_cyl(S, cur, all_empty, n_all_emp, by, radius, sc); sc.vcf_win = 0;
         if (!(sc < best_sc)) continue;
         if (sc.lethal_raw1 == 0) {
             sc.vcf_win = check_both_vcfs_cyl(S, cur);
             if (sc.vcf_win == 1 || sc.vcf_win == 2) {
                 State fx = cur;
                 if (repair_free_vcf_cyl(S, cur, by, radius, fx, sc)) cur = fx;
+                else if (repair_free_vcf_cyl(S, base_cur, by, radius, fx, sc)) cur = fx;
             }
         }
         if (sc < best_sc) { best_sc = sc; best_st = cur; }
@@ -860,6 +888,8 @@ struct EnvelopeStats {
     std::atomic<int> max_psi31_all{0};
     std::atomic<int> max_psi31_pres0{0};
     std::atomic<int> max_psi31_minus_2pres{0};
+    std::atomic<int> max_psi21_all{0};
+    std::atomic<int> max_psi21_net{0};
     std::atomic<int> max_db_all{0};
 
     void record(const CylinderStrip& S, const State& st) {
@@ -913,6 +943,8 @@ struct EnvelopeStats {
             }
             int psi = 3 * f2 + f3;
             int net = psi - 2 * p_res;
+            int psi21 = 2 * f2 + f3;
+            int net21 = psi21 - std::min(2, p_res);
             int db = b_in - w_in + p_st;
             auto upd = [](std::atomic<int>& a, int v) {
                 int cur = a.load(std::memory_order_relaxed);
@@ -921,6 +953,8 @@ struct EnvelopeStats {
             upd(max_psi31_all, psi);
             if (p_res == 0) upd(max_psi31_pres0, psi);
             upd(max_psi31_minus_2pres, net);
+            upd(max_psi21_all, psi21);
+            upd(max_psi21_net, net21);
             upd(max_db_all, db);
         }
     }
@@ -1027,7 +1061,7 @@ int main(int argc, char** argv) {
                S.L, (unsigned long long)expanded.load(), (unsigned long long)unique_states.load(),
                (unsigned long long)sym_mult, (unsigned long long)unique_states.load() * sym_mult, max_depth.load(), dt);
     }
-    printf("[REACHABLE ENVELOPE] max_Psi31_all=%d | max_Psi31_when_Pres0=%d | max_(Psi31 - 2*Pres)=%d | max_Delta_bal=%d\n",
-           env.max_psi31_all.load(), env.max_psi31_pres0.load(), env.max_psi31_minus_2pres.load(), env.max_db_all.load());
+    printf("[REACHABLE ENVELOPE] max_Psi21_all=%d | max_(Psi21 - min(2,Pres))=%d | max_Psi31_all=%d | max_Delta_bal=%d\n",
+           env.max_psi21_all.load(), env.max_psi21_net.load(), env.max_psi31_all.load(), env.max_db_all.load());
     return 0;
 }
