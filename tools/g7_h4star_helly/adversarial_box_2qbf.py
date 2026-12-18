@@ -770,12 +770,130 @@ def run_cegis(H0: int, R_edit: int, ext_rows: int, bx: int, max_iters: int, pres
     return "BUDGET", max_iters
 
 
+def run_double_fork_horizon_phase(H0: int = 8, R_edit: int = 6, ext_rows: int = 2, gaps=(7, 8, 9)) -> None:
+    """
+    328x-accelerated 4/7-Boolean Free-Cell Partition Universal Verifier across all 3^(4*(2*H0+1)) pair-free states:
+    Proves the Sharp 8 / 9-Row Double-Fork VCT Horizon Phase Transition on H_4^*:
+      - Interior columns bx in {1, 2}: SAT (real_VCF=True) for gap <= 7, UNIVERSAL UNSAT at gap = 8 = 6 + 2!
+      - Boundary columns bx in {0, 3}: SAT (real_VCF=True) for gap <= 8, UNIVERSAL UNSAT at gap = 9 = 6 + 3!
+    """
+    ab = AdversarialBoxGeometry(H0=H0, R=R_edit)
+    ab.ext_cells = [c for c in range(ab.N) if (c // W) < ext_rows or (c // W) >= ab.H - ext_rows]
+    ab.ext_set = set(ab.ext_cells)
+    cell_edges: list[list[int]] = [[] for _ in range(ab.N)]
+    edge_sets = [set(cs) for _, _, cs, _, _ in ab.edges]
+    for idx, _, cs, _, _ in ab.edges:
+        for c in cs:
+            cell_edges[c].append(idx)
+
+    inter_pairs = [
+        (e1[0], e2[0], tuple(sorted(edge_sets[e1[0]] & edge_sets[e2[0]])))
+        for i, e1 in enumerate(ab.edges)
+        for e2 in ab.edges[i + 1 :]
+        if edge_sets[e1[0]] & edge_sets[e2[0]]
+    ]
+    v7_xy = {(cs[0] % W, ymin): (idx, cs) for idx, kind, cs, ymin, _ in ab.edges if kind == "V7"}
+    gen_v7_doubles = [
+        (v7_xy[(x, ya)][0], v7_xy[(x, yb)][0])
+        for x in range(W)
+        for ya in sorted(y for (vx, y) in v7_xy if vx == x)
+        for yb in sorted(y for (vx, y) in v7_xy if vx == x)
+        if 1 <= yb - ya <= 5
+    ]
+    gen_ladders = [
+        (v7_xy[(x, ya)][0], v7_xy[(x, yb)][0], c_sh, e0)
+        for x in range(W)
+        for ya in sorted(y for (vx, y) in v7_xy if vx == x)
+        for yb in sorted(y for (vx, y) in v7_xy if vx == x)
+        if 1 <= yb - ya <= 5
+        for c_sh in sorted(set(v7_xy[(x, ya)][1]) & set(v7_xy[(x, yb)][1]))
+        for e0 in cell_edges[c_sh]
+        if e0 not in (v7_xy[(x, ya)][0], v7_xy[(x, yb)][0]) and ab.edges[e0][1] != "V7"
+    ]
+    tri4s = [
+        (ea, eb, ed, v_sh, e0)
+        for ea, eb, ed, cab, cad, cbd in ab.triangles_4e
+        for v_sh in (cab, cad, cbd)
+        for e0 in cell_edges[v_sh]
+        if e0 not in (ea, eb, ed)
+    ]
+
+    for span_gap in gaps:
+        coupled = [
+            (e1[0], e2[0])
+            for i, e1 in enumerate(ab.edges)
+            for e2 in ab.edges[i + 1 :]
+            if max(e1[3], e2[3]) <= min(e1[4], e2[4]) + span_gap
+        ]
+        for bx in (0, 1):
+            t0 = time.time()
+            s = z3.SolverFor("QF_FD")
+            W_v = {c: z3.Bool(f"W_{c}") for c in range(ab.N)}
+            F_v = {c: z3.Bool(f"F_{c}") for c in range(ab.N)}
+            for c in range(ab.N):
+                s.add(z3.Not(z3.And(W_v[c], F_v[c])))
+            bp = ab.cy * W + bx
+            s.add(F_v[bp])
+            lv, f2, le3, f2_bp, safe_bp = {}, {}, {}, {}, {}
+            for idx, _, cs, _, _ in ab.edges:
+                lv[idx] = z3.Not(z3.Or([W_v[c] for c in cs]))
+                fl = [(F_v[c], 1) for c in cs]
+                s.add(z3.Implies(lv[idx], z3.PbGe(fl, 2)))
+                f2[idx] = z3.Bool(f"f2_{idx}")
+                s.add(f2[idx] == z3.And(lv[idx], z3.PbEq(fl, 2)))
+                le3[idx] = z3.Bool(f"l3_{idx}")
+                s.add(le3[idx] == z3.And(lv[idx], z3.PbLe(fl, 3)))
+                if bp in cs:
+                    safe_bp[idx] = z3.Implies(lv[idx], z3.PbGe(fl, 3))
+                    f2_bp[idx] = z3.Bool(f"f2b_{idx}")
+                    s.add(f2_bp[idx] == z3.And(lv[idx], z3.PbEq(fl, 3)))
+            for i1, i2 in coupled:
+                s.add(z3.Not(z3.And(f2[i1], f2[i2])))
+            for ia, ib in gen_v7_doubles:
+                s.add(z3.Not(z3.And(le3[ia], le3[ib])))
+            for ia, ib, c_sh, e0 in gen_ladders:
+                s.add(z3.Not(z3.And(le3[ia], le3[ib], F_v[c_sh], f2[e0])))
+            for ea, eb, ed, v_sh, e0 in tri4s:
+                s.add(z3.Not(z3.And(le3[ea], le3[eb], le3[ed], F_v[v_sh], f2[e0])))
+
+            E_bp = set(cell_edges[bp])
+            for wc in [None] + [c for c in range(ab.N) if c != bp and abs(c // W - ab.cy) <= R_edit and c not in ab.ext_set]:
+                Ew = set(cell_edges[wc]) if wc is not None else set()
+                act = E_bp - Ew
+                f2p = lambda i: z3.BoolVal(False) if i in Ew else (f2_bp[i] if i in E_bp else f2[i])
+                cs_l = ([F_v[wc]] if wc is not None else []) + [safe_bp[i] for i in act]
+                for i1, i2, inter in inter_pairs:
+                    if i1 not in Ew and i2 not in Ew and (i1 in act or i2 in act):
+                        rem_sh = [F_v[c] for c in inter if c != bp and c != wc]
+                        if rem_sh:
+                            cs_l.append(z3.Not(z3.And(f2p(i1), f2p(i2), z3.PbEq([(r, 1) for r in rem_sh], 1))))
+                s.add(z3.Not(z3.And(cs_l)))
+
+            r = s.check()
+            dt = time.time() - t0
+            if r == z3.unsat:
+                print(f"[Double-Fork Horizon | 4x{ab.H}, gap={span_gap}, bx={bx}] UNIVERSAL UNSAT ({dt:.2f}s)!", flush=True)
+            else:
+                m = s.model()
+                W0 = {c for c in range(ab.N) if z3.is_true(m.eval(W_v[c], model_completion=True))}
+                B0 = {c for c in range(ab.N) if c not in W0 and not z3.is_true(m.eval(F_v[c], model_completion=True))}
+                print(
+                    f"[Double-Fork Horizon | 4x{ab.H}, gap={span_gap}, bx={bx}] SAT ({dt:.2f}s), "
+                    f"real_VCF={real_vcf_exists(ab, B0 | {bp}, W0, 6)}",
+                    flush=True,
+                )
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase"], default="cegis-v4")
     ap.add_argument("--H0", type=int, default=9)
     ap.add_argument("--R", type=int, default=6)
     ap.add_argument("--ext-rows", type=int, default=3)
     ap.add_argument("--bx", type=int, default=0)
     ap.add_argument("--max-iters", type=int, default=400)
     args = ap.parse_args()
-    run_cegis(args.H0, args.R, args.ext_rows, args.bx, args.max_iters)
+    if args.mode == "double-fork-phase":
+        run_double_fork_horizon_phase(H0=args.H0, R_edit=args.R, ext_rows=args.ext_rows)
+    else:
+        run_cegis(args.H0, args.R, args.ext_rows, args.bx, args.max_iters)

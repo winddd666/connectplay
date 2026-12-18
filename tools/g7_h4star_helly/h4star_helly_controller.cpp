@@ -302,10 +302,51 @@ struct EvalScore {
 inline int check_both_vcfs(const Strip& S, const State& st, int y_lo, int y_hi) {
     LocalVCF raw_vcf;
     raw_vcf.init(S, st, y_lo, y_hi, false);
-    if (raw_vcf.black_has_vcf(0, 0, 8)) return 2;
+    if (raw_vcf.black_has_vcf(0, 0, 8)) return 3;
     LocalVCF free_vcf;
     free_vcf.init(S, st, y_lo, y_hi, true);
-    if (free_vcf.black_has_vcf(0, 0, 4)) return 1;
+    if (free_vcf.black_has_vcf(0, 0, 4)) return 2;
+
+    // Exact 1-Quiet-Move Double-Fork / VCT Detector (catches quiet 2-3-3-2 double-VCF setups in microseconds!):
+    u128 seen1 = 0, multi_warm = 0, all_warm = 0;
+    for (int i = 0; i < raw_vcf.n_edges; ++i) {
+        u128 m = raw_vcf.live_masks[i];
+        int pc = LocalVCF::popc128(m);
+        if (pc <= 3) {
+            multi_warm |= (seen1 & m);
+            seen1 |= m;
+            all_warm |= m;
+        }
+    }
+    while (multi_warm) {
+        int q = LocalVCF::ctz128(multi_warm);
+        u128 bq = (u128)1 << q;
+        multi_warm &= ~bq;
+        raw_vcf.nodes = 0;
+        if (!raw_vcf.black_has_vcf(bq, 0, 2)) continue;
+        u128 near_q = 0;
+        for (int i = 0; i < raw_vcf.n_edges; ++i)
+            if (raw_vcf.live_masks[i] & bq) near_q |= raw_vcf.live_masks[i];
+        u128 defs1 = near_q & ~bq;
+        bool all_lose = true;
+        while (defs1) {
+            int wd = LocalVCF::ctz128(defs1);
+            u128 wm = (u128)1 << wd;
+            defs1 &= ~wm;
+            raw_vcf.nodes = 0;
+            if (!raw_vcf.black_has_vcf(bq, wm, 2)) { all_lose = false; break; }
+        }
+        if (!all_lose) continue;
+        u128 defs2 = (all_warm & ~near_q) & ~bq;
+        while (defs2) {
+            int wd = LocalVCF::ctz128(defs2);
+            u128 wm = (u128)1 << wd;
+            defs2 &= ~wm;
+            raw_vcf.nodes = 0;
+            if (!raw_vcf.black_has_vcf(bq, wm, 2)) { all_lose = false; break; }
+        }
+        if (all_lose) return 1;
+    }
     return 0;
 }
 
@@ -433,7 +474,8 @@ inline EvalScore eval_band_v4(
 
         if (rem_raw <= 1) res.lethal_raw1 += (2 - rem_raw);
         else if (eff_rem <= 1) res.eff1_cnt += (2 - eff_rem);
-        if (e.kind == 3 && (eff_rem <= 3 || b_cnt >= 3)) res.v7_hot_cnt++;
+        if (e.kind == 3 && (eff_rem <= 3 || b_cnt >= 3)) res.v7_hot_cnt += 2;
+        else if (e.kind != 3 && b_cnt >= 2) res.v7_hot_cnt += 1;
         if (eff_rem <= 3 && nc < 180) {
             if (eff_rem == 2) res.c2_cnt++;
             if (e.kind == 3 && e.ymin < 32) {
@@ -449,54 +491,67 @@ inline EvalScore eval_band_v4(
     for (int r = 0; r < m; ++r) res.sum_edge_es += std::abs(d_es[p_u[r]] - d_es[p_v[r]]);
     for (int k = k_lo; k <= k_hi; ++k) if (win_raw_es[k] > res.max_win_es) res.max_win_es = win_raw_es[k];
 
-    // 1. Cross-window row-overlapping (2,2) 2-Helly bridging
+    // 1. Exact Intersecting Free-Cell (2,2) 2-Helly bridging (|F(e_i) & F(e_j)| == 1)
     for (int i = 0; i < nc; ++i) {
         for (int j = i + 1; j < nc; ++j) {
             if (std::max(crits[i].ymin, crits[j].ymin) > std::min(crits[i].ymax, crits[j].ymax)) continue;
             uint64_t common = crits[i].rmask & crits[j].rmask;
             if ((crits[i].rval & common) != (crits[j].rval & common)) continue;
+            u128 f_inter = crits[i].free_mask & crits[j].free_mask;
             if (crits[i].eff_rem == 2 && crits[j].eff_rem == 2) {
-                res.fork22_cnt++;
-                if (conflict_out && *n_conflict_out == 0) {
-                    add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
-                    add_cover_cands(crits[j].free_mask, conflict_out, *n_conflict_out, 12);
+                if (LocalVCF::popc128(f_inter) == 1) {
+                    res.fork22_cnt++;
+                    if (conflict_out && *n_conflict_out == 0) {
+                        add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
+                        add_cover_cands(crits[j].free_mask, conflict_out, *n_conflict_out, 12);
+                    }
                 }
             } else {
-                u128 f_inter = crits[i].free_mask & crits[j].free_mask;
                 if (crits[i].rem_raw <= 3 && crits[j].rem_raw <= 3 && f_inter != 0)
                     res.raw22_inter++;
             }
         }
     }
 
-    // 2. V7-Barrel-2 (3 consecutive colinear er<=3 V7s) + V7-Ladder-2 (2 consecutive colinear er<=3 V7s + er==2 4-edge on shared free cell)
+    // 2. General Overlapping V7-Barrel (y_c - y_a <= 6) + General V7-Ladder-2 (1 <= y_b - y_a <= 5)
     for (int x = 0; x < W; ++x) {
         uint32_t msk = v7_le3_mask[x];
-        uint32_t triples = msk & (msk >> 1) & (msk >> 2);
-        if (triples) {
-            res.v7_barrel_cnt += __builtin_popcount(triples);
-            if (conflict_out && *n_conflict_out == 0) {
-                int y0 = __builtin_ctz(triples);
-                add_cover_cands(crits[v7_edge_at[x][y0]].free_mask, conflict_out, *n_conflict_out, 12);
-                add_cover_cands(crits[v7_edge_at[x][y0 + 1]].free_mask, conflict_out, *n_conflict_out, 12);
-                add_cover_cands(crits[v7_edge_at[x][y0 + 2]].free_mask, conflict_out, *n_conflict_out, 12);
-            }
+        if (!msk) continue;
+        int ys[32], ny = 0;
+        while (msk) {
+            int y0 = __builtin_ctz(msk);
+            msk &= ~(1u << y0);
+            ys[ny++] = y0;
         }
-        uint32_t doubles = msk & (msk >> 1);
-        res.v7_double_cnt += __builtin_popcount(doubles);
-        while (doubles) {
-            int y0 = __builtin_ctz(doubles);
-            doubles &= ~(1u << y0);
-            int ca = v7_edge_at[x][y0], cb = v7_edge_at[x][y0 + 1];
-            u128 shared_free = crits[ca].free_mask & crits[cb].free_mask;
-            if (shared_free == 0) continue;
-            for (int i = 0; i < nc; ++i) {
-                if (crits[i].kind != 3 && crits[i].eff_rem == 2 && (crits[i].free_mask & shared_free) != 0) {
-                    res.v7_ladder2_cnt++;
-                    if (conflict_out && *n_conflict_out == 0) {
-                        add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
-                        add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
-                        add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+        for (int a = 0; a < ny; ++a) {
+            int ca = v7_edge_at[x][ys[a]];
+            for (int b = a + 1; b < ny; ++b) {
+                int cb = v7_edge_at[x][ys[b]];
+                if (ys[b] - ys[a] <= 5) {
+                    res.v7_double_cnt++;
+                    u128 shared_free = crits[ca].free_mask & crits[cb].free_mask;
+                    if (shared_free != 0 && crits[ca].free_mask != crits[cb].free_mask) {
+                        for (int i = 0; i < nc; ++i) {
+                            if (crits[i].kind != 3 && crits[i].eff_rem == 2 && (crits[i].free_mask & shared_free) != 0) {
+                                res.v7_ladder2_cnt++;
+                                if (conflict_out && *n_conflict_out == 0) {
+                                    add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
+                                    add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                                    add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                                }
+                            }
+                        }
+                    }
+                }
+                for (int c = b + 1; c < ny; ++c) {
+                    if (ys[c] - ys[a] <= 6) {
+                        int cc = v7_edge_at[x][ys[c]];
+                        res.v7_barrel_cnt++;
+                        if (conflict_out && *n_conflict_out == 0) {
+                            add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                            add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                            add_cover_cands(crits[cc].free_mask, conflict_out, *n_conflict_out, 12);
+                        }
                     }
                 }
             }
@@ -719,7 +774,7 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
         EvalScore asc;
         lock_pairs_with_lookahead_v4(S, auto_st, ret_emp, n_ret, y_lo, y_hi, asc);
         asc.vcf_win = check_both_vcfs(S, auto_st, y_lo, y_hi);
-        if (asc.vcf_win == 1) {
+        if (asc.vcf_win == 1 || asc.vcf_win == 2) {
             State fx = auto_st;
             if (repair_free_vcf_lazy(S, auto_st, y_lo, y_hi, fx, asc)) auto_st = fx;
         }
@@ -783,7 +838,7 @@ bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
         if (!(sc < best_sc)) continue;
         if (sc.lethal_raw1 == 0) {
             sc.vcf_win = check_both_vcfs(S, cur, y_lo, y_hi);
-            if (sc.vcf_win == 1) {
+            if (sc.vcf_win == 1 || sc.vcf_win == 2) {
                 State fixed_st = cur;
                 if (repair_free_vcf_lazy(S, cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
             }
