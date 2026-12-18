@@ -195,7 +195,7 @@ struct LocalVCF {
         return ((rval[i] ^ rval[j]) & common) != 0;
     }
 
-    bool black_has_vcf(u128 add_b, u128 add_w, int depth) const {
+    bool black_has_vcf(u128 add_b, u128 add_w, int depth, u128* used_out = nullptr) const {
         if (++nodes > 8192) return false;
         uint64_t hb = (uint64_t)add_b ^ ((uint64_t)(add_b >> 64) * 0x9E3779B97F4A7C15ULL);
         uint64_t hw = (uint64_t)add_w ^ ((uint64_t)(add_w >> 64) * 0xBF58476D1CE4E5B9ULL);
@@ -209,10 +209,10 @@ struct LocalVCF {
             if (m & add_w) continue;
             u128 rem = m & ~add_b;
             int pc = popc128(rem);
-            if (pc <= 1) return true;
+            if (pc <= 1) { if (used_out) *used_out |= m; return true; }
             if (pc == 2) cand_b |= rem;
         }
-        if (depth <= 0 || cand_b == 0) { slot = key; return false; }
+        if (depth <= 0 || cand_b == 0) { if (nodes <= 8192) slot = key; return false; }
 
         while (cand_b) {
             int b = ctz128(cand_b);
@@ -220,45 +220,47 @@ struct LocalVCF {
             cand_b &= ~bm;
             u128 nb = add_b | bm;
 
-            int f_idx[32];
-            u128 f_cell[32];
-            int nf = 0;
-            u128 forced_union = 0;
+            int f_idx[32]; u128 f_cell[32], f_orig[32]; int nf = 0;
+            u128 forced_union = 0, win_edge_m = 0;
             bool instant = false;
             for (int i = 0; i < n_edges; ++i) {
                 u128 m = live_masks[i];
                 if (m & add_w) continue;
                 u128 rem = m & ~nb;
                 int pc = popc128(rem);
-                if (pc == 0) { instant = true; break; }
+                if (pc == 0) { instant = true; win_edge_m = m; break; }
                 if (pc == 1) {
                     forced_union |= rem;
-                    if (nf < 32) { f_idx[nf] = i; f_cell[nf] = rem; nf++; }
+                    if (nf < 32) { f_idx[nf] = i; f_cell[nf] = rem; f_orig[nf] = m; nf++; }
                 }
             }
-            if (instant) return true;
+            if (instant) { if (used_out) *used_out |= win_edge_m; return true; }
             int n_distinct = popc128(forced_union);
             if (n_distinct >= 2) {
-                if (!free_mode) return true;
-                // In Free-Cell Hypergraph mode, two distinct forced free cells form a true double-threat
-                // ONLY if their edges are NOT bridged by an active pair (or >= 3 distinct unresolvable threats)!
-                bool unbridged_fork = (n_distinct >= 3);
-                for (int a = 0; a < nf && !unbridged_fork; ++a) {
-                    for (int c = a + 1; c < nf; ++c) {
-                        if (f_cell[a] != f_cell[c] && !bridged(f_idx[a], f_idx[c])) {
-                            unbridged_fork = true;
-                            break;
-                        }
-                    }
+                if (!free_mode) {
+                    if (used_out) for (int a = 0; a < nf; ++a) *used_out |= f_orig[a];
+                    return true;
                 }
-                if (unbridged_fork) return true;
-                // If bridged 2-way fork (f1, f2), White kills one with w and rewires bridge to cover the other, killing BOTH!
-                if (black_has_vcf(nb, add_w | forced_union, depth - 1)) return true;
+                bool unbridged_fork = (n_distinct >= 3);
+                for (int a = 0; a < nf && !unbridged_fork; ++a)
+                    for (int c = a + 1; c < nf; ++c)
+                        if (f_cell[a] != f_cell[c] && !bridged(f_idx[a], f_idx[c])) { unbridged_fork = true; break; }
+                if (unbridged_fork) {
+                    if (used_out) for (int a = 0; a < nf; ++a) *used_out |= f_orig[a];
+                    return true;
+                }
+                if (black_has_vcf(nb, add_w | forced_union, depth - 1, used_out)) {
+                    if (used_out) for (int a = 0; a < nf; ++a) *used_out |= f_orig[a];
+                    return true;
+                }
             } else if (n_distinct == 1) {
-                if (black_has_vcf(nb, add_w | forced_union, depth - 1)) return true;
+                if (black_has_vcf(nb, add_w | forced_union, depth - 1, used_out)) {
+                    if (used_out) for (int a = 0; a < nf; ++a) *used_out |= f_orig[a];
+                    return true;
+                }
             }
         }
-        slot = key;
+        if (nodes <= 8192) slot = key;
         return false;
     }
 };
@@ -283,13 +285,15 @@ struct EvalScore {
     }
     bool operator<(const EvalScore& o) const {
         if (lethal_raw1 != o.lethal_raw1) return lethal_raw1 < o.lethal_raw1;
-        if (vcf_win != o.vcf_win) return vcf_win < o.vcf_win;
+        int fv = (vcf_win == 2) ? 1 : 0, ofv = (o.vcf_win == 2) ? 1 : 0;
+        if (fv != ofv) return fv < ofv;
         if (eff1_cnt != o.eff1_cnt) return eff1_cnt < o.eff1_cnt;
         if (fork22_cnt != o.fork22_cnt) return fork22_cnt < o.fork22_cnt;
         if (v7_ladder2_cnt != o.v7_ladder2_cnt) return v7_ladder2_cnt < o.v7_ladder2_cnt;
         if (tri4e_cnt != o.tri4e_cnt) return tri4e_cnt < o.tri4e_cnt;
         if (v7_barrel_cnt != o.v7_barrel_cnt) return v7_barrel_cnt < o.v7_barrel_cnt;
         if (bal_over != o.bal_over) return bal_over < o.bal_over;
+        if (vcf_win != o.vcf_win) return vcf_win < o.vcf_win;
         if (c2_cnt != o.c2_cnt) return c2_cnt < o.c2_cnt;
         if (v7_double_cnt != o.v7_double_cnt) return v7_double_cnt < o.v7_double_cnt;
         if (v7_hot_cnt != o.v7_hot_cnt) return v7_hot_cnt < o.v7_hot_cnt;
@@ -300,50 +304,46 @@ struct EvalScore {
 };
 
 inline int check_both_vcfs(const Strip& S, const State& st, int y_lo, int y_hi) {
+    LocalVCF free_vcf;
+    free_vcf.init(S, st, y_lo, y_hi, true);
+    if (free_vcf.black_has_vcf(0, 0, 6)) return 2;
     LocalVCF raw_vcf;
     raw_vcf.init(S, st, y_lo, y_hi, false);
     if (raw_vcf.black_has_vcf(0, 0, 8)) return 3;
-    LocalVCF free_vcf;
-    free_vcf.init(S, st, y_lo, y_hi, true);
-    if (free_vcf.black_has_vcf(0, 0, 4)) return 2;
 
-    // Exact 1-Quiet-Move Double-Fork / VCT Detector (catches quiet 2-3-3-2 double-VCF setups in microseconds!):
+    // Exact Witness-Guided Depth-4 1-Quiet-Move VCT Detector:
     u128 seen1 = 0, multi_warm = 0, all_warm = 0;
+    bool has_any_pc2 = false;
     for (int i = 0; i < raw_vcf.n_edges; ++i) {
         u128 m = raw_vcf.live_masks[i];
         int pc = LocalVCF::popc128(m);
+        if (pc == 2) has_any_pc2 = true;
         if (pc <= 3) {
             multi_warm |= (seen1 & m);
             seen1 |= m;
             all_warm |= m;
         }
     }
-    while (multi_warm) {
-        int q = LocalVCF::ctz128(multi_warm);
+    u128 cand_q = has_any_pc2 ? all_warm : multi_warm;
+    while (cand_q) {
+        int q = LocalVCF::ctz128(cand_q);
         u128 bq = (u128)1 << q;
-        multi_warm &= ~bq;
-        raw_vcf.nodes = 0;
-        if (!raw_vcf.black_has_vcf(bq, 0, 2)) continue;
-        u128 near_q = 0;
-        for (int i = 0; i < raw_vcf.n_edges; ++i)
-            if (raw_vcf.live_masks[i] & bq) near_q |= raw_vcf.live_masks[i];
-        u128 defs1 = near_q & ~bq;
+        cand_q &= ~bq;
+        u128 used_cells = 0;
+        raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
+        if (!raw_vcf.black_has_vcf(bq, 0, 4, &used_cells)) continue;
+        u128 tested = bq;
+        u128 defs = used_cells & ~tested;
         bool all_lose = true;
-        while (defs1) {
-            int wd = LocalVCF::ctz128(defs1);
+        while (defs) {
+            int wd = LocalVCF::ctz128(defs);
             u128 wm = (u128)1 << wd;
-            defs1 &= ~wm;
-            raw_vcf.nodes = 0;
-            if (!raw_vcf.black_has_vcf(bq, wm, 2)) { all_lose = false; break; }
-        }
-        if (!all_lose) continue;
-        u128 defs2 = (all_warm & ~near_q) & ~bq;
-        while (defs2) {
-            int wd = LocalVCF::ctz128(defs2);
-            u128 wm = (u128)1 << wd;
-            defs2 &= ~wm;
-            raw_vcf.nodes = 0;
-            if (!raw_vcf.black_has_vcf(bq, wm, 2)) { all_lose = false; break; }
+            defs &= ~wm;
+            tested |= wm;
+            u128 alt_used = 0;
+            raw_vcf.nodes = 0; std::memset(raw_vcf.tt_keys, 0, sizeof(raw_vcf.tt_keys));
+            if (!raw_vcf.black_has_vcf(bq, wm, 4, &alt_used)) { all_lose = false; break; }
+            defs |= (alt_used & ~tested);
         }
         if (all_lose) return 1;
     }
@@ -489,7 +489,9 @@ inline EvalScore eval_band_v4(
     }
 
     for (int r = 0; r < m; ++r) res.sum_edge_es += std::abs(d_es[p_u[r]] - d_es[p_v[r]]);
-    for (int k = k_lo; k <= k_hi; ++k) if (win_raw_es[k] > res.max_win_es) res.max_win_es = win_raw_es[k];
+    int core_k_lo = std::max(k_lo, y_band_lo);
+    int core_k_hi = std::min(k_hi, std::max(y_band_lo, y_band_hi - 6));
+    for (int k = core_k_lo; k <= core_k_hi; ++k) if (win_raw_es[k] > res.max_win_es) res.max_win_es = win_raw_es[k];
 
     // 1. Exact Intersecting Free-Cell (2,2) 2-Helly bridging (|F(e_i) & F(e_j)| == 1)
     for (int i = 0; i < nc; ++i) {
@@ -1028,6 +1030,7 @@ int main(int argc, char** argv) {
            total_games, threads, black_wins.load(), total_games,
            100.0 * (total_games - black_wins.load()) / std::max(1, total_games),
            std::chrono::duration<double>(t1 - t0).count());
+    fflush(stdout);
 
     auto t2 = std::chrono::steady_clock::now();
     State empty_st;

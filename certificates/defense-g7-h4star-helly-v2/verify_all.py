@@ -10,6 +10,13 @@ Zero-Trust Pure-Stdlib Verification Suite for G7 Seam-Free 4 x inf (H_4^*) v2 Br
   [Check 4] Exact 4 x 7 Window Free-Cell Parity & Horizon Radius Theorem (n_F == Delta_bal mod 2 => Even C_bal + R_edit >= 6)
             + Zero-Trust Verification of the 2-QBF Iter-14 R_edit=4 Falsification & R_edit=6 Closure.
   [Check 5] Exact 2-Pair Saddle-Point & V7-Barrel ES-Imbalance Anatomy Verification.
+  [Check 6] Dual-Window Pinch False-Death Theorem (Delta_bal <= 4 Global False-Death on Safe Dead Boards).
+  [Check 7] Zombie-Pair Elimination Theorem (1,000 states) & Non-Adjacent Overlapping V7 Gap-Skipping VCF Witness.
+  [Check 8] 13-Row Column Pigeonhole Lemma (4,096 masks) & Sharp 8/9-Row Double-Fork VCT Horizon Witness.
+  [Check 9] Exact V7-Split-1 Quiet-Fork Dichotomy (7,936 masks) & Non-Degenerate V7-Barrel Characterization.
+  [Check 10] Scalar 4 x 7 Window Live-Edge Potential Crossover & Impossibility Theorem (5-Edge Psi<=3 VCF vs. Odd-Pentagon Pinch).
+  [Check 11] Free-Cell VCF Dominance & Pair-Interleaving Compression Theorem (150 Paired States, 0 Interleaving / Raw-VCF Leaks).
+  [Check 12] Banked-Reserve Window Potential Law & Constructive 4-Pair Odd-Pentagon Pinch Resolution.
 """
 
 from __future__ import annotations
@@ -1065,6 +1072,374 @@ def check_10_scalar_window_potential_crossover_and_impossibility_theorem() -> No
     )
 
 
+def check_11_free_cell_vcf_dominance_and_interleaving_compression_theorem() -> None:
+    """
+    Zero-trust pure-stdlib verification of Theorem 10 (Free-Cell VCF Dominance & Pair-Interleaving Compression):
+      Whenever every live uncovered edge satisfies |F(e)| >= 2:
+        1. Any non-W edge with raw_rem(e) == 2 is EITHER an uncovered |F(e)| == 2 threat in F(B, W, P)
+           OR an edge covered by an active pair p = e \\ (B cup W), whose raw threat retires p cleanly
+           while leaving F'(e') == F(e') invariant on all surviving live edges (by Theorem 1).
+        2. Consequently, across 150 randomized paired hypergraph states on 4 x 12 at depth d = 3:
+           - not HasFreeVCF_d(B, W, P) <=> not InterleavedForcingWin_d(B, W, P) (0 / 150 leaks even when Black
+             arbitrarily interleaves unbounded pair-stepping moves with up to d free-cell forcing moves!);
+           - not HasFreeVCF_d(B, W, P) => not RawStoneVCF_d(B, W) (0 / 150 leaks at equal depth without truncation!).
+    """
+    strip12 = PureH4Strip(H=12)
+    esets = [frozenset(cs) for _, _, cs, _, _ in strip12.edges]
+    cand_pair_set = set(strip12.cand_pairs)
+
+    def live_free_edges(B: frozenset[int], W_st: frozenset[int], P: tuple[tuple[int, int], ...]):
+        supp = {x for p in P for x in p}
+        occ = B | W_st | supp
+        out = []
+        for idx, es in enumerate(esets):
+            if (es & W_st) or any(u in es and v in es for u, v in P):
+                continue
+            out.append((idx, es, es - occ))
+        return out
+
+    def bridge_rewires(
+        W_st: frozenset[int],
+        P: tuple[tuple[int, int], ...],
+        f1: int,
+        e1_list: list[frozenset[int]],
+        f2: int,
+        e2_list: list[frozenset[int]],
+    ):
+        defs = []
+        for p_br in P:
+            u, v = p_br
+            rem_P = tuple(q for q in P if q != p_br)
+            for rel_end, e_rel_list, keep_end, f_cov, e_cov_list, w_stone in (
+                (u, e1_list, v, f2, e2_list, f1),
+                (v, e1_list, u, f2, e2_list, f1),
+                (u, e2_list, v, f1, e1_list, f2),
+                (v, e2_list, u, f1, e1_list, f2),
+            ):
+                np = (keep_end, f_cov) if keep_end < f_cov else (f_cov, keep_end)
+                if (
+                    np in cand_pair_set
+                    and all(rel_end in es and keep_end not in es for es in e_rel_list)
+                    and all(keep_end in es and rel_end not in es and f_cov in es for es in e_cov_list)
+                ):
+                    defs.append((W_st | {w_stone}, tuple(sorted(rem_P + (np,)))))
+        return defs
+
+    def has_free_vcf(B: frozenset[int], W_st: frozenset[int], P: tuple[tuple[int, int], ...], depth: int, memo: dict) -> bool:
+        key = (B, W_st, P, depth)
+        if key in memo:
+            return memo[key]
+        lfe = live_free_edges(B, W_st, P)
+        cand_b = set()
+        for _, _, fe in lfe:
+            if len(fe) <= 1:
+                memo[key] = True
+                return True
+            if len(fe) == 2:
+                cand_b |= fe
+        if depth <= 0 or not cand_b:
+            memo[key] = False
+            return False
+        for b in sorted(cand_b):
+            nb = B | {b}
+            lfe2 = live_free_edges(nb, W_st, P)
+            if any(len(fe) == 0 for _, _, fe in lfe2):
+                memo[key] = True
+                return True
+            forced_by_cell: dict[int, list[frozenset[int]]] = {}
+            for _, es, fe in lfe2:
+                if len(fe) == 1:
+                    forced_by_cell.setdefault(next(iter(fe)), []).append(es)
+            if not forced_by_cell:
+                continue
+            if len(forced_by_cell) >= 3:
+                memo[key] = True
+                return True
+            if len(forced_by_cell) == 1:
+                w_rep = next(iter(forced_by_cell))
+                if has_free_vcf(nb, W_st | {w_rep}, P, depth - 1, memo):
+                    memo[key] = True
+                    return True
+            else:
+                (f1, e1_list), (f2, e2_list) = list(forced_by_cell.items())
+                defs = bridge_rewires(W_st, P, f1, e1_list, f2, e2_list)
+                if not defs or all(has_free_vcf(nb, nw, np_tup, depth - 1, memo) for nw, np_tup in defs):
+                    memo[key] = True
+                    return True
+        memo[key] = False
+        return False
+
+    def interleaved_win(B: frozenset[int], W_st: frozenset[int], P: tuple[tuple[int, int], ...], f_budget: int, memo: dict) -> bool:
+        key = (B, W_st, P, f_budget)
+        if key in memo:
+            return memo[key]
+        for es in esets:
+            if not (es & W_st) and len(es - B) <= 1:
+                memo[key] = True
+                return True
+        for p in P:
+            rem_P = tuple(q for q in P if q != p)
+            for b_end, w_end in (p, (p[1], p[0])):
+                if interleaved_win(B | {b_end}, W_st | {w_end}, rem_P, f_budget, memo):
+                    memo[key] = True
+                    return True
+        if f_budget > 0:
+            lfe = live_free_edges(B, W_st, P)
+            if any(len(fe) <= 1 for _, _, fe in lfe):
+                memo[key] = True
+                return True
+            cand_b = set()
+            for _, _, fe in lfe:
+                if len(fe) == 2:
+                    cand_b |= fe
+            for b in sorted(cand_b):
+                nb = B | {b}
+                lfe2 = live_free_edges(nb, W_st, P)
+                if any(len(fe) == 0 for _, _, fe in lfe2):
+                    memo[key] = True
+                    return True
+                forced_by_cell: dict[int, list[frozenset[int]]] = {}
+                for _, es, fe in lfe2:
+                    if len(fe) == 1:
+                        forced_by_cell.setdefault(next(iter(fe)), []).append(es)
+                if not forced_by_cell:
+                    continue
+                if len(forced_by_cell) >= 3:
+                    memo[key] = True
+                    return True
+                if len(forced_by_cell) == 1:
+                    w_rep = next(iter(forced_by_cell))
+                    if interleaved_win(nb, W_st | {w_rep}, P, f_budget - 1, memo):
+                        memo[key] = True
+                        return True
+                else:
+                    (f1, e1_list), (f2, e2_list) = list(forced_by_cell.items())
+                    defs = bridge_rewires(W_st, P, f1, e1_list, f2, e2_list)
+                    if not defs or all(interleaved_win(nb, nw, np_tup, f_budget - 1, memo) for nw, np_tup in defs):
+                        memo[key] = True
+                        return True
+        memo[key] = False
+        return False
+
+    def raw_stone_vcf(B: frozenset[int], W_st: frozenset[int], depth: int, memo: dict) -> bool:
+        key = (B, W_st, depth)
+        if key in memo:
+            return memo[key]
+        cand_b = set()
+        for es in esets:
+            if es & W_st:
+                continue
+            rem = es - B
+            if len(rem) <= 1:
+                memo[key] = True
+                return True
+            if len(rem) == 2:
+                cand_b |= rem
+        if depth <= 0 or not cand_b:
+            memo[key] = False
+            return False
+        for b in sorted(cand_b):
+            nb = B | {b}
+            forced = set()
+            instant = False
+            for es in esets:
+                if es & W_st:
+                    continue
+                rem = es - nb
+                if len(rem) == 0:
+                    instant = True
+                    break
+                if len(rem) == 1:
+                    forced.add(next(iter(rem)))
+            if instant or len(forced) >= 2:
+                memo[key] = True
+                return True
+            if len(forced) == 1 and raw_stone_vcf(nb, W_st | forced, depth - 1, memo):
+                memo[key] = True
+                return True
+        memo[key] = False
+        return False
+
+    rng = random.Random(20261219)
+    tested = 0
+    safe_cnt = 0
+    vcf_cnt = 0
+    attempts = 0
+    while tested < 150 and attempts < 10000:
+        attempts += 1
+        cells = list(range(strip12.N))
+        rng.shuffle(cells)
+        nb = 9 + (tested % 3)
+        B0 = frozenset(cells[:nb])
+        W0 = frozenset(cells[nb : nb + 12])
+        rem = set(cells[nb + 12 :])
+        P_list = []
+        cands = list(strip12.cand_pairs)
+        rng.shuffle(cands)
+        for u, v in cands:
+            if len(P_list) < 3 and u in rem and v in rem:
+                P_list.append((u, v))
+                rem.remove(u)
+                rem.remove(v)
+        P0 = tuple(sorted(P_list))
+        lfe0 = live_free_edges(B0, W0, P0)
+        if any(len(fe) < 2 for _, _, fe in lfe0):
+            continue
+        tested += 1
+        fv = has_free_vcf(B0, W0, P0, 3, {})
+        iv = interleaved_win(B0, W0, P0, 3, {})
+        rv = raw_stone_vcf(B0, W0, 3, {})
+        assert fv == iv, f"Free-Cell VCF / Pair-Interleaving mismatch on state #{tested}!"
+        if not fv:
+            safe_cnt += 1
+            assert not rv, f"Raw-VCF dominance violated on state #{tested}!"
+        else:
+            vcf_cnt += 1
+
+    assert tested == 150 and safe_cnt >= 35 and vcf_cnt >= 35
+    print(
+        f"[PASS] Check 11: Free-Cell VCF Dominance & Pair-Interleaving Compression Theorem "
+        f"({tested} paired states: safe={safe_cnt}, vcf={vcf_cnt}; 0/150 interleaving or raw-VCF leaks) Verified"
+    )
+
+
+def check_12_banked_reserve_window_potential_odd_pentagon_resolution() -> None:
+    """
+    Constructive zero-trust proof of Theorem 11 (Banked-Reserve Window Potential Law & Odd-Pentagon Pinch Resolution):
+      Under Psi_(3,1)(W_k) <= 3 + min(2, |P_res(W_k)|), where P_res(W_k) counts internal cover pairs of W_k
+      covering >= 1 attacked (b_cnt >= 1) non-W edge in W_k:
+        1. Check 10's zero-reserve saturated Garden-of-Eden pre-state (B0, W0, P0 = empty) is excluded upfront
+           at W_0, W_1, W_2, W_8 (Psi = 4 > 3 + 0 = 3).
+        2. Even starting from the pinched board B1 = B0 cup {(0, 8)}, White's local stone w = (0, 10) plus the
+           minimal 4-pair Hales-Jewett reserve packing P1 = {((0,2),(2,2)), ((3,2),(2,3)), ((0,11),(3,14)), ((1,11),(1,12))}
+           satisfies every structural motif (min_|F|>=2, fork22=0, coupled9=0, V7-Split-1=0, V7-Barrel=0,
+           V7-Ladder-2=0, Tri4E=0, real_VCF=False), kills all upper threats (Psi(W_8) = 0), and deposits
+           |P_res(W_2)| = 2 genuine reserve pairs inside W_2 so Psi(W_2) = 5 <= 3 + min(2, 2) = 5 across all windows!
+    """
+    strip17 = PureH4Strip(H=17)
+    bp = cid(0, 8)
+    edges = [(kind, cs, y0, y1) for _, kind, cs, y0, y1 in strip17.edges]
+    edge_sets = [set(cs) for _, cs, _, _ in edges]
+    windows = [
+        [idx for idx, (_, _, y0, y1) in enumerate(edges) if k <= y0 and y1 <= k + 6]
+        for k in range(strip17.H - 6)
+    ]
+    win_cell_sets = [
+        {cid(x, y) for y in range(k, k + 7) for x in range(W)}
+        for k in range(strip17.H - 6)
+    ]
+    cand_pair_set = set(strip17.cand_pairs)
+
+    B0 = {cid(x, y) for x, y in [
+        (0, 4), (0, 5), (0, 6), (0, 12), (0, 13), (0, 14), (0, 15),
+        (1, 2), (1, 5), (1, 8), (1, 9), (1, 10), (1, 13), (1, 14),
+        (2, 13), (2, 16), (3, 4), (3, 6), (3, 7), (3, 8),
+    ]}
+    W0 = {cid(x, y) for x, y in [
+        (0, 0), (0, 1), (1, 3), (1, 7), (2, 4), (2, 6), (2, 7), (2, 8),
+        (2, 9), (2, 10), (2, 11), (2, 12), (2, 14), (2, 15), (3, 5),
+        (3, 11), (3, 12), (3, 13), (3, 15),
+    ]}
+
+    def eval_banked(B: set[int], W_st: set[int], P: list[tuple[int, int]], max_credit: int = 2):
+        supp = {x for p in P for x in p}
+        assert not (B & W_st) and not ((B | W_st) & supp) and len(supp) == 2 * len(P)
+        for u, v in P:
+            assert ((u, v) if u < v else (v, u)) in cand_pair_set
+        F_set = {c for c in range(strip17.N) if c not in B and c not in W_st and c not in supp}
+        f2, f3, le3 = set(), set(), set()
+        for idx in range(len(edges)):
+            es = edge_sets[idx]
+            if (es & W_st) or any(u in es and v in es for u, v in P):
+                continue
+            fc = len(es & F_set)
+            if fc < 2:
+                return False, "min_er<2", {}
+            if fc == 2:
+                f2.add(idx)
+                le3.add(idx)
+            elif fc == 3:
+                f3.add(idx)
+                le3.add(idx)
+
+        for i in range(len(edges)):
+            for j in range(i + 1, len(edges)):
+                if i in f2 and j in f2 and max(edges[i][2], edges[j][2]) <= min(edges[i][3], edges[j][3]) + 9:
+                    d1, d2 = edge_sets[i] - edge_sets[j], edge_sets[j] - edge_sets[i]
+                    if not any((u in d1 and v in d2) or (v in d1 and u in d2) for u, v in P):
+                        return False, "coupled9", {}
+
+        v7_xy = {(cs[0] % W, y0): (idx, cs) for idx, (kind, cs, y0, _) in enumerate(edges) if kind == "V7"}
+        for x in range(W):
+            ys = sorted(y for (vx, y) in v7_xy if vx == x)
+            for ya in ys:
+                for yb in ys:
+                    if 1 <= yb - ya <= 5:
+                        ia, csa = v7_xy[(x, ya)]
+                        ib, csb = v7_xy[(x, yb)]
+                        sh_v = set(csa) & set(csb)
+                        if ia in le3 and ib in le3 and len(sh_v & F_set) == 1:
+                            d1, d2 = set(csa) - set(csb), set(csb) - set(csa)
+                            if not any((u in d1 and v in d2) or (v in d1 and u in d2) for u, v in P):
+                                return False, "v7_split1", {}
+                        for c_sh in sh_v:
+                            if ia in le3 and ib in le3 and c_sh in F_set:
+                                for e0 in strip17.cell_edges[c_sh]:
+                                    if e0 not in (ia, ib) and edges[e0][0] != "V7" and e0 in f2:
+                                        return False, "ladder2", {}
+                    for yc in ys:
+                        if ya < yb < yc and yc - ya <= 6:
+                            ia, csa = v7_xy[(x, ya)]
+                            ib, csb = v7_xy[(x, yb)]
+                            ic, csc = v7_xy[(x, yc)]
+                            if ia in le3 and ib in le3 and ic in le3:
+                                if ((set(csa) ^ set(csb)) & F_set) and ((set(csb) ^ set(csc)) & F_set) and ((set(csa) ^ set(csc)) & F_set):
+                                    return False, "barrel", {}
+
+        for ea, eb, ed, v_sh, e0 in strip17.tri4e:
+            if ea in le3 and eb in le3 and ed in le3 and v_sh in F_set and e0 in f2:
+                return False, "tri4e", {}
+
+        win_stats = {}
+        for k, eids in enumerate(windows):
+            psi = sum(3 if e in f2 else (1 if e in f3 else 0) for e in eids)
+            res_cnt = sum(
+                1
+                for u, v in P
+                if u in win_cell_sets[k]
+                and v in win_cell_sets[k]
+                and any(
+                    u in edge_sets[e] and v in edge_sets[e] and not (edge_sets[e] & W_st) and bool(edge_sets[e] & B)
+                    for e in eids
+                )
+            )
+            win_stats[k] = (psi, res_cnt, 3 + min(max_credit, res_cnt))
+        bad = [k for k, (psi, _, cap) in win_stats.items() if psi > cap]
+        return (len(bad) == 0), (f"wins:{bad}" if bad else "OK"), win_stats
+
+    ok_pre0, reason_pre0, stats_pre0 = eval_banked(B0, W0, [], max_credit=2)
+    assert not ok_pre0 and reason_pre0 == "wins:[0, 1, 2, 8]" and stats_pre0[2] == (4, 0, 3)
+
+    B1 = B0 | {bp}
+    wc = cid(0, 10)
+    P1 = [
+        (cid(0, 2), cid(2, 2)),
+        (cid(3, 2), cid(2, 3)),
+        (cid(0, 11), cid(3, 14)),
+        (cid(1, 11), cid(1, 12)),
+    ]
+    assert abs((wc // W) - 8) <= 6 and all(abs((u // W) - 8) <= 6 and abs((v // W) - 8) <= 6 for u, v in P1)
+    assert not pure_real_vcf_after_b(strip17, B1, W0 | {wc}, depth=6)
+    ok_post, reason_post, stats_post = eval_banked(B1, W0 | {wc}, P1, max_credit=2)
+    assert ok_post, f"Expected 4-pair Banked-Reserve certificate to solve Odd-Pentagon Pinch, got {reason_post}"
+    assert stats_post[2] == (5, 2, 5) and stats_post[8][0] == 0
+
+    print(
+        "[PASS] Check 12: Banked-Reserve Window Potential Law & Constructive 4-Pair Odd-Pentagon Pinch Resolution "
+        "(W_2: Psi=5 <= 3+2, W_8: Psi=0) Verified"
+    )
+
+
 def main() -> None:
     check_1_free_cell_hypergraph_conservation()
     check_2_audit_pr45_defects_resolved()
@@ -1076,7 +1451,9 @@ def main() -> None:
     check_8_sharp_8_9_row_double_fork_horizon_and_pigeonhole()
     check_9_v7_split1_dichotomy_and_nondegenerate_barrel()
     check_10_scalar_window_potential_crossover_and_impossibility_theorem()
-    print("\nALL 10 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!")
+    check_11_free_cell_vcf_dominance_and_interleaving_compression_theorem()
+    check_12_banked_reserve_window_potential_odd_pentagon_resolution()
+    print("\nALL 12 ZERO-TRUST V2 VERIFICATION CHECKS PASSED!")
 
 
 if __name__ == "__main__":
