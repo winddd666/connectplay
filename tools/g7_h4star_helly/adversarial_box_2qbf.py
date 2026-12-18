@@ -2037,9 +2037,473 @@ def run_symmetric_carryin_2qbf(
     print(f"[SYM-CARRYIN SURVIVED {max_iters} ITERS ({time.time()-t0:.2f}s)!] bx={bx} ret={test_retirement} tau_mp={tau_cuts} (+{n_pre} pre), vcf_cuts={vcf_cuts}, 0 false deaths!", flush=True)
 
 
+def _pre_state_pure_vcf_0q(ab: AdversarialBoxGeometry, B_set: set[int], W_set: set[int], max_depth: int = 6) -> bool:
+    live = [tuple(c for c in cs if c not in B_set) for _, _, cs, _, _ in ab.edges if not (W_set & set(cs))]
+    memo: dict[tuple[tuple[int, ...], ...], bool] = {}
+
+    def dfs(rem_t: tuple[tuple[int, ...], ...], d: int) -> bool:
+        if rem_t in memo:
+            return memo[rem_t]
+        cand_b = set()
+        for e in rem_t:
+            if len(e) <= 1:
+                memo[rem_t] = True
+                return True
+            if len(e) == 2:
+                cand_b.update(e)
+        if d <= 0 or not cand_b:
+            memo[rem_t] = False
+            return False
+        for b in cand_b:
+            forced = set()
+            nxt = []
+            win = False
+            for e in rem_t:
+                if b in e:
+                    ne = tuple(x for x in e if x != b)
+                    if not ne:
+                        win = True
+                        break
+                    if len(ne) == 1:
+                        forced.add(ne[0])
+                    nxt.append(ne)
+                else:
+                    nxt.append(e)
+            if win or len(forced) >= 2:
+                memo[rem_t] = True
+                return True
+            if len(forced) == 1:
+                w = next(iter(forced))
+                if dfs(tuple(e for e in nxt if w not in e), d - 1):
+                    memo[rem_t] = True
+                    return True
+        memo[rem_t] = False
+        return False
+
+    return dfs(tuple(e for e in live if len(e) <= 5), max_depth)
+
+
+def _extract_pre_state_vcf_core_0q(ab: AdversarialBoxGeometry, B_set: set[int], W_set: set[int], bp: int, max_depth: int = 6) -> list[int] | None:
+    if not _pre_state_pure_vcf_0q(ab, B_set, W_set, max_depth=max_depth):
+        return None
+    edge_sets = {idx: set(cs) for idx, _, cs, _, _ in ab.edges}
+    cands = [idx for idx, _, cs, _, _ in ab.edges if not (W_set & set(cs)) and sum(1 for c in cs if c not in B_set) <= 5]
+
+    def wins(eids: list[int]) -> bool:
+        if not eids:
+            return False
+        eu = set().union(*(edge_sets[i] for i in eids))
+        bc = B_set & eu
+        w_max = ({c for c in range(ab.N) if c not in eu and c != bp} | (W_set & eu))
+        return _pre_state_pure_vcf_0q(ab, bc, w_max, max_depth=max_depth)
+
+    if not wins(cands):
+        return None
+    core = list(cands)
+    for ei in list(cands):
+        tr = [x for x in core if x != ei]
+        if wins(tr):
+            core = tr
+    return core
+
+
+def run_pure_hj_and_theorem18_2qbf(H0: int = 8, R_edit: int = 6, bx: int = 0, level: int = 3, max_iters: int = 250) -> None:
+    t0 = time.time()
+    ab = AdversarialBoxGeometry(H0=H0, R=R_edit)
+    ab.ext_cells = []
+    ab.ext_set = set()
+    bp = ab.cy * W + bx
+    edge_sets = [set(cs) for _, _, cs, _, _ in ab.edges]
+    cell_to_edges: dict[int, list[int]] = {c: [] for c in range(ab.N)}
+    for ei, _, cs, _, _ in ab.edges:
+        for c in cs:
+            cell_to_edges[c].append(ei)
+
+    s = z3.SolverFor("QF_FD")
+    B_v = [z3.Bool(f"b_{c}") for c in range(ab.N)]
+    W_v = [z3.Bool(f"w_{c}") for c in range(ab.N)]
+    F_v = [z3.Bool(f"f_{c}") for c in range(ab.N)]
+    for c in range(ab.N):
+        s.add(z3.PbEq([(B_v[c], 1), (W_v[c], 1), (F_v[c], 1)], 1))
+    s.add(F_v[bp])
+
+    lv, er2, le3 = [], [], []
+    for ei, _, cs, _, _ in ab.edges:
+        l_i = z3.Bool(f"lv_{ei}")
+        s.add(l_i == z3.Not(z3.Or([W_v[c] for c in cs])))
+        fl = [(F_v[c], 1) for c in cs]
+        s.add(z3.Implies(l_i, z3.PbGe(fl, 2)))
+        e2, e3 = z3.Bool(f"er2_{ei}"), z3.Bool(f"le3_{ei}")
+        s.add(e2 == z3.And(l_i, z3.PbEq(fl, 2)))
+        s.add(e3 == z3.And(l_i, z3.PbLe(fl, 3)))
+        lv.append(l_i)
+        er2.append(e2)
+        le3.append(e3)
+
+    inter_pairs, gen_v7_split1, gen_v7_barrels, gen_ladders, tri4s = [], [], [], [], []
+    for i in range(len(ab.edges)):
+        ki, cs_i, yi = ab.edges[i][1], edge_sets[i], ab.edges[i][3]
+        for j in range(i + 1, len(ab.edges)):
+            kj, cs_j, yj = ab.edges[j][1], edge_sets[j], ab.edges[j][3]
+            sh = sorted(cs_i & cs_j)
+            if not sh:
+                continue
+            if len(sh) == 1:
+                c_sh = sh[0]
+                bps = [pid for pid, (u, v) in enumerate(ab.cand_pairs) if (u in (cs_i - cs_j) and v in (cs_j - cs_i)) or (v in (cs_i - cs_j) and u in (cs_j - cs_i))]
+                inter_pairs.append((i, j, c_sh, bps))
+                s.add(z3.Not(z3.And(er2[i], er2[j], F_v[c_sh])))
+            elif ki == "V7" and kj == "V7" and abs(yi - yj) <= 5:
+                bps = [pid for pid, (u, v) in enumerate(ab.cand_pairs) if (u in (cs_i - cs_j) and v in (cs_j - cs_i)) or (v in (cs_i - cs_j) and u in (cs_j - cs_i))]
+                dab = sorted(cs_i ^ cs_j)
+                gen_v7_split1.append((i, j, sh, bps))
+                s.add(z3.Not(z3.And(le3[i], le3[j], z3.PbEq([(F_v[c], 1) for c in sh], 1))))
+                for c_sh in sh:
+                    for e0 in cell_to_edges[c_sh]:
+                        if ab.edges[e0][1] != "V7":
+                            gen_ladders.append((i, j, c_sh, e0, dab, bps))
+                            s.add(z3.Not(z3.And(le3[i], le3[j], z3.Or([F_v[u] for u in dab]), F_v[c_sh], er2[e0])))
+
+    v7_by_col: dict[int, list[tuple[int, int]]] = {x: [] for x in range(W)}
+    four_eids = []
+    for ei, kind, cs, y0, _ in ab.edges:
+        if kind == "V7":
+            v7_by_col[cs[0] % W].append((y0, ei))
+        else:
+            four_eids.append(ei)
+    for x in range(W):
+        vs = [ei for _, ei in sorted(v7_by_col[x])]
+        for a in range(len(vs)):
+            for b in range(a + 1, len(vs)):
+                for c in range(b + 1, len(vs)):
+                    ia, ib, ic = vs[a], vs[b], vs[c]
+                    if ab.edges[ic][3] - ab.edges[ia][3] <= 6:
+                        dab, dbc, dac = sorted(edge_sets[ia] ^ edge_sets[ib]), sorted(edge_sets[ib] ^ edge_sets[ic]), sorted(edge_sets[ia] ^ edge_sets[ic])
+                        gen_v7_barrels.append((ia, ib, ic, dab, dbc, dac))
+                        s.add(z3.Not(z3.And(le3[ia], le3[ib], le3[ic], z3.Or([F_v[u] for u in dab]), z3.Or([F_v[u] for u in dbc]), z3.Or([F_v[u] for u in dac]))))
+
+    for a in range(len(four_eids)):
+        ea, sa = four_eids[a], edge_sets[four_eids[a]]
+        for b in range(a + 1, len(four_eids)):
+            eb, sb = four_eids[b], edge_sets[four_eids[b]]
+            cab = sa & sb
+            if not cab:
+                continue
+            vab = next(iter(cab))
+            for d in range(b + 1, len(four_eids)):
+                ed, sd = four_eids[d], edge_sets[four_eids[d]]
+                cad, cbd = sa & sd, sb & sd
+                if not cad or not cbd:
+                    continue
+                vad, vbd = next(iter(cad)), next(iter(cbd))
+                if len({vab, vad, vbd}) < 3:
+                    continue
+                for v_sh in (vab, vad, vbd):
+                    for e0 in cell_to_edges[v_sh]:
+                        if e0 not in (ea, eb, ed):
+                            tri4s.append((ea, eb, ed, v_sh, e0))
+                            s.add(z3.Not(z3.And(le3[ea], le3[eb], le3[ed], F_v[vab], F_v[vad], F_v[vbd], er2[e0])))
+
+    if level == 3:
+        for i, j, q, _ in inter_pairs:
+            cs1, cs2 = edge_sets[i], edge_sets[j]
+            for e1, e2, s1, s2 in ((i, j, cs1, cs2), (j, i, cs2, cs1)):
+                for u in s1:
+                    if u == q:
+                        continue
+                    for e0 in cell_to_edges[u]:
+                        if e0 not in (e1, e2):
+                            esc = sorted((edge_sets[e0] - {u}) & (s1 | s2))
+                            s.add(z3.Or(z3.Not(er2[e0]), z3.Not(F_v[u]), z3.Not(le3[e1]), z3.Not(er2[e2]), z3.Not(F_v[q]), *[F_v[c] for c in esc]))
+
+    pbp_er1, pbp_er2 = {}, {}
+    for ei, _, cs, _, _ in ab.edges:
+        if bp in edge_sets[ei]:
+            pbp_er1[ei] = er2[ei]
+            p2 = z3.Bool(f"pbp2_{ei}")
+            s.add(p2 == z3.And(lv[ei], z3.PbEq([(F_v[c], 1) for c in cs], 3)))
+            pbp_er2[ei] = p2
+        else:
+            pbp_er2[ei] = er2[ei]
+
+    fork_items = []
+    for i, j, c_sh, _ in inter_pairs:
+        if c_sh != bp:
+            fk = z3.Bool(f"fk_{i}_{j}")
+            s.add(fk == z3.And(pbp_er2[i], pbp_er2[j], F_v[c_sh]))
+            fork_items.append((fk, i, j, c_sh))
+    bp_v7s = [ei for ei in cell_to_edges[bp] if ab.edges[ei][1] == "V7"]
+    for i1 in range(len(bp_v7s)):
+        for i2 in range(i1 + 1, len(bp_v7s)):
+            v1, v2 = bp_v7s[i1], bp_v7s[i2]
+            iv = sorted((edge_sets[v1] & edge_sets[v2]) - {bp})
+            for q in iv:
+                fk = z3.Bool(f"fkv7_{v1}_{v2}_{q}")
+                s.add(fk == z3.And(pbp_er2[v1], pbp_er2[v2], F_v[q], *[z3.Not(F_v[c]) for c in iv if c != q]))
+                fork_items.append((fk, v1, v2, q))
+
+    for e0, er1_lit in pbp_er1.items():
+        cs0_o = edge_sets[e0] - {bp}
+        for fk, i, j, _ in fork_items:
+            s.add(z3.Or(z3.Not(er1_lit), z3.Not(fk), *[F_v[c] for c in sorted(cs0_o & (edge_sets[i] | edge_sets[j]))]))
+
+    n_fk = len(fork_items)
+    for a in range(n_fk):
+        fk1, i1, j1, q1 = fork_items[a]
+        in1_i, in1_j = (bp in edge_sets[i1]), (bp in edge_sets[j1])
+        for b in range(a + 1, n_fk):
+            fk2, i2, j2, q2 = fork_items[b]
+            in2_i, in2_j = (bp in edge_sets[i2]), (bp in edge_sets[j2])
+            if (in1_i != in1_j) and (in2_i != in2_j):
+                e1, e1p = (i1, j1) if in1_i else (j1, i1)
+                e2, e2p = (i2, j2) if in2_i else (j2, i2)
+                cs1, cs1p, cs2, cs2p = edge_sets[e1], edge_sets[e1p], edge_sets[e2], edge_sets[e2p]
+                if e1 == e2:
+                    if q1 == q2:
+                        continue
+                    esc = sorted((cs1p - {q1}) & (cs1 | cs2p))
+                else:
+                    esc = sorted(((cs1p - {q1}) & (cs1 | cs2 | cs2p)) | ((cs2p - {q2}) & (cs1 | cs2)) | ((cs1 & cs2) - {bp}))
+                s.add(z3.Or(z3.Not(fk1), z3.Not(fk2), *[F_v[c] for c in esc]))
+            elif (in1_i != in1_j) and (in2_i and in2_j):
+                e1, e1p = (i1, j1) if in1_i else (j1, i1)
+                cs1, cs1p, csv = edge_sets[e1], edge_sets[e1p], edge_sets[i2] | edge_sets[j2]
+                esc = sorted(((cs1p - {q1}) & (cs1 | csv)) | ((cs1 - {bp, q1}) & csv))
+                s.add(z3.Or(z3.Not(fk1), z3.Not(fk2), *[F_v[c] for c in esc]))
+            elif (in2_i != in2_j) and (in1_i and in1_j):
+                e1, e1p = (i2, j2) if in2_i else (j2, i2)
+                cs1, cs1p, csv = edge_sets[e1], edge_sets[e1p], edge_sets[i1] | edge_sets[j1]
+                esc = sorted(((cs1p - {q2}) & (cs1 | csv)) | ((cs1 - {bp, q2}) & csv))
+                s.add(z3.Or(z3.Not(fk1), z3.Not(fk2), *[F_v[c] for c in esc]))
+            # Note: Case C (both forks colinear V7s containing bp) requires ZERO extra clause — by the
+            # Single-Column Colinear-V7 Hitting Lemma (Check 17), a single column stone w always hits both!
+
+    loc_cells = [c for c in range(ab.N) if c != bp and abs(c // W - ab.cy) <= R_edit]
+    if level == 2:
+        s.add(z3.Or(list(pbp_er1.values()) + [fk for fk, _, _, _ in fork_items]))
+        for w in loc_cells:
+            fw = [z3.Not(F_v[w])]
+            for ei, lit in pbp_er1.items():
+                if w not in edge_sets[ei]:
+                    fw.append(lit)
+            for fk, i, j, _ in fork_items:
+                if w not in edge_sets[i] and w not in edge_sets[j]:
+                    fw.append(fk)
+            s.add(z3.Or(fw))
+        res = s.check()
+        print(f"[Theorem-18 Double-Fork Collapse 3^{ab.N} Z3 bx={bx}] status={res} ({time.time()-t0:.2f}s)!", flush=True)
+        return
+
+    def block_pure_hj_tau(tag: str, wc: int | None, add_pids: tuple[int, ...]) -> None:
+        add_s = set(add_pids)
+        chg = {bp} | ({wc} if wc is not None else set())
+        for pid in add_s:
+            chg.update(ab.cand_pairs[pid])
+        conds = []
+        if wc is not None:
+            conds.append(F_v[wc])
+        for pid in add_s:
+            u, v = ab.cand_pairs[pid]
+            conds.extend([F_v[u], F_v[v]])
+            att_e = [z3.And(lv[ei], z3.BoolVal(True) if bp in edge_sets[ei] else z3.Or([B_v[c] for c in ab.edges[ei][2]]))
+                     for ei in range(len(ab.edges)) if u in edge_sets[ei] and v in edge_sets[ei] and (wc is None or wc not in edge_sets[ei])]
+            conds.append(z3.Or(att_e) if att_e else z3.BoolVal(False))
+        F_post = {c: (z3.BoolVal(False) if c in chg else F_v[c]) for c in range(ab.N)}
+        te, f2_1, le3_1 = set(), {}, {}
+        for idx, _, cs, _, _ in ab.edges:
+            es = edge_sets[idx]
+            if (wc is not None and wc in es) or any(pid in add_s for pid in ab.edge_cover_pairs[idx]):
+                te.add(idx)
+                f2_1[idx] = le3_1[idx] = z3.BoolVal(False)
+            elif not (es & chg):
+                f2_1[idx], le3_1[idx] = er2[idx], le3[idx]
+            else:
+                te.add(idx)
+                fl1 = [(F_post[c], 1) for c in cs if not z3.is_false(F_post[c])]
+                if len(fl1) < 2:
+                    conds.append(z3.Not(lv[idx]))
+                    f2_1[idx] = le3_1[idx] = z3.BoolVal(False)
+                else:
+                    conds.append(z3.Implies(lv[idx], z3.PbGe(fl1, 2)))
+                    b2, b3 = z3.Bool(f"p2_{tag}_{idx}"), z3.Bool(f"ple3_{tag}_{idx}")
+                    s.add(b2 == z3.And(lv[idx], z3.PbEq(fl1, 2)))
+                    s.add(b3 == z3.And(lv[idx], z3.PbLe(fl1, 3)))
+                    f2_1[idx], le3_1[idx] = b2, b3
+        for i1, i2, c_sh, bps in inter_pairs:
+            if (i1 in te or i2 in te or c_sh in chg) and not (add_s & set(bps)):
+                if not (z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2]) or z3.is_false(F_post[c_sh])):
+                    conds.append(z3.Not(z3.And(f2_1[i1], f2_1[i2], F_post[c_sh])))
+        for ia, ib, sh_v, bps in gen_v7_split1:
+            if (ia in te or ib in te or (set(sh_v) & chg)) and not (add_s & set(bps)):
+                if not (z3.is_false(le3_1[ia]) or z3.is_false(le3_1[ib])):
+                    shf = [(F_post[c], 1) for c in sh_v if not z3.is_false(F_post[c])]
+                    if shf:
+                        conds.append(z3.Not(z3.And(le3_1[ia], le3_1[ib], z3.PbEq(shf, 1))))
+        for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
+            if ia in te or ib in te or ic in te or (set(dab + dbc + dac) & chg):
+                if not any(z3.is_false(le3_1[x]) for x in (ia, ib, ic)):
+                    o1 = [F_post[c] for c in dab if not z3.is_false(F_post[c])]
+                    o2 = [F_post[c] for c in dbc if not z3.is_false(F_post[c])]
+                    o3 = [F_post[c] for c in dac if not z3.is_false(F_post[c])]
+                    if o1 and o2 and o3:
+                        conds.append(z3.Not(z3.And(le3_1[ia], le3_1[ib], le3_1[ic], z3.Or(o1), z3.Or(o2), z3.Or(o3))))
+        for ia, ib, c_sh, e0, dab, bps in gen_ladders:
+            if (ia in te or ib in te or e0 in te or c_sh in chg or (set(dab) & chg)) and not (add_s & set(bps)):
+                if not any(z3.is_false(x) for x in (le3_1[ia], le3_1[ib], f2_1[e0], F_post[c_sh])):
+                    od = [F_post[c] for c in dab if not z3.is_false(F_post[c])]
+                    if od:
+                        conds.append(z3.Not(z3.And(le3_1[ia], le3_1[ib], z3.Or(od), F_post[c_sh], f2_1[e0])))
+        for ea, eb, ed, v_sh, e0 in tri4s:
+            if ea in te or eb in te or ed in te or e0 in te or v_sh in chg:
+                cab = next(iter(edge_sets[ea] & edge_sets[eb]))
+                cad = next(iter(edge_sets[ea] & edge_sets[ed]))
+                cbd = next(iter(edge_sets[eb] & edge_sets[ed]))
+                if not any(z3.is_false(x) for x in (le3_1[ea], le3_1[eb], le3_1[ed], f2_1[e0], F_post[cab], F_post[cad], F_post[cbd])):
+                    conds.append(z3.Not(z3.And(le3_1[ea], le3_1[eb], le3_1[ed], F_post[cab], F_post[cad], F_post[cbd], f2_1[e0])))
+        s.add(z3.Not(z3.And(conds)))
+
+    for idx_w, wc in enumerate(loc_cells + [None]):
+        block_pure_hj_tau(f"pre_{idx_w}", wc, ())
+    print(f"[Pure-HJ NonDeg bx={bx}] Preseeded {len(loc_cells)+1} pure-stone + vacuum templates in {time.time()-t0:.2f}s!", flush=True)
+
+    def solve_inner(B0: set[int], W0: set[int], R_in: int = R_edit):
+        B1 = B0 | {bp}
+        loc_c = [c for c in range(ab.N) if c != bp and c not in B1 and c not in W0 and abs(c // W - ab.cy) <= R_in]
+        R_pair = max(R_in, H0)
+        ed_p = [pid for pid, (u, v) in enumerate(ab.cand_pairs)
+                if u not in B1 and v not in B1 and u not in W0 and v not in W0
+                and abs(u // W - ab.cy) <= R_pair and abs(v // W - ab.cy) <= R_pair
+                and any(u in edge_sets[ei] and v in edge_sets[ei] and not (W0 & edge_sets[ei]) and bool(B1 & edge_sets[ei]) for ei in range(len(ab.edges)))]
+        ed_set = set(ed_p)
+        si = z3.Optimize()
+        wv = {c: z3.Bool(f"wi_{c}") for c in loc_c}
+        wf = z3.Bool("wi_vac")
+        si.add(z3.PbEq([(wv[c], 1) for c in loc_c] + [(wf, 1)], 1))
+        P1v = {}
+        for pid in ed_p:
+            u, v = ab.cand_pairs[pid]
+            pv = z3.Bool(f"p1_{pid}")
+            if u in wv:
+                si.add(z3.Implies(wv[u], z3.Not(pv)))
+            if v in wv:
+                si.add(z3.Implies(wv[v], z3.Not(pv)))
+            att_e = [z3.Not(z3.Or([wv[c] for c in ab.edges[ei][2] if c in wv])) if any(c in wv for c in ab.edges[ei][2]) else z3.BoolVal(True)
+                     for ei in range(len(ab.edges)) if u in edge_sets[ei] and v in edge_sets[ei] and not (W0 & edge_sets[ei]) and bool(B1 & edge_sets[ei])]
+            si.add(z3.Implies(pv, z3.Or(att_e)))
+            P1v[pid] = pv
+        F1v = {}
+        for c in range(ab.N):
+            if c in B1 or c in W0:
+                F1v[c] = z3.BoolVal(False)
+            else:
+                fc = z3.Bool(f"f1_{c}")
+                F1v[c] = fc
+                lits = [(fc, 1)] + ([(wv[c], 1)] if c in wv else []) + [(P1v[pid], 1) for pid in ab.cell_pairs[c] if pid in ed_set]
+                si.add(z3.PbEq(lits, 1))
+        f2_1, le3_1 = {}, {}
+        for idx, _, cs, _, _ in ab.edges:
+            if W0 & edge_sets[idx]:
+                f2_1[idx] = le3_1[idx] = z3.BoolVal(False)
+                continue
+            dl = [wv[c] for c in cs if c in wv] + [P1v[pid] for pid in ab.edge_cover_pairs[idx] if pid in ed_set]
+            lb = z3.Bool(f"ilv_{idx}")
+            si.add(lb == (z3.Not(z3.Or(dl)) if dl else z3.BoolVal(True)))
+            fl = [(F1v[c], 1) for c in cs if not z3.is_false(F1v[c])]
+            if len(fl) < 2:
+                si.add(z3.Not(lb))
+                f2_1[idx] = le3_1[idx] = z3.BoolVal(False)
+                continue
+            si.add(z3.Implies(lb, z3.PbGe(fl, 2)))
+            b2, b3 = z3.Bool(f"ib2_{idx}"), z3.Bool(f"ile3_{idx}")
+            si.add(b2 == z3.And(lb, z3.PbEq(fl, 2)))
+            si.add(b3 == z3.And(lb, z3.PbLe(fl, 3)))
+            f2_1[idx], le3_1[idx] = b2, b3
+        for i1, i2, c_sh, bps in inter_pairs:
+            if not (z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2]) or z3.is_false(F1v[c_sh])):
+                br = z3.Or([P1v[pid] for pid in bps if pid in ed_set]) if any(pid in ed_set for pid in bps) else z3.BoolVal(False)
+                si.add(z3.Implies(z3.And(f2_1[i1], f2_1[i2], F1v[c_sh]), br))
+        for ia, ib, sh_v, bps in gen_v7_split1:
+            if not (z3.is_false(le3_1[ia]) or z3.is_false(le3_1[ib])):
+                shf = [(F1v[c], 1) for c in sh_v if not z3.is_false(F1v[c])]
+                if shf:
+                    br = z3.Or([P1v[pid] for pid in bps if pid in ed_set]) if any(pid in ed_set for pid in bps) else z3.BoolVal(False)
+                    si.add(z3.Implies(z3.And(le3_1[ia], le3_1[ib], z3.PbEq(shf, 1)), br))
+        for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
+            if not any(z3.is_false(le3_1[x]) for x in (ia, ib, ic)):
+                si.add(z3.Not(z3.And(le3_1[ia], le3_1[ib], le3_1[ic], z3.Or([F1v[c] for c in dab]), z3.Or([F1v[c] for c in dbc]), z3.Or([F1v[c] for c in dac]))))
+        for ia, ib, c_sh, e0, dab, bps in gen_ladders:
+            if not any(z3.is_false(x) for x in (le3_1[ia], le3_1[ib], f2_1[e0], F1v[c_sh])):
+                br = z3.Or([P1v[pid] for pid in bps if pid in ed_set]) if any(pid in ed_set for pid in bps) else z3.BoolVal(False)
+                si.add(z3.Implies(z3.And(le3_1[ia], le3_1[ib], z3.Or([F1v[c] for c in dab]), F1v[c_sh], f2_1[e0]), br))
+        for ea, eb, ed, v_sh, e0 in tri4s:
+            cab = next(iter(edge_sets[ea] & edge_sets[eb]))
+            cad = next(iter(edge_sets[ea] & edge_sets[ed]))
+            cbd = next(iter(edge_sets[eb] & edge_sets[ed]))
+            if not any(z3.is_false(x) for x in (le3_1[ea], le3_1[eb], le3_1[ed], f2_1[e0], F1v[cab], F1v[cad], F1v[cbd])):
+                si.add(z3.Not(z3.And(le3_1[ea], le3_1[eb], le3_1[ed], F1v[cab], F1v[cad], F1v[cbd], f2_1[e0])))
+        if ed_p:
+            si.minimize(z3.Sum([z3.If(P1v[pid], 1, 0) for pid in ed_p]))
+        if si.check() != z3.sat:
+            return None
+        mi = si.model()
+        wc = next((c for c in loc_c if z3.is_true(mi.eval(wv[c], model_completion=True))), None)
+        A_tup = tuple(sorted(pid for pid in ed_p if z3.is_true(mi.eval(P1v[pid], model_completion=True))))
+        return wc, A_tup
+
+    tau_mp, vcf_cuts, pre_vcf_cuts, max_A = 0, 0, 0, 0
+    for it in range(1, max_iters + 1):
+        if s.check() == z3.unsat:
+            print(f"[PURE-HJ UNIVERSAL UNSAT!] bx={bx} tau_mp={tau_mp} (+{len(loc_cells)+1} pure), pre_vcf={pre_vcf_cuts}, post_vcf={vcf_cuts}, max_|A|={max_A} ({time.time()-t0:.2f}s)!", flush=True)
+            return
+        m = s.model()
+        B0 = {c for c in range(ab.N) if z3.is_true(m.eval(B_v[c], model_completion=True))}
+        W0 = {c for c in range(ab.N) if z3.is_true(m.eval(W_v[c], model_completion=True))}
+        p_core = _extract_pre_state_vcf_core_0q(ab, B0, W0, bp, max_depth=6)
+        if p_core is not None:
+            eu0 = set().union(*(edge_sets[ei] for ei in p_core))
+            bc0 = (B0 & eu0) - {bp}
+            for flip_x in (False, True):
+                for dy in range(-ab.H, ab.H + 1):
+                    ok_s, eu_s, bc_s = True, set(), set()
+                    for c in eu0:
+                        nx, ny = ((3 - (c % W)) if flip_x else (c % W)), (c // W) + dy
+                        if not (0 <= ny < ab.H):
+                            ok_s = False
+                            break
+                        eu_s.add(ny * W + nx)
+                    if not ok_s:
+                        continue
+                    for c in bc0:
+                        bc_s.add(((c // W) + dy) * W + ((3 - (c % W)) if flip_x else (c % W)))
+                    if bp in bc_s:
+                        continue
+                    w_max_s = {c for c in range(ab.N) if c not in eu_s and c != bp}
+                    if _pre_state_pure_vcf_0q(ab, bc_s, w_max_s, max_depth=6):
+                        s.add(z3.Or([z3.Not(B_v[c]) for c in bc_s] + [W_v[c] for c in (eu_s - bc_s)]))
+            pre_vcf_cuts += 1
+            continue
+        core = extract_pure_vcf_core(ab, B0, W0, bp, max_depth=6)
+        if core is not None:
+            eu = set().union(*(edge_sets[ei] for ei in core))
+            bc = (B0 & eu) - {bp}
+            s.add(z3.Or([z3.Not(B_v[c]) for c in bc] + [W_v[c] for c in (eu - bc)]))
+            vcf_cuts += 1
+            continue
+        res = solve_inner(B0, W0, R_edit)
+        if res is None:
+            rv = real_vcf_exists(ab, B0 | {bp}, W0, depth=8)
+            print(f"[PURE-HJ CE iter={it} ({time.time()-t0:.2f}s)] bx={bx} -> real_VCF8={rv}", flush=True)
+            return
+        wc, A_tup = res
+        tau_mp += 1
+        max_A = max(max_A, len(A_tup))
+        block_pure_hj_tau(f"mp_{tau_mp}", wc, A_tup)
+    print(f"[PURE-HJ SURVIVED {max_iters} ITERS ({time.time()-t0:.2f}s)!] bx={bx} tau_mp={tau_mp} (+{len(loc_cells)+1} pure), pre_vcf={pre_vcf_cuts}, post_vcf={vcf_cuts}, max_|A|={max_A}, 0 false deaths!", flush=True)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase", "exact-psi-crossover", "banked-reserve-2qbf", "banked-lazy-vcf-2qbf", "symmetric-carryin-2qbf", "symmetric-retirement-2qbf"], default="cegis-v4")
+    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase", "exact-psi-crossover", "banked-reserve-2qbf", "banked-lazy-vcf-2qbf", "symmetric-carryin-2qbf", "symmetric-retirement-2qbf", "theorem18-double-fork-collapse", "pure-hj-nondeg-2qbf"], default="cegis-v4")
     ap.add_argument("--H0", type=int, default=9)
     ap.add_argument("--R", type=int, default=6)
     ap.add_argument("--ext-rows", type=int, default=3)
@@ -2070,5 +2534,9 @@ if __name__ == "__main__":
             w2=args.w2, w3=args.w3, max_credit=args.max_credit, max_iters=args.max_iters,
             test_retirement=(args.mode == "symmetric-retirement-2qbf"),
         )
+    elif args.mode == "theorem18-double-fork-collapse":
+        run_pure_hj_and_theorem18_2qbf(H0=args.H0, R_edit=args.R, bx=args.bx, level=2, max_iters=args.max_iters)
+    elif args.mode == "pure-hj-nondeg-2qbf":
+        run_pure_hj_and_theorem18_2qbf(H0=args.H0, R_edit=args.R, bx=args.bx, level=3, max_iters=args.max_iters)
     else:
         run_cegis(args.H0, args.R, args.ext_rows, args.bx, args.max_iters)
