@@ -461,7 +461,7 @@ inline EvalScore eval_band_v4(
         }
         int wk_start = std::max(k_lo, e.ymax - 6);
         int wk_end = std::min(k_hi, e.ymin);
-        for (int k = wk_start; k <= wk_end; ++k) win_raw_es[k] += w_raw;
+        if (b_cnt >= 1) { for (int k = wk_start; k <= wk_end; ++k) win_raw_es[k] += w_raw; }
 
         if (rem_raw <= 1) res.lethal_raw1 += (2 - rem_raw);
         else if (eff_rem <= 1) res.eff1_cnt += (2 - eff_rem);
@@ -521,6 +521,14 @@ inline EvalScore eval_band_v4(
                 if (ys[b] - ys[a] <= 5) {
                     res.v7_double_cnt++;
                     u128 shared_free = crits[ca].free_mask & crits[cb].free_mask;
+                    uint64_t v_common = crits[ca].rmask & crits[cb].rmask;
+                    if (LocalVCF::popc128(shared_free) == 1 && ((crits[ca].rval ^ crits[cb].rval) & v_common) == 0) {
+                        res.v7_ladder2_cnt++;
+                        if (conflict_out && *n_conflict_out == 0) {
+                            add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                            add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                        }
+                    }
                     if (shared_free != 0 && crits[ca].free_mask != crits[cb].free_mask) {
                         for (int i = 0; i < nc; ++i) {
                             if (crits[i].kind != 3 && crits[i].eff_rem == 2 && (crits[i].free_mask & shared_free) != 0) {
@@ -537,11 +545,15 @@ inline EvalScore eval_band_v4(
                 for (int c = b + 1; c < ny; ++c) {
                     if (ys[c] - ys[a] <= 6) {
                         int cc = v7_edge_at[x][ys[c]];
-                        res.v7_barrel_cnt++;
+                        if (crits[ca].free_mask != crits[cb].free_mask &&
+                            crits[cb].free_mask != crits[cc].free_mask &&
+                            crits[ca].free_mask != crits[cc].free_mask) {
+                            res.v7_barrel_cnt++;
                         if (conflict_out && *n_conflict_out == 0) {
                             add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
                             add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
                             add_cover_cands(crits[cc].free_mask, conflict_out, *n_conflict_out, 12);
+                        }
                         }
                     }
                 }
@@ -1179,6 +1191,22 @@ int main(int argc, char** argv) {
                 if (!white_respond_det_v4(S24, st24_c, b, 6)) { ok24_c = false; break; }
             }
             printf("[Regression 10: 19-move 4x24(buf=4) 1-Quiet-VCT] defeated?: %s\n", ok24_c ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
+            State st24_d; bool ok24_d = true;
+            const int r11[][2] = {{0,12},{2,8},{2,4},{2,16},{0,19},{3,19},{3,5},{2,19},{1,6},{2,11},{3,7},{3,8},{3,6},{3,9},{3,17},{1,9},{1,16},{2,15},{1,14},{2,13},{3,12},{0,9},{1,10}};
+            for (int i = 0; i < 23; ++i) {
+                int b = r11[i][1] * 4 + r11[i][0];
+                if (st24_d.cell[b] != 0) break;
+                if (!white_respond_det_v4(S24, st24_d, b, 6)) { ok24_d = false; break; }
+            }
+            printf("[Regression 11: 23-move 4x24(buf=4) EmptyWin-Pinch] defeated?: %s\n", ok24_d ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
+            Strip S12b(12); State st12_b; bool ok12_b = true;
+            const int r12[][2] = {{1,2},{1,5},{0,7},{2,10},{0,0},{1,6},{2,5},{1,7},{2,7},{2,9},{1,9},{0,9},{0,5},{3,6},{0,3},{0,6},{0,8},{3,11}};
+            for (int i = 0; i < 18; ++i) {
+                int b = r12[i][1] * 4 + r12[i][0];
+                if (st12_b.cell[b] != 0) break;
+                if (!white_respond_det_v4(S12b, st12_b, b, 6)) { ok12_b = false; break; }
+            }
+            printf("[Regression 12: 18-move 4x12(buf=0) Centrality-Guard] defeated?: %s\n", ok12_b ? "YES (100% BLOCKED)" : "NO (STILL CRACKED)");
         }
         fflush(stdout);
     }

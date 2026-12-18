@@ -884,16 +884,393 @@ def run_double_fork_horizon_phase(H0: int = 8, R_edit: int = 6, ext_rows: int = 
                 )
 
 
+def solve_exact_inner_z3(
+    ab: AdversarialBoxGeometry,
+    bp: int,
+    B0: set[int],
+    W0: set[int],
+    P0: set[int],
+    ext0: set[int],
+    R_inner: int,
+    w2: int,
+    w3: int,
+    C_psi: int,
+    win_edge_ids,
+    inter_pairs,
+    coupled_wide,
+    gen_v7_split1,
+    gen_v7_barrels,
+    gen_ladders,
+    tri4s,
+):
+    """Exact Z3 inner oracle over ALL legal (w_c, P_1) within |y - cy| <= R_inner (arbitrary multi-pair Hales-Jewett packings |A|, |D|)."""
+    B1 = B0 | {bp}
+    local_cells = [
+        c for c in range(ab.N)
+        if c != bp and c not in B1 and c not in W0 and c not in ext0 and abs(c // W - ab.cy) <= R_inner
+    ]
+    editable_pairs = {
+        pid
+        for pid, (u, v) in enumerate(ab.cand_pairs)
+        if u != bp and v != bp and u not in ext0 and v not in ext0
+        and abs(u // W - ab.cy) <= R_inner and abs(v // W - ab.cy) <= R_inner
+    }
+
+    si = z3.SolverFor("QF_FD")
+    w_vars = {c: z3.Bool(f"wi_{c}") for c in local_cells}
+    w_far = z3.Bool("wi_far")
+    si.add(z3.PbEq([(w_vars[c], 1) for c in local_cells] + [(w_far, 1)], 1))
+
+    P1_v = {}
+    for pid, (u, v) in enumerate(ab.cand_pairs):
+        if u in B1 or v in B1 or u in W0 or v in W0 or u in ext0 or v in ext0:
+            P1_v[pid] = z3.BoolVal(False)
+        elif pid in editable_pairs:
+            pv = z3.Bool(f"p1_{pid}")
+            if u in w_vars:
+                si.add(z3.Implies(w_vars[u], z3.Not(pv)))
+            if v in w_vars:
+                si.add(z3.Implies(w_vars[v], z3.Not(pv)))
+            P1_v[pid] = pv
+        else:
+            if pid not in P0:
+                P1_v[pid] = z3.BoolVal(False)
+            else:
+                kill_by_w = [w_vars[x] for x in (u, v) if x in w_vars]
+                P1_v[pid] = z3.Not(z3.Or(kill_by_w)) if kill_by_w else z3.BoolVal(True)
+
+    F1_v = {}
+    for c in range(ab.N):
+        if c in B1 or c in W0 or c in ext0:
+            F1_v[c] = z3.BoolVal(False)
+        else:
+            f_c = z3.Bool(f"f1_{c}")
+            F1_v[c] = f_c
+            lits = [(f_c, 1)]
+            if c in w_vars:
+                lits.append((w_vars[c], 1))
+            for pid in ab.cell_pairs[c]:
+                if not z3.is_false(P1_v[pid]):
+                    lits.append((P1_v[pid], 1))
+            si.add(z3.PbEq(lits, 1))
+
+    lv1, f2_1, f3_1, le3_1 = {}, {}, {}, {}
+    for idx, _, cs, _, _ in ab.edges:
+        if any(c in W0 for c in cs):
+            lv1[idx] = f2_1[idx] = f3_1[idx] = le3_1[idx] = z3.BoolVal(False)
+            continue
+        dead_l = [w_vars[c] for c in cs if c in w_vars] + [
+            P1_v[pid] for pid in ab.edge_cover_pairs[idx] if not z3.is_false(P1_v[pid])
+        ]
+        l_b = z3.Bool(f"ilv_{idx}")
+        si.add(l_b == (z3.Not(z3.Or(dead_l)) if dead_l else z3.BoolVal(True)))
+        fl = [(F1_v[c], 1) for c in cs if not z3.is_false(F1_v[c])]
+        if len(fl) < 2:
+            si.add(z3.Not(l_b))
+            lv1[idx] = l_b
+            f2_1[idx] = f3_1[idx] = le3_1[idx] = z3.BoolVal(False)
+            continue
+        si.add(z3.Implies(l_b, z3.PbGe(fl, 2)))
+        b2 = z3.Bool(f"if2_{idx}")
+        b3 = z3.Bool(f"if3_{idx}")
+        si.add(b2 == z3.And(l_b, z3.PbEq(fl, 2)))
+        si.add(b3 == z3.And(l_b, z3.PbEq(fl, 3)))
+        lv1[idx], f2_1[idx], f3_1[idx], le3_1[idx] = l_b, b2, b3, z3.Or(b2, b3)
+
+    for i1, i2, sh, bps in inter_pairs:
+        if z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2]):
+            continue
+        sh_f = [(F1_v[c], 1) for c in sh if not z3.is_false(F1_v[c])]
+        if sh_f:
+            br = z3.Or([P1_v[pid] for pid in bps if not z3.is_false(P1_v[pid])]) if bps else z3.BoolVal(False)
+            si.add(z3.Implies(z3.And(f2_1[i1], f2_1[i2], z3.PbEq(sh_f, 1)), br))
+
+    for i1, i2, bps in coupled_wide:
+        if not (z3.is_false(f2_1[i1]) or z3.is_false(f2_1[i2])):
+            br = z3.Or([P1_v[pid] for pid in bps if not z3.is_false(P1_v[pid])]) if bps else z3.BoolVal(False)
+            si.add(z3.Implies(z3.And(f2_1[i1], f2_1[i2]), br))
+
+    for ia, ib, sh_v, bps in gen_v7_split1:
+        if not (z3.is_false(le3_1[ia]) or z3.is_false(le3_1[ib])):
+            sh_f = [(F1_v[c], 1) for c in sh_v if not z3.is_false(F1_v[c])]
+            if sh_f:
+                br = z3.Or([P1_v[pid] for pid in bps if not z3.is_false(P1_v[pid])]) if bps else z3.BoolVal(False)
+                si.add(z3.Implies(z3.And(le3_1[ia], le3_1[ib], z3.PbEq(sh_f, 1)), br))
+
+    for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
+        si.add(z3.Not(z3.And(le3_1[ia], le3_1[ib], le3_1[ic], z3.Or([F1_v[c] for c in dab]), z3.Or([F1_v[c] for c in dbc]), z3.Or([F1_v[c] for c in dac]))))
+    for ia, ib, c_sh, e0 in gen_ladders:
+        si.add(z3.Not(z3.And(le3_1[ia], le3_1[ib], F1_v[c_sh], f2_1[e0])))
+    for ea, eb, ed, v_sh, e0 in tri4s:
+        si.add(z3.Not(z3.And(le3_1[ea], le3_1[eb], le3_1[ed], F1_v[v_sh], f2_1[e0])))
+
+    if C_psi < 999:
+        for eids in win_edge_ids:
+            terms = (
+                [(f2_1[eid], w2) for eid in eids if w2 > 0 and not z3.is_false(f2_1[eid])]
+                + [(f3_1[eid], w3) for eid in eids if w3 > 0 and not z3.is_false(f3_1[eid])]
+            )
+            if terms:
+                si.add(z3.PbLe(terms, C_psi))
+
+    if si.check() != z3.sat:
+        return None
+    mi = si.model()
+    wc_chosen = next((c for c in local_cells if z3.is_true(mi.eval(w_vars[c], model_completion=True))), None)
+    P1_set = {pid for pid in range(len(ab.cand_pairs)) if z3.is_true(mi.eval(P1_v[pid], model_completion=True))}
+    P0_after_w = {pid for pid in P0 if wc_chosen is None or wc_chosen not in ab.cand_pairs[pid]}
+    return (wc_chosen, tuple(sorted(P1_set - P0_after_w)), tuple(sorted(P0_after_w - P1_set)))
+
+
+def run_exact_psi_crossover(
+    H0: int = 8,
+    R_edit: int = 6,
+    ext_rows: int = 2,
+    bx: int = 0,
+    w2: int = 3,
+    w3: int = 1,
+    C_psi: int = 4,
+    allow_p: bool = False,
+    max_iters: int = 60,
+) -> None:
+    """Exact 2-QBF CEGIS with unrestricted Z3 multi-pair Hales-Jewett inner packing oracle (R_edit and R_inf)."""
+    ab = AdversarialBoxGeometry(H0=H0, R=R_edit)
+    ab.ext_cells = [c for c in range(ab.N) if (c // W) < ext_rows or (c // W) >= ab.H - ext_rows]
+    ab.ext_set = set(ab.ext_cells)
+    bp = ab.cy * W + bx
+    cell_edges = [[] for _ in range(ab.N)]
+    edge_sets = [set(cs) for _, _, cs, _, _ in ab.edges]
+    for idx, _, cs, _, _ in ab.edges:
+        for c in cs:
+            cell_edges[c].append(idx)
+    win_edge_ids = [[e[0] for e in win["edges"]] for win in ab.windows]
+    v7_xy = {(cs[0] % W, ymin): (idx, cs) for idx, kind, cs, ymin, _ in ab.edges if kind == "V7"}
+
+    gen_v7_split1, gen_v7_barrels, gen_ladders = [], [], []
+    for x in range(W):
+        ys_x = sorted(y for (vx, y) in v7_xy if vx == x)
+        for ya in ys_x:
+            for yb in ys_x:
+                if 1 <= yb - ya <= 5:
+                    ia, csa = v7_xy[(x, ya)]
+                    ib, csb = v7_xy[(x, yb)]
+                    sh_v = tuple(sorted(set(csa) & set(csb)))
+                    d1, d2 = set(csa) - set(csb), set(csb) - set(csa)
+                    bps = [
+                        pid for pid, (u, v) in enumerate(ab.cand_pairs)
+                        if (u in d1 and v in d2) or (v in d1 and u in d2)
+                    ]
+                    gen_v7_split1.append((ia, ib, sh_v, bps))
+                    for c_sh in sh_v:
+                        for e0 in cell_edges[c_sh]:
+                            if e0 not in (ia, ib) and ab.edges[e0][1] != "V7":
+                                gen_ladders.append((ia, ib, c_sh, e0))
+                for yc in ys_x:
+                    if ya < yb < yc and yc - ya <= 6:
+                        gen_v7_barrels.append((
+                            v7_xy[(x, ya)][0], v7_xy[(x, yb)][0], v7_xy[(x, yc)][0],
+                            tuple(sorted(set(v7_xy[(x, ya)][1]) ^ set(v7_xy[(x, yb)][1]))),
+                            tuple(sorted(set(v7_xy[(x, yb)][1]) ^ set(v7_xy[(x, yc)][1]))),
+                            tuple(sorted(set(v7_xy[(x, ya)][1]) ^ set(v7_xy[(x, yc)][1]))),
+                        ))
+    tri4s = [
+        (ea, eb, ed, v_sh, e0)
+        for ea, eb, ed, cab, cad, cbd in ab.triangles_4e
+        for v_sh in (cab, cad, cbd)
+        for e0 in cell_edges[v_sh]
+        if e0 not in (ea, eb, ed)
+    ]
+    inter_pairs, coupled_wide = [], []
+    for i, e1 in enumerate(ab.edges):
+        for e2 in ab.edges[i + 1 :]:
+            sh = tuple(sorted(edge_sets[e1[0]] & edge_sets[e2[0]]))
+            d1, d2 = edge_sets[e1[0]] - edge_sets[e2[0]], edge_sets[e2[0]] - edge_sets[e1[0]]
+            bps = [pid for pid, (u, v) in enumerate(ab.cand_pairs) if (u in d1 and v in d2) or (v in d1 and u in d2)]
+            if sh:
+                inter_pairs.append((e1[0], e2[0], sh, bps))
+            if max(e1[3], e2[3]) <= min(e1[4], e2[4]) + 9:
+                coupled_wide.append((e1[0], e2[0], bps))
+
+    t0 = time.time()
+    s_ex = z3.SolverFor("QF_FD")
+    B_v = [z3.Bool(f"B_{c}") for c in range(ab.N)]
+    W_v = [z3.Bool(f"W_{c}") for c in range(ab.N)]
+    F_v = [z3.Bool(f"F_{c}") for c in range(ab.N)]
+    P_v = [z3.Bool(f"P_{pid}") if allow_p else z3.BoolVal(False) for pid in range(len(ab.cand_pairs))]
+    ext_v = {c: (z3.Bool(f"ext_{c}") if allow_p else z3.BoolVal(False)) for c in ab.ext_cells}
+    for c in range(ab.N):
+        lits = [(B_v[c], 1), (W_v[c], 1), (F_v[c], 1)]
+        if allow_p:
+            lits += [(P_v[pid], 1) for pid in ab.cell_pairs[c]]
+            if c in ab.ext_set:
+                lits.append((ext_v[c], 1))
+        s_ex.add(z3.PbEq(lits, 1))
+    s_ex.add(F_v[bp])
+
+    lv = [z3.Bool(f"lv_{i}") for i in range(len(ab.edges))]
+    f2 = [z3.Bool(f"f2_{i}") for i in range(len(ab.edges))]
+    f3 = [z3.Bool(f"f3_{i}") for i in range(len(ab.edges))]
+    le3 = [z3.Bool(f"le3_{i}") for i in range(len(ab.edges))]
+    for idx, _, cs, _, _ in ab.edges:
+        dead_lits = [W_v[c] for c in cs] + ([P_v[pid] for pid in ab.edge_cover_pairs[idx]] if allow_p else [])
+        s_ex.add(lv[idx] == z3.Not(z3.Or(dead_lits)))
+        fl = [(F_v[c], 1) for c in cs]
+        s_ex.add(z3.Implies(lv[idx], z3.PbGe(fl, 2)))
+        s_ex.add(f2[idx] == z3.And(lv[idx], z3.PbEq(fl, 2)))
+        s_ex.add(f3[idx] == z3.And(lv[idx], z3.PbEq(fl, 3)))
+        s_ex.add(le3[idx] == z3.Or(f2[idx], f3[idx]))
+    for i1, i2, sh, bps in inter_pairs:
+        br = z3.Or([P_v[pid] for pid in bps]) if (allow_p and bps) else z3.BoolVal(False)
+        s_ex.add(z3.Implies(z3.And(f2[i1], f2[i2], z3.PbEq([(F_v[c], 1) for c in sh], 1)), br))
+    for i1, i2, bps in coupled_wide:
+        br = z3.Or([P_v[pid] for pid in bps]) if (allow_p and bps) else z3.BoolVal(False)
+        s_ex.add(z3.Implies(z3.And(f2[i1], f2[i2]), br))
+    for ia, ib, sh_v, bps in gen_v7_split1:
+        br = z3.Or([P_v[pid] for pid in bps]) if (allow_p and bps) else z3.BoolVal(False)
+        s_ex.add(z3.Implies(z3.And(le3[ia], le3[ib], z3.PbEq([(F_v[c], 1) for c in sh_v], 1)), br))
+    for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
+        s_ex.add(z3.Not(z3.And(le3[ia], le3[ib], le3[ic], z3.Or([F_v[c] for c in dab]), z3.Or([F_v[c] for c in dbc]), z3.Or([F_v[c] for c in dac]))))
+    for ia, ib, c_sh, e0 in gen_ladders:
+        s_ex.add(z3.Not(z3.And(le3[ia], le3[ib], F_v[c_sh], f2[e0])))
+    for ea, eb, ed, v_sh, e0 in tri4s:
+        s_ex.add(z3.Not(z3.And(le3[ea], le3[eb], le3[ed], F_v[v_sh], f2[e0])))
+    for eids in win_edge_ids:
+        s_ex.add(z3.PbLe([(f2[e], w2) for e in eids] + [(f3[e], w3) for e in eids], C_psi))
+
+    local_cells = [c for c in range(ab.N) if c != bp and abs(c // W - ab.cy) <= R_edit and c not in ab.ext_set]
+
+    def block_tau(tag_id: str, wc, A_tup, D_tup) -> None:
+        conds = []
+        if wc is not None:
+            conds += [z3.Not(B_v[wc]), z3.Not(W_v[wc])]
+            if wc in ab.ext_set:
+                conds.append(z3.Not(ext_v[wc]))
+        for d in D_tup:
+            conds.append(P_v[d])
+        w_tp = set(ab.cell_pairs[wc]) if (allow_p and wc is not None) else set()
+        del_s = set(D_tup) | w_tp
+        add_s = set(A_tup)
+        add_c = {x for pid in add_s for x in ab.cand_pairs[pid]}
+
+        def p_al(pid: int):
+            if pid in add_s:
+                return z3.BoolVal(True)
+            if not allow_p or pid in del_s:
+                return z3.BoolVal(False)
+            return P_v[pid]
+
+        F_mid = {}
+        for c in range(ab.N):
+            if c == bp or c == wc:
+                F_mid[c] = z3.BoolVal(False)
+            elif not allow_p:
+                F_mid[c] = F_v[c]
+            else:
+                fls = [P_v[pid] for pid in ab.cell_pairs[c] if pid in del_s]
+                F_mid[c] = z3.Or([F_v[c]] + fls) if fls else F_v[c]
+        for pid in add_s:
+            u, v = ab.cand_pairs[pid]
+            conds += [F_mid[u], F_mid[v]]
+        F_post = {c: (z3.BoolVal(False) if c in add_c else F_mid[c]) for c in range(ab.N)}
+        chg = {bp} | ({wc} if wc is not None else set()) | add_c | {x for pid in del_s for x in ab.cand_pairs[pid]}
+        f2_1, f3_1, le3_1 = {}, {}, {}
+        for idx, _, cs, _, _ in ab.edges:
+            if wc is not None and wc in cs:
+                f2_1[idx] = f3_1[idx] = le3_1[idx] = z3.BoolVal(False)
+            elif not any(c in chg for c in cs):
+                f2_1[idx], f3_1[idx], le3_1[idx] = f2[idx], f3[idx], le3[idx]
+            else:
+                dl = [W_v[c] for c in cs] + [p_al(pid) for pid in ab.edge_cover_pairs[idx]]
+                lb = z3.Bool(f"lv1_{tag_id}_{idx}")
+                s_ex.add(lb == z3.Not(z3.Or(dl)))
+                fl1 = [(F_post[c], 1) for c in cs]
+                conds.append(z3.Implies(lb, z3.PbGe(fl1, 2)))
+                b2, b3 = z3.Bool(f"f21_{tag_id}_{idx}"), z3.Bool(f"f31_{tag_id}_{idx}")
+                s_ex.add(b2 == z3.And(lb, z3.PbEq(fl1, 2)))
+                s_ex.add(b3 == z3.And(lb, z3.PbEq(fl1, 3)))
+                f2_1[idx], f3_1[idx], le3_1[idx] = b2, b3, z3.Or(b2, b3)
+        te = {idx for idx, _, cs, _, _ in ab.edges if any(c in chg for c in cs)}
+        for i1, i2, sh, bps in inter_pairs:
+            if i1 in te or i2 in te or any(pid in add_s or pid in del_s for pid in bps):
+                if wc is not None and (wc in edge_sets[i1] or wc in edge_sets[i2]):
+                    continue
+                br = z3.Or([p_al(pid) for pid in bps]) if bps else z3.BoolVal(False)
+                conds.append(z3.Implies(z3.And(f2_1[i1], f2_1[i2], z3.PbEq([(F_post[c], 1) for c in sh], 1)), br))
+        for i1, i2, bps in coupled_wide:
+            if i1 in te or i2 in te or any(pid in add_s or pid in del_s for pid in bps):
+                if wc is not None and (wc in edge_sets[i1] or wc in edge_sets[i2]):
+                    continue
+                br = z3.Or([p_al(pid) for pid in bps]) if bps else z3.BoolVal(False)
+                conds.append(z3.Implies(z3.And(f2_1[i1], f2_1[i2]), br))
+        for ia, ib, sh_v, bps in gen_v7_split1:
+            if ia in te or ib in te or any(pid in add_s or pid in del_s for pid in bps):
+                if wc is not None and (wc in edge_sets[ia] or wc in edge_sets[ib]):
+                    continue
+                br = z3.Or([p_al(pid) for pid in bps]) if bps else z3.BoolVal(False)
+                conds.append(z3.Implies(z3.And(le3_1[ia], le3_1[ib], z3.PbEq([(F_post[c], 1) for c in sh_v], 1)), br))
+        for ia, ib, ic, dab, dbc, dac in gen_v7_barrels:
+            if ia in te or ib in te or ic in te:
+                conds.append(z3.Not(z3.And(le3_1[ia], le3_1[ib], le3_1[ic], z3.Or([F_post[c] for c in dab]), z3.Or([F_post[c] for c in dbc]), z3.Or([F_post[c] for c in dac]))))
+        for ia, ib, c_sh, e0 in gen_ladders:
+            if ia in te or ib in te or e0 in te or c_sh in chg:
+                conds.append(z3.Not(z3.And(le3_1[ia], le3_1[ib], F_post[c_sh], f2_1[e0])))
+        for ea, eb, ed, v_sh, e0 in tri4s:
+            if ea in te or eb in te or ed in te or e0 in te or v_sh in chg:
+                conds.append(z3.Not(z3.And(le3_1[ea], le3_1[eb], le3_1[ed], F_post[v_sh], f2_1[e0])))
+        for eids in win_edge_ids:
+            if any(e in te for e in eids):
+                conds.append(z3.PbLe([(f2_1[e], w2) for e in eids] + [(f3_1[e], w3) for e in eids], C_psi))
+        s_ex.add(z3.Not(z3.And(conds)))
+
+    for idx_w, wc in enumerate(local_cells + [None]):
+        block_tau(f"pre_{idx_w}", wc, (), ())
+
+    max_A_seen = 0
+    for it in range(1, max_iters + 1):
+        if s_ex.check() == z3.unsat:
+            print(f"[EXACT 2-QBF UNIVERSAL UNSAT!] Psi_({w2},{w3})<={C_psi} pairs={allow_p} bx={bx} in {it-1} iters ({time.time()-t0:.2f}s)! max_|A|={max_A_seen}", flush=True)
+            return
+        m = s_ex.model()
+        B0 = {c for c in range(ab.N) if z3.is_true(m.eval(B_v[c], model_completion=True))}
+        W0 = {c for c in range(ab.N) if z3.is_true(m.eval(W_v[c], model_completion=True))}
+        P0 = {pid for pid in range(len(ab.cand_pairs)) if allow_p and z3.is_true(m.eval(P_v[pid], model_completion=True))}
+        ext0 = {c for c in ab.ext_cells if allow_p and z3.is_true(m.eval(ext_v[c], model_completion=True))}
+        tau = solve_exact_inner_z3(ab, bp, B0, W0, P0, ext0, R_edit, w2, w3, C_psi, win_edge_ids, inter_pairs, coupled_wide, gen_v7_split1, gen_v7_barrels, gen_ladders, tri4s)
+        if tau is None:
+            tau_inf = solve_exact_inner_z3(ab, bp, B0, W0, P0, ext0, 99, w2, w3, C_psi, win_edge_ids, inter_pairs, coupled_wide, gen_v7_split1, gen_v7_barrels, gen_ladders, tri4s)
+            vcf = real_vcf_exists(ab, B0 | {bp}, W0, depth=6)
+            print(
+                f"[EXACT 2-QBF CE at iter {it} ({time.time()-t0:.2f}s)] Psi_({w2},{w3})<={C_psi} pairs={allow_p} bx={bx} "
+                f"-> real_VCF={vcf}, R_inf_solves={tau_inf is not None}, max_|A|={max_A_seen}",
+                flush=True,
+            )
+            return
+        if len(tau[1]) > max_A_seen:
+            max_A_seen = len(tau[1])
+            print(f"  [iter {it}] Multi-pair Hales-Jewett packing used! |A|={len(tau[1])}, |D|={len(tau[2])} ({time.time()-t0:.2f}s)", flush=True)
+        block_tau(f"it_{it}", *tau)
+    print(f"[BUDGET_REACHED ({time.time()-t0:.2f}s)] Psi_({w2},{w3})<={C_psi} pairs={allow_p} bx={bx} max_|A|={max_A_seen}", flush=True)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase"], default="cegis-v4")
+    ap.add_argument("--mode", choices=["cegis-v4", "double-fork-phase", "exact-psi-crossover"], default="cegis-v4")
     ap.add_argument("--H0", type=int, default=9)
     ap.add_argument("--R", type=int, default=6)
     ap.add_argument("--ext-rows", type=int, default=3)
     ap.add_argument("--bx", type=int, default=0)
+    ap.add_argument("--w2", type=int, default=3)
+    ap.add_argument("--w3", type=int, default=1)
+    ap.add_argument("--c-psi", type=int, default=4)
+    ap.add_argument("--allow-pairs", action="store_true")
     ap.add_argument("--max-iters", type=int, default=400)
     args = ap.parse_args()
     if args.mode == "double-fork-phase":
         run_double_fork_horizon_phase(H0=args.H0, R_edit=args.R, ext_rows=args.ext_rows)
+    elif args.mode == "exact-psi-crossover":
+        run_exact_psi_crossover(
+            H0=args.H0, R_edit=args.R, ext_rows=args.ext_rows, bx=args.bx,
+            w2=args.w2, w3=args.w3, C_psi=args.c_psi, allow_p=args.allow_pairs, max_iters=args.max_iters,
+        )
     else:
         run_cegis(args.H0, args.R, args.ext_rows, args.bx, args.max_iters)

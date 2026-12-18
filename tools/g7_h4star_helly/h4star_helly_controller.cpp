@@ -470,7 +470,7 @@ inline EvalScore eval_band_v4(
         }
         int wk_start = std::max(k_lo, e.ymax - 6);
         int wk_end = std::min(k_hi, e.ymin);
-        for (int k = wk_start; k <= wk_end; ++k) win_raw_es[k] += w_raw;
+        if (b_cnt >= 1) { for (int k = wk_start; k <= wk_end; ++k) win_raw_es[k] += w_raw; }
 
         if (rem_raw <= 1) res.lethal_raw1 += (2 - rem_raw);
         else if (eff_rem <= 1) res.eff1_cnt += (2 - eff_rem);
@@ -530,6 +530,14 @@ inline EvalScore eval_band_v4(
                 if (ys[b] - ys[a] <= 5) {
                     res.v7_double_cnt++;
                     u128 shared_free = crits[ca].free_mask & crits[cb].free_mask;
+                    uint64_t v_common = crits[ca].rmask & crits[cb].rmask;
+                    if (LocalVCF::popc128(shared_free) == 1 && ((crits[ca].rval ^ crits[cb].rval) & v_common) == 0) {
+                        res.v7_ladder2_cnt++;
+                        if (conflict_out && *n_conflict_out == 0) {
+                            add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                            add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                        }
+                    }
                     if (shared_free != 0 && crits[ca].free_mask != crits[cb].free_mask) {
                         for (int i = 0; i < nc; ++i) {
                             if (crits[i].kind != 3 && crits[i].eff_rem == 2 && (crits[i].free_mask & shared_free) != 0) {
@@ -546,11 +554,15 @@ inline EvalScore eval_band_v4(
                 for (int c = b + 1; c < ny; ++c) {
                     if (ys[c] - ys[a] <= 6) {
                         int cc = v7_edge_at[x][ys[c]];
-                        res.v7_barrel_cnt++;
+                        if (crits[ca].free_mask != crits[cb].free_mask &&
+                            crits[cb].free_mask != crits[cc].free_mask &&
+                            crits[ca].free_mask != crits[cc].free_mask) {
+                            res.v7_barrel_cnt++;
                         if (conflict_out && *n_conflict_out == 0) {
                             add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
                             add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
                             add_cover_cands(crits[cc].free_mask, conflict_out, *n_conflict_out, 12);
+                        }
                         }
                     }
                 }
