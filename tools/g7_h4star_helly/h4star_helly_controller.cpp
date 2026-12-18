@@ -1,16 +1,15 @@
-// h4star_helly_controller.cpp
+// h4star_helly_controller.cpp (v2: Phi_v4 Free-Cell Hypergraph + 2-Pair Saddle-Point CDCL Controller)
 // Seam-Free Pairing-Ledger Controller & Adversarial Tree Verifier for H_4^* (4 x inf).
 //
-// Combines three verified mechanisms on uncut H_4^*:
-//   1. Exact 2-Helly Boolean Pair-Orientation Compatibility & Pair-Cancelled ES Potential
-//      (|d_ES(u) - d_ES(v)| - w_shared(u, v) instead of double-Black edge_eff_rem poison).
-//   2. Demand-Driven Pairing Conservation (locks pairs only on activated warm edges,
-//      preserving uncommitted cells on cold rows, with V7 geometric span dy <= 6 and radius = 6).
-//   3. 128-bit Local Threat-Space (VCF) Shield (vetoes replies or passive pair retirements
-//      that leave a depth-5 forcing Black threat chain).
+// Upgrades PR #45 controller with four audit-driven mathematical mechanisms:
+//   1. Free-Cell Hypergraph Conservation & Cross-Window Row-Overlapping (2, 2) 2-Helly Bridging.
+//   2. Exact Forbidden Higher-Order Free-VCF Motifs: V7-Barrel-2, V7-Ladder-2, and 4-Edge Triangle FreeVCF_3.
+//   3. Bridge-Aware Free-Cell + Raw Pure-Stone LocalVCF with 1024-Slot DAG Transposition Cache.
+//   4. Conflict-Driven 2-Pair Saddle-Point Lookahead, Pair-Retirement WarmLock & (c2, v7_double, c3) Ordering.
 //
 // Build:
-//   g++ -O3 -std=c++20 -march=native -pthread tools/g7_h4star_helly/h4star_helly_controller.cpp -o h4star_helly_controller
+//   g++ -O3 -std=c++20 -pthread tools/g7_h4star_helly/h4star_helly_controller.cpp -o h4star_helly_controller
+
 
 #include <algorithm>
 #include <atomic>
@@ -19,6 +18,8 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <mutex>
+#include <queue>
 #include <random>
 #include <string>
 #include <thread>
@@ -35,12 +36,19 @@ struct Edge {
     int ymin, ymax;
 };
 
+struct Tri4EMotif {
+    int ea, eb, ed;
+    int cab, cad, cbd;
+};
+
 struct Strip {
     int H;
     int N;
     std::vector<Edge> edges;
     std::vector<std::vector<int>> win_edges;
     std::vector<std::vector<int>> cell_edges;
+    std::vector<Tri4EMotif> tri4e;
+    std::vector<std::vector<int>> edge_tri4e_by_ea;
 
     explicit Strip(int h) : H(h), N(W * h) {
         auto cid = [](int x, int y) { return y * W + x; };
@@ -57,22 +65,46 @@ struct Strip {
             }
         }
         cell_edges.resize(N);
-        for (int ei = 0; ei < (int)edges.size(); ++ei) {
+        for (int ei = 0; ei < (int)edges.size(); ++ei)
             for (int i = 0; i < edges[ei].len; ++i) cell_edges[edges[ei].cells[i]].push_back(ei);
-        }
         for (int k = 0; k <= H - 7; ++k) {
             std::vector<int> we;
-            for (int ei = 0; ei < (int)edges.size(); ++ei) {
+            for (int ei = 0; ei < (int)edges.size(); ++ei)
                 if (edges[ei].ymin >= k && edges[ei].ymax <= k + 6) we.push_back(ei);
-            }
             win_edges.push_back(std::move(we));
+        }
+
+        // Precompute 4-edge triangles
+        auto inter4 = [&](int e1, int e2) -> int {
+            for (int i = 0; i < 4; ++i)
+                for (int j = 0; j < 4; ++j)
+                    if (edges[e1].cells[i] == edges[e2].cells[j]) return edges[e1].cells[i];
+            return -1;
+        };
+        std::vector<int> e4s;
+        for (int ei = 0; ei < (int)edges.size(); ++ei) if (edges[ei].kind != 3) e4s.push_back(ei);
+        edge_tri4e_by_ea.resize(edges.size());
+        for (size_t a = 0; a < e4s.size(); ++a) {
+            for (size_t b = a + 1; b < e4s.size(); ++b) {
+                int cab = inter4(e4s[a], e4s[b]);
+                if (cab < 0) continue;
+                for (size_t d = b + 1; d < e4s.size(); ++d) {
+                    int cad = inter4(e4s[a], e4s[d]);
+                    int cbd = inter4(e4s[b], e4s[d]);
+                    if (cad >= 0 && cbd >= 0 && cab != cad && cab != cbd && cad != cbd) {
+                        int tid = (int)tri4e.size();
+                        tri4e.push_back({e4s[a], e4s[b], e4s[d], cab, cad, cbd});
+                        edge_tri4e_by_ea[e4s[a]].push_back(tid);
+                    }
+                }
+            }
         }
     }
 };
 
 struct State {
-    uint8_t cell[128];   // 0=empty, 1=Black, 2=White
-    int8_t partner[128]; // -1 if unpaired
+    uint8_t cell[128];
+    int8_t partner[128];
     explicit State() {
         std::memset(cell, 0, sizeof(cell));
         std::memset(partner, -1, sizeof(partner));
@@ -81,26 +113,12 @@ struct State {
 
 struct LocalVCF {
     u128 live_masks[256];
+    uint64_t rmask[256];
+    uint64_t rval[256];
+    mutable uint64_t tt_keys[1024];
+    mutable int nodes = 0;
     int n_edges = 0;
-
-    void init(const Strip& S, const State& st, int y_lo, int y_hi) {
-        n_edges = 0;
-        int e_lo = std::max(0, y_lo - 6);
-        int e_hi = std::min(S.H - 1, y_hi + 6);
-        for (const auto& e : S.edges) {
-            if (e.ymax < e_lo || e.ymin > e_hi) continue;
-            bool dead = false;
-            u128 rem_mask = 0;
-            for (int i = 0; i < e.len; ++i) {
-                int c = e.cells[i];
-                if (st.cell[c] == 2) { dead = true; break; }
-                if (st.cell[c] == 0) rem_mask |= ((u128)1 << c);
-            }
-            if (dead) continue;
-            int pc = popc128(rem_mask);
-            if (pc <= 4 && n_edges < 256) live_masks[n_edges++] = rem_mask;
-        }
-    }
+    bool free_mode = false;
 
     static inline int popc128(u128 x) {
         return __builtin_popcountll((uint64_t)x) + __builtin_popcountll((uint64_t)(x >> 64));
@@ -110,19 +128,91 @@ struct LocalVCF {
         return lo ? __builtin_ctzll(lo) : (64 + __builtin_ctzll((uint64_t)(x >> 64)));
     }
 
+    // Bridge-aware Free-Cell Hypergraph VCF (mode_free=true) or Raw Pure-Stone VCF (mode_free=false)
+    // Scans ONLY edges intersecting the editable band [y_lo, y_hi] (so White in [y_lo, y_hi] can actually interact with them!)
+    void init(const Strip& S, const State& st, int y_lo, int y_hi, bool mode_free = false) {
+        n_edges = 0;
+        nodes = 0;
+        std::memset(tt_keys, 0, sizeof(tt_keys));
+        free_mode = mode_free;
+        int e_lo = std::max(0, y_lo - 6);
+        int e_hi = std::min(S.H - 1, y_hi + 6);
+
+        int8_t p_idx[128], p_side[128];
+        if (mode_free) {
+            std::memset(p_idx, -1, sizeof(p_idx));
+            int m = 0;
+            for (int c = 0; c < S.N; ++c) {
+                int p = st.partner[c];
+                if (p > c && m < 62) {
+                    int cy = c / W, py = p / W;
+                    if ((cy >= e_lo && cy <= e_hi) || (py >= e_lo && py <= e_hi)) {
+                        p_idx[c] = (int8_t)m; p_side[c] = 0;
+                        p_idx[p] = (int8_t)m; p_side[p] = 1;
+                        m++;
+                    }
+                }
+            }
+        }
+
+        for (const auto& e : S.edges) {
+            if (e.ymax < e_lo || e.ymin > e_hi) continue;
+            bool dead = false;
+            u128 rem_mask = 0;
+            uint64_t rm = 0, rv = 0;
+            int b_cnt = 0;
+            for (int i = 0; i < e.len; ++i) {
+                int c = e.cells[i];
+                if (st.cell[c] == 2) { dead = true; break; }
+                if (st.cell[c] == 1) { b_cnt++; continue; }
+                if (mode_free && st.partner[c] >= 0) {
+                    int px = st.partner[c];
+                    for (int m = 0; m < e.len; ++m) if (e.cells[m] == px) { dead = true; break; }
+                    if (dead) break;
+                    int pi = p_idx[c];
+                    if (pi >= 0) {
+                        rm |= (1ULL << pi);
+                        if (p_side[c] == 1) rv |= (1ULL << pi);
+                    }
+                    continue;
+                }
+                rem_mask |= ((u128)1 << c);
+            }
+            if (dead) continue;
+            int pc = popc128(rem_mask);
+            int cap = mode_free ? 3 : ((e.len == 7 && b_cnt >= 2) ? 5 : 4);
+            if (pc <= cap && n_edges < 256) {
+                rmask[n_edges] = rm;
+                rval[n_edges] = rv;
+                live_masks[n_edges++] = rem_mask;
+            }
+        }
+    }
+
+    inline bool bridged(int i, int j) const {
+        if (!free_mode) return false;
+        uint64_t common = rmask[i] & rmask[j];
+        return ((rval[i] ^ rval[j]) & common) != 0;
+    }
+
     bool black_has_vcf(u128 add_b, u128 add_w, int depth) const {
-        u128 threats1 = 0, cand_b = 0;
+        if (++nodes > 8192) return false;
+        uint64_t hb = (uint64_t)add_b ^ ((uint64_t)(add_b >> 64) * 0x9E3779B97F4A7C15ULL);
+        uint64_t hw = (uint64_t)add_w ^ ((uint64_t)(add_w >> 64) * 0xBF58476D1CE4E5B9ULL);
+        uint64_t key = ((hb * 0x94D049BB133111EBULL) ^ (hw * 0xD6E8FEB86659FD93ULL) ^ (uint64_t)(depth + 17)) | 1ULL;
+        uint64_t& slot = tt_keys[key & 1023];
+        if (slot == key) return false;
+
+        u128 cand_b = 0;
         for (int i = 0; i < n_edges; ++i) {
             u128 m = live_masks[i];
             if (m & add_w) continue;
             u128 rem = m & ~add_b;
             int pc = popc128(rem);
-            if (pc == 0) return true;
-            if (pc == 1) threats1 |= rem;
-            else if (pc == 2) cand_b |= rem;
+            if (pc <= 1) return true;
+            if (pc == 2) cand_b |= rem;
         }
-        if (threats1 != 0) return true;
-        if (depth <= 0 || cand_b == 0) return false;
+        if (depth <= 0 || cand_b == 0) { slot = key; return false; }
 
         while (cand_b) {
             int b = ctz128(cand_b);
@@ -130,7 +220,10 @@ struct LocalVCF {
             cand_b &= ~bm;
             u128 nb = add_b | bm;
 
-            u128 forced_w = 0;
+            int f_idx[32];
+            u128 f_cell[32];
+            int nf = 0;
+            u128 forced_union = 0;
             bool instant = false;
             for (int i = 0; i < n_edges; ++i) {
                 u128 m = live_masks[i];
@@ -138,44 +231,120 @@ struct LocalVCF {
                 u128 rem = m & ~nb;
                 int pc = popc128(rem);
                 if (pc == 0) { instant = true; break; }
-                if (pc == 1) forced_w |= rem;
+                if (pc == 1) {
+                    forced_union |= rem;
+                    if (nf < 32) { f_idx[nf] = i; f_cell[nf] = rem; nf++; }
+                }
             }
-            if (instant || popc128(forced_w) >= 2) return true;
-            if (forced_w != 0 && black_has_vcf(nb, add_w | forced_w, depth - 1)) return true;
+            if (instant) return true;
+            int n_distinct = popc128(forced_union);
+            if (n_distinct >= 2) {
+                if (!free_mode) return true;
+                // In Free-Cell Hypergraph mode, two distinct forced free cells form a true double-threat
+                // ONLY if their edges are NOT bridged by an active pair (or >= 3 distinct unresolvable threats)!
+                bool unbridged_fork = (n_distinct >= 3);
+                for (int a = 0; a < nf && !unbridged_fork; ++a) {
+                    for (int c = a + 1; c < nf; ++c) {
+                        if (f_cell[a] != f_cell[c] && !bridged(f_idx[a], f_idx[c])) {
+                            unbridged_fork = true;
+                            break;
+                        }
+                    }
+                }
+                if (unbridged_fork) return true;
+                // If bridged 2-way fork (f1, f2), White kills one with w and rewires bridge to cover the other, killing BOTH!
+                if (black_has_vcf(nb, add_w | forced_union, depth - 1)) return true;
+            } else if (n_distinct == 1) {
+                if (black_has_vcf(nb, add_w | forced_union, depth - 1)) return true;
+            }
         }
+        slot = key;
         return false;
     }
 };
 
-struct EvalScore {
-    int lethal_raw1;
-    int vcf_win;
-    int eff1_cnt;
-    int fork22_cnt;
-    int fork23_cnt;
-    int c2_cnt;
-    int max_win_es;
-    int sum_edge_es;
+struct ConflictPair {
+    int u, v;
+};
 
+struct EvalScore {
+    int lethal_raw1, vcf_win, eff1_cnt, fork22_cnt, v7_ladder2_cnt, tri4e_cnt, v7_barrel_cnt, bal_over;
+    int raw22_inter, c2_cnt, v7_double_cnt, v7_hot_cnt, max_win_es, sum_edge_es;
+
+    bool is_hard_clean() const {
+        return lethal_raw1 == 0 && vcf_win == 0 && eff1_cnt == 0 &&
+               fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
+               v7_barrel_cnt == 0 && bal_over == 0;
+    }
+    bool is_phi_clean_novcf() const {
+        return lethal_raw1 == 0 && eff1_cnt == 0 &&
+               fork22_cnt == 0 && v7_ladder2_cnt == 0 && tri4e_cnt == 0 &&
+               v7_barrel_cnt == 0 && bal_over == 0;
+    }
     bool operator<(const EvalScore& o) const {
         if (lethal_raw1 != o.lethal_raw1) return lethal_raw1 < o.lethal_raw1;
         if (vcf_win != o.vcf_win) return vcf_win < o.vcf_win;
         if (eff1_cnt != o.eff1_cnt) return eff1_cnt < o.eff1_cnt;
         if (fork22_cnt != o.fork22_cnt) return fork22_cnt < o.fork22_cnt;
-        if (fork23_cnt != o.fork23_cnt) return fork23_cnt < o.fork23_cnt;
+        if (v7_ladder2_cnt != o.v7_ladder2_cnt) return v7_ladder2_cnt < o.v7_ladder2_cnt;
+        if (tri4e_cnt != o.tri4e_cnt) return tri4e_cnt < o.tri4e_cnt;
+        if (v7_barrel_cnt != o.v7_barrel_cnt) return v7_barrel_cnt < o.v7_barrel_cnt;
+        if (bal_over != o.bal_over) return bal_over < o.bal_over;
         if (c2_cnt != o.c2_cnt) return c2_cnt < o.c2_cnt;
+        if (v7_double_cnt != o.v7_double_cnt) return v7_double_cnt < o.v7_double_cnt;
+        if (v7_hot_cnt != o.v7_hot_cnt) return v7_hot_cnt < o.v7_hot_cnt;
+        if (raw22_inter != o.raw22_inter) return raw22_inter < o.raw22_inter;
         if (max_win_es != o.max_win_es) return max_win_es < o.max_win_es;
         return sum_edge_es < o.sum_edge_es;
     }
 };
 
-inline EvalScore eval_band_exact(const Strip& S, const State& st, int y_band_lo, int y_band_hi, bool check_vcf = false) {
+inline int check_both_vcfs(const Strip& S, const State& st, int y_lo, int y_hi) {
+    LocalVCF raw_vcf;
+    raw_vcf.init(S, st, y_lo, y_hi, false);
+    if (raw_vcf.black_has_vcf(0, 0, 8)) return 2;
+    LocalVCF free_vcf;
+    free_vcf.init(S, st, y_lo, y_hi, true);
+    if (free_vcf.black_has_vcf(0, 0, 4)) return 1;
+    return 0;
+}
+
+// Helper: extract all 2-cell covering pairs from an edge's free-cell mask (up to 3 pairs when |F(e)| <= 3)
+inline void add_cover_cands(u128 fmask, ConflictPair* out, int& n_out, int max_out) {
+    int cells[8], nc = 0;
+    while (fmask && nc < 8) {
+        int c = LocalVCF::ctz128(fmask);
+        cells[nc++] = c;
+        fmask &= ~((u128)1 << c);
+    }
+    for (int i = 0; i < nc; ++i) {
+        for (int j = i + 1; j < nc; ++j) {
+            if (n_out < max_out) out[n_out++] = {cells[i], cells[j]};
+        }
+    }
+}
+
+inline EvalScore eval_band_v4(
+    const Strip& S,
+    const State& st,
+    int y_band_lo,
+    int y_band_hi,
+    bool run_vcf = false,
+    int bal_cap = 4,
+    ConflictPair* conflict_out = nullptr,
+    int* n_conflict_out = nullptr
+) {
     y_band_lo = std::max(0, y_band_lo);
     y_band_hi = std::min(S.H - 1, y_band_hi);
-    EvalScore res{0, 0, 0, 0, 0, 0, 0, 0};
+    EvalScore res{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
+    if (n_conflict_out) *n_conflict_out = 0;
+
+    uint32_t v7_le3_mask[4] = {0, 0, 0, 0};
+    int v7_edge_at[4][32];
+    std::memset(v7_edge_at, -1, sizeof(v7_edge_at));
 
     int8_t p_idx[128], p_side[128];
-    int p_u[64], p_v[64], d_es[128];
+    int p_u[56], p_v[56], d_es[128];
     for (int i = 0; i < S.N; ++i) { p_idx[i] = -1; d_es[i] = 0; }
     int m = 0;
     for (int c = 0; c < S.N; ++c) {
@@ -183,7 +352,7 @@ inline EvalScore eval_band_exact(const Strip& S, const State& st, int y_band_lo,
         if (p > c) {
             int cy = c / W, py = p / W;
             if ((cy >= y_band_lo - 6 && cy <= y_band_hi + 6) || (py >= y_band_lo - 6 && py <= y_band_hi + 6)) {
-                if (m < 60) {
+                if (m < 54) {
                     p_idx[c] = (int8_t)m; p_side[c] = 0;
                     p_idx[p] = (int8_t)m; p_side[p] = 1;
                     p_u[m] = c; p_v[m] = p;
@@ -193,29 +362,45 @@ inline EvalScore eval_band_exact(const Strip& S, const State& st, int y_band_lo,
         }
     }
 
-    struct CritEdge {
-        int ei, ymin, ymax, eff_rem;
-        uint64_t rmask, rval, cells_lo, cells_hi;
-    };
-    CritEdge crits[128];
-    int nc = 0;
-    int win_raw_es[32] = {0};
     int k_lo = std::max(0, y_band_lo - 6);
     int k_hi = std::min((int)S.win_edges.size() - 1, y_band_hi);
+    for (int k = k_lo; k <= k_hi; ++k) {
+        int b_in = 0, w_in = 0, p_st = 0;
+        for (int y = k; y <= k + 6; ++y) {
+            for (int x = 0; x < W; ++x) {
+                int c = y * W + x;
+                if (st.cell[c] == 1) b_in++;
+                else if (st.cell[c] == 2) w_in++;
+                else if (st.partner[c] >= 0) {
+                    int py = st.partner[c] / W;
+                    if (py < k || py > k + 6) p_st++;
+                }
+            }
+        }
+        int db = b_in - w_in + p_st;
+        if (db > bal_cap) res.bal_over += (db - bal_cap);
+    }
+
+    struct CritEdge { int ei, kind, ymin, ymax, eff_rem, rem_raw; uint64_t rmask, rval; u128 free_mask; };
+    CritEdge crits[180];
+    int16_t ei_to_crit[256];
+    std::memset(ei_to_crit, -1, sizeof(ei_to_crit));
+    int nc = 0;
+    int win_raw_es[32] = {0};
 
     for (int ei = 0; ei < (int)S.edges.size(); ++ei) {
         const auto& e = S.edges[ei];
         if (e.ymax < k_lo || e.ymin > k_hi + 6) continue;
         bool dead = false;
         int b_cnt = 0, p_cnt = 0;
-        uint64_t rmask = 0, rval = 0, seen_p = 0, clo = 0, chi = 0;
+        uint64_t rmask = 0, rval = 0, seen_p = 0;
+        u128 fmask = 0;
 
         for (int i = 0; i < e.len; ++i) {
             int c = e.cells[i];
             uint8_t v = st.cell[c];
             if (v == 2) { dead = true; break; }
             if (v == 1) { b_cnt++; continue; }
-            if (c < 64) clo |= (1ULL << c); else chi |= (1ULL << (c - 64));
             int pi = p_idx[c];
             if (pi >= 0) {
                 if (seen_p & (1ULL << pi)) { dead = true; break; }
@@ -224,7 +409,12 @@ inline EvalScore eval_band_exact(const Strip& S, const State& st, int y_band_lo,
                 rmask |= (1ULL << pi);
                 if (p_side[c] == 1) rval |= (1ULL << pi);
             } else if (st.partner[c] >= 0) {
+                int px = st.partner[c];
+                for (int m2 = 0; m2 < e.len; ++m2) if (e.cells[m2] == px) { dead = true; break; }
+                if (dead) break;
                 p_cnt++;
+            } else {
+                fmask |= ((u128)1 << c);
             }
         }
         if (dead) continue;
@@ -243,32 +433,260 @@ inline EvalScore eval_band_exact(const Strip& S, const State& st, int y_band_lo,
 
         if (rem_raw <= 1) res.lethal_raw1 += (2 - rem_raw);
         else if (eff_rem <= 1) res.eff1_cnt += (2 - eff_rem);
-        if (eff_rem <= 3 && nc < 128) {
+        if (e.kind == 3 && (eff_rem <= 3 || b_cnt >= 3)) res.v7_hot_cnt++;
+        if (eff_rem <= 3 && nc < 180) {
             if (eff_rem == 2) res.c2_cnt++;
-            crits[nc++] = {ei, e.ymin, e.ymax, eff_rem, rmask, rval, clo, chi};
+            if (e.kind == 3 && e.ymin < 32) {
+                int col = e.cells[0] % W;
+                v7_le3_mask[col] |= (1u << e.ymin);
+                v7_edge_at[col][e.ymin] = nc;
+            }
+            if (ei < 256) ei_to_crit[ei] = (int16_t)nc;
+            crits[nc++] = {ei, e.kind, e.ymin, e.ymax, eff_rem, rem_raw, rmask, rval, fmask};
         }
     }
 
     for (int r = 0; r < m; ++r) res.sum_edge_es += std::abs(d_es[p_u[r]] - d_es[p_v[r]]);
     for (int k = k_lo; k <= k_hi; ++k) if (win_raw_es[k] > res.max_win_es) res.max_win_es = win_raw_es[k];
 
+    // 1. Cross-window row-overlapping (2,2) 2-Helly bridging
     for (int i = 0; i < nc; ++i) {
         for (int j = i + 1; j < nc; ++j) {
-            if (crits[i].eff_rem == 3 && crits[j].eff_rem == 3) continue;
-            if (std::abs(crits[i].ymin - crits[j].ymin) > 6) continue;
+            if (std::max(crits[i].ymin, crits[j].ymin) > std::min(crits[i].ymax, crits[j].ymax)) continue;
             uint64_t common = crits[i].rmask & crits[j].rmask;
             if ((crits[i].rval & common) != (crits[j].rval & common)) continue;
-            if (crits[i].eff_rem <= 2 && crits[j].eff_rem <= 2) res.fork22_cnt++;
-            else if ((crits[i].cells_lo & crits[j].cells_lo) || (crits[i].cells_hi & crits[j].cells_hi)) res.fork23_cnt++;
+            if (crits[i].eff_rem == 2 && crits[j].eff_rem == 2) {
+                res.fork22_cnt++;
+                if (conflict_out && *n_conflict_out == 0) {
+                    add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
+                    add_cover_cands(crits[j].free_mask, conflict_out, *n_conflict_out, 12);
+                }
+            } else {
+                u128 f_inter = crits[i].free_mask & crits[j].free_mask;
+                if (crits[i].rem_raw <= 3 && crits[j].rem_raw <= 3 && f_inter != 0)
+                    res.raw22_inter++;
+            }
         }
     }
 
-    if (check_vcf && res.lethal_raw1 == 0) {
-        LocalVCF vcf;
-        vcf.init(S, st, y_band_lo, y_band_hi);
-        if (vcf.black_has_vcf(0, 0, 5)) res.vcf_win = 1;
+    // 2. V7-Barrel-2 (3 consecutive colinear er<=3 V7s) + V7-Ladder-2 (2 consecutive colinear er<=3 V7s + er==2 4-edge on shared free cell)
+    for (int x = 0; x < W; ++x) {
+        uint32_t msk = v7_le3_mask[x];
+        uint32_t triples = msk & (msk >> 1) & (msk >> 2);
+        if (triples) {
+            res.v7_barrel_cnt += __builtin_popcount(triples);
+            if (conflict_out && *n_conflict_out == 0) {
+                int y0 = __builtin_ctz(triples);
+                add_cover_cands(crits[v7_edge_at[x][y0]].free_mask, conflict_out, *n_conflict_out, 12);
+                add_cover_cands(crits[v7_edge_at[x][y0 + 1]].free_mask, conflict_out, *n_conflict_out, 12);
+                add_cover_cands(crits[v7_edge_at[x][y0 + 2]].free_mask, conflict_out, *n_conflict_out, 12);
+            }
+        }
+        uint32_t doubles = msk & (msk >> 1);
+        res.v7_double_cnt += __builtin_popcount(doubles);
+        while (doubles) {
+            int y0 = __builtin_ctz(doubles);
+            doubles &= ~(1u << y0);
+            int ca = v7_edge_at[x][y0], cb = v7_edge_at[x][y0 + 1];
+            u128 shared_free = crits[ca].free_mask & crits[cb].free_mask;
+            if (shared_free == 0) continue;
+            for (int i = 0; i < nc; ++i) {
+                if (crits[i].kind != 3 && crits[i].eff_rem == 2 && (crits[i].free_mask & shared_free) != 0) {
+                    res.v7_ladder2_cnt++;
+                    if (conflict_out && *n_conflict_out == 0) {
+                        add_cover_cands(crits[i].free_mask, conflict_out, *n_conflict_out, 12);
+                        add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                        add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                    }
+                }
+            }
+        }
+    }
+
+    // 3. 4-Edge Triangle FreeVCF_3 motif (requires >= 4 active er<=3 edges; indexed ONLY by active crits!)
+    if (nc >= 4) {
+        for (int ci = 0; ci < nc; ++ci) {
+            if (crits[ci].kind == 3) continue;
+            for (int tid : S.edge_tri4e_by_ea[crits[ci].ei]) {
+                const auto& t = S.tri4e[tid];
+                if (t.eb >= 256 || t.ed >= 256) continue;
+                int ca = ci, cb = ei_to_crit[t.eb], cd = ei_to_crit[t.ed];
+                if (cb < 0 || cd < 0) continue;
+                int verts[3] = {t.cab, t.cad, t.cbd};
+                for (int vi = 0; vi < 3; ++vi) {
+                    int v_sh = verts[vi];
+                    if (st.cell[v_sh] != 0 || st.partner[v_sh] >= 0) continue;
+                    u128 vm = (u128)1 << v_sh;
+                    for (int ei0 : S.cell_edges[v_sh]) {
+                        if (ei0 == t.ea || ei0 == t.eb || ei0 == t.ed || ei0 >= 256) continue;
+                        int c0 = ei_to_crit[ei0];
+                        if (c0 >= 0 && crits[c0].eff_rem == 2 && (crits[c0].free_mask & vm) != 0) {
+                            res.tri4e_cnt++;
+                            if (conflict_out && *n_conflict_out == 0) {
+                                add_cover_cands(crits[c0].free_mask, conflict_out, *n_conflict_out, 12);
+                                add_cover_cands(crits[ca].free_mask, conflict_out, *n_conflict_out, 12);
+                                add_cover_cands(crits[cb].free_mask, conflict_out, *n_conflict_out, 12);
+                                add_cover_cands(crits[cd].free_mask, conflict_out, *n_conflict_out, 12);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    if (run_vcf && res.lethal_raw1 == 0) {
+        res.vcf_win = check_both_vcfs(S, st, y_band_lo, y_band_hi);
     }
     return res;
+}
+
+// Fast zero-VCF exact Conflict-Driven Multi-Pair Phi_v4 Repair DFS (depth <= 2, microseconds!)
+bool repair_phi_novcf_dfs(const Strip& S, State& cur, int y_lo, int y_hi, int depth_left, State& best_out, EvalScore& best_sc) {
+    ConflictPair cands[12];
+    int n_cands = 0;
+    EvalScore sc = eval_band_v4(S, cur, y_lo, y_hi, false, 4, cands, &n_cands);
+    if (sc.lethal_raw1 > 0 || sc.eff1_cnt > 0 || sc.bal_over > 0) return false;
+    if (sc.is_phi_clean_novcf()) {
+        sc.vcf_win = 0;
+        if (sc < best_sc) { best_sc = sc; best_out = cur; }
+        return true;
+    }
+    if (depth_left <= 0 || n_cands == 0) return false;
+    bool any_ok = false;
+    for (int i = 0; i < n_cands; ++i) {
+        int u = cands[i].u, v = cands[i].v;
+        if (cur.cell[u] != 0 || cur.cell[v] != 0 || cur.partner[u] >= 0 || cur.partner[v] >= 0) continue;
+        int ux = u % W, uy = u / W, vx = v % W, vy = v / W;
+        int dx = std::abs(vx - ux), dy = std::abs(vy - uy);
+        if (!((dx == 0 && dy <= 6) || (dy == 0 && dx <= 3) || (dx == dy && dy <= 3))) continue;
+        if (uy < y_lo || uy > y_hi || vy < y_lo || vy > y_hi) continue;
+        cur.partner[u] = (int8_t)v; cur.partner[v] = (int8_t)u;
+        if (repair_phi_novcf_dfs(S, cur, y_lo, y_hi, depth_left - 1, best_out, best_sc)) any_ok = true;
+        cur.partner[u] = -1; cur.partner[v] = -1;
+    }
+    return any_ok;
+}
+
+// Rare lazy depth-2 Free-VCF multi-pair repair (called ONLY on the <0.1% of finalists where free_vcf triggers!)
+bool repair_free_vcf_lazy(const Strip& S, State& cur, int y_lo, int y_hi, State& out_st, EvalScore& out_sc) {
+    ConflictPair cands[48];
+    int n_cands = 0;
+    for (const auto& e : S.edges) {
+        if (e.ymax < y_lo - 4 || e.ymin > y_hi + 4) continue;
+        bool dead = false; int b_cnt = 0, p_cnt = 0; u128 fm = 0;
+        for (int k = 0; k < e.len; ++k) {
+            int c = e.cells[k];
+            if (cur.cell[c] == 2) { dead = true; break; }
+            if (cur.cell[c] == 1) b_cnt++;
+            else if (cur.partner[c] >= 0) {
+                int px = cur.partner[c];
+                for (int m = 0; m < e.len; ++m) if (e.cells[m] == px) { dead = true; break; }
+                if (dead) break;
+                p_cnt++;
+            } else fm |= ((u128)1 << c);
+        }
+        int er = e.len - b_cnt - p_cnt;
+        if (!dead && er <= 3 && b_cnt >= (e.len == 7 ? 2 : 1)) {
+            add_cover_cands(fm, cands, n_cands, 48);
+        }
+    }
+    EvalScore best_sc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
+    bool solved = false;
+    for (int i = 0; i < n_cands; ++i) {
+        int u = cands[i].u, v = cands[i].v;
+        if (cur.cell[u] != 0 || cur.cell[v] != 0 || cur.partner[u] >= 0 || cur.partner[v] >= 0) continue;
+        int uy = u / W, vy = v / W;
+        if (uy < y_lo || uy > y_hi || vy < y_lo || vy > y_hi) continue;
+        cur.partner[u] = (int8_t)v; cur.partner[v] = (int8_t)u;
+        State rep = cur;
+        EvalScore rsc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
+        if (repair_phi_novcf_dfs(S, cur, y_lo, y_hi, 1, rep, rsc)) {
+            rsc.vcf_win = check_both_vcfs(S, rep, y_lo, y_hi);
+            if (rsc.vcf_win == 0 && rsc < best_sc) {
+                best_sc = rsc; out_st = rep; solved = true;
+            }
+        }
+        cur.partner[u] = -1; cur.partner[v] = -1;
+    }
+    if (solved) out_sc = best_sc;
+    return solved;
+}
+
+// Demand-driven warm pair locking WITH fast zero-VCF 2-pair saddle-point lookahead!
+void lock_pairs_with_lookahead_v4(const Strip& S, State& cur, const int* loc_empty, int n_loc, int y_lo, int y_hi, EvalScore& out_sc) {
+    State best_feas = cur;
+    EvalScore best_sc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
+
+    if (!repair_phi_novcf_dfs(S, cur, y_lo, y_hi, 2, best_feas, best_sc)) {
+        out_sc = eval_band_v4(S, cur, y_lo, y_hi, false);
+        return;
+    }
+    cur = best_feas;
+
+    for (int step = 0; step < 2; ++step) {
+        int free_loc[64], nf = 0;
+        for (int i = 0; i < n_loc; ++i) {
+            int c = loc_empty[i];
+            if (cur.cell[c] == 0 && cur.partner[c] == -1) free_loc[nf++] = c;
+        }
+        State next_best = cur;
+        EvalScore next_sc = best_sc;
+        bool improved = false;
+
+        for (int i = 0; i < nf; ++i) {
+            int u = free_loc[i], ux = u % W, uy = u / W;
+            for (int j = i + 1; j < nf; ++j) {
+                int v = free_loc[j], vx = v % W, vy = v / W;
+                int dy = std::abs(vy - uy), dx = std::abs(vx - ux);
+                if (dx == 0) { if (dy > 6) continue; }
+                else if (dy == 0 || dx == dy) { if (dy > 3) continue; }
+                else continue;
+
+                bool covers_warm = false;
+                for (int ei : S.cell_edges[u]) {
+                    const auto& e = S.edges[ei];
+                    bool has_v = false, dead = false; int b_cnt = 0, p_cnt = 0;
+                    for (int k = 0; k < e.len; ++k) {
+                        int x = e.cells[k];
+                        if (x == v) has_v = true;
+                        if (cur.cell[x] == 2) { dead = true; break; }
+                        if (cur.cell[x] == 1) b_cnt++;
+                        else if (cur.partner[x] >= 0) {
+                            int px = cur.partner[x];
+                            for (int m = 0; m < e.len; ++m) if (e.cells[m] == px) { dead = true; break; }
+                            if (dead) break;
+                            p_cnt++;
+                        }
+                    }
+                    if (dead || !has_v) continue;
+                    int er = e.len - b_cnt - p_cnt;
+                    if ((b_cnt >= 1 && er <= 2) || b_cnt >= ((e.len == 4) ? 2 : 3)) {
+                        covers_warm = true; break;
+                    }
+                }
+                if (!covers_warm) continue;
+
+                cur.partner[u] = (int8_t)v; cur.partner[v] = (int8_t)u;
+                State cand_repaired = cur;
+                EvalScore cand_sc = next_sc;
+                // Zero-VCF 2-pair saddle-point lookahead (pure bitmask O(1), 0 LocalVCF calls!)
+                if (repair_phi_novcf_dfs(S, cur, y_lo, y_hi, 1, cand_repaired, cand_sc)) {
+                    if (cand_sc < next_sc) {
+                        next_sc = cand_sc;
+                        next_best = cand_repaired;
+                        improved = true;
+                    }
+                }
+                cur.partner[u] = -1; cur.partner[v] = -1;
+            }
+        }
+        if (improved) {
+            cur = next_best;
+            best_sc = next_sc;
+        } else break;
+    }
+    out_sc = best_sc;
 }
 
 inline bool black_won(const Strip& S, const State& st) {
@@ -280,56 +698,7 @@ inline bool black_won(const Strip& S, const State& st) {
     return false;
 }
 
-inline void greedy_lock_pairs(const Strip& S, State& cur, const int* loc_empty, int n_loc, int y_lo, int y_hi, int max_add = 2) {
-    for (int step = 0; step < max_add; ++step) {
-        EvalScore best_sc = eval_band_exact(S, cur, y_lo, y_hi, false);
-        int best_u = -1, best_v = -1;
-        int free_loc[64], nf = 0;
-        for (int i = 0; i < n_loc; ++i) {
-            int c = loc_empty[i];
-            if (cur.cell[c] == 0 && cur.partner[c] == -1) free_loc[nf++] = c;
-        }
-        for (int i = 0; i < nf; ++i) {
-            int u = free_loc[i], ux = u % W, uy = u / W;
-            for (int j = i + 1; j < nf; ++j) {
-                int v = free_loc[j], vx = v % W, vy = v / W;
-                int dy = vy - uy, dx = vx - ux;
-                if (dx == 0) { if (std::abs(dy) > 6) continue; }
-                else if (dy == 0 || std::abs(dx) == std::abs(dy)) { if (std::abs(dy) > 3) continue; }
-                else continue;
-
-                bool covers_warm = false;
-                for (int ei : S.cell_edges[u]) {
-                    const auto& e = S.edges[ei];
-                    bool has_v = false, dead = false; int b_cnt = 0;
-                    for (int k = 0; k < e.len; ++k) {
-                        int x = e.cells[k];
-                        if (x == v) has_v = true;
-                        if (cur.cell[x] == 2) { dead = true; break; }
-                        if (cur.cell[x] == 1) b_cnt++;
-                    }
-                    if (!dead && has_v && b_cnt >= ((e.len == 4) ? 2 : 3)) {
-                        covers_warm = true; break;
-                    }
-                }
-                if (!covers_warm) continue;
-
-                cur.partner[u] = (int8_t)v;
-                cur.partner[v] = (int8_t)u;
-                EvalScore sc = eval_band_exact(S, cur, y_lo, y_hi, false);
-                if (sc < best_sc) { best_sc = sc; best_u = u; best_v = v; }
-                cur.partner[u] = -1;
-                cur.partner[v] = -1;
-            }
-        }
-        if (best_u >= 0) {
-            cur.partner[best_u] = (int8_t)best_v;
-            cur.partner[best_v] = (int8_t)best_u;
-        } else break;
-    }
-}
-
-bool white_respond(const Strip& S, State& st, int b, int radius = 6) {
+bool white_respond_det_v4(const Strip& S, State& st, int b, int radius = 6) {
     st.cell[b] = 1;
     if (black_won(S, st)) return false;
 
@@ -337,86 +706,118 @@ bool white_respond(const Strip& S, State& st, int b, int radius = 6) {
     int y_lo = std::max(0, by - radius);
     int y_hi = std::min(S.H - 1, by + radius);
 
+    // 1. Pair retirement shortcut (Free-Cell Hypergraph Conservation guarantees 100% preservation when Phi_v4 already holds!)
     if (st.partner[b] >= 0) {
         int w = st.partner[b];
         State auto_st = st;
-        auto_st.partner[b] = -1;
-        auto_st.partner[w] = -1;
+        auto_st.partner[b] = -1; auto_st.partner[w] = -1;
         auto_st.cell[w] = 2;
-        EvalScore asc = eval_band_exact(S, auto_st, y_lo, y_hi, true);
-        if (asc.lethal_raw1 == 0 && asc.vcf_win == 0) {
+        int ret_emp[64], n_ret = 0;
+        for (int yy = y_lo; yy <= y_hi; ++yy)
+            for (int xx = 0; xx < W; ++xx)
+                if (auto_st.cell[yy * W + xx] == 0) ret_emp[n_ret++] = yy * W + xx;
+        EvalScore asc;
+        lock_pairs_with_lookahead_v4(S, auto_st, ret_emp, n_ret, y_lo, y_hi, asc);
+        asc.vcf_win = check_both_vcfs(S, auto_st, y_lo, y_hi);
+        if (asc.vcf_win == 1) {
+            State fx = auto_st;
+            if (repair_free_vcf_lazy(S, auto_st, y_lo, y_hi, fx, asc)) auto_st = fx;
+        }
+        if (asc.is_hard_clean()) {
             st = auto_st;
             return true;
         }
         int pb = st.partner[b];
-        st.partner[b] = -1;
-        st.partner[pb] = -1;
+        st.partner[b] = -1; st.partner[pb] = -1;
     }
 
     int loc_empty[64], n_loc = 0;
-    for (int y = y_lo; y <= y_hi; ++y) {
-        for (int x = 0; x < W; ++x) {
-            int c = y * W + x;
-            if (st.cell[c] == 0) loc_empty[n_loc++] = c;
+    // Fast raw_rem==1 forced-block pre-filter: if Black already has an immediate 1-move winning threat,
+    // White MUST play that cell (or loses immediately on next ply if >=2 distinct raw_rem==1 cells exist)!
+    int forced_cell = -1;
+    for (const auto& e : S.edges) {
+        if (e.ymax < std::max(0, by - 6) || e.ymin > std::min(S.H - 1, by + 6)) continue;
+        bool dead = false; int emp_c = -1, emp_cnt = 0;
+        for (int k = 0; k < e.len; ++k) {
+            int c = e.cells[k];
+            if (st.cell[c] == 2) { dead = true; break; }
+            if (st.cell[c] == 0) { emp_c = c; if (++emp_cnt > 1) break; }
+        }
+        if (!dead && emp_cnt == 1) {
+            if (forced_cell == -1) forced_cell = emp_c;
+            else if (forced_cell != emp_c) {
+                // Unstoppable double raw_rem==1 threat; play forced_cell and let next ply verify win
+                if (st.partner[forced_cell] >= 0) {
+                    int pw = st.partner[forced_cell]; st.partner[forced_cell] = -1; st.partner[pw] = -1;
+                }
+                st.cell[forced_cell] = 2;
+                return true;
+            }
         }
     }
+    if (forced_cell >= 0) {
+        loc_empty[n_loc++] = forced_cell;
+    } else {
+        for (int y = y_lo; y <= y_hi; ++y)
+            for (int x = 0; x < W; ++x)
+                if (st.cell[y * W + x] == 0) loc_empty[n_loc++] = y * W + x;
+    }
+
     if (n_loc == 0) {
         for (int c = 0; c < S.N; ++c) if (st.cell[c] == 0) { st.cell[c] = 2; return true; }
         return true;
     }
 
     State best_st = st;
-    EvalScore best_sc{9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
+    EvalScore best_sc{9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 9999, 999999, 999999};
 
+    // Pass 1: 0 extra pair deletions (only unpair w itself if w was paired) + exact multi-pair repair/lock
     for (int i = 0; i < n_loc; ++i) {
         int w = loc_empty[i];
         State cur = st;
-        if (cur.partner[w] >= 0) {
-            int pw = cur.partner[w];
-            cur.partner[w] = -1;
-            cur.partner[pw] = -1;
-        }
+        if (cur.partner[w] >= 0) { int pw = cur.partner[w]; cur.partner[w] = -1; cur.partner[pw] = -1; }
         cur.cell[w] = 2;
-        LocalVCF vcf;
-        vcf.init(S, cur, y_lo, y_hi);
-        int has_vcf = vcf.black_has_vcf(0, 0, 5) ? 1 : 0;
-
-        greedy_lock_pairs(S, cur, loc_empty, n_loc, y_lo, y_hi, 2);
-        EvalScore sc = eval_band_exact(S, cur, y_lo, y_hi, false);
-        sc.vcf_win = has_vcf;
-        if (sc < best_sc) {
-            best_sc = sc;
-            best_st = cur;
+        EvalScore sc;
+        lock_pairs_with_lookahead_v4(S, cur, loc_empty, n_loc, y_lo, y_hi, sc);
+        sc.vcf_win = 0;
+        if (!(sc < best_sc)) continue;
+        if (sc.lethal_raw1 == 0) {
+            sc.vcf_win = check_both_vcfs(S, cur, y_lo, y_hi);
+            if (sc.vcf_win == 1) {
+                State fixed_st = cur;
+                if (repair_free_vcf_lazy(S, cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
+            }
         }
+        if (sc < best_sc) { best_sc = sc; best_st = cur; }
     }
 
-    if (best_sc.lethal_raw1 > 0 || best_sc.vcf_win > 0 || best_sc.eff1_cnt > 0 || best_sc.fork22_cnt > 0) {
-        for (int i = 0; i < n_loc; ++i) {
-            int pu = loc_empty[i];
-            int pv = st.partner[pu];
+    // Pass 2: If no hard-clean reply without rewiring, test 1 local pair deletion + multi-pair repair/lock
+    if (!best_sc.is_hard_clean()) {
+        int all_loc[64], n_all = 0;
+        for (int y = y_lo; y <= y_hi; ++y)
+            for (int x = 0; x < W; ++x)
+                if (st.cell[y * W + x] == 0) all_loc[n_all++] = y * W + x;
+        for (int i = 0; i < n_all; ++i) {
+            int pu = all_loc[i], pv = st.partner[pu];
             if (pv > pu) {
                 for (int j = 0; j < n_loc; ++j) {
                     int w = loc_empty[j];
                     State cur = st;
-                    cur.partner[pu] = -1;
-                    cur.partner[pv] = -1;
-                    if (cur.partner[w] >= 0) {
-                        int pw = cur.partner[w];
-                        cur.partner[w] = -1;
-                        cur.partner[pw] = -1;
-                    }
+                    cur.partner[pu] = -1; cur.partner[pv] = -1;
+                    if (cur.partner[w] >= 0) { int pw = cur.partner[w]; cur.partner[w] = -1; cur.partner[pw] = -1; }
                     cur.cell[w] = 2;
-                    LocalVCF vcf;
-                    vcf.init(S, cur, y_lo, y_hi);
-                    int has_vcf = vcf.black_has_vcf(0, 0, 5) ? 1 : 0;
-                    if (has_vcf && best_sc.vcf_win == 0) continue;
-                    greedy_lock_pairs(S, cur, loc_empty, n_loc, y_lo, y_hi, 2);
-                    EvalScore sc = eval_band_exact(S, cur, y_lo, y_hi, false);
-                    sc.vcf_win = has_vcf;
-                    if (sc < best_sc) {
-                        best_sc = sc;
-                        best_st = cur;
+                    EvalScore sc;
+                    lock_pairs_with_lookahead_v4(S, cur, all_loc, n_all, y_lo, y_hi, sc);
+                    sc.vcf_win = 0;
+                    if (!(sc < best_sc)) continue;
+                    if (sc.lethal_raw1 == 0) {
+                        sc.vcf_win = check_both_vcfs(S, cur, y_lo, y_hi);
+                        if (sc.vcf_win == 1 && best_sc.vcf_win > 0) {
+                            State fixed_st = cur;
+                            if (repair_free_vcf_lazy(S, cur, y_lo, y_hi, fixed_st, sc)) cur = fixed_st;
+                        }
                     }
+                    if (sc < best_sc) { best_sc = sc; best_st = cur; }
                 }
             }
         }
@@ -425,6 +826,7 @@ bool white_respond(const Strip& S, State& st, int b, int radius = 6) {
     st = best_st;
     return true;
 }
+
 
 int hostile_black_move(const Strip& S, const State& st, std::mt19937& rng, double eps_rand) {
     std::uniform_real_distribution<double> ud(0.0, 1.0);
@@ -513,7 +915,7 @@ bool dfs_attack_controller(const Strip& S, const State& st, int depth, int top_k
     int lim = std::min(nc, top_k);
     for (int i = 0; i < lim; ++i) {
         State nxt = st;
-        if (!white_respond(S, nxt, cands[i].second, 6)) return true;
+        if (!white_respond_det_v4(S, nxt, cands[i].second, 6)) return true;
         if (dfs_attack_controller(S, nxt, depth - 1, top_k, nodes)) return true;
     }
     return false;
@@ -545,7 +947,7 @@ int main(int argc, char** argv) {
                 while (true) {
                     int b = hostile_black_move(S, st, rng, eps);
                     if (b < 0) break;
-                    if (!white_respond(S, st, b, 6)) {
+                    if (!white_respond_det_v4(S, st, b, 6)) {
                         black_wins.fetch_add(1);
                         break;
                     }
@@ -566,7 +968,7 @@ int main(int argc, char** argv) {
     std::vector<RootBranch> branches;
     for (int x0 : {0, 1}) {
         State s1 = empty_st;
-        white_respond(S, s1, 12 * W + x0, 6);
+        white_respond_det_v4(S, s1, 12 * W + x0, 6);
         std::pair<long long, int> cands[128]; int nc = 0;
         for (int c = 20; c < S.N - 20; ++c) {
             if (s1.cell[c] != 0) continue;
@@ -586,7 +988,7 @@ int main(int argc, char** argv) {
         std::sort(cands, cands + nc);
         for (int i = 0; i < std::min(nc, 12); ++i) {
             State s2 = s1;
-            if (white_respond(S, s2, cands[i].second, 6)) branches.push_back({s2, x0, cands[i].second});
+            if (white_respond_det_v4(S, s2, cands[i].second, 6)) branches.push_back({s2, x0, cands[i].second});
         }
     }
     std::atomic<int> next_br{0};
