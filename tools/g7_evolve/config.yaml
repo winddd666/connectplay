@@ -1,0 +1,107 @@
+# OpenEvolve configuration for H_4^* (4 x inf) Persistent Local Pairing Ledger Swarm
+# Gateway: local magpie OpenAI-compatible proxy (127.0.0.1:3425)
+
+max_iterations: 200
+checkpoint_interval: 10
+checkpoint_on_improvement: true
+log_level: "INFO"
+language: "python"
+file_suffix: ".py"
+diff_based_evolution: true
+full_rewrite_probability: 0.15
+enforce_evolve_blocks: true
+max_code_length: 14000
+
+llm:
+  api_base: "http://127.0.0.1:3425/v1"
+  api_key: "magpie-local"
+  temperature: 0.7
+  max_tokens: 65536
+  timeout: 420
+  retries: 0
+  retry_delay: 5
+  models:
+    # All 0.1x DeepSeek-V4.1-Flash-1214 on `high` (server-side hard-cuts `max` at ~310s -> 502)
+    - name: "qoder-team/dfmodel"
+      weight: 0.65
+      reasoning_effort: "high"
+      temperature: 0.60
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/dfmodel"
+      weight: 0.35
+      reasoning_effort: "high"
+      temperature: 0.85
+      max_tokens: 65536
+      timeout: 420
+
+prompt:
+  include_artifacts: true
+  max_artifact_bytes: 12288
+  num_top_programs: 3
+  num_diverse_programs: 2
+  system_message: |
+    You are a combinatorial game theory researcher designing a provable Maker-Breaker defense
+    strategy for Breaker (White) on the seam-free 4 x infinity hypergraph H_4^* (horizontal and
+    diagonal 4-edges, vertical 7-edges; zero 2-edges, zero 3-edges; ES/cell = 7/128).
+
+    HARD RULES (enforced strictly by the harness; any violation scores ~0):
+    1. Only modify code inside the EVOLVE-BLOCK. Keep the exact signature of `choose_response_and_pairs`.
+    2. `ledger` is a persistent disjoint pairing ledger P. Whenever Black plays u in P, the harness
+       automatically replies with partner v. Your function is ONLY called when Black plays an UNCOMMITTED cell.
+    3. Return `(white_move, new_ledger_pairs)` where:
+       - `white_move` is empty and within torus vertical distance <= `max_radius` (4) of `black_move`.
+       - `new_ledger_pairs` is a list of pairwise disjoint empty `(u, v)` pairs (none touching black, white, or `white_move`).
+       - At most `max_rewire` (2) existing pairs from `ledger` may be removed/rewired.
+       - Every added or removed pair must have both endpoints within vertical distance <= `max_radius` of `black_move`,
+         and pair span `cell_dy(u, v, L) <= max_radius + 2`.
+    4. Keep execution fast (well under 50ms per call; avoid brute-force exponential search).
+
+    KNOWN DEAD ENDS TO AVOID:
+    - Never rely on memoryless heuristics without locking explicit pairs into `ledger` (causes dual-center double-borrowing).
+    - Never leave uncovered size-1 threats (immediate Black win) or unprotected intersecting size-2 threats.
+    - Balance horizontal/diagonal 4-edges against vertical 7-edges: vertical 7-edges couple adjacent windows.
+
+    Study the counterexample artifacts carefully and make targeted, mathematically principled improvements.
+  island_system_messages:
+    - |
+      [Island 0: Aggressive Local Pair-Locking]
+      Focus on immediately neutralizing every uncovered 4-edge (and threatened V7-edge) around `black_move`
+      by locking crisp, disjoint local pairs into `ledger`, driving `max_window8_es` as close to 0 as possible
+      while reserving enough uncommitted cells so future moves don't starve.
+    - |
+      [Island 1: Bounded Augmenting-Path Rewiring]
+      Focus on smart local rewiring (up to `max_rewire=2` pairs inside the window): when an existing
+      committed pair blocks an ideal White response or a stronger 2-for-1 pair covering two critical edges,
+      safely rewire it while ensuring all previously covered threatened edges remain covered.
+    - |
+      [Island 2: Exact Residual Erdős-Selfridge Potential Minimization]
+      Formulate both `white_move` selection and pair selection directly as minimizing the exact
+      residual uncovered Erdős-Selfridge potential (sum of 2^-rem over live uncovered edges, with
+      extra lookahead penalty for cells sitting on multiple rem=2/3 edges and vertical 7-line synergy).
+    - |
+      [Island 3: Geometric Column-Symmetry & V7-Coupled Pairing]
+      Exploit the width-4 geometry of H_4^*: center columns x in {1,2} vs outer columns x in {0,3},
+      diagonal parity, and deliberate V7-blocking pair placement so that pairs simultaneously neutralize
+      horizontal/diagonal 4-edges and cut vertical 7-lines before they reach rem <= 3.
+
+database:
+  population_size: 80
+  archive_size: 24
+  num_islands: 4
+  migration_interval: 15
+  migration_rate: 0.15
+  elite_selection_ratio: 0.25
+  exploration_ratio: 0.25
+  exploitation_ratio: 0.50
+  feature_dimensions:
+    - "locality_score"
+    - "ledger_density"
+  feature_bins: 6
+
+evaluator:
+  timeout: 30
+  max_retries: 2
+  parallel_evaluations: 4
+  cascade_evaluation: false
+  enable_artifacts: true

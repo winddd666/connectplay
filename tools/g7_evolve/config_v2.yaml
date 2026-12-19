@@ -1,0 +1,113 @@
+# Round-2 OpenEvolve configuration:
+# - Historical regression + Stage-2 C++ vct_t32 residual-hypergraph falsification
+# - Heterogeneous pool: 0.1x DeepSeek-V4.1-Flash-1214 + 0.2x off-peak Qwen3.8-Max
+
+max_iterations: 200
+checkpoint_interval: 10
+checkpoint_on_improvement: true
+log_level: "INFO"
+language: "python"
+file_suffix: ".py"
+diff_based_evolution: true
+full_rewrite_probability: 0.15
+enforce_evolve_blocks: true
+max_code_length: 16000
+
+llm:
+  api_base: "http://127.0.0.1:3425/v1"
+  api_key: "magpie-local"
+  temperature: 0.7
+  max_tokens: 131072
+  timeout: 900
+  retries: 0
+  retry_delay: 5
+  models:
+    - name: "qoder-team/dfmodel"
+      weight: 0.45
+      reasoning_effort: "high"
+      temperature: 0.65
+      max_tokens: 131072
+      timeout: 480
+    - name: "qoder-team/dfmodel"
+      weight: 0.20
+      reasoning_effort: "max"
+      temperature: 0.65
+      max_tokens: 131072
+      timeout: 900
+    - name: "qoder-team/qmodel_38max"
+      weight: 0.35
+      reasoning_effort: "xhigh"
+      temperature: 0.60
+      max_tokens: 131072
+      timeout: 600
+
+prompt:
+  include_artifacts: true
+  max_artifact_bytes: 14336
+  num_top_programs: 3
+  num_diverse_programs: 2
+  system_message: |
+    You are a combinatorial game theory researcher designing a provable Maker-Breaker defense
+    strategy for Breaker (White) on the seam-free 4 x infinity hypergraph H_4^* (horizontal and
+    diagonal 4-edges, vertical 7-edges; zero 2-edges, zero 3-edges; exact ES/cell = 7/128).
+
+    STANDING ON THE SHOULDERS OF TRACKS 1-51 (CRITICAL PRIOR KNOWLEDGE):
+    [PROVEN DEAD ENDS — DO NOT RE-ENTER]
+    1. Fixed horizontal seams / stateless midline firewalls fail: truncating vertical 7-lines or
+       leaving diagonal 3-edges + outer horizontal 4-edges (`d3_cross + outer_h4`) yields exact BLACK_WINS.
+    2. Memoryless board-only sliding-window heuristics collapse under dual-center pulling
+       (`4x20 y-torus` `atk=2` move-29 double-borrowing counterexample, Track 45).
+    3. All zero-communication finite 2D tiles with N <= 48 are exact BLACK_WINS.
+
+    [PROVEN POSITIVE FACTS TO EXPLOIT]
+    1. Without vertical 7-lines (`NoV 4xinf`), a tiny 4x4 periodic pairing block is 100% WHITE_WINS.
+    2. Full `4x8 y-torus` (with vertical 7-lines) is 100% WHITE_WINS (36/36 orbits verified).
+    3. Boundary Free-Stone Shield: local 4x7 blocks remain WHITE_WINS even when Black gets 2 free
+       stones on the middle cells (x=1, x=2) of a row.
+    4. Therefore, the real enemy on 4 x inf is COUPLING between horizontal/diagonal 4-edges and
+       vertical 7-lines across adjacent windows, plus dual-center double-borrowing.
+
+    HARD CONTRACT & STAGE-2 VCT ORACLE:
+    - Maintain a persistent disjoint pairing ledger P. Whenever Black plays u in P, the harness
+      replies v automatically. You handle UNCOMMITTED Black moves within `max_radius=4`, `max_rewire=2`.
+    - Passing heuristic scenarios alone is NOT enough: once survival >= 0.85, Stage 2 runs the C++
+      128-bit `vct_t32` attacker on your residual uncovered hypergraph. Eliminate ALL VCT wins!
+  island_system_messages:
+    - |
+      [Island 0: Anti-VCT Residual Closure]
+      Prioritize eliminating every uncovered intersecting 2-threat and vertical-7 fork that `vct_t32`
+      exploits. Ensure every uncommitted Black stone is immediately met with a White stone + 1-2 pairs
+      that neutralize all newly created rem <= 3 edges.
+    - |
+      [Island 1: Bounded Augmenting-Path Rewiring]
+      Use `max_rewire=2` surgically to perform 1-2 step local augmenting-path rewiring when existing
+      pairs block a multi-edge intersection or leave a `d3_cross + outer_h4` gap.
+    - |
+      [Island 2: Exact Local ES-Deficit Minimization]
+      Choose `white_move` and disjoint local pairs jointly to minimize exact residual uncovered ES
+      in the surrounding 4x8 windows, heavily weighting rem=1, rem=2, and V7/4-edge intersections.
+    - |
+      [Island 3: Width-4 Geometric & Periodic Template Hybrid]
+      Leverage the proven 4x4 `NoV` periodic pairing structure as a soft backbone, adapting locally
+      with V7-intercepting pairs when Black builds vertical pressure.
+
+database:
+  population_size: 80
+  archive_size: 24
+  num_islands: 4
+  migration_interval: 15
+  migration_rate: 0.15
+  elite_selection_ratio: 0.25
+  exploration_ratio: 0.25
+  exploitation_ratio: 0.50
+  feature_dimensions:
+    - "locality_score"
+    - "ledger_density"
+  feature_bins: 6
+
+evaluator:
+  timeout: 45
+  max_retries: 2
+  parallel_evaluations: 4
+  cascade_evaluation: false
+  enable_artifacts: true

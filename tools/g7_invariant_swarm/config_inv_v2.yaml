@@ -1,0 +1,105 @@
+# Flywheel v2 OpenEvolve config:
+# - Strict exact ledger-retirement UNSAT gate + persistent counterexample bank + 12 hostile probes
+# - 6 parallel workers: 4/6 dfmodel high (0.1x) + 2/6 qmodel_38max medium (0.2x), retries=0
+
+max_iterations: 40
+checkpoint_interval: 10
+checkpoint_on_improvement: true
+log_level: "INFO"
+language: "python"
+file_suffix: ".py"
+diff_based_evolution: true
+full_rewrite_probability: 0.20
+enforce_evolve_blocks: true
+max_code_length: 12000
+
+llm:
+  api_base: "http://127.0.0.1:3425/v1"
+  api_key: "magpie-local"
+  temperature: 0.65
+  max_tokens: 65536
+  timeout: 420
+  retries: 0
+  retry_delay: 5
+  models:
+    - name: "qoder-team/dfmodel"
+      weight: 0.40
+      reasoning_effort: "high"
+      temperature: 0.60
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/dfmodel"
+      weight: 0.267
+      reasoning_effort: "high"
+      temperature: 0.85
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/qmodel_38max"
+      weight: 0.333
+      reasoning_effort: "medium"
+      temperature: 0.65
+      max_tokens: 32768
+      timeout: 240
+
+prompt:
+  include_artifacts: true
+  max_artifact_bytes: 14336
+  num_top_programs: 3
+  num_diverse_programs: 2
+  system_message: |
+    You are a mathematician designing a PROVABLY CLOSABLE finite-window inductive invariant Phi(W)
+    on the infinite seam-free 4 x infinity hypergraph H_4^* (H4, D4+, D4-, V7; exact ES/cell = 7/128).
+
+    CRITICAL HARD GATES IN FLYWHEEL V2:
+    1. Base Case (empty board) + Safety (no all-Black edge).
+    2. EXACT UNIVERSAL LEDGER-RETIREMENT GATE (25 pts — MUST BE `PROVED_UNSAT`!):
+       For EVERY legal state S |= Phi and EVERY active pair {u, v} in P with u on the center row,
+       Black playing u and White replying v (retiring {u, v}) MUST preserve Phi on ALL windows!
+       >>> MATHEMATICAL KEY: Use `sv.edge_eff_rem[e.idx]` (worst-case remaining empty cells, where
+       single-endpoint paired cells in e are already counted as worst-case Black!). Any monotone
+       invariant expressed in `(sv.edge_live, sv.edge_eff_rem)` is AUTOMATICALLY ledger-retirement safe!
+       NEVER add naive stone-count bounds like `|B| <= |W| + |P| + c` that break when a straddling
+       pair {u, v} retires with u inside the window and v outside!
+    3. Persistent Counterexample Bank + 12 Hostile Boundary Probes (65 pts):
+       For every synthesized hostile legal state and every uncommitted center-row Black move b,
+       there must EXIST a local White reply + bounded ledger update (radius=3, max_rewire=1) keeping Phi.
+    4. Keep Z3 constraints clean, linear/boolean, and fast (no timeouts).
+  island_system_messages:
+    - |
+      [Island 0: Pure Monotone `edge_eff_rem` Potential & Threat Quotas]
+      Build purely from `(sv.edge_live, sv.edge_eff_rem)` so ledger-retirement is guaranteed UNSAT;
+      tune eff_rem=2/3/4 quotas, H4/D4 vs V7 weights, and exact ES caps.
+    - |
+      [Island 1: Fork & Pivot Intersection Guards on `edge_eff_rem`]
+      Forbid intersecting eff_rem==2 forks, eff_rem==2 + eff_rem==3 shared pivots, and V7+4-edge
+      simultaneous criticality while keeping strict monotonicity under pair retirement.
+    - |
+      [Island 2: Subwindow & Directional Quota Invariants]
+      Impose monotone `edge_eff_rem` quotas separately per direction (H4, D4+, D4-, V7) and on
+      overlapping 4x4 subwindows inside the 4x7 window so Black cannot concentrate threats locally.
+    - |
+      [Island 3: Safe Conservative Stone/Coverage Balance]
+      If using cell counts, count `B_eff[c] = Or(B[c], cell_paired[c])` (worst-case Black including
+      paired cells) vs `W[c]` so pair retirement ONLY turns a paired cell into B (unchanged!) or W
+      (strictly improves!), preserving exact UNSAT monotonicity!
+
+database:
+  population_size: 60
+  archive_size: 20
+  num_islands: 4
+  migration_interval: 10
+  migration_rate: 0.15
+  elite_selection_ratio: 0.25
+  exploration_ratio: 0.25
+  exploitation_ratio: 0.50
+  feature_dimensions:
+    - "closure_rate"
+    - "probes_clean"
+  feature_bins: 6
+
+evaluator:
+  timeout: 90
+  max_retries: 1
+  parallel_evaluations: 6
+  cascade_evaluation: false
+  enable_artifacts: true

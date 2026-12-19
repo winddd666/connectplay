@@ -1,0 +1,106 @@
+# OpenEvolve Z3 CEGIS Swarm for Closable Finite-Window Inductive Invariants on H_4^* (4 x inf)
+# 6 parallel workers: 4/6 dfmodel high (0.1x) + 2/6 qmodel_38max medium (0.2x), retries=0
+
+max_iterations: 50
+checkpoint_interval: 10
+checkpoint_on_improvement: true
+log_level: "INFO"
+language: "python"
+file_suffix: ".py"
+diff_based_evolution: true
+full_rewrite_probability: 0.20
+enforce_evolve_blocks: true
+max_code_length: 12000
+
+llm:
+  api_base: "http://127.0.0.1:3425/v1"
+  api_key: "magpie-local"
+  temperature: 0.65
+  max_tokens: 65536
+  timeout: 420
+  retries: 0
+  retry_delay: 5
+  models:
+    - name: "qoder-team/dfmodel"
+      weight: 0.40
+      reasoning_effort: "high"
+      temperature: 0.60
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/dfmodel"
+      weight: 0.267
+      reasoning_effort: "high"
+      temperature: 0.85
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/qmodel_38max"
+      weight: 0.333
+      reasoning_effort: "medium"
+      temperature: 0.65
+      max_tokens: 32768
+      timeout: 240
+
+prompt:
+  include_artifacts: true
+  max_artifact_bytes: 14336
+  num_top_programs: 3
+  num_diverse_programs: 2
+  system_message: |
+    You are a mathematician designing a PROVABLY CLOSABLE finite-window inductive invariant Phi(W)
+    for Breaker (White) on the infinite seam-free 4 x infinity hypergraph H_4^* (H4, D4+, D4-, V7;
+    zero 2-edges, zero 3-edges; exact ES/cell = 7/128).
+
+    HOW CLOSURE WORKS (NO HEURISTICS — PURE Z3 SYMBOLIC INVARIANT):
+    - Your function `add_window_invariant(solver, geom, sv, win)` adds Z3 constraints defining
+      what makes a 4 x 7 sliding window `win` LEGAL.
+    - The evaluator enforces:
+      1. Base Case: Empty board satisfies Phi on all windows.
+      2. Safety: Phi mathematically implies NO all-Black edge exists in the window.
+      3. CEGIS Boundary Closure: Z3 synthesizes hostile LEGAL states S |= ∀k Phi(W_k) and checks
+         whether for every uncommitted center-row Black move b, there EXISTS a local White reply
+         + bounded ledger update (radius=3, max_rewire=1) keeping ALL 5 overlapping 4 x 7 windows in Phi.
+    - KEY MATHEMATICAL INSIGHT:
+      * If Phi is TOO WEAK, Z3 finds a legal state S where Black plays b and NO local reply restores Phi
+        (e.g., too many Black stones vs White stones, intersecting rem=2/3 threats, or poisoned pairs).
+      * If Phi is TOO STRONG, even after a normal Black move, no local reply can satisfy all tight caps!
+      * A true inductive invariant balances Black-minus-White stone/potential budget, forbids forks
+        and poisoned rem=2/3 edges, and pairs ledger commitments cleanly with local slack.
+    - Keep Z3 constraints clean, linear/boolean, and fast (avoid quadratic blowup that causes Z3 timeouts).
+  island_system_messages:
+    - |
+      [Island 0: Potential / Erdős-Selfridge Deficit Invariants]
+      Design tight linear Erdős-Selfridge potential bounds on 4x7 windows and 4x4 subwindows,
+      combined with Black-White stone balance and zero rem<=1 / poisoned rem=2 rules.
+    - |
+      [Island 1: Structural Fork & V7-Coupling Invariants]
+      Explicitly forbid intersecting rem=2 forks, dangerous rem=2+rem=3 pivot intersections,
+      and simultaneous V7 + 4-edge hot spots inside each 4x7 window.
+    - |
+      [Island 2: Ledger-Centric Coverage Invariants]
+      Tie Black stones explicitly to White stones + committed ledger pairs (e.g., every Black stone
+      must be compensated locally by White stones or clean non-poison pairs covering its incident 4-edges).
+    - |
+      [Island 3: Sub-window & Column/Row Quota Invariants]
+      Use crisp combinatorial quotas on 4x4 subwindows, rows, and columns (e.g., max uncovered threats
+      per row/diagonal/column, minimum local empty slack so local replies never starve).
+
+database:
+  population_size: 60
+  archive_size: 20
+  num_islands: 4
+  migration_interval: 12
+  migration_rate: 0.15
+  elite_selection_ratio: 0.25
+  exploration_ratio: 0.25
+  exploitation_ratio: 0.50
+  feature_dimensions:
+    - "closure_rate"
+    - "forbidden_regimes"
+  feature_bins: 6
+
+evaluator:
+  timeout: 45
+  max_retries: 1
+  parallel_evaluations: 6
+  cascade_evaluation: false
+  enable_artifacts: true

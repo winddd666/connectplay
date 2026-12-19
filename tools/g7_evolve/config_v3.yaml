@@ -1,0 +1,106 @@
+# Round-3 OpenEvolve configuration:
+# - 6 parallel workers: 4-slot ratio (0.667) dfmodel high (0.1x) + 2-slot ratio (0.333) qmodel_38max medium (0.2x)
+# - Zero `max` / `xhigh` stalls, retries=0 to prevent credit burn
+# - Evaluates against evaluator_v3.py (vct_t32 max_prep=3 + ES compression + strict locality)
+
+max_iterations: 60
+checkpoint_interval: 10
+checkpoint_on_improvement: true
+log_level: "INFO"
+language: "python"
+file_suffix: ".py"
+diff_based_evolution: true
+full_rewrite_probability: 0.15
+enforce_evolve_blocks: true
+max_code_length: 18000
+
+llm:
+  api_base: "http://127.0.0.1:3425/v1"
+  api_key: "magpie-local"
+  temperature: 0.65
+  max_tokens: 65536
+  timeout: 420
+  retries: 0
+  retry_delay: 5
+  models:
+    # 4/6 weight: 0.1x DeepSeek-V4.1-Flash-1214 (high, 100% 200 OK)
+    - name: "qoder-team/dfmodel"
+      weight: 0.40
+      reasoning_effort: "high"
+      temperature: 0.60
+      max_tokens: 65536
+      timeout: 420
+    - name: "qoder-team/dfmodel"
+      weight: 0.267
+      reasoning_effort: "high"
+      temperature: 0.85
+      max_tokens: 65536
+      timeout: 420
+    # 2/6 weight: 0.2x off-peak Qwen3.8-Max (medium, ~60s 200 OK)
+    - name: "qoder-team/qmodel_38max"
+      weight: 0.333
+      reasoning_effort: "medium"
+      temperature: 0.65
+      max_tokens: 32768
+      timeout: 240
+
+prompt:
+  include_artifacts: true
+  max_artifact_bytes: 14336
+  num_top_programs: 3
+  num_diverse_programs: 2
+  system_message: |
+    You are a combinatorial game theory researcher tightening a provable Maker-Breaker defense
+    strategy for Breaker (White) on the seam-free 4 x infinity hypergraph H_4^* (horizontal and
+    diagonal 4-edges, vertical 7-edges; zero 2-edges, zero 3-edges; exact ES/cell = 7/128).
+
+    CURRENT BREAKTHROUGH BASELINE (from Round 2):
+    Our seed already survives 10/10 scenarios with zero size-1 threats by:
+    (a) killing intersecting rem=2 forks directly with White,
+    (b) detecting non-local rem=2 vertical edges (dy > max_radius), and
+    (c) proactively removing expired "poison" pairs whose single-endpoint exposure exceeds coverage.
+
+    ROUND-3 OBJECTIVES (towards Step-2 SAT/GFP Infinite Closure):
+    1. Survive Stage-2 C++ `vct_t32` at `max_prep=3, vcf_depth=12` (100% vct_pass_rate).
+    2. Compress `worst_win8_ES` from ~2.2 down toward < 1.2 (and ideally < 0.8) by locking MORE
+       clean, non-poison pairs (higher ledger coverage without introducing single-endpoint leaks).
+    3. Keep `max_used_radius <= 4` (eliminate pair spans > 4!) and reduce `worst_s2` to <= 1.
+    4. Keep per-call runtime fast (< 40ms). Respect all hard ledger contracts strictly.
+  island_system_messages:
+    - |
+      [Island 0: Clean Ledger Density & ES Compression]
+      Increase clean non-poison pair locking on rem=3/4 edges (especially horizontal & diagonal 4-edges)
+      so `worst_win8_ES` drops well below 1.5 while keeping `vct_t32 (prep=3)` at 100%.
+    - |
+      [Island 1: Strict Locality (rad <= 4) & Surgical Rewiring]
+      Enforce pair span `cell_dy(u, v, L) <= 4` and use `max_rewire=2` to replace loose/poison pairs
+      with tight 2-for-1 local pairs inside radius <= 3..4.
+    - |
+      [Island 2: Anti-VCT (prep=3) Lookahead & V7 Coupling]
+      Eliminate multi-step VCT forks combining V7 lines with diagonal/horizontal 4-edges, prioritizing
+      `vct_pass_rate = 1.0` and `worst_s2 <= 1`.
+    - |
+      [Island 3: Periodic 4x4 NoV Backbone + Local V7 Patching]
+      Blend the proven 4x4 periodic NoV pairing geometry with dynamic V7-blocking pairs to achieve
+      a uniform, low-ES, small-radius invariant suitable for SAT/GFP formal closure.
+
+database:
+  population_size: 80
+  archive_size: 24
+  num_islands: 4
+  migration_interval: 12
+  migration_rate: 0.15
+  elite_selection_ratio: 0.25
+  exploration_ratio: 0.25
+  exploitation_ratio: 0.50
+  feature_dimensions:
+    - "locality_score"
+    - "ledger_density"
+  feature_bins: 6
+
+evaluator:
+  timeout: 60
+  max_retries: 1
+  parallel_evaluations: 6
+  cascade_evaluation: false
+  enable_artifacts: true

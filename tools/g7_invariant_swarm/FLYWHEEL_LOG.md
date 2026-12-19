@@ -1,0 +1,60 @@
+# G7 H4* Z3 CEGIS Flywheel Overnight Log
+
+- `[2026-12-18 00:53:16 CST]` **Overnight Flywheel Started** | start_cycle=cycle_02 | deadline=2026-12-18 09:00:00 CST | credit_floor=1500
+- `[2026-12-18 00:53:16 CST]` **Start cycle_02** | seed=`flywheel_cycle_01/best_program.py` | bank_size=2 | credits_left=4969 | mins_to_9am=487
+- `[2026-12-18 01:10:50 CST]` **Done cycle_02** (15.7m, spent=111 cr, left=4858) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`76/84` (90.5%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_02/best/best_program.py`
+- `[2026-12-18 01:10:55 CST]` **Start cycle_03** | seed=`flywheel_cycle_02/best_program.py` | bank_size=12 | credits_left=4858 | mins_to_9am=469
+- `[2026-12-18 01:32:23 CST]` **Done cycle_03** (19.4m, spent=97 cr, left=4761) | ledger_retirement=`UNKNOWN` | 40-trial_closure=`75/77` (97.4%) | harvested_new_CE=`2` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_03/best/best_program.py`
+- `[2026-12-18 01:32:28 CST]` **Start cycle_04** | seed=`flywheel_cycle_02/best_program.py` | bank_size=17 | credits_left=4761 | mins_to_9am=448
+- `[2026-12-18 01:52:03 CST]` **Done cycle_04** (17.7m, spent=101 cr, left=4660) | ledger_retirement=`UNKNOWN` | 40-trial_closure=`62/62` (100.0%) | harvested_new_CE=`0` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_04/best/best_program.py`
+- `[2026-12-18 01:52:08 CST]` **Start cycle_05** | seed=`flywheel_cycle_02/best_program.py` | bank_size=20 | credits_left=4660 | mins_to_9am=428
+- `[2026-12-18 02:13:15 CST]` **Done cycle_05** (19.1m, spent=96 cr, left=4564) | ledger_retirement=`UNKNOWN` | 40-trial_closure=`65/71` (91.5%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_05/best/best_program.py`
+- `[2026-12-18 02:13:20 CST]` **Start cycle_06** | seed=`flywheel_cycle_02/best_program.py` | bank_size=20 | credits_left=4564 | mins_to_9am=407
+- `[2026-12-18 02:19:12 CST]` **Overnight Flywheel Started** | start_cycle=cycle_07 | deadline=2026-12-18 09:00:00 CST | credit_floor=1500
+- `[2026-12-18 02:19:12 CST]` **Start cycle_07** | seed=`flywheel_cycle_04/best_program.py` | bank_size=20 | credits_left=4507 | mins_to_9am=401
+- `[2026-12-18 02:39:50 CST]` **Done cycle_07** (18.6m, spent=104 cr, left=4403) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`82/85` (96.5%) | harvested_new_CE=`3` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_07/best/best_program.py`
+- `[2026-12-18 02:39:55 CST]` **Start cycle_08** | seed=`flywheel_cycle_07/best_program.py` | bank_size=20 | credits_left=4403 | mins_to_9am=380
+- `[2026-12-18 03:00:41 CST]` **Done cycle_08** (18.8m, spent=106 cr, left=4297) | ledger_retirement=`UNKNOWN` | 40-trial_closure=`92/98` (93.9%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_08/best/best_program.py`
+- `[2026-12-18 03:00:46 CST]` **Start cycle_09** | seed=`flywheel_cycle_07/best_program.py` | bank_size=20 | credits_left=4297 | mins_to_9am=359
+- `[2026-12-18 03:21:42 CST]` **Done cycle_09** (19.0m, spent=114 cr, left=4183) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`63/73` (86.3%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_09/best/best_program.py`
+- `[2026-12-18 03:21:47 CST]` **Start cycle_10** | seed=`flywheel_cycle_09/best_program.py` | bank_size=20 | credits_left=4183 | mins_to_9am=338
+- `[2026-12-18 03:43:27 CST]` **Done cycle_10** (19.7m, spent=105 cr, left=4078) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`72/74` (97.3%) | harvested_new_CE=`2` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_10/best/best_program.py`
+- `[2026-12-18 03:43:32 CST]` **Start cycle_11** | seed=`flywheel_cycle_10/best_program.py` | bank_size=20 | credits_left=4078 | mins_to_9am=316
+- `[2026-12-18 04:04:19 CST]` **Done cycle_11** (19.7m, spent=116 cr, left=3962) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`83/84` (98.8%) | harvested_new_CE=`1` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_11/best/best_program.py`
+- `[2026-12-18 04:04:24 CST]` **Start cycle_12** | seed=`flywheel_cycle_11/best_program.py` | bank_size=20 | credits_left=3962 | mins_to_9am=296
+- `[2026-12-18 04:20:52 CST]` **Done cycle_12** (15.3m, spent=93 cr, left=3869) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`75/81` (92.6%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_12/best/best_program.py`
+- `[2026-12-18 04:20:57 CST]` **Start cycle_13** | seed=`flywheel_cycle_12/best_program.py` | bank_size=20 | credits_left=3869 | mins_to_9am=279
+- `[2026-12-18 04:39:46 CST]` **Done cycle_13** (17.7m, spent=117 cr, left=3752) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`65/65` (100.0%) | harvested_new_CE=`0` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_13/best/best_program.py`
+- `[2026-12-18 04:39:46 CST]` 🎉 **cycle_13 HIT 100% ON 40-TRIAL AUDIT!** Running 100-trial deep Z3 verification...
+- `[2026-12-18 04:42:03 CST]` **Deep 100-trial result (cycle_13)**: `156/169` (92.31%)
+- `[2026-12-18 04:42:08 CST]` **Start cycle_14** | seed=`flywheel_cycle_13/best_program.py` | bank_size=20 | credits_left=3752 | mins_to_9am=258
+- `[2026-12-18 05:00:50 CST]` **Done cycle_14** (17.6m, spent=80 cr, left=3672) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`81/85` (95.3%) | harvested_new_CE=`4` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_14/best/best_program.py`
+- `[2026-12-18 05:00:55 CST]` **Start cycle_15** | seed=`flywheel_cycle_14/best_program.py` | bank_size=20 | credits_left=3672 | mins_to_9am=239
+- `[2026-12-18 05:06:24 CST]` **Done cycle_15** (4.5m, spent=53 cr, left=3619) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`74/79` (93.7%) | harvested_new_CE=`5` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_15/best/best_program.py`
+- `[2026-12-18 05:06:29 CST]` **Start cycle_16** | seed=`flywheel_cycle_15/best_program.py` | bank_size=20 | credits_left=3619 | mins_to_9am=234
+- `[2026-12-18 05:11:18 CST]` **Done cycle_16** (3.6m, spent=12 cr, left=3607) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`104/111` (93.7%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_16/best/best_program.py`
+- `[2026-12-18 05:11:23 CST]` **Start cycle_17** | seed=`flywheel_cycle_16/best_program.py` | bank_size=20 | credits_left=3607 | mins_to_9am=229
+- `[2026-12-18 05:28:20 CST]` **Done cycle_17** (15.8m, spent=78 cr, left=3529) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`89/91` (97.8%) | harvested_new_CE=`2` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_17/best/best_program.py`
+- `[2026-12-18 05:28:25 CST]` **Start cycle_18** | seed=`flywheel_cycle_17/best_program.py` | bank_size=20 | credits_left=3529 | mins_to_9am=212
+- `[2026-12-18 05:46:32 CST]` **Done cycle_18** (17.0m, spent=115 cr, left=3414) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`92/100` (92.0%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_18/best/best_program.py`
+- `[2026-12-18 05:46:37 CST]` **Start cycle_19** | seed=`flywheel_cycle_18/best_program.py` | bank_size=20 | credits_left=3414 | mins_to_9am=193
+- `[2026-12-18 06:04:58 CST]` **Done cycle_19** (17.1m, spent=113 cr, left=3301) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`78/82` (95.1%) | harvested_new_CE=`4` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_19/best/best_program.py`
+- `[2026-12-18 06:05:03 CST]` **Start cycle_20** | seed=`flywheel_cycle_19/best_program.py` | bank_size=20 | credits_left=3301 | mins_to_9am=175
+- `[2026-12-18 06:23:58 CST]` **Done cycle_20** (17.8m, spent=103 cr, left=3198) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`77/80` (96.2%) | harvested_new_CE=`3` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_20/best/best_program.py`
+- `[2026-12-18 06:24:03 CST]` **Start cycle_21** | seed=`flywheel_cycle_20/best_program.py` | bank_size=20 | credits_left=3198 | mins_to_9am=156
+- `[2026-12-18 06:42:17 CST]` **Done cycle_21** (17.1m, spent=110 cr, left=3088) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`59/59` (100.0%) | harvested_new_CE=`0` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_21/best/best_program.py`
+- `[2026-12-18 06:42:17 CST]` 🎉 **cycle_21 HIT 100% ON 40-TRIAL AUDIT!** Running 100-trial deep Z3 verification...
+- `[2026-12-18 06:44:55 CST]` **Deep 100-trial result (cycle_21)**: `144/155` (92.90%)
+- `[2026-12-18 06:45:00 CST]` **Start cycle_22** | seed=`flywheel_cycle_21/best_program.py` | bank_size=20 | credits_left=3088 | mins_to_9am=135
+- `[2026-12-18 07:06:15 CST]` **Done cycle_22** (20.1m, spent=128 cr, left=2960) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`64/65` (98.5%) | harvested_new_CE=`1` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_22/best/best_program.py`
+- `[2026-12-18 07:06:20 CST]` **Start cycle_23** | seed=`flywheel_cycle_22/best_program.py` | bank_size=20 | credits_left=2960 | mins_to_9am=114
+- `[2026-12-18 07:26:05 CST]` **Done cycle_23** (18.6m, spent=123 cr, left=2837) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`60/65` (92.3%) | harvested_new_CE=`5` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_23/best/best_program.py`
+- `[2026-12-18 07:26:10 CST]` **Start cycle_24** | seed=`flywheel_cycle_23/best_program.py` | bank_size=20 | credits_left=2837 | mins_to_9am=94
+- `[2026-12-18 07:47:05 CST]` **Done cycle_24** (19.8m, spent=125 cr, left=2712) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`53/55` (96.4%) | harvested_new_CE=`2` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_24/best/best_program.py`
+- `[2026-12-18 07:47:10 CST]` **Start cycle_25** | seed=`flywheel_cycle_24/best_program.py` | bank_size=20 | credits_left=2712 | mins_to_9am=73
+- `[2026-12-18 08:08:55 CST]` **Done cycle_25** (20.6m, spent=141 cr, left=2571) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`67/71` (94.4%) | harvested_new_CE=`4` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_25/best/best_program.py`
+- `[2026-12-18 08:09:00 CST]` **Start cycle_26** | seed=`flywheel_cycle_25/best_program.py` | bank_size=20 | credits_left=2571 | mins_to_9am=51
+- `[2026-12-18 08:29:59 CST]` **Done cycle_26** (19.8m, spent=206 cr, left=2365) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`102/104` (98.1%) | harvested_new_CE=`2` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_26/best/best_program.py`
+- `[2026-12-18 08:30:04 CST]` **Start cycle_27** | seed=`flywheel_cycle_26/best_program.py` | bank_size=20 | credits_left=2365 | mins_to_9am=30
+- `[2026-12-18 08:49:53 CST]` **Done cycle_27** (18.7m, spent=205 cr, left=2160) | ledger_retirement=`PROVED_UNSAT` | 40-trial_closure=`100/106` (94.3%) | harvested_new_CE=`6` | best=`/home/xzq/projects/connectplay/tools/g7_invariant_swarm/runs/flywheel_cycle_27/best/best_program.py`
+- `[2026-12-18 08:49:58 CST]` **STOP (Near Deadline)**: only 10.0 min left before 09:00 CST.
