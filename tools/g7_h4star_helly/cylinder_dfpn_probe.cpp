@@ -889,6 +889,7 @@ struct EnvelopeStats {
     std::atomic<int> max_psi31_pres0{0};
     std::atomic<int> max_psi31_minus_2pres{0};
     std::atomic<int> max_psi21_all{0};
+    std::atomic<int> max_psi21_att{0};
     std::atomic<int> max_psi21_net{0};
     std::atomic<int> max_db_all{0};
 
@@ -921,7 +922,7 @@ struct EnvelopeStats {
                     }
                 }
             }
-            int f2 = 0, f3 = 0;
+            int f2 = 0, f3 = 0, f2_att = 0, f3_att = 0;
             for (int ei : S.win_edges[k]) {
                 const auto& e = S.edges[ei];
                 bool dead = false; int bc = 0, pc = 0;
@@ -938,12 +939,13 @@ struct EnvelopeStats {
                 }
                 if (dead) continue;
                 int er = e.len - bc - pc;
-                if (er == 2) f2++;
-                else if (er == 3) f3++;
+                if (er == 2) { f2++; if (bc >= 1) f2_att++; }
+                else if (er == 3) { f3++; if (bc >= 1) f3_att++; }
             }
             int psi = 3 * f2 + f3;
             int net = psi - 2 * p_res;
             int psi21 = 2 * f2 + f3;
+            int psi21_att = 2 * f2_att + f3_att;
             int net21 = psi21 - std::min(2, p_res);
             int db = b_in - w_in + p_st;
             auto upd = [](std::atomic<int>& a, int v) {
@@ -954,6 +956,7 @@ struct EnvelopeStats {
             if (p_res == 0) upd(max_psi31_pres0, psi);
             upd(max_psi31_minus_2pres, net);
             upd(max_psi21_all, psi21);
+            upd(max_psi21_att, psi21_att);
             upd(max_psi21_net, net21);
             upd(max_db_all, db);
         }
@@ -1061,7 +1064,7 @@ int main(int argc, char** argv) {
                S.L, (unsigned long long)expanded.load(), (unsigned long long)unique_states.load(),
                (unsigned long long)sym_mult, (unsigned long long)unique_states.load() * sym_mult, max_depth.load(), dt);
     }
-    printf("[REACHABLE ENVELOPE] max_Psi21_all=%d | max_(Psi21 - min(2,Pres))=%d | max_Psi31_all=%d | max_Delta_bal=%d\n",
-           env.max_psi21_all.load(), env.max_psi21_net.load(), env.max_psi31_all.load(), env.max_db_all.load());
+    printf("[REACHABLE ENVELOPE] max_Psi21_all=%d | max_Psi21_att(bc>=1)=%d | max_(Psi21 - min(2,Pres))=%d | max_Psi31_all=%d | max_Delta_bal=%d\n",
+           env.max_psi21_all.load(), env.max_psi21_att.load(), env.max_psi21_net.load(), env.max_psi31_all.load(), env.max_db_all.load());
     return 0;
 }
